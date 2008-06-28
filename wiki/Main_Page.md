@@ -4,13 +4,13 @@ permalink: wiki/Main_Page/
 layout: wiki
 ---
 
-<big>**MediaWiki has been successfully installed.**</big>
-
-Consult the [User's Guide](http://meta.wikimedia.org/wiki/Help:Contents)
-for information on using the wiki software.
+Welcome to the M2@Snowberg wiki.
 
 Getting started
 ---------------
+
+Consult the [User's Guide](http://meta.wikimedia.org/wiki/Help:Contents)
+for information on using the wiki software.
 
 -   [Configuration settings
     list](http://www.mediawiki.org/wiki/Manual:Configuration_settings)
