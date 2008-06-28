@@ -4,7 +4,9 @@ permalink: wiki/Main_Page/
 layout: wiki
 ---
 
-Welcome to the M2@Snowberg wiki.
+Welcome to the M2@Snowberg wiki. We will use it to exchange files
+containing Macaulay 2 code while working at the Macaulay2 workshop at
+Snowbird, Utah, June 28 - July 2, 2008.
 
 Getting started
 ---------------
