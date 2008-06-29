@@ -3,7 +3,16 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 
 == Projects ==
 
-Projects should go here.
+* [[Boij-Soederberg]]
+* [[Primary Decomposition]] code
+* [[Groebner Walk]] and interfaces to gfan, 4ti2
+* [[Schur Functors]] and plethysm
+* [[Local Rings]]
+* [[Rees Algebras]]
+* [[Points]] (Buchberger-Moeller, and code that David/Sorin have)
+* [[Brunsification]], possibly also "vet" a couple of packages that are mostly complete (NoetherNormalization, GenericInitialIdeals, SimplicialComplexes)
+ 
+*interface to [[Sage]]
 
 == Getting started ==
 

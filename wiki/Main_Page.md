@@ -11,7 +11,22 @@ Snowbird, Utah, June 28 - July 2, 2008.
 Projects
 --------
 
-Projects should go here.
+-   [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
+-   [Primary Decomposition](/wiki/Primary_Decomposition "wikilink") code
+-   [Groebner Walk](/wiki/Groebner_Walk "wikilink") and interfaces to gfan,
+    4ti2
+-   [Schur Functors](/wiki/Schur_Functors "wikilink") and plethysm
+-   [Local Rings](/wiki/Local_Rings "wikilink")
+-   [Rees Algebras](/wiki/Rees_Algebras "wikilink")
+-   [Points](/wiki/Points "wikilink") (Buchberger-Moeller, and code that
+    David/Sorin have)
+-   [Brunsification](/wiki/Brunsification "wikilink"), possibly also "vet" a
+    couple of packages that are mostly complete (NoetherNormalization,
+    GenericInitialIdeals, SimplicialComplexes)
+
+<!-- -->
+
+-   interface to [Sage](/wiki/Sage "wikilink")
 
 Getting started
 ---------------
