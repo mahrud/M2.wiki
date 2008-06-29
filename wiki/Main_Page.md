@@ -39,6 +39,7 @@ Projects
 Participants
 ------------
 
+-   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
 -   [Sonja Petrovi\\'c](http://www.ms.uky.edu/~petrovic) University of
     Kentucky, UIC
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
@@ -47,7 +48,6 @@ Participants
     University
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
--   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
 
 Getting started
 ---------------
