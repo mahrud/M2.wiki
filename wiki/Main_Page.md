@@ -48,6 +48,7 @@ Participants
     University
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
+-   [Josephine Yu](http://math.mit.edu/~jyu) MIT
 
 Getting started
 ---------------
