@@ -1,0 +1,14 @@
+
+=== Please Report Bugs on this page.  Include your initials, brief explanation, and a clear example that produces the bug ===
+
+AT:  rank of a module seems to only work for singly graded modules<br>
+S = ZZ/101[x_1,x_2, Degrees => {{1,1}, {1,-3}}]<br>
+I = ideal(x_1^4*x_2^3)<br>
+f = matrix{{x_1,x_2, 0, 0, 0}, {0, 0 , x_1^2, x_1*x_2, x_2^2}}<br>
+F = map(S^{{-2, 1}, {2, 2}}, S^{{-3, 0},{ -3, 4},{0,0}, {0, 4}, {0,8}}, f)<br>
+R = S/I<br>
+M = (image F)**R<br>
+rank M<br>
+
+<br>
+<br>

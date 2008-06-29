@@ -1,0 +1,19 @@
+---
+title: Report Bugs on This Page
+permalink: wiki/Report_Bugs_on_This_Page/
+layout: wiki
+---
+
+### Please Report Bugs on this page. Include your initials, brief explanation, and a clear example that produces the bug
+
+AT: rank of a module seems to only work for singly graded modules  
+S = ZZ/101\[x\_1,x\_2, Degrees =\> \]  
+I = ideal(x\_1^4\*x\_2^3)  
+f = matrix  
+F = map(S^{{-2, 1}, {2, 2}}, S^{{-3, 0},{ -3, 4},{0,0}, {0, 4}, {0,8}},
+f)  
+R = S/I  
+M = (image F)\*\*R  
+rank M  
+  
+  
