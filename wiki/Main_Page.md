@@ -59,6 +59,9 @@ Participants
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
+-   [Alexandra Seceleanu](http://math.uiuc.edu/~asecele2) University of
+    Illinois at Urbana-Champaign
+-   Augustine O'Keefe Tulane University
 
 Getting started
 ---------------
