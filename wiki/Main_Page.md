@@ -39,6 +39,8 @@ Projects
 Participants
 ------------
 
+-   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
+    University
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
 
