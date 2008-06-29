@@ -39,6 +39,8 @@ Projects
 Participants
 ------------
 
+-   [David Eisenbud](http://www.msri.org/~de/) University of California,
+    Berkeley
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
 -   [Sonja Petrović](http://www.ms.uky.edu/~petrovic) University of
     Kentucky, UIC
