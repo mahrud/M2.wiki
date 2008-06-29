@@ -62,6 +62,8 @@ Participants
 -   [Alexandra Seceleanu](http://math.uiuc.edu/~asecele2) University of
     Illinois at Urbana-Champaign
 -   Augustine O'Keefe Tulane University
+-   [Daniel Robertz](http://wwwb.math.rwth-aachen.de/~daniel) RWTH
+    Aachen University
 
 Getting started
 ---------------

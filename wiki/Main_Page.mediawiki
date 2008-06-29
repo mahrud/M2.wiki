@@ -38,6 +38,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
 * [http://math.uiuc.edu/~asecele2 Alexandra Seceleanu] University of Illinois at Urbana-Champaign
 * Augustine O'Keefe Tulane University
+* [http://wwwb.math.rwth-aachen.de/~daniel Daniel Robertz] RWTH Aachen University
 
 == Getting started ==
 
