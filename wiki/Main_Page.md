@@ -44,6 +44,7 @@ Participants
     Kentucky, UIC
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
     University
+-   [Stein Strømme](http://math.uib.no/stromme/) Universitetet i Bergen
 -   [Mike Stillman](http://www.math.cornell.edu/~mike) Cornell
     University
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead

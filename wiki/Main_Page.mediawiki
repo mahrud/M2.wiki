@@ -26,6 +26,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://math.columbia.edu/~mapes Sonja Mapes] Columbia University
 * [http://www.ms.uky.edu/~petrovic Sonja Petrovi\'c] University of Kentucky, UIC
 * [http://www.mast.queensu.ca/~ggsmith Gregory G. Smith] Queen's University
+* [http://math.uib.no/stromme/ Stein Strømme] Universitetet i Bergen
 * [http://www.math.cornell.edu/~mike Mike Stillman] Cornell University
 * [http://flash.lakeheadu.ca/~avantuyl Adam Van Tuyl] Lakehead University
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
