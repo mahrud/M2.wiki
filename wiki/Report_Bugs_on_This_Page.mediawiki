@@ -1,4 +1,3 @@
-
 === Please Report Bugs on this page.  Include your initials, brief explanation, and a clear example that produces the bug ===
 
 AT:  rank of a module seems to only work for singly graded modules<br>
