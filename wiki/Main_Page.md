@@ -8,6 +8,14 @@ Welcome to the M2@Snowbird wiki. We will use it to exchange files
 containing Macaulay 2 code while working at the Macaulay2 workshop at
 Snowbird, Utah, June 28 - July 2, 2008.
 
+Schedule
+--------
+
+-   [Sunday](/wiki/Sunday "wikilink")
+-   [Monday](/wiki/Monday "wikilink")
+-   [Tuesday](/wiki/Tuesday "wikilink")
+-   [Wednesday](/wiki/Wednesday "wikilink")
+
 Projects
 --------
 
