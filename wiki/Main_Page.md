@@ -48,6 +48,7 @@ Participants
     Berkeley
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) University of Illinois
     at Urbana-Champaign
+-   Andrew Hoefel Dalhousie University
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
 -   [Sonja Petrović](http://www.ms.uky.edu/~petrovic) University of
     Kentucky, UIC

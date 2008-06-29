@@ -29,6 +29,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 
 * [http://www.msri.org/~de/ David Eisenbud] University of California, Berkeley
 * [http://www.math.uiuc.edu/~dan/ Dan Grayson] University of Illinois at Urbana-Champaign
+* Andrew Hoefel Dalhousie University
 * [http://math.columbia.edu/~mapes Sonja Mapes] Columbia University
 * [http://www.ms.uky.edu/~petrovic Sonja Petrović] University of Kentucky, UIC
 * [http://www.mast.queensu.ca/~ggsmith Gregory G. Smith] Queen's University
