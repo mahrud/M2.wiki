@@ -40,7 +40,7 @@ Participants
 ------------
 
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
--   [Sonja Petrovi\\'c](http://www.ms.uky.edu/~petrovic) University of
+-   [Sonja Petrović](http://www.ms.uky.edu/~petrovic) University of
     Kentucky, UIC
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
     University
