@@ -1,25 +1,25 @@
 {| cellpadding="2"
-| 8-9 || Breakfast in Alpine B 
+| 8-9 || Breakfast || Alpine B 
 |-
-| 9-9:40 || Greg Smith - "Architecture of a Package: FourierMotzkin" (Alpine A) 
+| 9-9:40 || Greg Smith: "Architecture of a Package: FourierMotzkin"  || Alpine A  
 |-
-| 9:40-9:45 || Break 
+| 9:40-9:45 || Break ||
 |-
-| 9:45-10:30 || Anton Leykin - "Numerical Algebraic Geometry and the early stages of a package" (Alpine A) 
+| 9:45-10:30 || Anton Leykin: "Numerical Algebraic Geometry and the early stages of a package"  || Alpine A 
 |-
-| 10:30-11:00 || Morning Break 
+| 10:30-11:00 || Morning Break ||
 |-
-| 11:00-12:30 || Work on Packages 
+| 11:00-12:30 || Work on Packages || Alpine A 
 |-
-| 12:30-2:30 || Lunch in Alpine B 
+| 12:30-2:30 || Lunch || Alpine B 
 |-
-| 2:30-3:15 || Questions 
+| 2:30-3:15 || Questions || Alpine A
 |-
-| 3:15-4:00 || Work on Packages 
+| 3:15-4:00 || Work on Packages || Alpine A
 |-
-| 4:00-4:30 || Afternoon Break 
+| 4:00-4:30 || Afternoon Break ||
 |-
-| 4:30-6:00 || Work on Packages 
+| 4:30-6:00 || Work on Packages || Alpine A
 |-
-| 6:00-7:30 || Dinner in Alpine B 
+| 6:00-7:30 || Dinner || Alpine B 
 |}
