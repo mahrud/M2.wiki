@@ -36,6 +36,11 @@ Projects
 
 -   interface to [Sage](/wiki/Sage "wikilink")
 
+Bugs
+----
+
+-   [Report Bugs on This Page](/wiki/Report_Bugs_on_This_Page "wikilink")
+
 Participants
 ------------
 

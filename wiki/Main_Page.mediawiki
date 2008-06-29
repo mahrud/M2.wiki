@@ -21,6 +21,10 @@ We will use it to exchange files containing Macaulay 2 code while working at the
  
 *interface to [[Sage]]
 
+== Bugs ==
+
+*[[Report Bugs on This Page]]
+
 == Participants ==
 
 * [http://www.msri.org/~de/ David Eisenbud] University of California, Berkeley
