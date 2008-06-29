@@ -1,5 +1,6 @@
 {|
-| 8-9 || Breakfast in Alpine B |-
+| 8-9 || Breakfast in Alpine B 
+|-
 | 9-9:40 || Greg Smith - "Architecture of a Package: FourierMotzkin" (Alpine A) 
 |-
 | 9:40-9:45 || Break |-
