@@ -47,6 +47,7 @@ Participants
     University
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
+-   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
 
 Getting started
 ---------------
