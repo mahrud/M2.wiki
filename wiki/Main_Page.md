@@ -39,6 +39,8 @@ Projects
 Participants
 ------------
 
+-   [Sonja Petrovi\\'c](http://www.ms.uky.edu/~petrovic) University of
+    Kentucky, UIC
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
     University
 -   [Mike Stillman](http://www.math.cornell.edu/~mike) Cornell
