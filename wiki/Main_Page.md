@@ -42,6 +42,7 @@ Participants
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
     University
 -   [Mike Stillman](http://www.math.cornell.edu/~mike) Cornell
+    University
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
 
