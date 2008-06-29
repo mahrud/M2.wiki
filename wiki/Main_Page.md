@@ -11,6 +11,8 @@ Snowbird, Utah, June 28 - July 2, 2008.
 Projects
 --------
 
+Projects should go here.
+
 Getting started
 ---------------
 

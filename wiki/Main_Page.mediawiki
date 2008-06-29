@@ -3,6 +3,8 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 
 == Projects ==
 
+Projects should go here.
+
 == Getting started ==
 
 Consult the [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
