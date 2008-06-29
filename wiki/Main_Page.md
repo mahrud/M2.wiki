@@ -36,6 +36,12 @@ Projects
 
 -   interface to [Sage](/wiki/Sage "wikilink")
 
+Participants
+------------
+
+-   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
+    University
+
 Getting started
 ---------------
 
