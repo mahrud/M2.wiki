@@ -33,3 +33,18 @@ the next version of Macaulay 2 we rename the function, provided
 
 AHH: SimpleDoc Inputs that are optional arguments show up under the
 regular inputs.
+
+======================= Help! When I try installPackage "Foo", it the
+examples, when run, give error messages about the SimpleDoc.m2 not being
+found, but I already installed it.
+
+Workaround: use installPackage("Foo", UserMode =\> true) instead.
+
+In the next version of Macaulay2, the default value for this option will
+be false.
+
+Explanation: when UserMode is set to false, that means that M2 is
+started up to run the examples with the "-q" option, which specifies
+that M2 should not look in the Macaulay 2 application directory under
+the user's home directory for packages the user may have installed
+previously.
