@@ -31,6 +31,7 @@ Projects
 -   [Brunsification](/wiki/Brunsification "wikilink"), possibly also "vet" a
     couple of packages that are mostly complete (NoetherNormalization,
     GenericInitialIdeals, SimplicialComplexes)
+-   [BBG](/wiki/BBG "wikilink")
 
 <!-- -->
 
