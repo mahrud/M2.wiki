@@ -10,4 +10,6 @@ Additional tests have been added, and some documentation has been
 cleaned up.
 
 There is also a new exported method called "isPrimary," which determines
-whether an ideal is primary.
+whether an ideal is primary. This function does not rely on
+primaryDecomposition and can therefore be sensibly used to vet the
+output of primaryDecomposition.
