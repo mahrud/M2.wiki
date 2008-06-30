@@ -81,6 +81,8 @@ Hiking Information
 -   [Alta Information](http://www.townofalta.com/vis_recreation.shtml)
     There is a link midpage for the summer trails at Alta. This takes a
     little time to download, but is a very nice map.
+-   [White Pine Trail
+    Information](http://www.utahtravelcenter.com/activities/hiking/hiking-trailsnorth/whitepinelake(wasatch).htm)
 
 Getting started
 ---------------

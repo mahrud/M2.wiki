@@ -48,6 +48,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 *[http://www.utahoutdooractivities.com/littlehikingtrails.html Hiking in Little Cottonwood Canyon]
 *[http://www.snowbird.com/about/trailmaps.html Snowbird Trail Maps] The summer trail map is at the bottom of the page. 
 *[http://www.townofalta.com/vis_recreation.shtml Alta Information] There is a link midpage for the summer trails at Alta.  This takes a little time to download, but is a very nice map. 
+* [http://www.utahtravelcenter.com/activities/hiking/hiking-trailsnorth/whitepinelake(wasatch).htm White Pine Trail Information]
 
 == Getting started ==
 
