@@ -41,6 +41,10 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://flash.lakeheadu.ca/~avantuyl Adam Van Tuyl] Lakehead University
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
 
+== Hiking Information ==
+*[http://www.utahoutdooractivities.com/littlehikingtrails.html]
+*[http://www.snowbird.com/about/trailmaps.html] The summer trail map is at the bottom of the page. 
+
 == Getting started ==
 
 Consult the [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.

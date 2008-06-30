@@ -66,6 +66,13 @@ Participants
     University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
 
+Hiking Information
+------------------
+
+-   [1](http://www.utahoutdooractivities.com/littlehikingtrails.html)
+-   [2](http://www.snowbird.com/about/trailmaps.html) The summer trail
+    map is at the bottom of the page.
+
 Getting started
 ---------------
 
