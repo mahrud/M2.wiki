@@ -23,4 +23,10 @@ rank M
 AS,AO,DR: Is it meant that "presentation" returns a Matrix whereas
 "minimalPresentation" returns a Module?
 
+DG: Oops, a much better name would have been "minimizePresentation",
+sorry! Please use the synonym "prune", instead. Would it be okay if in
+the next version of Macaulay 2 we rename the function, provided
+"minimalPresentation", when used, says something like
+"'minimalPresentation' has been replaced by 'minimizePresentation'"?
+
 =======================
