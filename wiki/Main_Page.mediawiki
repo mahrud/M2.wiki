@@ -43,6 +43,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://www.math.cornell.edu/~mike Mike Stillman] Cornell University
 * [http://faculty1.coloradocollege.edu/%7Eataylor/ Amelia Taylor] Colorado College
 * [http://flash.lakeheadu.ca/~avantuyl Adam Van Tuyl] Lakehead University
+* [http://math.berkeley.edu/~velasco/ Mauricio Velasco] University of California, Berkeley
 * Gwyn Whieldon Cornell University
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
 

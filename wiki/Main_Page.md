@@ -70,6 +70,8 @@ Participants
     Colorado College
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
+-   [Mauricio Velasco](http://math.berkeley.edu/~velasco/) University of
+    California, Berkeley
 -   Gwyn Whieldon Cornell University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
 
