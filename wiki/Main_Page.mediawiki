@@ -38,12 +38,14 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://www.mast.queensu.ca/~ggsmith Gregory G. Smith] Queen's University
 * [http://math.uib.no/stromme/ Stein Strømme] Universitetet i Bergen
 * [http://www.math.cornell.edu/~mike Mike Stillman] Cornell University
+* [http://faculty1.coloradocollege.edu/%7Eataylor/ Amelia Taylor] Colorado College
 * [http://flash.lakeheadu.ca/~avantuyl Adam Van Tuyl] Lakehead University
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
 
 == Hiking Information ==
-*[http://www.utahoutdooractivities.com/littlehikingtrails.html]
-*[http://www.snowbird.com/about/trailmaps.html] The summer trail map is at the bottom of the page. 
+*[http://www.utahoutdooractivities.com/littlehikingtrails.html Hiking in Little Cottonwood Canyon]
+*[http://www.snowbird.com/about/trailmaps.html Snowbird Trail Maps] The summer trail map is at the bottom of the page. 
+*[http://www.townofalta.com/vis_recreation.shtml Alta Information] There is a link midpage for the summer trails at Alta.  This takes a little time to download, but is a very nice map. 
 
 == Getting started ==
 

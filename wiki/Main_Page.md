@@ -62,6 +62,8 @@ Participants
 -   [Stein Strømme](http://math.uib.no/stromme/) Universitetet i Bergen
 -   [Mike Stillman](http://www.math.cornell.edu/~mike) Cornell
     University
+-   [Amelia Taylor](http://faculty1.coloradocollege.edu/%7Eataylor/)
+    Colorado College
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
@@ -69,9 +71,13 @@ Participants
 Hiking Information
 ------------------
 
--   [1](http://www.utahoutdooractivities.com/littlehikingtrails.html)
--   [2](http://www.snowbird.com/about/trailmaps.html) The summer trail
-    map is at the bottom of the page.
+-   [Hiking in Little Cottonwood
+    Canyon](http://www.utahoutdooractivities.com/littlehikingtrails.html)
+-   [Snowbird Trail Maps](http://www.snowbird.com/about/trailmaps.html)
+    The summer trail map is at the bottom of the page.
+-   [Alta Information](http://www.townofalta.com/vis_recreation.shtml)
+    There is a link midpage for the summer trails at Alta. This takes a
+    little time to download, but is a very nice map.
 
 Getting started
 ---------------
