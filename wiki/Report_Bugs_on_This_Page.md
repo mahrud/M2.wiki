@@ -17,3 +17,10 @@ M = (image F)\*\*R
 rank M  
   
   
+
+=======================
+
+AS,AO,DR: Is it meant that "presentation" returns a Matrix whereas
+"minimalPresentation" returns a Module?
+
+=======================

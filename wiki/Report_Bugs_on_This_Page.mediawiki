@@ -11,3 +11,12 @@ rank M<br>
 
 <br>
 <br>
+
+
+
+=======================
+
+AS,AO,DR:
+Is it meant that "presentation" returns a Matrix whereas "minimalPresentation" returns a Module?
+
+=======================
