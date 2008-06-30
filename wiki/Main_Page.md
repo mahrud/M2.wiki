@@ -69,6 +69,7 @@ Participants
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) University of
     Idaho
+-   Edward Carter University of California, Berkeley
 
 Hiking Information
 ------------------
