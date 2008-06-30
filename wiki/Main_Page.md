@@ -93,7 +93,8 @@ Hiking Information
 -   [White Pine Trail
     Information](http://www.utahtravelcenter.com/activities/hiking/hiking-trailsnorth/whitepinelake(wasatch).htm)
 -   [Pictures from Hidden Peak
-    today](http://gallery.mac.com/stromme#100041)
+    today](http://gallery.mac.com/stromme#100041) (Login \`snowbird',
+    password \`snowbird')
 
 Getting started
 ---------------
