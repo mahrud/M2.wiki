@@ -32,6 +32,7 @@ Projects
     couple of packages that are mostly complete (NoetherNormalization,
     GenericInitialIdeals, SimplicialComplexes)
 -   [BBG](/wiki/BBG "wikilink")
+-   [Graded Modules](/wiki/Graded_Modules "wikilink")
 
 <!-- -->
 

@@ -19,6 +19,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [[Points]] (Buchberger-Moeller, and code that David/Sorin have)
 * [[Brunsification]], possibly also "vet" a couple of packages that are mostly complete (NoetherNormalization, GenericInitialIdeals, SimplicialComplexes)
 * [[BBG]]
+* [[Graded Modules]]
  
 *interface and spkg for [[Sage]]
 
