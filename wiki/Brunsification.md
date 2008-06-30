@@ -4,16 +4,13 @@ permalink: wiki/Brunsification/
 layout: wiki
 ---
 
--   Adam and Sonja P. are currently working on the documentation for
-    this project (as of Sunday, June 29, 12:15PM)
+-   (June 29, 12:15PM) Currently working on the documentation for this
+    project (Sonja Petrovic and Adam Van Tuyl)
 
 <!-- -->
 
--   Added some more documentation (at 5:05PM)
+-   (June 30, 12:00PM) Added Bruns.m2 to the repository with completed
+    documentation. Still needs tests and to be
 
-<!-- -->
-
--   We completed the documentation (modulo the tests) at 12PM on Monday,
-    June 30. Needs to be proofread. Please note that this file
-
-takes roughly 60 seconds to install because of one example.
+proofread. Please note that Bruns.m2 takes a while to compile (60+
+seconds) due to on example (Sonja Petrovic and Adam Van Tuyl)
