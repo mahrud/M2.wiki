@@ -70,6 +70,7 @@ Participants
     Colorado College
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
+-   Gwyn Whieldon Cornell University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
 
 Hiking Information
