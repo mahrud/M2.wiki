@@ -44,6 +44,9 @@ Bugs
 Participants
 ------------
 
+-   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) University of
+    Idaho
+-   Edward Carter University of California, Berkeley
 -   [David Eisenbud](http://www.msri.org/~de/) University of California,
     Berkeley
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) University of Illinois
@@ -67,9 +70,6 @@ Participants
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
--   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) University of
-    Idaho
--   Edward Carter University of California, Berkeley
 
 Hiking Information
 ------------------

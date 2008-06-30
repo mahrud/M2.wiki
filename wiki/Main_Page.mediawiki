@@ -27,6 +27,8 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 
 == Participants ==
 
+* [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo] University of Idaho
+* Edward Carter University of California, Berkeley
 * [http://www.msri.org/~de/ David Eisenbud] University of California, Berkeley
 * [http://www.math.uiuc.edu/~dan/ Dan Grayson] University of Illinois at Urbana-Champaign
 * Andrew Hoefel Dalhousie University
@@ -41,8 +43,6 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://faculty1.coloradocollege.edu/%7Eataylor/ Amelia Taylor] Colorado College
 * [http://flash.lakeheadu.ca/~avantuyl Adam Van Tuyl] Lakehead University
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
-* [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo] University of Idaho
-* Edward Carter University of California, Berkeley
 
 == Hiking Information ==
 *[http://www.utahoutdooractivities.com/littlehikingtrails.html Hiking in Little Cottonwood Canyon]
