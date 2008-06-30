@@ -92,6 +92,8 @@ Hiking Information
     little time to download, but is a very nice map.
 -   [White Pine Trail
     Information](http://www.utahtravelcenter.com/activities/hiking/hiking-trailsnorth/whitepinelake(wasatch).htm)
+-   [Pictures from Hidden Peak
+    today](http://gallery.mac.com/stromme#100041)
 
 Getting started
 ---------------
