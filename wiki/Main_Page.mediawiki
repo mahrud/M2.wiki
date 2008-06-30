@@ -34,7 +34,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * Augustine O'Keefe Tulane University
 * [http://www.ms.uky.edu/~petrovic Sonja Petrović] University of Kentucky, UIC
 * [http://wwwb.math.rwth-aachen.de/~daniel Daniel Robertz] RWTH Aachen University
-* [http://math.uiuc.edu/~asecele2 Alexandra Seceleanu] University of Illinois at Urbana-Champaign
+* [http://www.math.uiuc.edu/~asecele2 Alexandra Seceleanu] University of Illinois at Urbana-Champaign
 * [http://www.mast.queensu.ca/~ggsmith Gregory G. Smith] Queen's University
 * [http://math.uib.no/stromme/ Stein Strømme] Universitetet i Bergen
 * [http://www.math.cornell.edu/~mike Mike Stillman] Cornell University
