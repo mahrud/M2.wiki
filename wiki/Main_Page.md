@@ -46,38 +46,39 @@ Bugs
 Participants
 ------------
 
--   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) University of
-    Idaho
--   Edward Carter University of California, Berkeley
--   [David Eisenbud](http://www.msri.org/~de/) University of California,
-    Berkeley
--   [Dan Grayson](http://www.math.uiuc.edu/~dan/) University of Illinois
-    at Urbana-Champaign
+-   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) (University of
+    Idaho)
+-   Edward Carter (University of California, Berkeley)
+-   [David Eisenbud](http://www.msri.org/~de/) (University of
+    California, Berkeley)
+-   [Dan Grayson](http://www.math.uiuc.edu/~dan/) (University of
+    Illinois at Urbana-Champaign)
 -   Mike Hansen
 -   Gary (Bill) Furnish
--   Andrew Hoefel Dalhousie University
--   [Anton Leykin](http://www.ima.umn.edu/~leykin/) IMA
--   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
--   Augustine O'Keefe Tulane University
--   [Sonja Petrović](http://www.ms.uky.edu/~petrovic) University of
-    Kentucky, UIC
--   [Daniel Robertz](http://wwwb.math.rwth-aachen.de/~daniel) RWTH
-    Aachen University
--   [Alexandra Seceleanu](http://www.math.uiuc.edu/~asecele2) University
-    of Illinois at Urbana-Champaign
--   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) Queen's
-    University
--   [Stein Strømme](http://math.uib.no/stromme/) Universitetet i Bergen
--   [Mike Stillman](http://www.math.cornell.edu/~mike) Cornell
-    University
+-   Andrew Hoefel (Dalhousie University)
+-   [Anton Leykin](http://www.ima.umn.edu/~leykin/) (IMA)
+-   [Sonja Mapes](http://math.columbia.edu/~mapes) (Columbia University)
+-   Augustine O'Keefe (Tulane University)
+-   [Sonja Petrović](http://www.ms.uky.edu/~petrovic) (University of
+    Kentucky & UIC)
+-   [Daniel Robertz](http://wwwb.math.rwth-aachen.de/~daniel) (RWTH
+    Aachen University)
+-   [Alexandra Seceleanu](http://www.math.uiuc.edu/~asecele2)
+    (University of Illinois at Urbana-Champaign)
+-   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith) (Queen's
+    University)
+-   [Stein Strømme](http://math.uib.no/stromme/) (Universitetet i
+    Bergen)
+-   [Mike Stillman](http://www.math.cornell.edu/~mike) (Cornell
+    University)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/%7Eataylor/)
-    Colorado College
--   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
-    University
--   [Mauricio Velasco](http://math.berkeley.edu/~velasco/) University of
-    California, Berkeley
--   Gwyn Whieldon Cornell University
--   [Josephine Yu](http://math.mit.edu/~jyu) MIT
+    (Colorado College)
+-   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) (Lakehead
+    University)
+-   [Mauricio Velasco](http://math.berkeley.edu/~velasco/) (University
+    of California, Berkeley)
+-   Gwyn Whieldon (Cornell University)
+-   [Josephine Yu](http://math.mit.edu/~jyu) (MIT)
 
 Hiking Information
 ------------------
