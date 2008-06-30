@@ -30,3 +30,6 @@ the next version of Macaulay 2 we rename the function, provided
 "'minimalPresentation' has been replaced by 'minimizePresentation'"?
 
 =======================
+
+AHH: SimpleDoc Inputs that are optional arguments show up under the
+regular inputs.
