@@ -41,6 +41,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://faculty1.coloradocollege.edu/%7Eataylor/ Amelia Taylor] Colorado College
 * [http://flash.lakeheadu.ca/~avantuyl Adam Van Tuyl] Lakehead University
 * [http://math.mit.edu/~jyu Josephine Yu] MIT
+* [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo] University of Idaho
 
 == Hiking Information ==
 *[http://www.utahoutdooractivities.com/littlehikingtrails.html Hiking in Little Cottonwood Canyon]

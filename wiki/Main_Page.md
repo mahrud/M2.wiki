@@ -67,6 +67,8 @@ Participants
 -   [Adam Van Tuyl](http://flash.lakeheadu.ca/~avantuyl) Lakehead
     University
 -   [Josephine Yu](http://math.mit.edu/~jyu) MIT
+-   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) University of
+    Idaho
 
 Hiking Information
 ------------------
