@@ -56,7 +56,11 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 *[http://www.snowbird.com/about/trailmaps.html Snowbird Trail Maps] The summer trail map is at the bottom of the page. 
 *[http://www.townofalta.com/vis_recreation.shtml Alta Information] There is a link midpage for the summer trails at Alta.  This takes a little time to download, but is a very nice map. 
 * [http://www.utahtravelcenter.com/activities/hiking/hiking-trailsnorth/whitepinelake(wasatch).htm White Pine Trail Information]
-*[http://gallery.mac.com/stromme#100041 Pictures from Hidden Peak today (Monday)] (Login `snowbird', password `snowbird')
+
+== Photos ==
+
+*[http://gallery.mac.com/stromme#100041 Pictures from Hidden Peak today (Monday)] (Login `snowbird', password `snowbird') (Stein Strømme)
+*[http://www.flickr.com/photos/10611896@N06/ Adam's Flickr Set] (Adam Van Tuyl)
 
 == Getting started ==
 
