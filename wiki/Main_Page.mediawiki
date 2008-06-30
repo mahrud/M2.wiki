@@ -32,6 +32,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * Edward Carter University of California, Berkeley
 * [http://www.msri.org/~de/ David Eisenbud] University of California, Berkeley
 * [http://www.math.uiuc.edu/~dan/ Dan Grayson] University of Illinois at Urbana-Champaign
+* Mike Hansen
 * Andrew Hoefel Dalhousie University
 * [http://www.ima.umn.edu/~leykin/ Anton Leykin] IMA
 * [http://math.columbia.edu/~mapes Sonja Mapes] Columbia University

@@ -52,6 +52,7 @@ Participants
     Berkeley
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) University of Illinois
     at Urbana-Champaign
+-   Mike Hansen
 -   Andrew Hoefel Dalhousie University
 -   [Anton Leykin](http://www.ima.umn.edu/~leykin/) IMA
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
