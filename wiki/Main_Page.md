@@ -35,7 +35,7 @@ Projects
 
 <!-- -->
 
--   interface to [Sage](/wiki/Sage "wikilink")
+-   interface and spkg for [Sage](/wiki/Sage "wikilink")
 
 Bugs
 ----
@@ -53,6 +53,7 @@ Participants
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) University of Illinois
     at Urbana-Champaign
 -   Mike Hansen
+-   Gary (Bill) Furnish
 -   Andrew Hoefel Dalhousie University
 -   [Anton Leykin](http://www.ima.umn.edu/~leykin/) IMA
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University

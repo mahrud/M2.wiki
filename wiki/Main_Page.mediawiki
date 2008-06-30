@@ -20,7 +20,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [[Brunsification]], possibly also "vet" a couple of packages that are mostly complete (NoetherNormalization, GenericInitialIdeals, SimplicialComplexes)
 * [[BBG]]
  
-*interface to [[Sage]]
+*interface and spkg for [[Sage]]
 
 == Bugs ==
 
@@ -33,6 +33,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 * [http://www.msri.org/~de/ David Eisenbud] University of California, Berkeley
 * [http://www.math.uiuc.edu/~dan/ Dan Grayson] University of Illinois at Urbana-Champaign
 * Mike Hansen
+* Gary (Bill) Furnish
 * Andrew Hoefel Dalhousie University
 * [http://www.ima.umn.edu/~leykin/ Anton Leykin] IMA
 * [http://math.columbia.edu/~mapes Sonja Mapes] Columbia University
