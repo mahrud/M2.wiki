@@ -53,6 +53,7 @@ Participants
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) University of Illinois
     at Urbana-Champaign
 -   Andrew Hoefel Dalhousie University
+-   [Anton Leykin](http://www.ima.umn.edu/~leykin/) IMA
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) Columbia University
 -   Augustine O'Keefe Tulane University
 -   [Sonja Petrović](http://www.ms.uky.edu/~petrovic) University of
