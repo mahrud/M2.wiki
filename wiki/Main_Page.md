@@ -83,7 +83,9 @@ Participants
     University)
 -   [Mauricio Velasco](http://math.berkeley.edu/~velasco/) (University
     of California, Berkeley)
--   Gwyn Whieldon (Cornell University)
+-   [Gwyn
+    Whieldon](http://www.math.cornell.edu/People/Grads/whieldon.html)
+    (Cornell University)
 -   [Josephine Yu](http://math.mit.edu/~jyu) (MIT)
 
 Hiking Information
