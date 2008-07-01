@@ -8,9 +8,9 @@ Package and Development Questions
 ---------------------------------
 
 -   How can you submit packages? Are they reviewed?
+-   Packages and distribution all ready, but needs work. What to do?
 -   Testing a probabalistic routine? Setting random seeds
     (setRandomSeed).
--   
 
 Documentation Questions
 -----------------------
