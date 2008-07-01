@@ -20,6 +20,14 @@ Package and Development Questions
     page detailing this; the current one is too cryptic.
 -   How to display nicely and after prints.
 -   Resolving name collisions.
+
+If you load a package Foo and then a pacakge Bar which both have export
+method poset, then whenever you call poset, the method run comes from
+Bar. There will be warnings which tell you that the Bar poset method
+overshadows the Foo poset method. There are long names which allow you
+to access both: Foo$poset and Bar$poset will call their respective
+methods. Use dictionaryPath to see the order of the packages.
+
 -   Should typical values go in the method declaration or in the
     installation?
 -   Should exported symbols be methods or functions? Methods allow for
