@@ -5,7 +5,7 @@ layout: wiki
 ---
 
 -   (June 29, 12:15PM) Currently working on the documentation for this
-    project (Sonja Petrovic and Adam Van Tuyl)
+    project. (Sonja Petrovic and Adam Van Tuyl)
 
 <!-- -->
 
@@ -13,4 +13,9 @@ layout: wiki
     documentation. Still needs tests and to be
 
 proofread. Please note that Bruns.m2 takes a while to compile (60+
-seconds) due to on example (Sonja Petrovic and Adam Van Tuyl)
+seconds) due to on example. (Sonja Petrovic and Adam Van Tuyl)
+
+-   (July 1, 11:50AM) Added a complete version of Bruns.m2, with
+    complete documentation and tests. Someone else
+
+should proof read. (Sonja Petrovic and Adam Van Tuyl)
