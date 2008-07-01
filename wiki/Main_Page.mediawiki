@@ -26,6 +26,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 == Bugs & DocBugs==
 
 *[[Report Bugs on This Page]]
+* Report [[Poor Documentation]] on this page.
 
 == Developer FAQ ==
 

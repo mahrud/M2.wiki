@@ -42,6 +42,8 @@ Bugs & DocBugs
 --------------
 
 -   [Report Bugs on This Page](/wiki/Report_Bugs_on_This_Page "wikilink")
+-   Report [Poor Documentation](/wiki/Poor_Documentation "wikilink") on this
+    page.
 
 Developer FAQ
 -------------
