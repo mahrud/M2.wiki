@@ -33,8 +33,12 @@ Documentation Questions
 
 -   *How do you do Hyperlinks in SimpleDoc?*
 
-`  Use the command @TO [function name] @  if you want to refer to another Macaulay2 function within the package.  (Not sure how`  
-`  to do a web page???)`
+Use the command
+
+`  @TO [function name] @  `
+
+if you want to refer to another Macaulay2 function within the package.
+(Not sure how to do a web page???)
 
 -   Should there be a separate category for reference? (yes)
 -   Multiple entries in the key
