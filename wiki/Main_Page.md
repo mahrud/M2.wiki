@@ -54,7 +54,8 @@ Participants
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) (University of
     Illinois at Urbana-Champaign)
 -   Mike Hansen
--   Gary (Bill) Furnish
+-   \[gfurnish@gfurnish dot net\] Gary (Bill) Furnish (University of
+    Utah)
 -   Andrew Hoefel (Dalhousie University)
 -   [Anton Leykin](http://www.ima.umn.edu/~leykin/) (IMA)
 -   [Sonja Mapes](http://math.columbia.edu/~mapes) (Columbia University)
