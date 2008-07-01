@@ -43,6 +43,11 @@ Bugs
 
 -   [Report Bugs on This Page](/wiki/Report_Bugs_on_This_Page "wikilink")
 
+Developer FAQ
+-------------
+
+You can find the [Developer FAQ](/wiki/Developer_FAQ "wikilink") here.
+
 Participants
 ------------
 

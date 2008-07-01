@@ -27,6 +27,10 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 
 *[[Report Bugs on This Page]]
 
+== Developer FAQ ==
+
+You can find the [[Developer FAQ]] here.
+
 == Participants ==
 
 * [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]  (University of Idaho)
