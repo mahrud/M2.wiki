@@ -5,7 +5,12 @@ layout: wiki
 ---
 
 We are interested in developing an M2 package for handing posets and
-order complexes. As a possible starting point, here's a link to a
-Mathematica package.
+order complexes. As a possible starting point, here're links to other
+packages.
 
-<http://www.haverford.edu/math/cgreene/posets.html>
+Mathematics: <http://www.haverford.edu/math/cgreene/posets.html>
+
+Sage:
+<http://www.sagemath.org/hg/sage-main/file/c25e04ebfb67/sage/combinat/posets/>
+
+Maple: <http://www.math.lsa.umich.edu/~jrs/maple.html>
