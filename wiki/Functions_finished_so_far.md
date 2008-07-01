@@ -19,3 +19,6 @@ So far we have finished
     relation and tests whether that relation is in our poset.
 -   "indexElement" fn that given an element in the poset, it says which
     index it has in the ground set
+-   "nonnull" which gets rid of null elements in lists (usually obtained
+    from using if then's in apply)
+-   "OrderIdeal" and "Filter"
