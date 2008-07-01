@@ -15,4 +15,4 @@ Sage:
 
 Maple: <http://www.math.lsa.umich.edu/~jrs/maple.html>
 
-[New Page](/wiki/New_Page "wikilink")
+[Functions we might want](/wiki/Functions_we_might_want "wikilink")
