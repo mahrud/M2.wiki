@@ -1,6 +1,6 @@
 We are interested in developing an M2 package for handing posets and order complexes.  As a possible starting point, here're links to other packages.
 
-Mathematics:
+Mathematica:
 http://www.haverford.edu/math/cgreene/posets.html
 
 Sage:
