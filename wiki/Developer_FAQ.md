@@ -4,6 +4,14 @@ permalink: wiki/Developer_FAQ/
 layout: wiki
 ---
 
+Package and Development Questions
+---------------------------------
+
+-   How can you submit packages? Are they reviewed?
+-   Testing a probabalistic routine? Setting random seeds
+    (setRandomSeed).
+-   
+
 Documentation Questions
 -----------------------
 
