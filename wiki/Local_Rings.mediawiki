@@ -1,2 +1,2 @@
-Sunday: documentation completed.
-Monday: done!
+* Sunday: documentation completed.
+* Monday: done!
