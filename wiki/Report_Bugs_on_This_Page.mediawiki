@@ -34,3 +34,31 @@ Workaround: use installPackage("Foo", UserMode => true) instead.
 In the next version of Macaulay2, the default value for this option will be false.
 
 Explanation: when UserMode is set to false, that means that M2 is started up to run the examples with the "-q" option, which specifies that M2 should not look in the Macaulay 2 application directory under the user's home directory for packages the user may have installed previously.
+
+
+=======================
+
+DR:  bug concerning degrees of target module
+
+R = QQ[x,y,z]
+r1 = res cokernel matrix {{x,y,z}}
+complete r1
+r2 = res cokernel matrix {{x^2+y^2, y^3+z^3}}
+complete r2
+rr = r1 ** r2
+M = (rr.dd_3)^{0,1,2}
+target M
+
+seems to forget the degrees...
+
+
+Related with this effect may also be the following:
+
+S = QQ[x,y]
+M1 = map(S^{-1,-2,-3}, S^{-1,-1,-1}, {{1,0,0},{0,1,0},{0,0,1}})
+degrees image M1
+
+results in {{1}, {1}, {1}}
+
+
+=======================
