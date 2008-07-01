@@ -16,7 +16,8 @@ Package and Development Questions
 -   Problems from missing packages/files SimpleDoc.
 -   Reinstall/uninstall of package does not replace html.
 -   Common errors messages and solutions.
--   How to create new types.
+-   How to create new types - there should be a (long) documentation
+    page detailing this; the current one is too cryptic.
 -   How to display nicely and after prints.
 -   Resolving name collisions.
 -   Should typical values go in the method declaration or in the
@@ -27,6 +28,11 @@ Package and Development Questions
 -   How do you get access to code that you've overwritten.
 -   How do you use check? (We \[Adam and Sonja\] were having trouble;
     SimpleDoc had to be in a specific directory in order to work.)
+-   Should have a "what is the difference between..." page. For
+    instance: what is the difference between function and method,
+    between and :=
+-   Maybe have an index of all method/function names in current
+    packages. This may prevent name collision.
 
 Documentation Questions
 -----------------------
