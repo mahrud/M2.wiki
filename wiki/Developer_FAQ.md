@@ -83,6 +83,5 @@ Mathematical Questions
 ----------------------
 
 -   How do you work with tower rings and manipulating such rings.
-
-Suppose you have a module that you also want to view as a ring. Is there
-a way to switch between these?
+-   Suppose you have a module that you also want to view as a ring. Is
+    there a way to switch between these?
