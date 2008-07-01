@@ -10,3 +10,5 @@ Maple:
 http://www.math.lsa.umich.edu/~jrs/maple.html
 
 [[Functions we might want]]
+
+[[Functions finished so far]]
