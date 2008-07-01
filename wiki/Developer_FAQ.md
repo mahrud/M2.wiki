@@ -9,7 +9,7 @@ Package and Development Questions
 
 -   How can you submit packages? Are they reviewed?
 -   Packages and distribution all ready, but needs work. What to do?
--   Testing a probabalistic routine? Setting random seeds
+-   Testing a probabilistic routine? Setting random seeds
     (setRandomSeed).
 -   Package already exists that you are working on and there are
     conflicts.
@@ -18,6 +18,12 @@ Package and Development Questions
 -   Common errors messages and solutions.
 -   How to create new types.
 -   How to display nicely and after prints.
+-   Resolving name collisions.
+-   Should typical values go in the method declaration or in the
+    installation?
+-   Should exported symbols be methods or functions? Methods allow for
+    different arguments (overloading).
+-   
 
 Documentation Questions
 -----------------------
@@ -28,6 +34,9 @@ Documentation Questions
 -   Documentation optional inputs ( some functionality in Simple Doc
     missing)
 -   It is possible to use some latex -- what and how?
+-   How do you find the file in the doctree that a doc node lives in?
+-   How do you submit requests for better documentation for a particular
+    node?
 
 Mathematical Questions
 ----------------------
