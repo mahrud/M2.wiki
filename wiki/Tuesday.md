@@ -16,5 +16,5 @@ layout: wiki
 | 2:30-3:15   | Work on Packages                                     | Alpine A       |
 | 3:20-4:00   | Work on Packages                                     | Alpine A       |
 | 4:00-4:30   | Afternoon Food Break                                 |                |
-| 4:30-6:00   | Work on Packages                                     | Alpine A       |
+| 4:30-5:00   | Dan Grayson Naming conflicts                         | Alpine A       |
 | 6:00-7:30   | Dinner                                               | Columbine Room |
