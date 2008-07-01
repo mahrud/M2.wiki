@@ -17,3 +17,5 @@ So far we have finished
     position (i,j) if i\<j is in our full set of relations.
 -   Defined "compare" a function that inputs a poset and a potential
     relation and tests whether that relation is in our poset.
+-   "indexElement" fn that given an element in the poset, it says which
+    index it has in the ground set
