@@ -6,8 +6,8 @@ layout: wiki
 
 |             |                                                                                |          |
 |-------------|--------------------------------------------------------------------------------|----------|
-| 8-9         | Breakfast                                                                      | Alpine B |
-| 9-9:40      | Greg Smith: "Architecture of a Package: FourierMotzkin"                        | Alpine A |
+| 8:00-9:00   | Breakfast                                                                      | Alpine B |
+| 9:00-9:40   | Greg Smith: "Architecture of a Package: FourierMotzkin"                        | Alpine A |
 | 9:40-9:45   | Break                                                                          |          |
 | 9:45-10:30  | Anton Leykin: "Numerical Algebraic Geometry and the early stages of a package" | Alpine A |
 | 10:30-11:00 | Morning Break                                                                  |          |
