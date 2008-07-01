@@ -11,6 +11,13 @@ Package and Development Questions
 -   Packages and distribution all ready, but needs work. What to do?
 -   Testing a probabalistic routine? Setting random seeds
     (setRandomSeed).
+-   Package already exists that you are working on and there are
+    conflicts.
+-   Problems from missing packages/files SimpleDoc.
+-   Reinstall/uninstall of package does not replace html.
+-   Common errors messages and solutions.
+-   How to create new types.
+-   How to display nicely and after prints.
 
 Documentation Questions
 -----------------------
