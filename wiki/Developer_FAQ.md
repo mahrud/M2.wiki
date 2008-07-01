@@ -25,6 +25,8 @@ Package and Development Questions
     different arguments (overloading).
 -   Customization of a third party package by the user.
 -   How do you get access to code that you've overwritten.
+-   How do you use check? (We \[Adam and Sonja\] were having trouble;
+    SimpleDoc had to be in a specific directory in order to work.)
 
 Documentation Questions
 -----------------------
