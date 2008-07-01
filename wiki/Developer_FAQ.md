@@ -23,7 +23,8 @@ Package and Development Questions
     installation?
 -   Should exported symbols be methods or functions? Methods allow for
     different arguments (overloading).
--   
+-   Customization of a third party package by the user.
+-   How do you get access to code that you've overwritten.
 
 Documentation Questions
 -----------------------
