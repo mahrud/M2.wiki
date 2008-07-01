@@ -54,9 +54,9 @@ previously.
 DR: bug concerning degrees of target module
 
 -   R = QQ\[x,y,z\]
--   r1 = res cokernel matrix \\
+-   r1 = res cokernel matrix {{ x,y,z }}
 -   complete r1
--   r2 = res cokernel matrix
+-   r2 = res cokernel matrix {{ x^2+y^2, y^3+z^3 }}
 -   complete r2
 -   rr = r1 \*\* r2
 -   M = (rr.dd\_3)^{0,1,2}
