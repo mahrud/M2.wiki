@@ -1,5 +1,5 @@
 == Package and Development Questions ==
-* How can you submit packages? Are they reviewed?
+* ''How does one submit a completed packages? Are they reviewed?''
 * Packages and distribution all ready, but needs work. What to do?
 * Testing a probabilistic routine? Setting random seeds (setRandomSeed). 
 * Package already exists that you are working on and there are conflicts.
@@ -16,15 +16,36 @@
 * How do you use check?  (We [Adam and Sonja] were having trouble; SimpleDoc had to be in a specific directory in order to work.)
 == Documentation Questions ==
 
-* ''How do you do Hyperlinks in SimpleDoc?''
+* ''How does one write Hyperlinks in SimpleDoc?''
 Use the command 
    @TO [function name] @  
 
 if you want to refer to another Macaulay2 function within the package.  (Not sure how to do a web page???)
-* Should there be a separate category for reference? (yes)
-* Multiple entries in the key
+*   ''When will a separate category for references be added to SimpleDoc?'' 
+We hope someone will do this soon.
+* ''How does one document multiple keys at once (this includes multi-input)?''
+Use the following format
+
+   Key
+     functionName
+     (functionName,inputType1)
+     (functionName,inputType2)
+      
+     (functionName,inputTypeN)
+  Headline
+     functionName description
+  Usage
+      j= functionName M1 or functionName M2 or .... 
+  Inputs
+    M1:inputType1
+      description of M1
+    M2:inputType2
+      description of M2
+ 
 * Documentation optional inputs ( some functionality in Simple Doc missing)
-* It is possible to use some latex -- what and how?
+*'' It is possible to use some latex -- what and how?''
+Some simple tex formating commands can be done inside of SimpleDoc's Text environment.  For example, \bf and \em will
+work.  Good for accents on names!  There is a promise to document what commands work in the future.
 * How do you find the file in the doctree that a doc node lives in?
 * How do you submit requests for better documentation for a particular node?
 
