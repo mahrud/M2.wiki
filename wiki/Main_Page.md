@@ -13,8 +13,8 @@ Schedule
 
 -   [Sunday](/wiki/Sunday "wikilink")
 -   [Monday](/wiki/Monday "wikilink")
--   [Tuesday](/wiki/Tuesday "wikilink") [Canada
-    Day!](http://www.boingboing.net/2008/07/01/happy-canada-day-1.html)
+-   [Tuesday](/wiki/Tuesday "wikilink"): [CANADA
+    DAY!](http://www.boingboing.net/2008/07/01/happy-canada-day-1.html)
 -   [Wednesday](/wiki/Wednesday "wikilink")
 
 Projects
