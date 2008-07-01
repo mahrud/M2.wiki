@@ -14,3 +14,5 @@ Sage:
 <http://www.sagemath.org/hg/sage-main/file/c25e04ebfb67/sage/combinat/posets/>
 
 Maple: <http://www.math.lsa.umich.edu/~jrs/maple.html>
+
+[New Page](/wiki/New_Page "wikilink")
