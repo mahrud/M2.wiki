@@ -4,4 +4,4 @@ permalink: wiki/Local_Rings/
 layout: wiki
 ---
 
-Sunday: documentation completed.
+Sunday: documentation completed. Monday: done!
