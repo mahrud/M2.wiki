@@ -6,8 +6,8 @@ layout: wiki
 
 |             |                                                      |                |
 |-------------|------------------------------------------------------|----------------|
-| 8-9         | Breakfast                                            | Columbine Room |
-| 9-9:45      | Daniel Robertz "Algebraic Structures on Resolutions" | Alpine A       |
+| 8:00-9:00   | Breakfast                                            | Columbine Room |
+| 9:00-9:45   | Daniel Robertz "Algebraic Structures on Resolutions" | Alpine A       |
 | 9:45-9:50   | Break                                                |                |
 | 9:50-10:30  | Developers FAQ                                       | Alpine A       |
 | 10:30-11:00 | Morning Food Break                                   |                |

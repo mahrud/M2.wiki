@@ -1,7 +1,7 @@
 {| style="width:75%"
-| 8-9 || Breakfast || Columbine Room
+| 8:00-9:00 || Breakfast || Columbine Room
 |-
-| 9-9:45 || Daniel Robertz "Algebraic Structures on Resolutions" || Alpine A  
+| 9:00-9:45 || Daniel Robertz "Algebraic Structures on Resolutions" || Alpine A  
 |-
 | 9:45-9:50 || Break ||
 |-
