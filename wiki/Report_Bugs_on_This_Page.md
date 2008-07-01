@@ -53,14 +53,22 @@ previously.
 
 DR: bug concerning degrees of target module
 
-R = QQ\[x,y,z\] r1 = res cokernel matrix complete r1 r2 = res cokernel
-matrix complete r2 rr = r1 \*\* r2 M = (rr.dd\_3)^{0,1,2} target M
+-   R = QQ\[x,y,z\]
+-   r1 = res cokernel matrix
+-   complete r1
+-   r2 = res cokernel matrix
+-   complete r2
+-   rr = r1 \*\* r2
+-   M = (rr.dd\_3)^{0,1,2}
+-   target M
 
 seems to forget the degrees...
 
 Related with this effect may also be the following:
 
-S = QQ\[x,y\] M1 = map(S^{-1,-2,-3}, S^{-1,-1,-1}, ) degrees image M1
+-   S = QQ\[x,y\]
+-   M1 = map(S^{-1,-2,-3}, S^{-1,-1,-1}, )
+-   degrees image M1
 
 results in
 

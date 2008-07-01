@@ -40,23 +40,23 @@ Explanation: when UserMode is set to false, that means that M2 is started up to 
 
 DR:  bug concerning degrees of target module
 
-R = QQ[x,y,z]
-r1 = res cokernel matrix {{x,y,z}}
-complete r1
-r2 = res cokernel matrix {{x^2+y^2, y^3+z^3}}
-complete r2
-rr = r1 ** r2
-M = (rr.dd_3)^{0,1,2}
-target M
+* R = QQ[x,y,z]
+* r1 = res cokernel matrix {{x,y,z}}
+* complete r1
+* r2 = res cokernel matrix {{x^2+y^2, y^3+z^3}}
+* complete r2
+* rr = r1 ** r2
+* M = (rr.dd_3)^{0,1,2}
+* target M
 
 seems to forget the degrees...
 
 
 Related with this effect may also be the following:
 
-S = QQ[x,y]
-M1 = map(S^{-1,-2,-3}, S^{-1,-1,-1}, {{1,0,0},{0,1,0},{0,0,1}})
-degrees image M1
+* S = QQ[x,y]
+* M1 = map(S^{-1,-2,-3}, S^{-1,-1,-1}, {{1,0,0},{0,1,0},{0,0,1}})
+* degrees image M1
 
 results in {{1}, {1}, {1}}
 
