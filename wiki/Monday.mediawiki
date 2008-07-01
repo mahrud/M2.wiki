@@ -1,7 +1,7 @@
 {| style="width:75%"
-| 8-9 || Breakfast || Columbine Room
+| 8:00-9:00 || Breakfast || Columbine Room
 |-
-| 9-9:40 || Work on Packages  || Alpine A  
+| 9:00-9:40 || Work on Packages  || Alpine A  
 |-
 | 9:40-9:45 || Break ||
 |-
@@ -13,7 +13,7 @@
 |-
 | 12:30 || Lunch - Packed Lunches so you can start the hike, if you like || Columbine Room 
 |-
-| 12:30-6 || Hike/enjoy Snowbird and the outdoors ||
+| 12:30-6:00 || Hike/enjoy Snowbird and the outdoors ||
 |-
 | 6:00-7:30 || Dinner || Columbine Room 
 |-
