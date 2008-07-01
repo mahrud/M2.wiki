@@ -20,6 +20,7 @@ Projects
 --------
 
 -   [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
+-   [Poset](/wiki/Poset "wikilink")
 -   [Primary Decomposition](/wiki/Primary_Decomposition "wikilink") code
 -   [Groebner Walk](/wiki/Groebner_Walk "wikilink") and interfaces to gfan,
     4ti2

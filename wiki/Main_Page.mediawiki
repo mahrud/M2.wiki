@@ -11,6 +11,7 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 == Projects ==
 
 * [[Boij-Soederberg]]
+* [[Poset]]
 * [[Primary Decomposition]] code
 * [[Groebner Walk]] and interfaces to gfan, 4ti2
 * [[Schur Functors]] and plethysm
