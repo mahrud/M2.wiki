@@ -18,4 +18,4 @@ seconds) due to on example. (Sonja Petrovic and Adam Van Tuyl)
 -   (July 1, 11:50AM) Added a complete version of Bruns.m2, with
     complete documentation and tests. Someone else
 
-should proof read. (Sonja Petrovic and Adam Van Tuyl)
+should proofread. (Sonja Petrovic and Adam Van Tuyl)
