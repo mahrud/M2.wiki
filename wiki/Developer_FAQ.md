@@ -31,10 +31,10 @@ methods. Use dictionaryPath to see the order of the packages.
 If the package Bar uses symbols from the package Foo, include the
 command needsPackage"Foo" right after you set up the newPackage syntax.
 If you further need the symbols in package Foo to be visible to the
-user, in particular, if you use then in examples in the documentation in
-package Bar, then you need to use need to put the command
-needsPackage"Foo" before the newPackage synatax as well as after (so you
-will see needsPackage"Foo" twice in the package Bar).
+user, in particular, if you use them in examples in the documentation in
+package Bar, then you need to put the command needsPackage"Foo" before
+the newPackage synatax as well as after (so you will see
+needsPackage"Foo" twice in the package Bar).
 
 -   Should typical values go in the method declaration or in the
     installation?
