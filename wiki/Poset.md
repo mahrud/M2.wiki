@@ -18,3 +18,6 @@ Maple: <http://www.math.lsa.umich.edu/~jrs/maple.html>
 [Functions we might want](/wiki/Functions_we_might_want "wikilink")
 
 [Functions finished so far](/wiki/Functions_finished_so_far "wikilink")
+
+The Floyd-Warshall algorithm could be used to eliminate redundant
+relations: <http://en.wikipedia.org/wiki/Floyd-Warshall_algorithm>
