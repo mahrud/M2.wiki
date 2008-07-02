@@ -9,7 +9,5 @@ Check and revise documentation<br>
 
 IntegralClosure Needs: <br>
 Fix of ICFractions <br>
-Check Conductor<br>
-Check ICMap<br>
 Update Tests<br>
 Check and revise documentation

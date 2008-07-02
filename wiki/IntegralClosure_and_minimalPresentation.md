@@ -14,7 +14,5 @@ Check and revise documentation
   
 IntegralClosure Needs:  
 Fix of ICFractions  
-Check Conductor  
-Check ICMap  
 Update Tests  
 Check and revise documentation
