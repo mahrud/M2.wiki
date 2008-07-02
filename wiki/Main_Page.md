@@ -40,6 +40,7 @@ Projects
 -   [Graded Modules](/wiki/Graded_Modules "wikilink")
 -   [IntegralClosure and
     minimalPresentation](/wiki/IntegralClosure_and_minimalPresentation "wikilink")
+-   [Surfaces](/wiki/Surfaces "wikilink")
 
 <!-- -->
 
