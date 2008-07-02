@@ -62,7 +62,8 @@ Participants
 
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/) (University of
     Idaho)
--   Edward Carter (University of California, Berkeley)
+-   [Edward Carter](http://math.berkeley.edu/~ecarter/) (University of
+    California, Berkeley)
 -   [David Eisenbud](http://www.msri.org/~de/) (University of
     California, Berkeley)
 -   [Dan Grayson](http://www.math.uiuc.edu/~dan/) (University of

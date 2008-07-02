@@ -39,7 +39,7 @@ You can find the [[Developer FAQ]] here.
 == Participants ==
 
 * [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]  (University of Idaho)
-* Edward Carter (University of California, Berkeley)
+* [http://math.berkeley.edu/~ecarter/ Edward Carter] (University of California, Berkeley)
 * [http://www.msri.org/~de/ David Eisenbud] (University of California, Berkeley)
 * [http://www.math.uiuc.edu/~dan/ Dan Grayson] (University of Illinois at Urbana-Champaign)
 * Mike Hansen
