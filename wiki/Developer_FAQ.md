@@ -100,6 +100,8 @@ future.
 -   How do you find the file in the doctree that a doc node lives in?
 -   How do you submit requests for better documentation for a particular
     node?
+-   In SimpleDoc, when using Caveat, can you include examples? I (Adam
+    Van Tuyl) wasn't able to do this.
 
 Mathematical Questions
 ----------------------
