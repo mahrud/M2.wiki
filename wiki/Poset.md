@@ -20,4 +20,5 @@ Maple: <http://www.math.lsa.umich.edu/~jrs/maple.html>
 [Functions finished so far](/wiki/Functions_finished_so_far "wikilink")
 
 The Floyd-Warshall algorithm could be used to eliminate redundant
-relations: <http://en.wikipedia.org/wiki/Floyd-Warshall_algorithm>
+relations: <http://en.wikipedia.org/wiki/Floyd-Warshall_algorithm> Or
+Johnson's: <http://en.wikipedia.org/wiki/Johnson%27s_algorithm>
