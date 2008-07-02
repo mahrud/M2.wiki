@@ -19,5 +19,7 @@
 |-
 | 6:00-7:30 || Dinner || Columbine Room 
 |-
-| 7:30-9:00 | width="100pt" | Where are we?  Where do we go from here? Please be prepared to talk about what you have been working on and what you plan to do after this.  || Alpine A
+| 7:30-9:00 
+| width="100pt" | Where are we?  Where do we go from here? Please be prepared to talk about what you have been working on and what you plan to do after this.  
+|| Alpine A
 |}
