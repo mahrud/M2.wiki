@@ -12,7 +12,8 @@ layout: wiki
 | 10:30-11:00 | Morning Food Break                                                                                                                         |                |
 | 11:00-12:30 | Work on Packages                                                                                                                           | Alpine A       |
 | 12:30-2:30  | Lunch                                                                                                                                      | Columbine Room |
-| 2:30-4:00   | Work on Packages                                                                                                                           | Alpine A       |
+| 2:30-2:45   | Group Trip up Tram to top of Snowbird                                                                                                      |                |
+| 2:45-4:00   | Work on Packages                                                                                                                           | Alpine A       |
 | 4:00-4:30   | Afternoon Food Break                                                                                                                       |                |
 | 4:30-6:00   | Group Trip up Tram to top of Snowbird                                                                                                      |                |
 | 6:00-7:30   | Dinner                                                                                                                                     | Columbine Room |
