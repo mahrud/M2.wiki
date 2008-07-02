@@ -1,5 +1,5 @@
-Sunday, 29 June, 2008: A version of Points.m2 with documentation has been checked into the repository (Stein Strømme and Greg Smith).
+Sunday, 29 June, 2008: A version of <tt>Points.m2</tt> with documentation has been checked into the repository (Stein Strømme and Greg Smith).
 
-Monday, 20 June, 2008: A version of Points.m2 with TESTS has been checked into the repository (Stein Strømme and Greg Smith).
+Monday, 20 June, 2008: A version of <tt>Points.m2</tt> with TESTS has been checked into the repository (Stein Strømme and Greg Smith).
 
 The code in the file <tt>points-de+sp.m2</tt> has not yet be incorporated.
