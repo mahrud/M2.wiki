@@ -14,7 +14,7 @@ AHH:
 
 Done:
 * Additional parsing of polymake files (Polymake.m2) and output of gfan files
-* gfan, groebnerFan, render, renderStaircase, initialIdeal all working
+* gfan, groebnerFan, render, renderStaircase, initialIdeal, universalGroebnerBasis all working
 * inw changed to initialIdeal
 * documentation of Symmetries, gfan, groebnerFan, render, renderStaircase done.
 
