@@ -4,6 +4,9 @@ permalink: wiki/Groebner_Walk/
 layout: wiki
 ---
 
+4ti2
+----
+
 -   JY (7/1/8): finished working on FourTiTwo package; interfaced and
     documented all 4ti2 functions, except those for the statistical
     models. (Note: still need options for "groebner")
@@ -19,3 +22,26 @@ layout: wiki
 Added more documentation. Uploaded version 0.3 to repository. Still
 working on: "output" command, "groebner" options, and Tests for the
 package.
+
+gfan
+----
+
+AHH:
+
+Done:
+
+-   Additional parsing of polymake files (Polymake.m2) and output of
+    gfan files
+-   gfan, groebnerFan, render, renderStaircase, initialIdeal all working
+-   inw changed to initialIdeal
+-   documentation of Symmetries, gfan, groebnerFan, render,
+    renderStaircase done.
+
+ToDo:
+
+-   Review weightVector code
+-   Provide cleaner examples
+-   Provide more tests
+-   Document Polymake.m2
+-   Document Package options
+-   Add tropical computations
