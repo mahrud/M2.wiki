@@ -8,7 +8,7 @@ layout: wiki
 |-------------|--------------------------------------------------------------------------------------------------------------------------------------------|----------------|
 | 8:00-9:00   | Breakfast                                                                                                                                  | Columbine Room |
 | 9:00-10:00  | Mike Hanson & Bill Furnish "Sage"                                                                                                          | Alpine A       |
-| 10:00-10:30 | Work on Packages                                                                                                                           | Alpine A       |
+| 10:00-10:30 | Journal/Book Discussion                                                                                                                    | Alpine A       |
 | 10:30-11:00 | Morning Food Break                                                                                                                         |                |
 | 11:00-12:30 | Work on Packages                                                                                                                           | Alpine A       |
 | 12:30-2:30  | Lunch                                                                                                                                      | Columbine Room |
