@@ -4,9 +4,10 @@ permalink: wiki/IntegralClosure_and_minimalPresentation/
 layout: wiki
 ---
 
-Amelia Taylor: The overhauled minimalPresentation appears to be debugged
-with the exception of one map that does not seem to return correctly.
-This places the overhauled IntegralClosure in good form.  
+Amelia Taylor & Mike Stillman: The overhauled minimalPresentation
+appears to be debugged with the exception of one map that does not seem
+to return correctly. This places the overhauled IntegralClosure in good
+form.  
   
 minimalPresentation Needs:  
 Fix of map  
