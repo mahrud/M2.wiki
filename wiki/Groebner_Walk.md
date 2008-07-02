@@ -17,11 +17,14 @@ layout: wiki
 
 <!-- -->
 
--   SP (7/2/08. 10:11am) : windows/cygwin interface working!
+-   SP (7/2/08. 10:11am) : windows/cygwin interface working.
 
 Added more documentation. Uploaded version 0.3 to repository. Still
 working on: "output" command, "groebner" options, and Tests for the
 package.
+
+-   SP (7/2/08. 4pm) Documentation and tests complete. Cygwin thing
+    broken. Mac/Linux should install properly.
 
 gfan
 ----
