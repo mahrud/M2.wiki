@@ -1,8 +1,7 @@
-Amelia Taylor & Mike Stillman: The overhauled minimalPresentation appears to be debugged with the exception of one map that does not seem to return correctly.  This places the overhauled IntegralClosure in good form.  <br>
+Amelia Taylor & Mike Stillman: The overhauled minimalPresentation appears to be debugged.  This places the overhauled IntegralClosure in good form.  <br>
 
 <br>
 minimalPresentation Needs: <br>
-Fix of map<br>
 Tests<br>
 Check and revise documentation<br>
 
