@@ -22,29 +22,26 @@ Schedule
 Projects
 --------
 
+-   [BBG](/wiki/BBG "wikilink")
 -   [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
--   [EdgeIdeals](/wiki/EdgeIdeals "wikilink")
--   [Poset](/wiki/Poset "wikilink")
--   [Primary Decomposition](/wiki/Primary_Decomposition "wikilink") code
--   [Groebner Walk](/wiki/Groebner_Walk "wikilink") and interfaces to gfan,
-    4ti2
--   [Schur Functors](/wiki/Schur_Functors "wikilink") and plethysm
--   [Local Rings](/wiki/Local_Rings "wikilink")
--   [Rees Algebras](/wiki/Rees_Algebras "wikilink")
--   [Points](/wiki/Points "wikilink") (Buchberger-Moeller, and code that
-    David/Sorin have)
 -   [Brunsification](/wiki/Brunsification "wikilink"), possibly also "vet" a
     couple of packages that are mostly complete (NoetherNormalization,
     GenericInitialIdeals, SimplicialComplexes)
--   [BBG](/wiki/BBG "wikilink")
+-   [EdgeIdeals](/wiki/EdgeIdeals "wikilink")
 -   [Graded Modules](/wiki/Graded_Modules "wikilink")
+-   [Groebner Walk](/wiki/Groebner_Walk "wikilink") and interfaces to gfan,
+    4ti2
+-   interface and spkg for [Sage](/wiki/Sage "wikilink")
 -   [IntegralClosure and
     minimalPresentation](/wiki/IntegralClosure_and_minimalPresentation "wikilink")
+-   [Local Rings](/wiki/Local_Rings "wikilink")
+-   [Points](/wiki/Points "wikilink") (Buchberger-Moeller, and code that
+    David/Sorin have)
+-   [Poset](/wiki/Poset "wikilink")
+-   [Primary Decomposition](/wiki/Primary_Decomposition "wikilink") code
+-   [Rees Algebras](/wiki/Rees_Algebras "wikilink")
+-   [Schur Functors](/wiki/Schur_Functors "wikilink") and plethysm
 -   [Surfaces](/wiki/Surfaces "wikilink")
-
-<!-- -->
-
--   interface and spkg for [Sage](/wiki/Sage "wikilink")
 
 Bugs & DocBugs
 --------------

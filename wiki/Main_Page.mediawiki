@@ -11,22 +11,21 @@ We will use it to exchange files containing Macaulay 2 code while working at the
 
 == Projects ==
 
+* [[BBG]]
 * [[Boij-Soederberg]]
+* [[Brunsification]], possibly also "vet" a couple of packages that are mostly complete (NoetherNormalization, GenericInitialIdeals, SimplicialComplexes)
 * [[EdgeIdeals]]
+* [[Graded Modules]]
+* [[Groebner Walk]] and interfaces to gfan, 4ti2
+* interface and spkg for [[Sage]]
+* [[IntegralClosure and minimalPresentation]]
+* [[Local Rings]]
+* [[Points]] (Buchberger-Moeller, and code that David/Sorin have)
 * [[Poset]]
 * [[Primary Decomposition]] code
-* [[Groebner Walk]] and interfaces to gfan, 4ti2
-* [[Schur Functors]] and plethysm
-* [[Local Rings]]
 * [[Rees Algebras]]
-* [[Points]] (Buchberger-Moeller, and code that David/Sorin have)
-* [[Brunsification]], possibly also "vet" a couple of packages that are mostly complete (NoetherNormalization, GenericInitialIdeals, SimplicialComplexes)
-* [[BBG]]
-* [[Graded Modules]]
-* [[IntegralClosure and minimalPresentation]]
+* [[Schur Functors]] and plethysm
 * [[Surfaces]]
- 
-*interface and spkg for [[Sage]]
 
 == Bugs & DocBugs==
 
