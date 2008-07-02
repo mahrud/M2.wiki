@@ -1,0 +1,16 @@
+Amelia Taylor: The overhauled minimalPresentation appears to be debugged with the exception of one map that does not seem to return correctly.  This places the overhauled IntegralClosure in good form.  <br>
+
+<br>
+minimalPresentation Needs: <br>
+Fix of map<br>
+Tests<br>
+Check and revise documentation<br>
+
+<br>
+
+IntegralClosure Needs: <br>
+Fix of ICFractions <br>
+Check Conductor<br>
+Check ICMap<br>
+Update Tests<br>
+Check and revise documentation
