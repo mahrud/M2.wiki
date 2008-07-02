@@ -109,3 +109,9 @@ Mathematical Questions
 -   How do you work with tower rings and manipulating such rings.
 -   Suppose you have a module that you also want to view as a ring. Is
     there a way to switch between these?
+-   Suppose you have matrices A and B with the same target such that A
+    factors through B. Then the result of 'A // B' makes sense, but in
+    principle the correct answer is only unique up to addition of
+    matrices whose columns lie in kernel B. If there exists a matrix C
+    such that A=BC and the entries of C are all in the ground field, is
+    the same always true of the result of 'A // B'?
