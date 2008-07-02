@@ -16,3 +16,4 @@ layout: wiki
 -   given a poset compute its incomparability graph, joins/meets, check
     if it is graded, cartesian product, subposets , list maximal chains
     in subposets
+-   given an order complex, a corresponding poset?
