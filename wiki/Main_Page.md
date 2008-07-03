@@ -121,6 +121,8 @@ Photos
     Trail](http://www.flickr.com/photos/75621246@N00/) (David Eisenbud)
 -   [Photos from Wednesday, including group
     picture](http://gallery.mac.com/stromme#100049) (Stein Strømme)
+-   [Daniel Robertz's
+    photos](http://picasaweb.google.com/daniel.robertz1/Snowbird)
 
 Getting started
 ---------------
