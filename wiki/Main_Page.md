@@ -119,6 +119,8 @@ Photos
     (Adam Van Tuyl)
 -   [Photos from the White Pine
     Trail](http://www.flickr.com/photos/75621246@N00/) (David Eisenbud)
+-   [Photos from Wednesday, including group
+    picture](http://gallery.mac.com/stromme#100049) (Stein Strømme)
 
 Getting started
 ---------------
