@@ -22,7 +22,7 @@ Schedule
 Projects
 --------
 
--   [BGG](/wiki/BGG "wikilink")
+-   [BBG](/wiki/BBG "wikilink")
 -   [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
 -   [Brunsification](/wiki/Brunsification "wikilink"), possibly also "vet" a
     couple of packages that are mostly complete (NoetherNormalization,
