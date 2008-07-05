@@ -123,6 +123,8 @@ Photos
     picture](http://gallery.mac.com/stromme#100049) (Stein Strømme)
 -   [Daniel Robertz's
     photos](http://picasaweb.google.com/daniel.robertz1/Snowbird)
+-   [Sonja M.'s pictures from White Pine
+    Trail](http://www.flickr.com/photos/28301386@N06/sets/72157605994043081/)
 
 Getting started
 ---------------
