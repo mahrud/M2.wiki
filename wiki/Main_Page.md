@@ -116,7 +116,7 @@ Photos
     (Monday)](http://gallery.mac.com/stromme#100041) (Login \`snowbird',
     password \`snowbird') (Stein Strømme)
 -   [Adam's Flickr Set](http://www.flickr.com/photos/10611896@N06/)
-    (Adam Van Tuyl)
+    (Adam Van Tuyl) \[More pictures added on July 7\]
 -   [Photos from the White Pine
     Trail](http://www.flickr.com/photos/75621246@N00/) (David Eisenbud)
 -   [Photos from Wednesday, including group
