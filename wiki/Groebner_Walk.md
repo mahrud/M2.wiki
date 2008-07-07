@@ -25,6 +25,12 @@ package.
 
 -   SP (7/2/08. 4pm) Documentation and tests complete. Cygwin thing
     broken. Mac/Linux should install properly.
+-   SP (7/8/08. 0:15am) Cygwin interface working also; the package can
+    be installed and loaded.
+
+Changed names to 4 methods (toricGB,markovBasis,graverBasis,circuits are
+now toricGroebner,toricMarkov,toricGraver, and toricCircuits) - to avoid
+confusion. Documentation updated appropriately.
 
 gfan
 ----
