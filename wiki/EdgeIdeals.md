@@ -10,3 +10,6 @@ Hoefel and Adam Van Tuyl)
 (July 9, 3:30PM CDT) Wrote functions vertexCoverNumber, numTriangles,
 allOddHoles, vertexCovers, and changed isOddHole to hasOddHole (Chris
 Francisco)
+
+(July 10, 12:15PM CDT) Wrote isPerfect, cliqueNumber, getCliques,
+getMaxCliques (Chris Francisco)
