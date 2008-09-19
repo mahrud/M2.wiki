@@ -115,8 +115,8 @@ Photos
 -   [Pictures from Hidden Peak today
     (Monday)](http://gallery.mac.com/stromme#100041) (Login \`snowbird',
     password \`snowbird') (Stein Strømme)
--   [Adam's Flickr Set](http://www.flickr.com/photos/10611896@N06/)
-    (Adam Van Tuyl) \[More pictures added on July 7\]
+-   Adam's Flickr Set (Adam Van Tuyl) \[I took the pictures down - if
+    you want one, let me know\]
 -   [Photos from the White Pine
     Trail](http://www.flickr.com/photos/75621246@N00/) (David Eisenbud)
 -   [Photos from Wednesday, including group
