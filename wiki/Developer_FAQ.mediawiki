@@ -59,7 +59,7 @@ work.  Good for accents on names!  There is a promise to document what commands 
 * How do you find the file in the doctree that a doc node lives in?
 * How do you submit requests for better documentation for a particular node?
 * In SimpleDoc, when using Caveat, can you include examples?  I (Adam Van Tuyl) wasn't able to do this.
-
+(SP: I can't even use Caveat anymore; it reports an error that it does not recognize that keyword!!)
 
 == Mathematical Questions ==
 * How do you work with tower rings and manipulating such rings.

@@ -103,6 +103,9 @@ future.
 -   In SimpleDoc, when using Caveat, can you include examples? I (Adam
     Van Tuyl) wasn't able to do this.
 
+(SP: I can't even use Caveat anymore; it reports an error that it does
+not recognize that keyword!!)
+
 Mathematical Questions
 ----------------------
 
