@@ -34,6 +34,12 @@ package.
 
 Documentation updated appropriately.
 
+-   SP (6Oct08, 1pm) Small documentation update: toricGraverDegrees
+    example added to show when this command will actually be useful. TO
+    BE DONE: I'd like to see this command change, so that we can pass it
+    the filename of foo.gra if it's already been calculated (instead of
+    calculating again!)-- but maybe this makes no sense?
+
 gfan
 ----
 

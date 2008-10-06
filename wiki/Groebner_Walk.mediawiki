@@ -10,6 +10,7 @@ Still working on: "output" command, "groebner" options, and Tests for the packag
 *SP (7/2/08. 4pm) Documentation and tests complete. Cygwin thing broken. Mac/Linux should install properly.
 *SP (7/8/08. 1am) Cygwin interface working also; the package can be installed and loaded. Changed names to 4 methods (toricGB,markovBasis,graverBasis,circuits are now toricGroebner,toricMarkov,toricGraver, and toricCircuits) - to avoid confusion.  1 new method: toricGraverDegrees, invoking "output --degrees foo.gra" from 4ti2. 
 Documentation updated appropriately.
+*SP (6Oct08, 1pm) Small documentation update: toricGraverDegrees example added to show when this command will actually be useful.  TO BE DONE: I'd like to see this command change, so that we can pass it the filename of foo.gra if it's already been calculated (instead of calculating again!)-- but maybe this makes no sense?
 
 == gfan ==
 
