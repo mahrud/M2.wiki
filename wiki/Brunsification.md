@@ -19,3 +19,7 @@ seconds) due to on example. (Sonja Petrovic and Adam Van Tuyl)
     complete documentation and tests. Someone else
 
 should proofread. (Sonja Petrovic and Adam Van Tuyl)
+
+-   (Oct 8, 5PM) Added one more function: brunsIdeal, its documentation.
+    Reorganized the code so things are easier to read and find.
+    (SPetrovic and AVanTuyl)
