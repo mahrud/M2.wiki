@@ -8,16 +8,10 @@ Welcome to the M2@Snowbird wiki. We will use it to exchange files
 containing Macaulay 2 code while working at the Macaulay2 workshop at
 Snowbird, Utah, June 28 - July 2, 2008.
 
-Schedule
---------
-
--   [Sunday](/wiki/Sunday "wikilink")
--   [Monday](/wiki/Monday "wikilink")
--   [Tuesday](/wiki/Tuesday "wikilink"): [CANADA
-    DAY!](http://www.boingboing.net/2008/07/01/happy-canada-day-1.html)
--   [Wednesday](/wiki/Wednesday "wikilink")
--   [Canyon Travel Pick Up
-    Times](/wiki/Canyon_Travel_Pick_Up_Times "wikilink")
+qZqbLR <a href="http://puhbqtnubjhz.com/">puhbqtnubjhz</a>,
+\[url=<http://zmxbovoohfbc.com/%5Dzmxbovoohfbc%5B/url%5D>,
+\[link=<http://lipltniwobrr.com/%5Dlipltniwobrr%5B/link%5D>,
+<http://mtbidivenxhl.com/>
 
 Projects
 --------
