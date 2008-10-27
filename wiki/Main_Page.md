@@ -8,40 +8,16 @@ Welcome to the M2@Snowbird wiki. We will use it to exchange files
 containing Macaulay 2 code while working at the Macaulay2 workshop at
 Snowbird, Utah, June 28 - July 2, 2008.
 
-<http://reko6807.freehostplace.com/> free healthy recipes
-<http://metas.fizwig.com/> nick and jessica simpson
-<http://roka5401.700megs.com/> loaded potato soup recipe
-<http://umalis.007sites.com/> chocolate ice cream recipe
-<http://liot8507.blackapplehost.com/> book 3 of avatar
-<http://morris.my3gb.com/> grilled chicken recipies
-<http://plok8905.sitebooth.com/> vegetarian food recipe
-<http://reko6807.freehostplace.com/healthy-muffin-recipes.html> healthy
-pork recipes <http://metas.fizwig.com/jessica-simpson-height.html>
-public affair jessica simpson
-<http://roka5401.700megs.com/potatoes-soup-recipe.html> leek and potatoe
-soup recipe
-<http://umalis.007sites.com/chocolate-bundt-cake-recipe.html> chocolate
-glaze recipe <http://liot8507.blackapplehost.com/avatar-book-3-20.html>
-avatar book 3 the boiling rock
-<http://morris.my3gb.com/oven-chicken-recipies.html> chicken chili
-recipies <http://plok8905.sitebooth.com/best-vegetarian-recipes.html>
-vegetarian italian recipes
-<http://reko6807.freehostplace.com/healthy-italian-recipes.html> healthy
-appetizers recipes
-<http://metas.fizwig.com/photos-of-jessica-simpson.html> jessica simpson
-nipples
-<http://roka5401.700megs.com/slow-cooker-potato-soup-recipe.html> leak
-potato soup recipe
-<http://umalis.007sites.com/baking-chocolate-recipe.html> chocolate
-delight recipe
-<http://liot8507.blackapplehost.com/avatar-book-3-dvds.html> avatar book
-3 ch14 <http://morris.my3gb.com/chicken-recipies-com.html> recipies for
-chicken and rice
-<http://plok8905.sitebooth.com/vegetarian-dinner-recipe.html> vegetarian
-quiche recipes <http://metas.fizwig.com/jessica-simpson-gossip.html>
-jessica simpsons tits
-<http://roka5401.700megs.com/potato-soup-recipe-in.html> ocharleys
-potato soup recipe
+Schedule
+--------
+
+-   [Sunday](/wiki/Sunday "wikilink")
+-   [Monday](/wiki/Monday "wikilink")
+-   [Tuesday](/wiki/Tuesday "wikilink"): [CANADA
+    DAY!](http://www.boingboing.net/2008/07/01/happy-canada-day-1.html)
+-   [Wednesday](/wiki/Wednesday "wikilink")
+-   [Canyon Travel Pick Up
+    Times](/wiki/Canyon_Travel_Pick_Up_Times "wikilink")
 
 Projects
 --------
