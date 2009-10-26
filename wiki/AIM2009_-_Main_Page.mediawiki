@@ -1,8 +1,34 @@
-<big>'''MediaWiki has been successfully installed.'''</big>
+<big>AIM2009</big>
 
-Consult the [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
+This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.  Add useful information here!
+
+==Participants==
+
+* [mailto:abo@uidaho.edu Hirotachi Abo]
+* [mailto:cberkesc@math.purdue.edu Christine Berkesch]
+* [mailto:rbirkner@mi.fu-berlin.de Rene Birkner]
+* [mailto:asbuch@math.rutgers.edu Anders Buch]
+* [mailto:jabu@mimuw.edu.pl Jaroslaw Buczynski]
+* [mailto:asanchez@math.tamu.edu Abraham Martin del Campo]
+* [mailto:de@msri.org David Eisenbud]
+* [mailto:dan@math.uiuc.edu Daniel Grayson]
+* [mailto:serkan@math.sfsu.edu Serkan Hosten]
+* [mailto:malapoczta@yahoo.com Anna Kedzierska]
+* [mailto:leykin@math.gatech.edu Anton Leykin]
+* [mailto:D.Maclagan@warwick.ac.uk Diane Maclagan]
+* [mailto:sampayne@math.stanford.edu Sam Payne]
+* [mailto:peterson@math.colostate.edu Chris Peterson]
+* [mailto:petrovic@math.uic.edu Sonja Petrovic]
+* [mailto:asecele2@illinois.edu Alexandra Seceleanu]
+* [mailto:ggsmith@mast.queensu.ca Gregory Smith]
+* [mailto:bstigler@smu.edu Brandilyn Stigler]
+* [mailto:mike@math.cornell.edu Michael Stillman]
+* [mailto:amelia.taylor@coloradocollege.edu Amelia Taylor]
+* [mailto:jan@math.uic.edu Jan Verschelde]
+
 
 == Getting started ==
+* [http://meta.wikimedia.org/wiki/Help:Contents User's Guide]
 * [http://www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
 * [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
 * [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
