@@ -34,6 +34,7 @@ Participants
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Amelia Taylor](mailto:amelia.taylor@coloradocollege.edu)
 -   [Jan Verschelde](mailto:jan@math.uic.edu)
+-   [Josephine Yu](mailto:jyu@math.mit.edu)
 
 Getting started
 ---------------
