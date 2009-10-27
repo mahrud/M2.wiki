@@ -1,0 +1,15 @@
+Further methods to be implemented in the package NormalToricVariety:
+
+* Basic polyhedra methods (done by René Birkner)
+*# isFan NormalToricVariety
+*# makeFan NormalToricVariety
+*# normalToricVariety Fan
+*# isPure NormalToricVariety
+*# isComplete NormalToricVariety
+*# isProjective NormalToricVariety
+*# normalToricVariety Polyhedron
+* Resolutions of toric varieties
+* Intersection theory
+*# Chow groups on arbitrary toric varieties
+*# Product of Cartier divisors and Chow classes on arbitrary toric varieties
+*# Chow ring on complete simplicial toric varieties
