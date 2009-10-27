@@ -37,3 +37,14 @@ Participants
 -   [Amelia Taylor](mailto:amelia.taylor@coloradocollege.edu)
 -   [Jan Verschelde](mailto:jan@math.uic.edu)
 -   [Josephine Yu](mailto:jyu@math.mit.edu)
+
+Normal Toric Varieties
+----------------------
+
+-   Basic polyhedra methods
+-   Resolutions of toric varieties
+-   Intersection theory
+    1.  Chow groups on arbitrary toric varieties
+    2.  Product of Cartier divisors and Chow classes on arbitrary toric
+        varieties
+    3.  Chow ring on complete simplicial toric varieties

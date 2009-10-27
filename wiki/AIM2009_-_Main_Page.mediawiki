@@ -26,3 +26,12 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [mailto:amelia.taylor@coloradocollege.edu Amelia Taylor]
 * [mailto:jan@math.uic.edu Jan Verschelde]
 * [mailto:jyu@math.mit.edu Josephine Yu]
+
+== Normal Toric Varieties ==
+
+* Basic polyhedra methods
+* Resolutions of toric varieties
+* Intersection theory
+*# Chow groups on arbitrary toric varieties
+*# Product of Cartier divisors and Chow classes on arbitrary toric varieties
+*# Chow ring on complete simplicial toric varieties
