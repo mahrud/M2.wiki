@@ -1,6 +1,6 @@
 <big>AIM2009</big>
 
-This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.  Add useful information here!
+This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.  Add useful information here ([http://wiki.macaulay2.com/AIM2009/index.php?title=Special:UserLogin&type=signup create your account] first).
 
 ==Participants==
 

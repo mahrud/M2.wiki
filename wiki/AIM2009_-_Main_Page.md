@@ -8,7 +8,9 @@ layout: wiki
 
 This wiki is dedicated to supporting the AIM workshop on Implementing
 Algorithms in Algebraic Geometry, October 26-30, 2009. Add useful
-information here!
+information here ([create your
+account](http://wiki.macaulay2.com/AIM2009/index.php?title=Special:UserLogin&type=signup)
+first).
 
 Participants
 ------------
