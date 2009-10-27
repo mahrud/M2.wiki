@@ -31,7 +31,7 @@ Participants
 -   [Chris Peterson](mailto:peterson@math.colostate.edu)
 -   [Sonja Petrovic](mailto:petrovic@math.uic.edu)
 -   [Alexandra Seceleanu](mailto:asecele2@illinois.edu)
--   [Gregory Smith](mailto:ggsmith@mast.queensu.ca)
+-   \[href:www.mast.queensu.ca/\~ggsmith Gregory Smith\]
 -   [Brandilyn Stigler](mailto:bstigler@smu.edu)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Amelia Taylor](mailto:amelia.taylor@coloradocollege.edu)
