@@ -12,6 +12,14 @@ information here ([create your
 account](http://wiki.macaulay2.com/AIM2009/index.php?title=Special:UserLogin&type=signup)
 first).
 
+The groups
+----------
+
+-   [Normal Toric Varieties](/wiki/Normal_Toric_Varieties "wikilink")
+-   [Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
+-   [Numerical Algebraic
+    Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
+
 Participants
 ------------
 
@@ -37,11 +45,3 @@ Participants
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Jan Verschelde](mailto:jan@math.uic.edu)
 -   [Josephine Yu](mailto:jyu@math.mit.edu)
-
-The groups
-----------
-
--   [Normal Toric Varieties](/wiki/Normal_Toric_Varieties "wikilink")
--   [Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
--   [Numerical Algebraic
-    Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")

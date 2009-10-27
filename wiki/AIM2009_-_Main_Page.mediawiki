@@ -2,6 +2,12 @@
 
 This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.  Add useful information here ([http://wiki.macaulay2.com/AIM2009/index.php?title=Special:UserLogin&type=signup create your account] first).
 
+== The groups ==
+
+* [[Normal Toric Varieties]]
+* [[Algebraic Statistics]]
+* [[Numerical Algebraic Geometry]]
+
 ==Participants==
 
 * [mailto:abo@uidaho.edu Hirotachi Abo]
@@ -26,9 +32,3 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [mailto:jan@math.uic.edu Jan Verschelde]
 * [mailto:jyu@math.mit.edu Josephine Yu]
-
-== The groups ==
-
-* [[Normal Toric Varieties]]
-* [[Algebraic Statistics]]
-* [[Numerical Algebraic Geometry]]
