@@ -26,9 +26,3 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [mailto:amelia.taylor@coloradocollege.edu Amelia Taylor]
 * [mailto:jan@math.uic.edu Jan Verschelde]
 * [mailto:jyu@math.mit.edu Josephine Yu]
-
-== Getting started ==
-* [http://meta.wikimedia.org/wiki/Help:Contents User's Guide]
-* [http://www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
-* [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
-* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
