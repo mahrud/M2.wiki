@@ -42,3 +42,6 @@ The groups
 ----------
 
 -   [Normal Toric Varieties](/wiki/Normal_Toric_Varieties "wikilink")
+-   [Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
+-   [Numerical Algebraic
+    Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
