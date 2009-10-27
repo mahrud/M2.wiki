@@ -20,8 +20,8 @@ The groups
 -   [Numerical Algebraic
     Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
 
-Participants
-------------
+The participants
+----------------
 
 -   [Hirotachi Abo](mailto:abo@uidaho.edu)
 -   [Christine Berkesch](mailto:cberkesc@math.purdue.edu)

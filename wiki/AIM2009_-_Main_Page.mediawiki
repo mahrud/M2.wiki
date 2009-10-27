@@ -8,7 +8,7 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [[Algebraic Statistics]]
 * [[Numerical Algebraic Geometry]]
 
-==Participants==
+==The participants==
 
 * [mailto:abo@uidaho.edu Hirotachi Abo]
 * [mailto:cberkesc@math.purdue.edu Christine Berkesch]
