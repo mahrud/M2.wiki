@@ -21,7 +21,7 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [mailto:serkan@math.sfsu.edu Serkan Hosten]
 * [mailto:malapoczta@yahoo.com Anna Kedzierska]
 * [mailto:leykin@math.gatech.edu Anton Leykin]
-* [mailto:D.Maclagan@warwick.ac.uk Diane Maclagan]
+* [http://www.warwick.ac.uk/staff/D.Maclagan Diane Maclagan]
 * [mailto:sampayne@math.stanford.edu Sam Payne]
 * [mailto:peterson@math.colostate.edu Chris Peterson]
 * [mailto:petrovic@math.uic.edu Sonja Petrovic]

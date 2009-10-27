@@ -34,7 +34,7 @@ The participants
 -   [Serkan Hosten](mailto:serkan@math.sfsu.edu)
 -   [Anna Kedzierska](mailto:malapoczta@yahoo.com)
 -   [Anton Leykin](mailto:leykin@math.gatech.edu)
--   [Diane Maclagan](mailto:D.Maclagan@warwick.ac.uk)
+-   [Diane Maclagan](http://www.warwick.ac.uk/staff/D.Maclagan)
 -   [Sam Payne](mailto:sampayne@math.stanford.edu)
 -   [Chris Peterson](mailto:peterson@math.colostate.edu)
 -   [Sonja Petrovic](mailto:petrovic@math.uic.edu)
