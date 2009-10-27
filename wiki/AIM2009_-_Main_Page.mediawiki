@@ -29,7 +29,14 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 
 == Normal Toric Varieties ==
 
-* Basic polyhedra methods
+* Basic polyhedra methods (done by René Birkner)
+*# isFan NormalToricVariety
+*# makeFan NormalToricVariety
+*# normalToricVariety Fan
+*# isPure NormalToricVariety
+*# isComplete NormalToricVariety
+*# isProjective NormalToricVariety
+*# normalToricVariety Polyhedron
 * Resolutions of toric varieties
 * Intersection theory
 *# Chow groups on arbitrary toric varieties
