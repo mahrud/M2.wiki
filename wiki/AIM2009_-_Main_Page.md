@@ -34,7 +34,7 @@ Participants
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith)
 -   [Brandilyn Stigler](mailto:bstigler@smu.edu)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
--   [Amelia Taylor](mailto:amelia.taylor@coloradocollege.edu)
+-   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Jan Verschelde](mailto:jan@math.uic.edu)
 -   [Josephine Yu](mailto:jyu@math.mit.edu)
 

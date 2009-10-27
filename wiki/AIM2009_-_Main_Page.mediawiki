@@ -23,7 +23,7 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [http://www.mast.queensu.ca/~ggsmith Gregory G. Smith]
 * [mailto:bstigler@smu.edu Brandilyn Stigler]
 * [mailto:mike@math.cornell.edu Michael Stillman]
-* [mailto:amelia.taylor@coloradocollege.edu Amelia Taylor]
+* [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [mailto:jan@math.uic.edu Jan Verschelde]
 * [mailto:jyu@math.mit.edu Josephine Yu]
 
