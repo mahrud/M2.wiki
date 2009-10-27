@@ -23,6 +23,9 @@ Participants
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Daniel Grayson](mailto:dan@math.uiuc.edu)
+
+` `[`home`` ``page`](http://www.math.uiuc.edu/~dan/)
+
 -   [Serkan Hosten](mailto:serkan@math.sfsu.edu)
 -   [Anna Kedzierska](mailto:malapoczta@yahoo.com)
 -   [Anton Leykin](mailto:leykin@math.gatech.edu)
