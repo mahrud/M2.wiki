@@ -20,7 +20,7 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [mailto:peterson@math.colostate.edu Chris Peterson]
 * [mailto:petrovic@math.uic.edu Sonja Petrovic]
 * [mailto:asecele2@illinois.edu Alexandra Seceleanu]
-* [mailto:ggsmith@mast.queensu.ca Gregory G. Smith]
+* [http://www.mast.queensu.ca/~ggsmith Gregory G. Smith]
 * [mailto:bstigler@smu.edu Brandilyn Stigler]
 * [mailto:mike@math.cornell.edu Michael Stillman]
 * [mailto:amelia.taylor@coloradocollege.edu Amelia Taylor]
