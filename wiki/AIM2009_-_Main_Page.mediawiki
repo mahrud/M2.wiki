@@ -12,7 +12,6 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [mailto:asanchez@math.tamu.edu Abraham Martin del Campo]
 * [mailto:de@msri.org David Eisenbud]
 * [mailto:dan@math.uiuc.edu Daniel Grayson]
-  [http://www.math.uiuc.edu/~dan/ home page]
 * [mailto:serkan@math.sfsu.edu Serkan Hosten]
 * [mailto:malapoczta@yahoo.com Anna Kedzierska]
 * [mailto:leykin@math.gatech.edu Anton Leykin]
