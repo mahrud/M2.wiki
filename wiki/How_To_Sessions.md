@@ -10,8 +10,37 @@ information that may be helpful in building careful packages.
 Examples
 --------
 
--   Several very good examples are available at [Journal of Software for
-    Algebra and Geometry](http://j-sag.org/Volume1/)
+-   Several very good examples of well constructed packages are
+    available at [Journal of Software for Algebra and
+    Geometry](http://j-sag.org/Volume1/). All of these packages are
+    refereed and checked by editors. For this reason they receive a
+    certification shown in the documentation when users install the
+    package.
+
+<!-- -->
+
+-   ReesAlgebra is a package distributed with Macaulay2 and is a good
+    example of using the new documentation format (more below).
 
 Documentation
 -------------
+
+The easiest way to write documentation is to use the new "SimpleDoc"
+format. Typing
+
+-   print docTemplate
+
+in Macaulay2 shows exactly the key pieces of a documentation node. All
+of the documentation in ReesAlgebra gives good examples of how to
+actually use each node.
+
+-   print docExample
+
+also gives very useful information for writing documentation in the new
+simpler format. To get similar information for package format and
+templates type
+
+-   print docExample
+
+again ReesAlgebra is one example of a package and [Journal of Software
+for Algebra and Geometry](http:/j-sag.org) has 3 good examples.
