@@ -43,7 +43,7 @@ templates type
 -   print docExample
 
 again ReesAlgebra is one example of a package and [Journal of Software
-for Algebra and Geometry](http:/j-sag.org) has 3 good examples.
+for Algebra and Geometry](http://j-sag.org) has 3 good examples.
 
 Clearing Memory
 ---------------

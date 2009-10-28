@@ -20,7 +20,7 @@ also gives very useful information for writing documentation in the new simpler 
 
 * print docExample
 
-again ReesAlgebra is one example of a package and [http:/j-sag.org Journal of Software for Algebra and Geometry] has 3 good examples.
+again ReesAlgebra is one example of a package and [http://j-sag.org Journal of Software for Algebra and Geometry] has 3 good examples.
 
 == Clearing Memory ==
 
