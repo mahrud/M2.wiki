@@ -44,3 +44,21 @@ templates type
 
 again ReesAlgebra is one example of a package and [Journal of Software
 for Algebra and Geometry](http:/j-sag.org) has 3 good examples.
+
+Clearing Memory
+---------------
+
+-   clearAll is a function that clears all variables and output lines
+
+<!-- -->
+
+-   to reset or clear just one variable use symbol. For example, if x
+    has been used in any number of ways, typing either QQ\[symbol x\]
+    allows creation of a ring with x as a cleared variable or x = symbol
+    x and QQ\[x\] does the same thing.
+
+<!-- -->
+
+-   apropos "clear" returns all functions that use the word clear. This
+    is case sensitive, so to get all functions that use the world clear
+    or Clear type apropos "\[cC\]lear".
