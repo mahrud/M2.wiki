@@ -20,6 +20,11 @@ The groups
 -   [Numerical Algebraic
     Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
 
+Information from "How To" Sessions
+----------------------------------
+
+-   [How To Sessions](/wiki/How_To_Sessions "wikilink")
+
 The participants
 ----------------
 

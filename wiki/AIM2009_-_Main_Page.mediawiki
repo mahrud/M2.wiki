@@ -8,6 +8,10 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 * [[Algebraic Statistics]]
 * [[Numerical Algebraic Geometry]]
 
+== Information from "How To" Sessions == 
+
+* [[How To Sessions]]
+
 ==The participants==
 
 * [mailto:abo@uidaho.edu Hirotachi Abo]
