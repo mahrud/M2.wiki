@@ -4,11 +4,18 @@ permalink: wiki/How_To_Sessions/
 layout: wiki
 ---
 
+Wednesday, October 28, 2009
+---------------------------
+
+### How to intersect lists and other objects
+
+Tuesday, October 27, 2009
+-------------------------
+
 New code should be formulated into a package format. Below is some
 information that may be helpful in building careful packages.
 
-Examples
---------
+### Examples
 
 -   Several very good examples of well constructed packages are
     available at [Journal of Software for Algebra and
@@ -22,8 +29,7 @@ Examples
 -   ReesAlgebra is a package distributed with Macaulay2 and is a good
     example of using the new documentation format (more below).
 
-Documentation
--------------
+### Documentation
 
 The easiest way to write documentation is to use the new "SimpleDoc"
 format. Typing
@@ -45,8 +51,7 @@ templates type
 again ReesAlgebra is one example of a package and [Journal of Software
 for Algebra and Geometry](http://j-sag.org) has 3 good examples.
 
-Clearing Memory
----------------
+### Clearing Memory
 
 -   clearAll is a function that clears all variables and output lines
 
