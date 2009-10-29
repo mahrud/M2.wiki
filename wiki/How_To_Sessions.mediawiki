@@ -2,6 +2,11 @@
 
 === How to intersect lists and other objects ===
 
+In fact to intersect just about anything called L and M use the following <br>
+<br>
+set L * set M
+<br>
+
 
 == Tuesday, October 27, 2009 ==
 

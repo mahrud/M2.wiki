@@ -9,6 +9,11 @@ Wednesday, October 28, 2009
 
 ### How to intersect lists and other objects
 
+In fact to intersect just about anything called L and M use the
+following  
+  
+set L \* set M  
+
 Tuesday, October 27, 2009
 -------------------------
 
