@@ -8,8 +8,17 @@ Further methods to be implemented in the package NormalToricVariety:
 *# isComplete NormalToricVariety
 *# isProjective NormalToricVariety
 *# normalToricVariety Polyhedron
-* Resolutions of toric varieties
+* Resolutions of toric varieties (Christine and Alexandra)
+*#To-do list:
+*#Combinatorial stellar subdivision (René to do)
+*#makePrimitive X (R to do)
+*#dim(sigma,X) (Christine to do)
+*#index(sigma,X) (use Smith normal form) (C to do)
+*#maxDet X (C todo)
+*#maxPrime vs minPrime
 * Intersection theory
 *# Chow groups on arbitrary toric varieties
 *# Product of Cartier divisors and Chow classes on arbitrary toric varieties
 *# Chow ring on complete simplicial toric varieties
+*General to-do
+*#Fix isSmooth for non-full-dimensional
