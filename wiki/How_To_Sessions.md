@@ -4,6 +4,13 @@ permalink: wiki/How_To_Sessions/
 layout: wiki
 ---
 
+Thursday, October 29, 2009
+--------------------------
+
+Questions for today:
+
+-   Discuss promote vs lift vs substitute
+
 Wednesday, October 28, 2009
 ---------------------------
 

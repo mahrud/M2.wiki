@@ -1,3 +1,9 @@
+== Thursday, October 29, 2009 ==
+
+Questions for today:
+
+* Discuss promote vs lift vs substitute
+
 == Wednesday, October 28, 2009 == 
 
 === How to intersect lists and other objects ===
