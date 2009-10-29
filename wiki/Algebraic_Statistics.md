@@ -25,6 +25,22 @@ answers. Issues?
 Progress
 --------
 
+WEDNESDAY:
+
+Checked in a first version of markovDegreesFromFibers.m2 !!  
+Given a matrix A (normal toric ideal I\_A), the main functions do the
+following:  
+1) check if there is a generator of degree b for a given b  
+2) get a minimal generator for a given b  
+3) build a fiber tree (see Hochster's Thm) that stores this info for
+\*all possible\* vectors b, which enables:  
+4) listing all min gens of I\_A.
+
+Added lots of documentation to Markov.m2, checked in.  
+Currently: implementing the type undirected graph in Markov.m2.
+
+TUESDAY:
+
 Nearly finished rough brute force implementation of algorithm for
 computing directed acyclic graph that serves as key part of the
 algorithm for computing minimal generators of a toric ideal ---
