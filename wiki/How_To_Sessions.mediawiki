@@ -8,10 +8,16 @@ Questions for today:
 
 === How to intersect lists and other objects ===
 
-In fact to intersect just about anything called L and M use the following <br>
+In fact to intersect just about anything (this assumes that intersection makes sense, which it may not, for example with two ideals with generating sets that are not necessarily comparable) called L and M use the following <br>
 <br>
 set L * set M
 <br>
+
+=== Documenting different output types and different input types === 
+
+
+=== loadPackage, installPackage, needsPackage, and load ===
+Philosophically, one should basically always use needsPackage.  Even when developing new packages, using restart with needsPackage is best. 
 
 
 == Tuesday, October 27, 2009 ==
