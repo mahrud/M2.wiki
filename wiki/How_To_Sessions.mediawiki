@@ -17,7 +17,11 @@ set L * set M
 
 
 === loadPackage, installPackage, needsPackage, and load ===
-Philosophically, one should basically always use needsPackage.  Even when developing new packages, using restart with needsPackage is best. 
+Philosophically, one should basically always use needsPackage.  
+
+* When developing new packages, using restart with needsPackage is best. Using loadPackage without restarting will overwrite variables set by a previous loadPackage while needsPackage won't, so if changes are made one needs to either restart (often, if not always a good idea when needing to reload variables) or use loadPackage to see changes. 
+
+* When writing a package that requires functions and variables from another package, one should use needsPackage (NOT loadPackage, so that the package is only loaded if needed) after the newPackage command.  This usage will only allow the variables/functions in the other package to be used locally.  If there are new types, for example, in the other package that  that need to be used, e.g. f
 
 
 == Tuesday, October 27, 2009 ==
