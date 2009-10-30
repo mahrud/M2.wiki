@@ -25,6 +25,15 @@ answers. Issues?
 Progress
 --------
 
+THURSDAY:
+
+Major progress today! There's finally a package "ToricFibers" with basic
+functionality and basic outline of documentation. (The old file was
+renamed.)
+
+To do: Missing tests. Missing theory in documentation. Currently:
+cleaning the code up and building in more functionality.
+
 WEDNESDAY:
 
 Checked in a first version of markovDegreesFromFibers.m2 !!  
