@@ -23,7 +23,7 @@ Friday, October 30, 2009
 -   What about a continuing wikis? (Group is a conversation, not a
     documentation)
 
-\*\# Link top M2 doc page to M2 wiki for developing doc
+1.  Link top M2 doc page to M2 wiki for developing doc
 
 -   Subscribe to RSS feed and use google reader
 
@@ -43,6 +43,22 @@ Friday, October 30, 2009
 <!-- -->
 
 -   Submit your packages to JSAG
+
+<!-- -->
+
+-   How to use google reader to follow the google group:
+
+1.  Get google reader
+2.  go to Macaulay 2 google group -\> scroll down -\> click on XML
+3.  choose RSS (choose how much you will see after being absent 15/50
+    msgs-15/50 topics)
+4.  add to google reader
+
+-   Overview on google reader:
+
+1.  All items shows all new items chronologically
+2.  After looking at one entry, it vanishes. If you add a star you can
+    search for starred items.
 
 Thursday, October 29, 2009
 --------------------------

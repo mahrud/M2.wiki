@@ -8,7 +8,7 @@
 
 * What about a continuing wikis? (Group is a conversation, not a documentation)
 
-*# Link top M2 doc page to M2 wiki  for developing doc
+# Link top M2 doc page to M2 wiki  for developing doc
 
 * Subscribe to RSS feed and use google reader
 
@@ -19,6 +19,15 @@
 * bugs
 
 * Submit your packages to JSAG
+
+* How to use google reader to follow the google group:
+# Get google reader
+# go to Macaulay 2 google group -> scroll down -> click on XML
+# choose RSS (choose how much you will see after being absent 15/50 msgs-15/50 topics)
+# add to google reader
+* Overview on google reader:
+# All items shows all new items chronologically
+# After looking at one entry, it vanishes. If you add a star you can search for starred items. 
 
 == Thursday, October 29, 2009 ==
 
