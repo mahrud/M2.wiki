@@ -17,10 +17,10 @@ Further methods to be implemented in the package NormalToricVariety:
 -   Resolutions of toric varieties (Christine and Alexandra)
     1.  To-do list:
     2.  <s>Combinatorial stellar subdivision (René to do -\> done) </s>
-    3.  makePrimitive X (R to do -\> done)
-    4.  dim(sigma,X) (Christine to do -\> done)
-    5.  index(sigma,X) (use Smith normal form) (C to do -\> done)
-    6.  maxDet X (C todo -\> done)
+    3.  <s>makePrimitive X (R to do -\> done)</s>
+    4.  <s>dim(sigma,X) (Christine to do -\> done)</s>
+    5.  <s>index(sigma,X) (use Smith normal form) (C to do -\> done)</s>
+    6.  <s>maxDet X (C todo -\> done)</s>
     7.  maxPrime vs minPrime
 -   Intersection theory
     1.  Chow groups on arbitrary toric varieties
