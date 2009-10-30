@@ -14,8 +14,7 @@ Further methods to be implemented in the package NormalToricVariety:
     5.  isComplete NormalToricVariety
     6.  isProjective NormalToricVariety
     7.  normalToricVariety Polyhedron
--   Resolutions of toric varieties (Christine and Alexandra)
--   To-do list:
+-   Resolutions of toric varieties (Christine and Alexandra) To-do list:
     1.  <s>Combinatorial stellar subdivision (René to do -\> done) </s>
     2.  <s>makePrimitive X (R to do -\> done)</s>
     3.  <s>dim(sigma,X) (Christine to do -\> done)</s>
