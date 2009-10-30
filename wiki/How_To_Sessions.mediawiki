@@ -6,12 +6,6 @@ Questions for today:
 
 == Wednesday, October 28, 2009 == 
 
-=== Sequence vs. List ===
-
-A sequence is "more bare bones" and a list is "more complicated" in the internal structure.  So a sequence is using less memory as it has less information assigned to it.  However, a list has clear syntax using {} and sequence is not as convenient sometimes as it is not obvious how to get a sequence of length one since (12) returns just 12, not as a sequence.  
-
-There is a clear usage difference when working with functions.  For example the sequence (1,2,3,4) gives 4 arguments to a function, but {1,2,3,4} is seen as a single argument.  For example a function f = (x,y) -> x+y is a function with 2 arguments, but f = L -> L/sqrt is a function with a single argument that is a list and f computes the square root of each entry of L. Sequences are also good for multiple assignment like (x,y,z) = (1,2,3) which assigns x to 1, y to 2, and z to 3.  Similarly f = x -> (x,x^2,x^3), then we might do (u,v,w) = f 100 which assigns u to 100, v to 10000 and w to 1000000. 
-
 === Functions and methods with no arguments ===
 
 * Functions with no arguments is easy.  An example follows. <br>
@@ -31,12 +25,6 @@ The example above has an argument of type ZZ and output of type ZZ and is an alt
 h = method() <br>
 h(ZZ) := ZZ => x -> x+12 <br>
 so it is not really an example of a method with no arguments but serves to illustrate alternative code. 
-=== How to intersect lists and other objects ===
-
-In fact to intersect just about anything (this assumes that intersection makes sense, which it may not, for example with two ideals with generating sets that are not necessarily comparable) called L and M use the following <br>
-<br>
-set L * set M
-<br>
 
 === Documenting different output types and different input types === 
 
@@ -53,6 +41,13 @@ Philosophically, one should basically always use needsPackage.
 * The function load is good for individual use when working with files that are not packages and the user wants to assign all of the variables in that file (e.g. execute all the lines in the file -- assumes all the lines are executable).
 
 * The function installPackage is good when a package is complete as it runs all the documentation and tests.  The documentation provided with a package will not appear for the user in a browser until after installPackage is invoked.  When developing a package, the package is not finished until installPackage runs without error.  installPackage catches errors in the documentation and tests whereas loadPackage does not necessarily. 
+
+=== Sequence vs. List ===
+
+A sequence is "more bare bones" and a list is "more complicated" in the internal structure.  So a sequence is using less memory as it has less information assigned to it.  However, a list has clear syntax using {} and sequence is not as convenient sometimes as it is not obvious how to get a sequence of length one since (12) returns just 12, not as a sequence.  
+
+There is a clear usage difference when working with functions.  For example the sequence (1,2,3,4) gives 4 arguments to a function, but {1,2,3,4} is seen as a single argument.  For example a function f = (x,y) -> x+y is a function with 2 arguments, but f = L -> L/sqrt is a function with a single argument that is a list and f computes the square root of each entry of L. Sequences are also good for multiple assignment like (x,y,z) = (1,2,3) which assigns x to 1, y to 2, and z to 3.  Similarly f = x -> (x,x^2,x^3), then we might do (u,v,w) = f 100 which assigns u to 100, v to 10000 and w to 1000000. 
+
 
 === A discussion on list formation ===
 
@@ -73,6 +68,14 @@ The following are different ways of forming a list and a discussion of their rel
 These are the most common usages with the two best, at this time, probably being MutableList and "for with list".  For example, MutableHashTable uses more memory because each key uses a new block of memory, whereas in a MutableList there is a single block of memory with slots and only uses more memory when the list grows.  Also, MutableList gives the ability to form a long list only once with changeable entries. Scan has been generally replaced by "for with list" and apply meaning that these serve the same purpose and are considerably more efficient.  Also, MutableList and "for with list" use considerably less memory (and time?) than the first two ideas listed and leave less potential for assignments not cleared in garbage collection.  While the first two work, when writing packages one should strive to use MutableList or "for with list."
 
 We note here that peek can be useful for seeing the keys and assignments, or elements of a MutableList or MutableHashTable.
+
+=== How to intersect lists and other objects ===
+
+In fact to intersect just about anything (this assumes that intersection makes sense, which it may not, for example with two ideals with generating sets that are not necessarily comparable) called L and M use the following <br>
+<br>
+set L * set M
+<br>
+
 
 === Quarantine Information for OSX 10.5 or later === 
 

@@ -14,25 +14,6 @@ Questions for today:
 Wednesday, October 28, 2009
 ---------------------------
 
-### Sequence vs. List
-
-A sequence is "more bare bones" and a list is "more complicated" in the
-internal structure. So a sequence is using less memory as it has less
-information assigned to it. However, a list has clear syntax using {}
-and sequence is not as convenient sometimes as it is not obvious how to
-get a sequence of length one since (12) returns just 12, not as a
-sequence.
-
-There is a clear usage difference when working with functions. For
-example the sequence (1,2,3,4) gives 4 arguments to a function, but
-{1,2,3,4} is seen as a single argument. For example a function f = (x,y)
--\> x+y is a function with 2 arguments, but f = L -\> L/sqrt is a
-function with a single argument that is a list and f computes the square
-root of each entry of L. Sequences are also good for multiple assignment
-like (x,y,z) = (1,2,3) which assigns x to 1, y to 2, and z to 3.
-Similarly f = x -\> (x,x^2,x^3), then we might do (u,v,w) = f 100 which
-assigns u to 100, v to 10000 and w to 1000000.
-
 ### Functions and methods with no arguments
 
 -   Functions with no arguments is easy. An example follows.  
@@ -59,15 +40,6 @@ h = method()
 h(ZZ) := ZZ =\> x -\> x+12  
 so it is not really an example of a method with no arguments but serves
 to illustrate alternative code.
-
-### How to intersect lists and other objects
-
-In fact to intersect just about anything (this assumes that intersection
-makes sense, which it may not, for example with two ideals with
-generating sets that are not necessarily comparable) called L and M use
-the following  
-  
-set L \* set M  
 
 ### Documenting different output types and different input types
 
@@ -109,6 +81,25 @@ Philosophically, one should basically always use needsPackage.
     not finished until installPackage runs without error. installPackage
     catches errors in the documentation and tests whereas loadPackage
     does not necessarily.
+
+### Sequence vs. List
+
+A sequence is "more bare bones" and a list is "more complicated" in the
+internal structure. So a sequence is using less memory as it has less
+information assigned to it. However, a list has clear syntax using {}
+and sequence is not as convenient sometimes as it is not obvious how to
+get a sequence of length one since (12) returns just 12, not as a
+sequence.
+
+There is a clear usage difference when working with functions. For
+example the sequence (1,2,3,4) gives 4 arguments to a function, but
+{1,2,3,4} is seen as a single argument. For example a function f = (x,y)
+-\> x+y is a function with 2 arguments, but f = L -\> L/sqrt is a
+function with a single argument that is a list and f computes the square
+root of each entry of L. Sequences are also good for multiple assignment
+like (x,y,z) = (1,2,3) which assigns x to 1, y to 2, and z to 3.
+Similarly f = x -\> (x,x^2,x^3), then we might do (u,v,w) = f 100 which
+assigns u to 100, v to 10000 and w to 1000000.
 
 ### A discussion on list formation
 
@@ -160,6 +151,15 @@ list."
 
 We note here that peek can be useful for seeing the keys and
 assignments, or elements of a MutableList or MutableHashTable.
+
+### How to intersect lists and other objects
+
+In fact to intersect just about anything (this assumes that intersection
+makes sense, which it may not, for example with two ideals with
+generating sets that are not necessarily comparable) called L and M use
+the following  
+  
+set L \* set M  
 
 ### Quarantine Information for OSX 10.5 or later
 
