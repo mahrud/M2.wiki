@@ -24,21 +24,21 @@ Finish PDS package
 Finish Markov.m2 (vs. Markov.lib) there are routines that give different
 answers. Issues?
 
-TO DO
------
+TO DO list
+----------
 
-1.  more functionality? (i.e. does there need to be a function that
-    builds a tree for a given b, but without going through the whole
-    graph? something like "buildFiberTree" in addition to
-    "getFiberTree"?) (30oct09)
-2.  visualizing the fiber tree? (cf. Markov.m2's "displayGraph")
-    (30oct09)
-3.  tests (sonja will start) (30oct09)
-4.  examples (sonja will start) (30oct09)
-5.  documentation main page intro w/ reference to theorem (sonja will
-    start) (30oct09)
-6.  when all of the above are done, start the short article for JSAG.
-    (30oct09)
+-   (Oct 30 2009) more functionality? (i.e. does there need to be a
+    function that builds a tree for a given b, but without going through
+    the whole graph? something like "buildFiberTree" in addition to
+    "getFiberTree"?) \[Brandy and Sonja\]
+-   (Oct 30 2009) visualizing the fiber tree? (cf. Markov.m2's
+    "displayGraph") \[Brandy and Sonja\]
+-   (Oct 30 2009) tests (sonja will start) \[Brandy and Sonja\]
+-   (Oct 30 2009) examples (sonja will start) \[Brandy and Sonja\]
+-   (Oct 30 2009) documentation main page intro w/ reference to theorem
+    (sonja will start) \[Brandy and Sonja\]
+-   (Oct 30 2009) when all of the above are done, start the short
+    article for JSAG. \[Brandy and Sonja\]
 
 Progress
 --------
