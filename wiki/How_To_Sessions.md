@@ -40,6 +40,10 @@ Friday, October 30, 2009
 
 -   bugs
 
+<!-- -->
+
+-   Submit your packages to JSAG
+
 Thursday, October 29, 2009
 --------------------------
 
