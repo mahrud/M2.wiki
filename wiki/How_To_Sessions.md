@@ -35,9 +35,12 @@ output.
   
 installMethod(h, ZZ, ZZ =\> x -\> x+12)  
   
-The example below has an argument of type ZZ and output of type ZZ and
+The example above has an argument of type ZZ and output of type ZZ and
 is an alternative code for the more common  
-h = method() h(ZZ) := ZZ =\> x -\> x+12  
+h = method()  
+h(ZZ) := ZZ =\> x -\> x+12  
+so it is not really an example of a method with no arguments but serves
+to illustrate alternative code.
 
 ### How to intersect lists and other objects
 
@@ -67,13 +70,10 @@ Philosophically, one should basically always use needsPackage.
     another package, one should use needsPackage (NOT loadPackage, so
     that the package is only loaded if needed) after the newPackage
     command. This usage will only allow the variables/functions in the
-    other package to be used locally. If there are new types, for
-    example, in the other package that are needed globally for some
-    reason (for example a function in the package you are writing
-    returns items of the type defined in the other package and the user
-    will need to use the objects again), then the package also must have
-    a needsPackage command BEFORE (as well as after) the newPackage
-    command.
+    other package to be used locally. If you write a package that needs
+    new types defined in another package then your new package also must
+    have a needsPackage command BEFORE (as well as after) the newPackage
+    command. You will get errors when loading if you do not do this.
 
 <!-- -->
 

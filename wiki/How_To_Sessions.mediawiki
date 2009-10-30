@@ -22,9 +22,10 @@ where the first is a basic method h with no specification of the type of output.
 <br>
 installMethod(h, ZZ, ZZ => x -> x+12)<br>
 <br>
-The example below has an argument of type ZZ and output of type ZZ and is an alternative code for the more common <br>
-h = method() h(ZZ) := ZZ => x -> x+12 <br>
-
+The example above has an argument of type ZZ and output of type ZZ and is an alternative code for the more common <br>
+h = method() <br>
+h(ZZ) := ZZ => x -> x+12 <br>
+so it is not really an example of a method with no arguments but serves to illustrate alternative code. 
 === How to intersect lists and other objects ===
 
 In fact to intersect just about anything (this assumes that intersection makes sense, which it may not, for example with two ideals with generating sets that are not necessarily comparable) called L and M use the following <br>
@@ -42,7 +43,7 @@ Philosophically, one should basically always use needsPackage.
 
 * When developing new packages, using restart with needsPackage is best. Using loadPackage without restarting will overwrite variables set by a previous loadPackage while needsPackage won't, so if changes are made one needs to either restart (often, if not always a good idea when needing to reload variables) or use loadPackage to see changes. 
 
-* When writing a package that requires functions and variables from another package, one should use needsPackage (NOT loadPackage, so that the package is only loaded if needed) after the newPackage command.  This usage will only allow the variables/functions in the other package to be used locally.  If there are new types, for example, in the other package that are needed globally for some reason (for example a function in the package you are writing returns items of the type defined in the other package and the user will need to use the objects again), then the package also must have a needsPackage command BEFORE (as well as after) the newPackage command. 
+* When writing a package that requires functions and variables from another package, one should use needsPackage (NOT loadPackage, so that the package is only loaded if needed) after the newPackage command.  This usage will only allow the variables/functions in the other package to be used locally.  If you write a package that needs new types defined in another package then your new package also must have a needsPackage command BEFORE (as well as after) the newPackage command. You will get errors when loading if you do not do this.  
 
 * The function load is good for individual use when working with files that are not packages and the user wants to assign all of the variables in that file (e.g. execute all the lines in the file -- assumes all the lines are executable).
 
