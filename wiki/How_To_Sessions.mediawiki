@@ -45,8 +45,7 @@ Philosophically, one should basically always use needsPackage.
 
 A sequence is "more bare bones" and a list is "more complicated" in the internal structure.  So a sequence is using less memory as it has less information assigned to it.  However, a list has clear syntax using {} and sequence is not as convenient sometimes as it is not obvious how to get a sequence of length one since (12) returns just 12, not as a sequence.  
 
-There is a clear usage difference when working with functions.  For example the sequence (1,2,3,4) gives 4 arguments to a function, but {1,2,3,4} is seen as a single argument.  For example a function f = (x,y) -> x+y is a function with 2 arguments, but f = L -> L/sqrt is a function with a single argument that is a list and f computes the square root of each entry of L. Sequences are also good for multiple assignment like (x,y,z) = (1,2,3) which assigns x to 1, y to 2, and z to 3.  Similarly f = x -> (x,x^2,x^3), then we might do (u,v,w) = f 100 which assigns u to 100, v to 10000 and w to 1000000. 
-
+There is a clear usage difference when working with functions.  For example the sequence (1,2,3,4) gives 4 arguments to a function, but {1,2,3,4} is seen as a single argument.  For example a function f = (x,y) -> x+y is a function with 2 arguments, but f = L -> L/sqrt is a function with a single argument that is a list and f computes the square root of each entry of L. Sequences are also good for multiple assignment like (x,y,z) = (1,2,3) which assigns x to 1, y to 2, and z to 3.  Similarly f = x -> (x,x^2,x^3), then we might do (u,v,w) = f 100 which assigns u to 100, v to 10000 and w to 1000000.
 
 === A discussion on list formation ===
 
