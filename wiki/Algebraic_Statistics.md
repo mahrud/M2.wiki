@@ -39,6 +39,15 @@ TO DO list
     (sonja will start) \[Brandy and Sonja\]
 -   (Oct 30 2009) when all of the above are done, start the short
     article for JSAG. \[Brandy and Sonja\]
+-   (Oct 30 2009 2:15pm) These fiber graphs can be HUGE for large
+    matrices... One idea about what to do when we don't want to generate
+    the whole graph G would be to generate a subset of it involving only
+    \*specific\* columns. This might be of interest if we are interested
+    in generators (relations) with restricted support. Another idea
+    about what to do in this situation is build the graph G, and as we
+    go along, store ONLY the b's that give rise to generators? So
+    instead of calling it a "fiberGraph" it can be called a
+    "degreeGraph" or something (brainstorming only). \[Sonja\]
 
 Progress
 --------
