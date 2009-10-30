@@ -7,7 +7,6 @@ Questions for today:
 == Wednesday, October 28, 2009 == 
 
 === Functions and methods with no arguments ===
-
 * Functions with no arguments is easy.  An example follows. <br>
 g = () -> print "hi there"
 
@@ -27,7 +26,16 @@ so it is not really an example of a method with no arguments but serves to illus
 
 === Documenting different output types and different input types === 
 
+# There are two ways to specify the type of output for a method.  
+## One is to use f(ZZ) := ZZ => x -> x+1 where the first ZZ specifies the input as an Integer and the second ZZ specifies the expected output of this function to be an integer. If f is a method we can also do, then f(RR) := RR => x -> x+1 as part of the same method f = method()
+## The other is to use TypicalValue, as in f = method(TypicalValue => ZZ) 
 
+Using TypicalValue applies the typing to ALL the methods belonging to f whereas the first approach allows different implementations of the method f to have different output types. 
+
+When writing documentation the different possible output types are dealt with as follows.  The first is in "simple doc" notation and the second is in the Macaulay2 language. 
+# Outputs
+    ZZ or @ofClass RR @
+# Outputs => {{ofCLass ZZ, " or ", ofClass ZZ, " text."}}
 
 === loadPackage, installPackage, needsPackage, and load ===
 
@@ -72,8 +80,6 @@ We note here that peek can be useful for seeing the keys and assignments, or ele
 In fact to intersect just about anything (this assumes that intersection makes sense, which it may not, for example with two ideals with generating sets that are not necessarily comparable) called L and M use the following <br>
 <br>
 set L * set M
-<br>
-
 
 === Quarantine Information for OSX 10.5 or later === 
 

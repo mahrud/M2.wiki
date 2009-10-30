@@ -42,6 +42,29 @@ to illustrate alternative code.
 
 ### Documenting different output types and different input types
 
+1.  There are two ways to specify the type of output for a method.
+    1.  One is to use f(ZZ) := ZZ =\> x -\> x+1 where the first ZZ
+        specifies the input as an Integer and the second ZZ specifies
+        the expected output of this function to be an integer. If f is a
+        method we can also do, then f(RR) := RR =\> x -\> x+1 as part of
+        the same method f = method()
+    2.  The other is to use TypicalValue, as in f = method(TypicalValue
+        =\> ZZ)
+
+Using TypicalValue applies the typing to ALL the methods belonging to f
+whereas the first approach allows different implementations of the
+method f to have different output types.
+
+When writing documentation the different possible output types are dealt
+with as follows. The first is in "simple doc" notation and the second is
+in the Macaulay2 language.
+
+1.  Outputs
+
+`   ZZ or @ofClass RR @`
+
+1.  Outputs =\>
+
 ### loadPackage, installPackage, needsPackage, and load
 
 Philosophically, one should basically always use needsPackage.
@@ -158,7 +181,7 @@ makes sense, which it may not, for example with two ideals with
 generating sets that are not necessarily comparable) called L and M use
 the following  
   
-set L \* set M  
+set L \* set M
 
 ### Quarantine Information for OSX 10.5 or later
 
