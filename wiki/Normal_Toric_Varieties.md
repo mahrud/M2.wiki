@@ -18,9 +18,9 @@ Further methods to be implemented in the package NormalToricVariety:
     1.  To-do list:
     2.  Combinatorial stellar subdivision (René to do -\> done)
     3.  makePrimitive X (R to do -\> done)
-    4.  dim(sigma,X) (Christine to do)
-    5.  index(sigma,X) (use Smith normal form) (C to do)
-    6.  maxDet X (C todo)
+    4.  dim(sigma,X) (Christine to do -\> done)
+    5.  index(sigma,X) (use Smith normal form) (C to do -\> done)
+    6.  maxDet X (C todo -\> done)
     7.  maxPrime vs minPrime
 -   Intersection theory
     1.  Chow groups on arbitrary toric varieties
