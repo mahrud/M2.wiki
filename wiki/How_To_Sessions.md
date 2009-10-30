@@ -123,7 +123,7 @@ X\#cow = 12
 builds a MutableHashTable with 2 keys, a and cow which point to a set
 with b in it and the integer 12.
 
--   Use "for" with "list".  
+1.  Use "for" with "list".  
 
 for i from 1 to 100 list (if isPrime(i) then continue else i)
 

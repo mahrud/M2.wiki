@@ -62,12 +62,12 @@ X = new MutableHashTable<br>
 X#a = set b<br>
 X#cow = 12 <br>
 builds a MutableHashTable with 2 keys, a and cow which point to a set with b in it and the integer 12. 
-* Use "for" with "list".  <br>
+# Use "for" with "list".  <br>
 for i from 1 to 100 list (if isPrime(i) then continue else i)
 
 These are the most common usages with the two best, at this time, probably being 
 
-Each key uses a new block of memory, whereas in a MutableList there is a single block of memory with slots and only uses more memory when the list grows. 
+Each key uses a new block of memory, whereas in a MutableList there is a single block of memory with slots and only uses more memory when the list grows.
 
 === Quarantine Information for OSX 10.5 or later === 
 
