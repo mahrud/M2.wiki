@@ -7,6 +7,8 @@ layout: wiki
 Wish List
 ---------
 
+This wish list is from the beginning of this Workshop.
+
 Write efficient algorithm for computing minimal generators of a toric
 ideal without cmputing a GB first. In particular, there is an algorithm
 for computing such for normal toric varieties --- but what is a good
@@ -21,6 +23,22 @@ Finish PDS package
 
 Finish Markov.m2 (vs. Markov.lib) there are routines that give different
 answers. Issues?
+
+TO DO
+-----
+
+1.  more functionality? (i.e. does there need to be a function that
+    builds a tree for a given b, but without going through the whole
+    graph? something like "buildFiberTree" in addition to
+    "getFiberTree"?) (30oct09)
+2.  visualizing the fiber tree? (cf. Markov.m2's "displayGraph")
+    (30oct09)
+3.  tests (sonja will start) (30oct09)
+4.  examples (sonja will start) (30oct09)
+5.  documentation main page intro w/ reference to theorem (sonja will
+    start) (30oct09)
+6.  when all of the above are done, start the short article for JSAG.
+    (30oct09)
 
 Progress
 --------

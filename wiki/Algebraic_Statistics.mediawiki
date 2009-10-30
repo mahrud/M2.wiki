@@ -1,5 +1,7 @@
 == Wish List == 
 
+This wish list is from the beginning of this Workshop. 
+
 Write efficient algorithm for computing minimal generators of a toric ideal without cmputing a GB first.  In particular, there is an algorithm for computing such for normal toric varieties --- but what is a good implementation?  e.g. we want to even see criteria for determining if the directed graph of degrees/column vectors lead to a disconnected/connected Gb graph without computing Gb. 
 
 Key we get unique up to # of generators of a particular degree and we only have to check up to degree d+1 where d = rank(A).   
@@ -8,6 +10,16 @@ Finish PDS package
 
 Finish Markov.m2 (vs. Markov.lib) there are routines that give different answers.  Issues?
 
+
+
+== TO DO == 
+
+# more functionality? (i.e. does there need to be a function that builds a tree for a given b, but without going through the whole graph? something like "buildFiberTree" in addition to "getFiberTree"?) (30oct09) 
+# visualizing the fiber tree? (cf. Markov.m2's "displayGraph") (30oct09) 
+# tests (sonja will start) (30oct09) 
+# examples (sonja will start) (30oct09) 
+# documentation main page intro w/ reference to theorem (sonja will start) (30oct09) 
+# when all of the above are done, start the short article for JSAG. (30oct09)
 
 == Progress == 
 === THURSDAY: ===
