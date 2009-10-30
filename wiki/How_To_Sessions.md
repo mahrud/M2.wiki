@@ -94,7 +94,8 @@ Philosophically, one should basically always use needsPackage.
 ### A discussion on list formation
 
 The following are different ways of forming a list and a discussion of
-their relative value follows the list.
+their relative value follows the list, but we note here that \#3 and \#5
+are the most efficient.
 
 1.  Use append to attach one element at a time: L = {1}, L =
     append(L,2), L = append(L,3), ...
@@ -115,24 +116,30 @@ their relative value follows the list.
     MutableList, but requires more memory. More discussion on this
     below. Assignment and creation of a MutableHashTable is not unlike
     that in a MutableList, but if X is a MutableHashTable then keys
-    don't have to be integers. For example  
+    don't have to be integers. For example
+    -   X = new MutableHashTable
+    -   X\#a = set b
+    -   X\#cow = 12
 
-X = new MutableHashTable  
-X\#a = set b  
-X\#cow = 12  
 builds a MutableHashTable with 2 keys, a and cow which point to a set
 with b in it and the integer 12.
 
-1.  Use "for" with "list".  
-
-for i from 1 to 100 list (if isPrime(i) then continue else i)
+1.  Use "for" with "list".
+    -   for i from 1 to 100 list (if isPrime(i) then continue else i)
 
 These are the most common usages with the two best, at this time,
-probably being
-
-Each key uses a new block of memory, whereas in a MutableList there is a
-single block of memory with slots and only uses more memory when the
-list grows.
+probably being MutableList and "for with list". For example,
+MutableHashTable uses more memory because each key uses a new block of
+memory, whereas in a MutableList there is a single block of memory with
+slots and only uses more memory when the list grows. Also, MutableList
+gives the ability to form a long list only once with changeable entries.
+Scan has been generally replaced by "for with list" and apply meaning
+that these serve the same purpose and are considerably more efficient.
+Also, MutableList and "for with list" use considerably less memory (and
+time?) than the first two ideas listed and leave less potential for
+assignments not cleared in garbage collection. While the first two work,
+when writing packages one should strive to use MutableList or "for with
+list."
 
 ### Quarantine Information for OSX 10.5 or later
 
