@@ -37,7 +37,6 @@ Given a matrix A (normal toric ideal I_A), the main functions do the following:<
 Added lots of documentation to Markov.m2, checked in.<br>
 Currently: implementing the type undirected graph in Markov.m2.
 
-
 === TUESDAY: ===
 
 Nearly finished rough brute force implementation of algorithm for computing directed acyclic graph that serves as key part of the algorithm for computing minimal generators of a toric ideal --- particular the portion needed to study (a) if there is an efficient implementation and (b) if there is special structure in the case of graphs arriving from statistical models that allows even more efficient construction of the desired information. 
