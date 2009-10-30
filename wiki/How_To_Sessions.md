@@ -92,6 +92,18 @@ Philosophically, one should basically always use needsPackage.
     catches errors in the documentation and tests whereas loadPackage
     does not necessarily.
 
+### A discussion on list formation
+
+The following are different ways of forming a list of 100 items and a
+discussion of their relative value follows the list. Set X = {1,2,3} to
+get started.
+
+-   L = append(X,a), L = append(L, a), L = append(L,a), ...
+-   X = (X,a), X = (X,a), X = (X,a), ... then at the end use
+    deepSplice(actually forming a nested sequence)
+-   x = newMutableList Set x\#1 = a, x\#\#x = random 100 (do this many
+    times,
+
 ### Quarantine Information for OSX 10.5 or later
 
 Users of OSX 10.5 or later must "un-quarantine" the disk image before it
