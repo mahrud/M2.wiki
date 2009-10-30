@@ -34,15 +34,19 @@ renamed.)
 To do: Missing tests. Missing theory in documentation. Currently:
 cleaning the code up and building in more functionality.
 
-`* Markov.m2 is now named "GraphicalModels"`  
-`* Discussions of graph and digraph lead to implementations that seem consistent and useful in ways potentially broader than algebraic statistics. `  
-`* visualization of graph code nearly done.  Ready to move onto markov relations. `
+-   Markov.m2 is now named "GraphicalModels"
+-   Discussions of graph and digraph lead to implementations that seem
+    consistent and useful in ways potentially broader than algebraic
+    statistics.
+-   visualization of graph code nearly done. Ready to move onto markov
+    relations.
 
 To do: Continue implementations for undirected graphs -- particularly
 markov relations and get implementation of parameterizations for all
 graph types. Eventually do chain graphs as well and finally update
-documentation. Currently: Finishing up visualization code and start
-markov relations for undirected graphs.
+documentation.  
+Currently: Finishing up visualization code and start markov relations
+for undirected graphs.
 
 ### WEDNESDAY:
 
