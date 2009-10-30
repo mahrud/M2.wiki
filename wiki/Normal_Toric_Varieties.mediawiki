@@ -9,11 +9,11 @@ Further methods to be implemented in the package NormalToricVariety:
 *# <s>isProjective NormalToricVariety</s>
 *# <s>normalToricVariety Polyhedron</s>
 * Resolutions of toric varieties (Christine and Alexandra) To-do list:
-*#<s>Combinatorial stellar subdivision (René to do -> done) </s>
-*#<s>makePrimitive X (R to do -> done)</s>
-*#<s>dim(sigma,X) (Christine to do -> done)</s>
-*#<s>index(sigma,X) (use Smith normal form) (C to do -> done)</s>
-*#<s>maxDet X (C todo -> done)</s>
+*#<s>Combinatorial stellar subdivision</s> (René) 
+*#<s>makePrimitive X</s> (René)
+*#<s>dim(sigma,X)</s> (Christine)
+*#<s>index(sigma,X) (use Smith normal form)</s> (Christine)
+*#<s>maxDet X</s> (Christine)
 *#maxPrime vs minPrime
 * Intersection theory
 *# Chow groups on arbitrary toric varieties
