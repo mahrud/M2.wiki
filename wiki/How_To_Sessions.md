@@ -19,8 +19,7 @@ Wednesday, October 28, 2009
 -   Functions with no arguments is easy. An example follows.  
 
   
-g = () -\> print "hi there"  
-  
+g = () -\> print "hi there"
 
 -   Methods with no arguments is requires a bit more. However, in the
     future it may (is intended) to work as above. An example of the
@@ -94,15 +93,17 @@ Philosophically, one should basically always use needsPackage.
 
 ### A discussion on list formation
 
-The following are different ways of forming a list of 100 items and a
-discussion of their relative value follows the list. Set X = {1,2,3} to
-get started.
+The following are different ways of forming a list and a discussion of
+their relative value follows the list.
 
--   L = append(X,a), L = append(L, a), L = append(L,a), ...
--   X = (X,a), X = (X,a), X = (X,a), ... then at the end use
-    deepSplice(actually forming a nested sequence)
--   x = newMutableList Set x\#1 = a, x\#\#x = random 100 (do this many
-    times,
+-   Use append to attach one element at a time: L = {1}, L =
+    append(L,2), L = append(L,3), ...
+-   Build a deeply nested sequence, then use deepSplice to flatten it
+    and toList, if having the List type is important: L = (1), L =
+    (L,2), L = (L,2), ... using deepSplice and toList afterwards.
+-   Make a MutableList or assigning entries as needed as follows.
+
+x = newMutableList
 
 ### Quarantine Information for OSX 10.5 or later
 
