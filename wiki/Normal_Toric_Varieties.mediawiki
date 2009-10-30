@@ -10,7 +10,7 @@ Further methods to be implemented in the package NormalToricVariety:
 *# normalToricVariety Polyhedron
 * Resolutions of toric varieties (Christine and Alexandra)
 *#To-do list:
-*#Combinatorial stellar subdivision (René to do -> done)
+*# <s>Combinatorial stellar subdivision (René to do -> done) </s>
 *#makePrimitive X (R to do -> done)
 *#dim(sigma,X) (Christine to do -> done)
 *#index(sigma,X) (use Smith normal form) (C to do -> done)
