@@ -96,14 +96,43 @@ Philosophically, one should basically always use needsPackage.
 The following are different ways of forming a list and a discussion of
 their relative value follows the list.
 
--   Use append to attach one element at a time: L = {1}, L =
+1.  Use append to attach one element at a time: L = {1}, L =
     append(L,2), L = append(L,3), ...
--   Build a deeply nested sequence, then use deepSplice to flatten it
+2.  Build a deeply nested sequence, then use deepSplice to flatten it
     and toList, if having the List type is important: L = (1), L =
     (L,2), L = (L,2), ... using deepSplice and toList afterwards.
--   Make a MutableList or assigning entries as needed as follows.
+3.  Make a MutableList, x = new MutableList, and assign entries as
+    needed as follows.
+    -   x\#100 = null This creates a mutable list of length 100 with all
+        entries null. This is quite efficient as a single assignment is
+        made for the list. Then the entries can be changed using an
+        expression like x\#2 = 9 which sets the second entry in the list
+        to be 9.
+    -   x\#\#x = 1, x\#\#x = 2, etc. This sets successive entries to be
+        1, 2, etc. Again, only the one mutable list is formed which is
+        more efficient than the first two options.
+4.  Make a MutableHashTable. A MutableHashTable is more flexible than a
+    MutableList, but requires more memory. More discussion on this
+    below. Assignment and creation of a MutableHashTable is not unlike
+    that in a MutableList, but if X is a MutableHashTable then keys
+    don't have to be integers. For example  
 
-x = newMutableList
+X = new MutableHashTable  
+X\#a = set b  
+X\#cow = 12  
+builds a MutableHashTable with 2 keys, a and cow which point to a set
+with b in it and the integer 12.
+
+-   Use "for" with "list".  
+
+for i from 1 to 100 list (if isPrime(i) then continue else i)
+
+These are the most common usages with the two best, at this time,
+probably being
+
+Each key uses a new block of memory, whereas in a MutableList there is a
+single block of memory with slots and only uses more memory when the
+list grows.
 
 ### Quarantine Information for OSX 10.5 or later
 
