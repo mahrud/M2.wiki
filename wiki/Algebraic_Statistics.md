@@ -25,7 +25,7 @@ answers. Issues?
 Progress
 --------
 
-THURSDAY:
+### THURSDAY:
 
 Major progress today! There's finally a package "ToricFibers" with basic
 functionality and basic outline of documentation. (The old file was
@@ -34,7 +34,17 @@ renamed.)
 To do: Missing tests. Missing theory in documentation. Currently:
 cleaning the code up and building in more functionality.
 
-WEDNESDAY:
+`* Markov.m2 is now named "GraphicalModels"`  
+`* Discussions of graph and digraph lead to implementations that seem consistent and useful in ways potentially broader than algebraic statistics. `  
+`* visualization of graph code nearly done.  Ready to move onto markov relations. `
+
+To do: Continue implementations for undirected graphs -- particularly
+markov relations and get implementation of parameterizations for all
+graph types. Eventually do chain graphs as well and finally update
+documentation. Currently: Finishing up visualization code and start
+markov relations for undirected graphs.
+
+### WEDNESDAY:
 
 Checked in a first version of markovDegreesFromFibers.m2 !!  
 Given a matrix A (normal toric ideal I\_A), the main functions do the
@@ -48,7 +58,7 @@ following:
 Added lots of documentation to Markov.m2, checked in.  
 Currently: implementing the type undirected graph in Markov.m2.
 
-TUESDAY:
+### TUESDAY:
 
 Nearly finished rough brute force implementation of algorithm for
 computing directed acyclic graph that serves as key part of the

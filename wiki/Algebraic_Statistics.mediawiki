@@ -10,7 +10,7 @@ Finish Markov.m2 (vs. Markov.lib) there are routines that give different answers
 
 
 == Progress == 
-THURSDAY:
+=== THURSDAY: ===
 
 Major progress today! There's finally a package "ToricFibers" with basic functionality and basic outline of documentation. 
 (The old file was renamed.)
@@ -18,8 +18,14 @@ Major progress today! There's finally a package "ToricFibers" with basic functio
 To do: Missing tests. Missing theory in documentation. 
 Currently: cleaning the code up and building in more functionality.
 
+ * Markov.m2 is now named "GraphicalModels"
+ * Discussions of graph and digraph lead to implementations that seem consistent and useful in ways potentially broader than algebraic statistics. 
+ * visualization of graph code nearly done.  Ready to move onto markov relations. 
 
-WEDNESDAY:
+To do: Continue implementations for undirected graphs -- particularly markov relations and get implementation of parameterizations for all graph types.  Eventually do chain graphs as well and finally update documentation. 
+Currently:  Finishing up visualization code and start markov relations for undirected graphs. 
+
+=== WEDNESDAY: ===
 
 Checked in a first version of markovDegreesFromFibers.m2  !! <br>
 Given a matrix A (normal toric ideal I_A), the main functions do the following:<br>
@@ -32,7 +38,7 @@ Added lots of documentation to Markov.m2, checked in.<br>
 Currently: implementing the type undirected graph in Markov.m2.
 
 
-TUESDAY:
+=== TUESDAY: ===
 
 Nearly finished rough brute force implementation of algorithm for computing directed acyclic graph that serves as key part of the algorithm for computing minimal generators of a toric ideal --- particular the portion needed to study (a) if there is an efficient implementation and (b) if there is special structure in the case of graphs arriving from statistical models that allows even more efficient construction of the desired information. 
 
