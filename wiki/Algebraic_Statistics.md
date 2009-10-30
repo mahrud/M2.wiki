@@ -29,10 +29,9 @@ Progress
 
 Major progress today! There's finally a package "ToricFibers" with basic
 functionality and basic outline of documentation. (The old file was
-renamed.)
-
-To do: Missing tests. Missing theory in documentation. Currently:
-cleaning the code up and building in more functionality.
+renamed.)  
+To do: Missing tests. Missing theory in documentation.  
+Currently: cleaning the code up and building in more functionality.
 
 -   Markov.m2 is now named "GraphicalModels"
 -   Discussions of graph and digraph lead to implementations that seem

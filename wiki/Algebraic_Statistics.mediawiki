@@ -13,9 +13,9 @@ Finish Markov.m2 (vs. Markov.lib) there are routines that give different answers
 === THURSDAY: ===
 
 Major progress today! There's finally a package "ToricFibers" with basic functionality and basic outline of documentation. 
-(The old file was renamed.)
+(The old file was renamed.)<br>
 
-To do: Missing tests. Missing theory in documentation. 
+To do: Missing tests. Missing theory in documentation. <br>
 Currently: cleaning the code up and building in more functionality.
 
 * Markov.m2 is now named "GraphicalModels"
