@@ -14,6 +14,31 @@ Questions for today:
 Wednesday, October 28, 2009
 ---------------------------
 
+### Functions and methods with no arguments
+
+-   Functions with no arguments is easy. An example follows.  
+
+  
+g = () -\> print "hi there"  
+  
+
+-   Methods with no arguments is requires a bit more. However, in the
+    future it may (is intended) to work as above. An example of the
+    current work around follows.  
+
+  
+installMethod(h, () -\> print "hi there")  
+installMethod(h, ZZ =\> () -\> 12)  
+  
+where the first is a basic method h with no specification of the type of
+output.  
+  
+installMethod(h, ZZ, ZZ =\> x -\> x+12)  
+  
+The example below has an argument of type ZZ and output of type ZZ and
+is an alternative code for the more common  
+h = method() h(ZZ) := ZZ =\> x -\> x+12  
+
 ### How to intersect lists and other objects
 
 In fact to intersect just about anything (this assumes that intersection
@@ -43,7 +68,58 @@ Philosophically, one should basically always use needsPackage.
     that the package is only loaded if needed) after the newPackage
     command. This usage will only allow the variables/functions in the
     other package to be used locally. If there are new types, for
-    example, in the other package that that need to be used, e.g. f
+    example, in the other package that are needed globally for some
+    reason (for example a function in the package you are writing
+    returns items of the type defined in the other package and the user
+    will need to use the objects again), then the package also must have
+    a needsPackage command BEFORE (as well as after) the newPackage
+    command.
+
+<!-- -->
+
+-   The function load is good for individual use when working with files
+    that are not packages and the user wants to assign all of the
+    variables in that file (e.g. execute all the lines in the file --
+    assumes all the lines are executable).
+
+<!-- -->
+
+-   The function installPackage is good when a package is complete as it
+    runs all the documentation and tests. The documentation provided
+    with a package will not appear for the user in a browser until after
+    installPackage is invoked. When developing a package, the package is
+    not finished until installPackage runs without error. installPackage
+    catches errors in the documentation and tests whereas loadPackage
+    does not necessarily.
+
+### Quarantine Information for OSX 10.5 or later
+
+Users of OSX 10.5 or later must "un-quarantine" the disk image before it
+is unpacked. There are 2 ways to do this.
+
+-   Before the disk image is mounted (accomplished by choosing to save
+    the image rather than open it, or unmount it after it is opened and
+    before it is installed) go to a command line, cd into the directory
+    where the disk image is saved (\~/Downloads on many 10.5 or later
+    machines) and type  
+
+  
+xattr -d com.apple.quarantine Macaulay2\*.dmg  
+  
+\* Alternatively, it is possible to "un-quarantine" the files after
+installation. In this case cd to your Macaulay2-1.3/ directory
+(/Applications/Macaulay2-1.3/ on most machines) and type  
+  
+find . -type f\|xargs xattr -d com.apple.quarantine  
+  
+or you can simply type  
+  
+find /Applications/Macaulay2-1.3/ -type f\|xargs xattr -d
+com.apple.quarantine  
+  
+from any directory, but this still assumes that this is where you put
+Macaulay2-1.3 and you simply need to make sure the directory is correct
+for your machine.
 
 Tuesday, October 27, 2009
 -------------------------
