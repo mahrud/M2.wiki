@@ -42,7 +42,7 @@ to illustrate alternative code.
 
 ### Documenting different output types and different input types
 
-`There are two ways to specify the type of output for a method.  `
+There are two ways to specify the type of output for a method.
 
 1.  One is to use f(ZZ) := ZZ =\> x -\> x+1 where the first ZZ specifies
     the input as an Integer and the second ZZ specifies the expected
@@ -58,13 +58,13 @@ method f to have different output types.
 
 When writing documentation the different possible output types are dealt
 with as follows. The first is in "simple doc" notation and the second is
-in the Macaulay2 language.
+in the Macaulay2 language. Due to a lack of knowledge of the wiki, we
+note that in the first example, the information after Outputs should
+really be on a new line and indented. The second one should not have the
+backslashes.
 
-1.  Outputs
-
-`   ZZ or @ofClass RR @`
-
-1.  Outputs =\>
+1.  Outputs ZZ or @ofClass RR @
+2.  Outputs =\> \\{{ofClass ZZ, " or ", ofClass ZZ, " text."}\\}
 
 ### loadPackage, installPackage, needsPackage, and load
 
