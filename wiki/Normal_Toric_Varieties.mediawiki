@@ -1,13 +1,13 @@
 Further methods to be implemented in the package NormalToricVariety:
 
 * Basic polyhedra methods (done by René Birkner)
-*# isFan NormalToricVariety
+*# <s>isFan NormalToricVariety</s>
 *# makeFan NormalToricVariety
-*# normalToricVariety Fan
-*# isPure NormalToricVariety
-*# isComplete NormalToricVariety
-*# isProjective NormalToricVariety
-*# normalToricVariety Polyhedron
+*# <s>normalToricVariety Fan</s>
+*# <s>isPure NormalToricVariety</s>
+*# <s>isComplete NormalToricVariety</s>
+*# <s>isProjective NormalToricVariety</s>
+*# <s>normalToricVariety Polyhedron</s>
 * Resolutions of toric varieties (Christine and Alexandra) To-do list:
 *#<s>Combinatorial stellar subdivision (René to do -> done) </s>
 *#<s>makePrimitive X (R to do -> done)</s>
@@ -20,4 +20,4 @@ Further methods to be implemented in the package NormalToricVariety:
 *# Product of Cartier divisors and Chow classes on arbitrary toric varieties
 *# Chow ring on complete simplicial toric varieties
 *General to-do
-*#Fix isSmooth for non-full-dimensional
+*#<s>Fix isSmooth for non-full-dimensional</s>
