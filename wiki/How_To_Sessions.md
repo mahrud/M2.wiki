@@ -18,7 +18,6 @@ Wednesday, October 28, 2009
 
 -   Functions with no arguments is easy. An example follows.  
 
-  
 g = () -\> print "hi there"
 
 -   Methods with no arguments is requires a bit more. However, in the

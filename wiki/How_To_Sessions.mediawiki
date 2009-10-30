@@ -9,7 +9,6 @@ Questions for today:
 === Functions and methods with no arguments ===
 
 * Functions with no arguments is easy.  An example follows. <br>
-<br>
 g = () -> print "hi there"
 
 * Methods with no arguments is requires a bit more.  However, in the future it may (is intended) to work as above.   An example of the current work around follows. <br>
@@ -24,7 +23,7 @@ installMethod(h, ZZ, ZZ => x -> x+12)<br>
 The example above has an argument of type ZZ and output of type ZZ and is an alternative code for the more common <br>
 h = method() <br>
 h(ZZ) := ZZ => x -> x+12 <br>
-so it is not really an example of a method with no arguments but serves to illustrate alternative code. 
+so it is not really an example of a method with no arguments but serves to illustrate alternative code.
 
 === Documenting different output types and different input types === 
 
