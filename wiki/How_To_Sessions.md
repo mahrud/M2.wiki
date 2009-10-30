@@ -120,7 +120,7 @@ are the most efficient.
     MutableHashTable with 2 keys, a and cow which point to a set with b
     in it and the integer 12.
     -   X = new MutableHashTable
-    -   X\#a = set b
+    -   X\#a = set {b}
     -   X\#cow = 12
 5.  Use "for" with "list".
     -   for i from 1 to 100 list (if isPrime(i) then continue else i)
@@ -138,6 +138,9 @@ time?) than the first two ideas listed and leave less potential for
 assignments not cleared in garbage collection. While the first two work,
 when writing packages one should strive to use MutableList or "for with
 list."
+
+We note here that peek can be useful for seeing the keys and
+assignments, or elements of a MutableList or MutableHashTable.
 
 ### Quarantine Information for OSX 10.5 or later
 
