@@ -116,15 +116,13 @@ are the most efficient.
     MutableList, but requires more memory. More discussion on this
     below. Assignment and creation of a MutableHashTable is not unlike
     that in a MutableList, but if X is a MutableHashTable then keys
-    don't have to be integers. For example
+    don't have to be integers. The example below builds a
+    MutableHashTable with 2 keys, a and cow which point to a set with b
+    in it and the integer 12.
     -   X = new MutableHashTable
     -   X\#a = set b
     -   X\#cow = 12
-
-builds a MutableHashTable with 2 keys, a and cow which point to a set
-with b in it and the integer 12.
-
-1.  Use "for" with "list".
+5.  Use "for" with "list".
     -   for i from 1 to 100 list (if isPrime(i) then continue else i)
 
 These are the most common usages with the two best, at this time,
