@@ -16,7 +16,7 @@ This wiki is dedicated to supporting the AIM workshop on Implementing Algorithms
 
 * [mailto:abo@uidaho.edu Hirotachi Abo]
 * [mailto:cberkesc@math.purdue.edu Christine Berkesch]
-* [mailto:rbirkner@mi.fu-berlin.de Rene Birkner]
+* [http://page.mi.fu-berlin.de/rbirkner/indexen.htm Rene Birkner]
 * [mailto:asbuch@math.rutgers.edu Anders Buch]
 * [mailto:jabu@mimuw.edu.pl Jaroslaw Buczynski]
 * [mailto:asanchez@math.tamu.edu Abraham Martin del Campo]

@@ -30,7 +30,7 @@ The participants
 
 -   [Hirotachi Abo](mailto:abo@uidaho.edu)
 -   [Christine Berkesch](mailto:cberkesc@math.purdue.edu)
--   [Rene Birkner](mailto:rbirkner@mi.fu-berlin.de)
+-   [Rene Birkner](http://page.mi.fu-berlin.de/rbirkner/indexen.htm)
 -   [Anders Buch](mailto:asbuch@math.rutgers.edu)
 -   [Jaroslaw Buczynski](mailto:jabu@mimuw.edu.pl)
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
