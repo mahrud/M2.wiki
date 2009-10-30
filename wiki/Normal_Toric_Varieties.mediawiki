@@ -18,6 +18,6 @@ Further methods to be implemented in the package NormalToricVariety:
 * Intersection theory
 *# Chow groups on arbitrary toric varieties
 *# Product of Cartier divisors and Chow classes on arbitrary toric varieties
-*# Chow ring on complete simplicial toric varieties
+*# Chow ring on complete simplicial toric varieties (Greg)
 *General to-do
-*#<s>Fix isSmooth for non-full-dimensional</s>
+*#<s>Fix isSmooth for non-full-dimensional</s> (Greg)

@@ -25,6 +25,6 @@ Further methods to be implemented in the package NormalToricVariety:
     1.  Chow groups on arbitrary toric varieties
     2.  Product of Cartier divisors and Chow classes on arbitrary toric
         varieties
-    3.  Chow ring on complete simplicial toric varieties
+    3.  Chow ring on complete simplicial toric varieties (Greg)
 -   General to-do
-    1.  <s>Fix isSmooth for non-full-dimensional</s>
+    1.  <s>Fix isSmooth for non-full-dimensional</s> (Greg)
