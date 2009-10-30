@@ -11,7 +11,7 @@ Further methods to be implemented in the package NormalToricVariety:
 * Resolutions of toric varieties (Christine and Alexandra)
 *#To-do list:
 *#Combinatorial stellar subdivision (René to do -> done)
-*#makePrimitive X (R to do)
+*#makePrimitive X (R to do -> done)
 *#dim(sigma,X) (Christine to do)
 *#index(sigma,X) (use Smith normal form) (C to do)
 *#maxDet X (C todo)
