@@ -42,14 +42,15 @@ to illustrate alternative code.
 
 ### Documenting different output types and different input types
 
-1.  There are two ways to specify the type of output for a method.
-    1.  One is to use f(ZZ) := ZZ =\> x -\> x+1 where the first ZZ
-        specifies the input as an Integer and the second ZZ specifies
-        the expected output of this function to be an integer. If f is a
-        method we can also do, then f(RR) := RR =\> x -\> x+1 as part of
-        the same method f = method()
-    2.  The other is to use TypicalValue, as in f = method(TypicalValue
-        =\> ZZ)
+`There are two ways to specify the type of output for a method.  `
+
+1.  One is to use f(ZZ) := ZZ =\> x -\> x+1 where the first ZZ specifies
+    the input as an Integer and the second ZZ specifies the expected
+    output of this function to be an integer. If f is a method we can
+    also do, then f(RR) := RR =\> x -\> x+1 as part of the same method f
+    = method()
+2.  The other is to use TypicalValue, as in f = method(TypicalValue =\>
+    ZZ)
 
 Using TypicalValue applies the typing to ALL the methods belonging to f
 whereas the first approach allows different implementations of the
