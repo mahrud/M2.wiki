@@ -30,7 +30,7 @@ TO DO list
 -   (Oct 30 2009) more functionality? (i.e. does there need to be a
     function that builds a tree for a given b, but without going through
     the whole graph? something like "buildFiberTree" in addition to
-    "getFiberTree"?) \[Brandy and Sonja\]
+    "getFiberTree"?) \[SIGNED: Brandy and Sonja\]
 -   (Oct 30 2009) visualizing the fiber tree? (cf. Markov.m2's
     "displayGraph") \[Brandy and Sonja\]
 -   (Oct 30 2009) tests (sonja will start) \[Brandy and Sonja\]
@@ -38,7 +38,8 @@ TO DO list
 -   (Oct 30 2009) documentation main page intro w/ reference to theorem
     (sonja will start) \[Brandy and Sonja\]
 -   (Oct 30 2009) when all of the above are done, start the short
-    article for JSAG. \[Brandy and Sonja\]
+    article for JSAG. Serkan's input needed as well... \[Brandy and
+    Sonja\]
 -   (Oct 30 2009 2:15pm) These fiber graphs can be HUGE for large
     matrices... One idea about what to do when we don't want to generate
     the whole graph G would be to generate a subset of it involving only

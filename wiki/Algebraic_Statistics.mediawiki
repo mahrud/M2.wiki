@@ -14,12 +14,12 @@ Finish Markov.m2 (vs. Markov.lib) there are routines that give different answers
 
 == TO DO list== 
 
-* (Oct 30 2009) more functionality? (i.e. does there need to be a function that builds a tree for a given b, but without going through the whole graph? something like "buildFiberTree" in addition to "getFiberTree"?)  [Brandy and Sonja]
+* (Oct 30 2009) more functionality? (i.e. does there need to be a function that builds a tree for a given b, but without going through the whole graph? something like "buildFiberTree" in addition to "getFiberTree"?)  [SIGNED: Brandy and Sonja]
 * (Oct 30 2009)  visualizing the fiber tree? (cf. Markov.m2's "displayGraph")  [Brandy and Sonja]
 * (Oct 30 2009)  tests (sonja will start)   [Brandy and Sonja]
 * (Oct 30 2009)  examples (sonja will start)  [Brandy and Sonja]
 * (Oct 30 2009)  documentation main page intro w/ reference to theorem (sonja will start)  [Brandy and Sonja]
-* (Oct 30 2009)  when all of the above are done, start the short article for JSAG. [Brandy and Sonja]
+* (Oct 30 2009)  when all of the above are done, start the short article for JSAG. Serkan's input needed as well... [Brandy and Sonja]
 * (Oct 30 2009 2:15pm)  These fiber graphs can be HUGE for large matrices... One idea about what to do when we don't want to generate the whole graph G would be to generate a subset of it involving only *specific* columns. This might be of interest if we are interested in generators (relations) with restricted support.     Another idea about what to do in this situation is build the graph G, and as we go along, store ONLY the b's that give rise to generators? So instead of calling it a "fiberGraph" it can be called a "degreeGraph" or something (brainstorming only).     [Sonja]
 
 == Progress == 
