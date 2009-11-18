@@ -34,7 +34,6 @@ TO DO list
 -   (Oct 30 2009) visualizing the fiber tree? (cf. Markov.m2's
     "displayGraph") \[Brandy and Sonja\]
 -   (Oct 30 2009) tests (sonja will start) \[Brandy and Sonja\]
--   (Oct 30 2009) examples (sonja will start) \[Brandy and Sonja\]
 -   (Oct 30 2009) documentation main page intro w/ reference to theorem
     (sonja will start) \[Brandy and Sonja\]
 -   (Oct 30 2009) when all of the above are done, start the short
@@ -49,6 +48,10 @@ TO DO list
     go along, store ONLY the b's that give rise to generators? So
     instead of calling it a "fiberGraph" it can be called a
     "degreeGraph" or something (brainstorming only). \[Sonja\]
+
+<!-- -->
+
+-   (Nov 17 2009) - basic examples included \[Sonja\]
 
 Progress
 --------
