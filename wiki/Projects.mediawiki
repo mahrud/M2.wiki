@@ -1,24 +1,23 @@
-= Graphs and Graphical Models =
-Amelia Taylor
-Tina O'Keefe
+== Graphs and Graphical Models ==
+*Amelia Taylor
+*Tina O'Keefe
 
-Toric Cohomology and Related
-Rene Birkner
-Alexandra Seceleanu
-Andrey Novoseltsev
-Megumi Harada
-Roy Joshua ?
+== Toric Cohomology and Related==
+*Rene Birkner
+*Alexandra Seceleanu
+*Megumi Harada
+*Roy Joshua 
 
-Shubert 2 --- Intersection Theory
+== Shubert 2 --- Intersection Theory == 
 David Eisenbud
 Mike Stillman (and floating)
 Dan Grayson (and floating)
 
-Integral Closure
+== Integral Closure == 
 Doug Leonard
 David Cook
 
-Primary Decomposition
+== Primary Decomposition == 
 Frank Moore
 Brandon Stone
 Bill Furnish

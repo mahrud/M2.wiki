@@ -5,19 +5,33 @@ layout: wiki
 ---
 
 Graphs and Graphical Models
-===========================
+---------------------------
 
-Amelia Taylor Tina O'Keefe
+-   Amelia Taylor
+-   Tina O'Keefe
 
-Toric Cohomology and Related Rene Birkner Alexandra Seceleanu Andrey
-Novoseltsev Megumi Harada Roy Joshua ?
+Toric Cohomology and Related
+----------------------------
 
-Shubert 2 --- Intersection Theory David Eisenbud Mike Stillman (and
-floating) Dan Grayson (and floating)
+-   Rene Birkner
+-   Alexandra Seceleanu
+-   Megumi Harada
+-   Roy Joshua
 
-Integral Closure Doug Leonard David Cook
+Shubert 2 --- Intersection Theory
+---------------------------------
 
-Primary Decomposition Frank Moore Brandon Stone Bill Furnish
+David Eisenbud Mike Stillman (and floating) Dan Grayson (and floating)
+
+Integral Closure
+----------------
+
+Doug Leonard David Cook
+
+Primary Decomposition
+---------------------
+
+Frank Moore Brandon Stone Bill Furnish
 
 reverse engineering polynomial dynamical systems using Groebner fans,
 especially addressing issue of memory leaking --- Boolean GB Elizabeth
