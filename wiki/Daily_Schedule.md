@@ -391,3 +391,13 @@ Dinner on your own
 </table>
 
 ### Presentation Speakers
+
+Friday
+
+Saturday
+
+Sunday
+
+Monday
+
+Tuesday
