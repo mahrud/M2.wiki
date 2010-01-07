@@ -320,7 +320,7 @@ Break
 <tr>
 <td>
 
-4:45-5:55
+4:45-6:00
 
 </td>
 <td>
@@ -354,41 +354,7 @@ Projects
 <tr>
 <td>
 
-5:55-6:25
-
-</td>
-<td>
-</td>
-<td>
-
-Depart MSRI at 5:55 or 6:25
-
-</td>
-<td>
-
-Depart MSRI at 5:55 or 6:25
-
-</td>
-<td>
-
-Depart MSRI at 5:55 or 6:25
-
-</td>
-<td>
-
-Depart MSRI at 5:55 or 6:25
-
-</td>
-<td>
-
-Depart MSRI at 5:55 or 6:25
-
-</td>
-</tr>
-<tr>
-<td>
-
-6:25 - ?
+6:00 - ?
 
 </td>
 <td>
