@@ -5,7 +5,7 @@ layout: wiki
 ---
 
 Graphs and Graphical Models
----------------------------
+===========================
 
 Amelia Taylor Tina O'Keefe
 
