@@ -1,8 +1,8 @@
-[[Graphs and Graphical Models]]
+==[[Graphs and Graphical Models]] ==
 *Amelia Taylor
 *Tina O'Keefe
 
-== Toric Cohomology and Related==
+==Toric Cohomology and Related==
 *Rene Birkner
 *Alexandra Seceleanu
 *Megumi Harada
