@@ -4,8 +4,8 @@ permalink: wiki/MSRI2010_-_Main_Page/
 layout: wiki
 ---
 
-This page and its children are dedicated to the Macaulay2 workshop at
-MSRI, January 8-12, 2010. Add useful information here ([create your
+This page is dedicated to the Macaulay2 workshop at MSRI, January 8-12,
+2010. Add useful information here ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
