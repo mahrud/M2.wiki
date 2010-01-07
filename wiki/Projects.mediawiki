@@ -26,7 +26,7 @@
 *Frank Moore
 *Brandon Stone
 
-== [[reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB]] == 
+== [[Reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB]] == 
 *Elizabeth Arnold
 *Franziska Hinkleman
 Samuel Lundqvist

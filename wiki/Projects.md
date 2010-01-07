@@ -43,7 +43,7 @@ layout: wiki
 -   Frank Moore
 -   Brandon Stone
 
-[reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB](reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB "wikilink")
+[Reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB](/wiki/Reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB "wikilink")
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 -   Elizabeth Arnold
