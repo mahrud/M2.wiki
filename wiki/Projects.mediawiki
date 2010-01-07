@@ -13,7 +13,7 @@
 * Manoj Kummini
 
 
-== [[Shubert 2 --- Intersection Theory]] == 
+== [[Schubert2 --- Intersection Theory]] == 
 *David Eisenbud
 *Mike Stillman (and floating)
 *Dan Grayson (and floating)

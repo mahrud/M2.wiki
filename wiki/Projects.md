@@ -24,7 +24,7 @@ layout: wiki
 -   Sonja Mapes
 -   Manoj Kummini
 
-[Shubert 2 --- Intersection Theory](/wiki/Shubert_2_---_Intersection_Theory "wikilink")
+[Schubert2 --- Intersection Theory](/wiki/Schubert2_---_Intersection_Theory "wikilink")
 ---------------------------------------------------------------------------------
 
 -   David Eisenbud
