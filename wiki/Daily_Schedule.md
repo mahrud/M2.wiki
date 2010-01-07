@@ -45,7 +45,34 @@ Tuesday
 <tr>
 <td>
 
-7:30-9:00
+7:30-8:50
+
+</td>
+<td>
+</td>
+<td>
+
+Breakfast and Get to MSRI
+
+</td>
+<td>
+
+Breakfast and Get to MSRI
+
+</td>
+<td>
+
+Breakfast and Get to MSRI
+
+</td>
+<td>
+
+Breakfast and Get to MSRI
+
+</td>
+<td>
+
+Breakfast and Get to MSRI
 
 </td>
 </tr>
@@ -113,13 +140,3 @@ Tuesday
 </td>
 </tr>
 </table>
-
-Friday
-
-Saturday
-
-Sunday
-
-Monday
-
-Tuesday

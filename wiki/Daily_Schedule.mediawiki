@@ -9,7 +9,13 @@
 <td>Tuesday</td>
 </tr>
 <tr>
-<td>7:30-9:00 </td>
+<td>7:30-8:50 </td>
+<td></td>
+<td>Breakfast and Get to MSRI</td>
+<td>Breakfast and Get to MSRI</td>
+<td>Breakfast and Get to MSRI</td>
+<td>Breakfast and Get to MSRI</td>
+<td>Breakfast and Get to MSRI</td>
 </tr>
 <tr>
 <td>9:00-10:00</td>
@@ -38,14 +44,4 @@
 <tr>
 <td>6:00-?</td>
 </tr>
-</table> 
-
-Friday
-
-Saturday
-
-Sunday
-
-Monday
-
-Tuesday
+</table>
