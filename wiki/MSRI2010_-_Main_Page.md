@@ -54,4 +54,4 @@ The participants
 -   [Bart Snapp](mailto:snapp@math.ohio-state.edu)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Brandon Stone](mailto:bstone@math.ku.edu)
--   [Amelia Taylor](mailto:amelia.taylor@coloradocollege.edu)
+-   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
