@@ -261,7 +261,7 @@ Projects
 </td>
 <td>
 
-Projects
+Hike
 
 </td>
 <td>
@@ -298,7 +298,7 @@ Break
 </td>
 <td>
 
-Break
+Projects
 
 </td>
 <td>
