@@ -14,12 +14,17 @@ To get started, you should [http://wiki.macaulay2.com/Macaulay2/index.php?title=
 Then at a command line, in a directory of your choice, type 
 
 svn co -q svn://macaulay2.math.uiuc.edu/Macaulay2/trunk/M2/Macaulay2/packages/development/msri2010
+cd msri2010
 
-The command will create a directory called msri2010.  You should work on packages in this directory.  All directions after this assume you are in the directory msri2010. If the package you want to work on is not already in this directory, then you should add it by:
+The command will create a directory called msri2010 and set it as your current working directory.  You should work on packages in this directory.  All directions after this assume you are in the directory msri2010. If the package you want to work on is not already in this directory, then you should add it by:
 
 * Place a copy of the package in this directory on your computer
-* type svn add filename
-* type svn ci -m "adding filename to the directory"
+* type: svn add filename.m2
+* type: svn ci -m "adding filename.m2 to the directory"
+
+If the package or file you want to work on is in the aim2009 directory, and you want to move it (and its entire history of changes) to this one, and you have write permission in the aim2009 directory (obtained by attending that workshop), then the following command can be used:
+
+* svn mv ../aim2009/filename.m2 .
 
 The -m "adding filename to the directory" leaves a message to others about what you did. 
 
