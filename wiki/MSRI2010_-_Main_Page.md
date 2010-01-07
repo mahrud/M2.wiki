@@ -14,6 +14,11 @@ The Schedule
 
 -   [Daily Schedule](/wiki/Daily_Schedule "wikilink")
 
+The Projects
+------------
+
+-   [Projects](/wiki/Projects "wikilink")
+
 The participants
 ----------------
 
