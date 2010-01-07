@@ -19,6 +19,11 @@ The Projects
 
 -   [Projects](/wiki/Projects "wikilink")
 
+How-To Information
+------------------
+
+-   [How-To](/wiki/How-To "wikilink")
+
 The participants
 ----------------
 
