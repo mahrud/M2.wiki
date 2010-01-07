@@ -1,4 +1,4 @@
-<table border="0">
+<table border="0.5">
 <tr>
 <td>row 1, cell 1</td>
 <td>row 1, cell 2</td>

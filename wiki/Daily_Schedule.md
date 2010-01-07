@@ -4,7 +4,7 @@ permalink: wiki/Daily_Schedule/
 layout: wiki
 ---
 
-<table border="0">
+<table border="0.5">
 <tr>
 <td>
 
