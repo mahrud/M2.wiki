@@ -4,28 +4,111 @@ permalink: wiki/Daily_Schedule/
 layout: wiki
 ---
 
-<table border="0.5">
+<table border="1">
 <tr>
 <td>
 
-row 1, cell 1
+Day
 
 </td>
 <td>
 
-row 1, cell 2
+Thursday
+
+</td>
+<td>
+
+Friday
+
+</td>
+<td>
+
+Saturday
+
+</td>
+<td>
+
+Sunday
+
+</td>
+<td>
+
+Monday
+
+</td>
+<td>
+
+Tuesday
 
 </td>
 </tr>
 <tr>
 <td>
 
-row 2, cell 1
+7:30-9:00
 
 </td>
+</tr>
+<tr>
 <td>
 
-row 2, cell 2
+9:00-10:00
+
+</td>
+</tr>
+<tr>
+<td>
+
+10:00-10:15
+
+</td>
+</tr>
+<tr>
+<td>
+
+10:15-12:15
+
+</td>
+</tr>
+<tr>
+<td>
+
+12:15-2:30
+
+</td>
+</tr>
+<tr>
+<td>
+
+2:30-3:30
+
+</td>
+</tr>
+<tr>
+<td>
+
+3:30-4:15
+
+</td>
+</tr>
+<tr>
+<td>
+
+4:15-4:45
+
+</td>
+</tr>
+<tr>
+<td>
+
+4:45-6:00
+
+</td>
+</tr>
+<tr>
+<td>
+
+6:00-?
 
 </td>
 </tr>
