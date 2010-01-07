@@ -263,14 +263,51 @@ Projects
 <tr>
 <td>
 
-4:45-6:00
+4:45-5:55
 
 </td>
 </tr>
 <tr>
 <td>
 
-6:00-?
+5:55-6:25
+
+</td>
+</tr>
+<tr>
+<td>
+
+6:25 - ?
+
+</td>
+<td>
+
+Reception (7:00 pm!)
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+<td>
+
+Dinner Party -- at David Eisenbud's House
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+<td>
+
+Dinner on your own
 
 </td>
 </tr>
