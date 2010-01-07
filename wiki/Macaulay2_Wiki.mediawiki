@@ -1,1 +1,6 @@
-#REDIRECT [[AIM2009 - Main Page]]
+This wiki is dedicated to Macaulay 2 and its workshops.
+
+== Workshops ==
+
+* [[AIM2009 - Main Page]]
+* [[MSRI2010 - Main Page]]
