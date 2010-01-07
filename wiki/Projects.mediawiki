@@ -12,7 +12,6 @@
 * Sonja Mapes
 * Manoj Kummini
 
-
 == [[Schubert2 --- Intersection Theory]] == 
 *David Eisenbud
 *Mike Stillman (and floating)
