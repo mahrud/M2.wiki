@@ -193,7 +193,7 @@ Lunch
 </td>
 <td>
 
-Lunch
+Lunch/Hike
 
 </td>
 <td>
@@ -216,6 +216,33 @@ Lunch
 <td>
 
 2:30-3:30
+
+</td>
+<td>
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Hike
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Projects
 
 </td>
 </tr>
