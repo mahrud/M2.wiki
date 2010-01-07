@@ -11,8 +11,8 @@ Here is a short tutorial of things you definitely need to know for this workshop
 
 To get started, you should have a username and password from Dan.  If not, talk to Dan. 
 
-Then at a command line type <br>
+Then at a command line type 
 
-svn co -q svn://macaulay2.math.uiuc.edu/Macaulay2/trunk/M2/Macaulay2/packages/development/msri2010<br>
+svn co -q svn://macaulay2.math.uiuc.edu/Macaulay2/trunk/M2/Macaulay2/packages/development/msri2010
 
 If you
