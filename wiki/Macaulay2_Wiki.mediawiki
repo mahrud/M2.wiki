@@ -1,4 +1,4 @@
-This wiki is dedicated to Macaulay 2 and its workshops.
+This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2] and its workshops.
 
 == Workshops ==
 

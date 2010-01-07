@@ -4,7 +4,8 @@ permalink: wiki/Macaulay2_Wiki/
 layout: wiki
 ---
 
-This wiki is dedicated to Macaulay 2 and its workshops.
+This wiki is dedicated to [Macaulay 2](http://Macaulay2.com/) and its
+workshops.
 
 Workshops
 ---------
