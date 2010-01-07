@@ -252,11 +252,68 @@ Projects
 3:30-4:15
 
 </td>
+<td>
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
 </tr>
 <tr>
 <td>
 
 4:15-4:45
+
+</td>
+<td>
+
+Arriving
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
 
 </td>
 </tr>
@@ -266,11 +323,65 @@ Projects
 4:45-5:55
 
 </td>
+<td>
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
 </tr>
 <tr>
 <td>
 
 5:55-6:25
+
+</td>
+<td>
+</td>
+<td>
+
+Depart MSRI at 5:55 or 6:25
+
+</td>
+<td>
+
+Depart MSRI at 5:55 or 6:25
+
+</td>
+<td>
+
+Depart MSRI at 5:55 or 6:25
+
+</td>
+<td>
+
+Depart MSRI at 5:55 or 6:25
+
+</td>
+<td>
+
+Depart MSRI at 5:55 or 6:25
 
 </td>
 </tr>
