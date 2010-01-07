@@ -39,7 +39,7 @@ The participants
 -   [Kristine Fischer](mailto:kej27@cornell.edu)
 -   [Bill Gary Furnish](mailto:gfurnish@gfurnish.net)
 -   [Florian Geiss](mailto:fg@math.uni-sb.de)
--   [Dan Grayson](mailto:dan@math.uiuc.edu)
+-   [Dan Grayson](http://dangrayson.com/)
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Krishna Hanumanthu](mailto:khanuma@math.ku.edu)
 -   [Megumi Harada](mailto:Megumi.Harada@math.mcmaster.ca)

@@ -26,7 +26,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:kej27@cornell.edu Kristine Fischer]
 * [mailto:gfurnish@gfurnish.net Bill Gary Furnish]
 * [mailto:fg@math.uni-sb.de Florian Geiss]
-* [mailto:dan@math.uiuc.edu Dan Grayson]
+* [http://dangrayson.com/ Dan Grayson]
 * [mailto:de@msri.org David Eisenbud]
 * [mailto:khanuma@math.ku.edu Krishna Hanumanthu]
 * [mailto:Megumi.Harada@math.mcmaster.ca Megumi Harada]
