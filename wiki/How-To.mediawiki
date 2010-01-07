@@ -9,26 +9,26 @@ http://subversion.tigris.org/
 
 Here is a short tutorial of things you definitely need to know for this workshop. 
 
-To get started, you should have a username and password from Dan.  If not, talk to Dan. 
+To get started, you should [http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account], so you have permission to change pages on the wiki. 
 
-Then at a command line type 
+Then at a command line, in a directory of your choice, type 
 
 svn co -q svn://macaulay2.math.uiuc.edu/Macaulay2/trunk/M2/Macaulay2/packages/development/msri2010
 
-You should work on packages in this directory. All directions after this assume you are in the directory msri2010. If the package you want to work on is not already in this directory, then you should add it by 
+The command will create a directory called msri2010.  You should work on packages in this directory.  All directions after this assume you are in the directory msri2010. If the package you want to work on is not already in this directory, then you should add it by:
 
 * Place a copy of the package in this directory on your computer
 * type svn add filename
-* type svn ci -m "AT - adding filename to the directory"
+* type svn ci -m "adding filename to the directory"
 
-The -m "AT - adding filename to the directory" leaves a message to others about what you did --- the AT are MY initials, you should actually use yours. 
+The -m "adding filename to the directory" leaves a message to others about what you did. 
 
-Before working on a file you should always update the directory using 
+Before working on a file you should always update the directory and the files in it using this command:
 
 * svn up
 
 To check in changes, use the same command as above for checking in the add
 
-*svn ci -m "initials - the changes I made"
+* svn ci -m "brief comment on the changes I made"
 
 If you need more help than this (like you created a conflict and need to resolve it) then check out the manual!
