@@ -6,7 +6,7 @@ layout: wiki
 
 This page and its children are dedicated to the Macaulay2 workshop at
 MSRI, January 8-12, 2010. Add useful information here ([create your
-account](http://wiki.macaulay2.com/AIM2009/index.php?title=Special:UserLogin&type=signup)
+account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
 The participants
