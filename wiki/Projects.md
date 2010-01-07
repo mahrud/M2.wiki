@@ -50,7 +50,7 @@ layout: wiki
 -   Franziska Hinkleman
 -   Samuel Lundqvist
 
-[linear algebra, formal power series and improving NoetherNormalization and Depth](linear_algebra,_formal_power_series_and_improving_NoetherNormalization_and_Depth "wikilink")
+[Linear algebra, formal power series and improving NoetherNormalization and Depth](/wiki/Linear_algebra,_formal_power_series_and_improving_NoetherNormalization_and_Depth "wikilink")
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 -   Bart Snapp

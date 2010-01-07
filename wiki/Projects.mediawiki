@@ -31,7 +31,7 @@
 *Franziska Hinkleman
 *Samuel Lundqvist
 
-== [[linear algebra, formal power series and improving NoetherNormalization and Depth]] == 
+== [[Linear algebra, formal power series and improving NoetherNormalization and Depth]] == 
 *Bart Snapp
 *Li Li
 
