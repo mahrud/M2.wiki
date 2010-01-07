@@ -52,27 +52,27 @@ Tuesday
 </td>
 <td>
 
-Breakfast and Get to MSRI
+Breakfast/get to MSRI
 
 </td>
 <td>
 
-Breakfast and Get to MSRI
+Breakfast/get to MSRI
 
 </td>
 <td>
 
-Breakfast and Get to MSRI
+Breakfast/get to MSRI
 
 </td>
 <td>
 
-Breakfast and Get to MSRI
+Breakfast/get to MSRI
 
 </td>
 <td>
 
-Breakfast and Get to MSRI
+Breakfast/get to MSRI
 
 </td>
 </tr>
@@ -82,11 +82,63 @@ Breakfast and Get to MSRI
 9:00-10:00
 
 </td>
+<td>
+</td>
+<td>
+
+Intro to the workshop
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Presentations
+
+</td>
 </tr>
 <tr>
 <td>
 
 10:00-10:15
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
 
 </td>
 </tr>

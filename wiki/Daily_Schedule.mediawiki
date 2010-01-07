@@ -11,17 +11,29 @@
 <tr>
 <td>7:30-8:50 </td>
 <td></td>
-<td>Breakfast and Get to MSRI</td>
-<td>Breakfast and Get to MSRI</td>
-<td>Breakfast and Get to MSRI</td>
-<td>Breakfast and Get to MSRI</td>
-<td>Breakfast and Get to MSRI</td>
+<td>Breakfast/get to MSRI</td>
+<td>Breakfast/get to MSRI</td>
+<td>Breakfast/get to MSRI</td>
+<td>Breakfast/get to MSRI</td>
+<td>Breakfast/get to MSRI</td>
 </tr>
 <tr>
 <td>9:00-10:00</td>
+<td></td>
+<td>Intro to the workshop</td>
+<td> Presentations</td>
+<td> Presentations</td>
+<td> Presentations</td>
+<td> Presentations</td>
 </tr>
 <tr>
 <td>10:00-10:15</td>
+
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
+<td> Break </td>
 </tr>
 <tr>
 <td>10:15-12:15</td>
