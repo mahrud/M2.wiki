@@ -117,6 +117,8 @@ Presentations
 
 </td>
 <td>
+</td>
+<td>
 
 Break
 
@@ -148,11 +150,65 @@ Break
 10:15-12:15
 
 </td>
+<td>
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
 </tr>
 <tr>
 <td>
 
 12:15-2:30
+
+</td>
+<td>
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch
 
 </td>
 </tr>
