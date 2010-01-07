@@ -9,6 +9,11 @@ MSRI, January 8-12, 2010. Add useful information here ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
+The Schedule
+------------
+
+-   [Daily Schedule](/wiki/Daily_Schedule "wikilink")
+
 The participants
 ----------------
 
