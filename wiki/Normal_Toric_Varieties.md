@@ -8,7 +8,7 @@ Further methods to be implemented in the package NormalToricVariety:
 
 -   Basic polyhedra methods (done by René Birkner)
     1.  <s>isFan NormalToricVariety</s>
-    2.  makeFan NormalToricVariety
+    2.  <s>fan NormalToricVariety</s>
     3.  <s>normalToricVariety Fan</s>
     4.  <s>isPure NormalToricVariety</s>
     5.  <s>isComplete NormalToricVariety</s>

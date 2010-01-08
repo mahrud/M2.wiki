@@ -2,7 +2,7 @@ Further methods to be implemented in the package NormalToricVariety:
 
 * Basic polyhedra methods (done by René Birkner)
 *# <s>isFan NormalToricVariety</s>
-*# makeFan NormalToricVariety
+*# <s>fan NormalToricVariety</s>
 *# <s>normalToricVariety Fan</s>
 *# <s>isPure NormalToricVariety</s>
 *# <s>isComplete NormalToricVariety</s>
