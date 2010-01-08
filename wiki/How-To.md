@@ -23,12 +23,12 @@ Then at a command line, in a directory of your choice, type
 
 svn co -q
 <svn://macaulay2.math.uiuc.edu/Macaulay2/trunk/M2/Macaulay2/packages/development/msri2010>
-cd msri2010
 
-The command will create a directory called msri2010 and set it as your
-current working directory. You should work on packages in this
+The command above will create a directory called msri2010 and set it as
+your current working directory. You should work on packages in this
 directory. All directions after this assume you are in the directory
-msri2010. If the package you want to work on is not already in this
+msri2010 (so make sure you change directories into msri2010 before
+proceeding). If the package you want to work on is not already in this
 directory, then you should add it by:
 
 -   Place a copy of the package in this directory on your computer
