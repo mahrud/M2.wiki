@@ -393,7 +393,7 @@ Dinner on your own
 ### Presentation Speakers
 
 -   Friday
-    -   Andrey --- Using Macaulay 2 in Sage
+    -   Andrey Novoseltsev --- Using Macaulay 2 in Sage
     -   Doug Leonard --- Presentations of Integral Closure in Different
         Systems
     -   Florian Geiss --- Construction of curves.
@@ -403,10 +403,16 @@ Dinner on your own
 -   Saturday
     -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist
     -   Roy Joshua
-    -   Christian
+    -   Christian Graf v. Bothmer
 
-Sunday
+<!-- -->
 
-Monday
+-   Sunday
 
-Tuesday
+<!-- -->
+
+-   Monday
+
+<!-- -->
+
+-   Tuesday
