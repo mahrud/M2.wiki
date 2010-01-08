@@ -24,6 +24,7 @@
 == [[Primary Decomposition]] == 
 *Frank Moore
 *Brandon Stone
+*Adam Boocher
 
 == [[Reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB]] == 
 *Elizabeth Arnold
@@ -44,10 +45,7 @@
 *Hans Christian V. Bothmer
 *Florian Geiss
 *Hiro Abo
-
-== [[Algebraic Curves --- Sections of a Divisor Curve]] == 
 *Kristine Fischer
-*Adam Boocher
 
 == [[Integrating M2 and Sage]] == 
 *Bill Furnish

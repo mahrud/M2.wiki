@@ -42,6 +42,7 @@ layout: wiki
 
 -   Frank Moore
 -   Brandon Stone
+-   Adam Boocher
 
 [Reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB](/wiki/Reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB "wikilink")
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -70,12 +71,7 @@ layout: wiki
 -   Hans Christian V. Bothmer
 -   Florian Geiss
 -   Hiro Abo
-
-[Algebraic Curves --- Sections of a Divisor Curve](/wiki/Algebraic_Curves_---_Sections_of_a_Divisor_Curve "wikilink")
----------------------------------------------------------------------------------------------------------------
-
 -   Kristine Fischer
--   Adam Boocher
 
 [Integrating M2 and Sage](/wiki/Integrating_M2_and_Sage "wikilink")
 -------------------------------------------------------------
