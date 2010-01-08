@@ -8,5 +8,5 @@ Graphs.m2 needs
 ---------------
 
 -   displayGraph needs fixing for type Graph --- o.k. for type Digraph
--   documentation
+-   documentation -- don't forget examples!
 -   tests
