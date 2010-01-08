@@ -12,15 +12,11 @@ first).
 [Daily Schedule](/wiki/Daily_Schedule "wikilink")
 -------------------------------------------
 
-The Projects
-------------
+[Projects](/wiki/Projects "wikilink")
+-------------------------------
 
--   [Projects](/wiki/Projects "wikilink")
-
-How-To Information
-------------------
-
--   [How-To](/wiki/How-To "wikilink")
+[How-To](/wiki/How-To "wikilink")
+---------------------------
 
 The participants
 ----------------

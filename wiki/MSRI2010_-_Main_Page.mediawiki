@@ -3,15 +3,9 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Daily Schedule]] ==
 
+== [[Projects]] ==
 
-
-== The Projects ==
-
-* [[Projects]]
-
-== How-To Information ==
-
-* [[How-To]]
+== [[How-To]] ==
 
 ==The participants==
 
