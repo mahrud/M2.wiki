@@ -36,7 +36,7 @@ The participants
     Bothmer](mailto:bothmer@math.uni-hannover.de)
 -   [David Cook](mailto:dcook@ms.uky.edu)
 -   [Chris Cunningham](mailto:cjc258@cornell.edu)
--   [Kristine Fischer](mailto:kej27@cornell.edu)
+-   [Kristine Fisher](mailto:kej27@cornell.edu)
 -   [Bill Gary Furnish](mailto:gfurnish@gfurnish.net)
 -   [Florian Geiss](mailto:fg@math.uni-sb.de)
 -   [Dan Grayson](http://dangrayson.com/)

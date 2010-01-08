@@ -23,7 +23,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:bothmer@math.uni-hannover.de Hans-Christian Graf v. Bothmer]
 * [mailto:dcook@ms.uky.edu David Cook]
 * [mailto:cjc258@cornell.edu Chris Cunningham]
-* [mailto:kej27@cornell.edu Kristine Fischer]
+* [mailto:kej27@cornell.edu Kristine Fisher]
 * [mailto:gfurnish@gfurnish.net Bill Gary Furnish]
 * [mailto:fg@math.uni-sb.de Florian Geiss]
 * [http://dangrayson.com/ Dan Grayson]
