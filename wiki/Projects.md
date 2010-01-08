@@ -78,3 +78,8 @@ layout: wiki
 
 -   Bill Furnish
 -   Andrey Novoseltsev
+
+Puiseux expansions and integralBasis
+------------------------------------
+
+-   Mark van Hoeij
