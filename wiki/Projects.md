@@ -79,7 +79,7 @@ layout: wiki
 -   Bill Furnish
 -   Andrey Novoseltsev
 
-Puiseux expansions and integralBasis
-------------------------------------
+[Puiseux expansions and integralBasis](/wiki/Puiseux_expansions_and_integralBasis "wikilink")
+---------------------------------------------------------------------------------------
 
 -   Mark van Hoeij
