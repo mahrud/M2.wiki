@@ -9,10 +9,8 @@ This page is dedicated to the Macaulay2 workshop at MSRI, January 8-12,
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
-The Schedule
-------------
-
--   [Daily Schedule](/wiki/Daily_Schedule "wikilink")
+[Daily Schedule](/wiki/Daily_Schedule "wikilink")
+-------------------------------------------
 
 The Projects
 ------------
