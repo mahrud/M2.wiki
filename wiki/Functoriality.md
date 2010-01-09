@@ -4,8 +4,8 @@ permalink: wiki/Functoriality/
 layout: wiki
 ---
 
-[Friday](/wiki/Friday "wikilink")
----------------------------
+Friday
+------
 
 Discussions started -- a package **Functoriality** will be created from
 Jason and Chris' pre-existing work, to make Hom, Tor, and Ext properly
@@ -21,5 +21,5 @@ it looks like this is a possible way to go. More on Saturday.
 This group split off for Friday afternoon into other groups, some
 working on Power Series Rings and some on old projects.
 
-[Saturday](/wiki/Saturday "wikilink")
--------------------------------
+Saturday
+--------

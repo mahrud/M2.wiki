@@ -1,4 +1,4 @@
-==[[Friday]]==
+==Friday==
 Discussions started -- a package '''Functoriality''' will be created from Jason and Chris' pre-existing work, to make Hom, Tor, and Ext properly functorial [and possibly implement some change-of-rings code?]. This is to be put together on Saturday morning.
 
 '''DerivedCategory''' might get created -- we'll talk to Dan on Saturday to see what this would entail.
@@ -7,4 +7,4 @@ Discussions started -- a package '''Functoriality''' will be created from Jason 
 
 This group split off for Friday afternoon into other groups, some working on Power Series Rings and some on old projects.
 
-==[[Saturday]]==
+==Saturday==
