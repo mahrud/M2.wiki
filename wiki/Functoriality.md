@@ -23,3 +23,15 @@ working on Power Series Rings and some on old projects.
 
 Saturday
 --------
+
+**Functoriality** has some work done on it now -- the two
+implementations of connectingHomomorphism are getting worked out. Ext
+and Tor should now both be able to take maps. Things to do:
+
+-   connectingTor and connectingExt optimization is necessary for doing
+    only one piece of the connecting map.
+-   coneInjectTarget et al need to be worked into the
+    connectingHomomorphism code \[Chris\]
+-   coneInjectTarget et al need documentation. \[Jason\]
+-   @TO in the documentation. \[Chris\]
+-   Needs TEST assertions.
