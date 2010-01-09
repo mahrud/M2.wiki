@@ -8,7 +8,7 @@ Graphs.m2 needs
 ---------------
 
 -   displayGraph needs fixing for type Graph --- o.k. for type Digraph
-    -   -   displayGraph works!
+    -   displayGraph works!
 
 <!-- -->
 
@@ -17,3 +17,21 @@ Graphs.m2 needs
 <!-- -->
 
 -   tests
+
+GraphicalModels.m2 needs
+------------------------
+
+-   Bring into compliance with the new Graphs.m2 package.
+
+<!-- -->
+
+-   Documentation, examples and tests for the existing code for
+    digraphs.
+
+<!-- -->
+
+-   Code for graphical models that are not digraphs for discrete.
+
+<!-- -->
+
+-   Garcia is working on Gaussian models.
