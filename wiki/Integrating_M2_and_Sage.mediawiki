@@ -14,3 +14,7 @@
 
 # Make smart <TAB> completion: show only usable methods and show methods from loaded packages. (Cache results between sections if this is taking too long?)
 # Make a wrapper for NormalToricVariety allowing work without explicit usage of Macaulay2 commands.
+
+== Results. ==
+
+# Fixed an interface bug with long input [http://trac.sagemath.org/sage_trac/ticket/5467]

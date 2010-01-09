@@ -32,3 +32,9 @@ Goals.
     this is taking too long?)
 2.  Make a wrapper for NormalToricVariety allowing work without explicit
     usage of Macaulay2 commands.
+
+Results.
+--------
+
+1.  Fixed an interface bug with long input
+    [1](http://trac.sagemath.org/sage_trac/ticket/5467)
