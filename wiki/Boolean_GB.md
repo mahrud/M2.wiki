@@ -6,8 +6,7 @@ layout: wiki
 
 Boolean Gröbner Basis
 
-Compute Gröbner Basis over
-ℤℤ/2\[*x*, *y*, *z*\]/⟨*x*<sup>2</sup> + *x*, *y*<sup>2</sup> + *y*, *z*<sup>2</sup> + *z*⟩
+Compute Gröbner Basis over 2 + 2
 
 Bitwise representatin of polynomials:
 
