@@ -29,7 +29,9 @@ implementations of connectingHomomorphism are getting worked out. Ext
 and Tor should now both be able to take maps. Things to do:
 
 -   connectingTor and connectingExt optimization is necessary for doing
-    only one piece of the connecting map. \[Chris+Jason for math, Chris
+    only one piece of the connecting map. \[Chris+Jason for math: how
+    much of the chain complexes P\*\*L, P\*\*M, and P\*\*N are really
+    needed to find the second piece of the Tor connecting map?, Chris
     for code\]
 -   coneInjectTarget et al need to be worked into the
     connectingHomomorphism code \[Chris\]
