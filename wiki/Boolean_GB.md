@@ -16,10 +16,10 @@ bit-wise operations we don't have to do a complex reduction.
     elimination of duplicates
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
 
-\- addition, multiplication, division for br - package format, including
+addition, multiplication, division for Brps package format, including
 tests
 
 -   Implement Buchberger's algorithm on Brps
 
-`   - use bit-wise operations when computing S-polynomials    `  
-`   - use special rules to compute S(x^2+x, f) (x^2 cannot be represented as Brp)`
+use bit-wise operations when computing S-polynomials use special rules
+to compute S(x^2+x, f) (x^2 cannot be represented as Brp)
