@@ -39,5 +39,5 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:asecele2@illinois.edu Alexandra Seceleanu]
 * [mailto:snapp@math.ohio-state.edu Bart Snapp]
 * [mailto:mike@math.cornell.edu Michael Stillman]
-* [mailto:bstone@math.ku.edu Brandon Stone]
+* [mailto:bstone@math.ku.edu Branden Stone]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]

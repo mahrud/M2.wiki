@@ -52,5 +52,5 @@ The participants
 -   [Alexandra Seceleanu](mailto:asecele2@illinois.edu)
 -   [Bart Snapp](mailto:snapp@math.ohio-state.edu)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
--   [Brandon Stone](mailto:bstone@math.ku.edu)
+-   [Branden Stone](mailto:bstone@math.ku.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
