@@ -4,4 +4,4 @@ permalink: wiki/Macaulay_2_wish_list/
 layout: wiki
 ---
 
--   Rings with gradings by torsion groups would be great
+-   Rings with gradings by torsion groups would be great (René)
