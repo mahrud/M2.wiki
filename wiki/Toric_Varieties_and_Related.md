@@ -15,5 +15,8 @@ Things to add or change in NormalToricVarieties.m2
 -   Add a function isOrbifold
 -   Add a function isFano
 -   Add functions isCartier, isAmple, isVeryAmple, isSemiprojective
--   Import all functions from ToricResolve.m2 into
-    NormalToricVarieties.m2
+-   <s>Import all functions from ToricResolve.m2 into
+    NormalToricVarieties.m2<s> (Alexandra)
+-   Add new option to makeSmooth and resolve (Alexandra)
+-   Documentation needed for halfspaces, stellarSubdivision, fan,
+    isComplete, isPure
