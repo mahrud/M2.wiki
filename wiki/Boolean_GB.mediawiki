@@ -1,0 +1,11 @@
+Boolean Gröbner Basis 
+
+Compute Gröbner Basis over <math>\mathbb {ZZ}/2[x,y,z]/ \langle x^2+x, y^2+y, z^2+z\rangle
+</math>
+
+Bitwise representatin of polynomials: 
+
+Example: xy + yz + z
+is represented by 110-011-001 
+
+Multiplication is bitwise OR, Addition is concatenation and elimination of dublicates
