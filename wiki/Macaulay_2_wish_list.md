@@ -5,6 +5,9 @@ layout: wiki
 ---
 
 -   **Rings with gradings by torsion groups would be great** (René)
+
+<!-- -->
+
 -   **Implement a Quillen-Suslin algorithm:** (David Eisenbud)
 
 If M is a projective module over a polynomial ring k\[x1,..,xn\], the
@@ -13,12 +16,12 @@ presentation of M by generators and relations, it is not trivial to find
 a set of free generators. Algorithms for doing this are contained in the
 papers
 
-**Laubenbacher, Reinhard C.; Woodburn, Cynthia J.** A new algorithm for
-the Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
-23--31.
-
 **Logar, Alessandro; Sturmfels, Bernd** Algorithms for the
 Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239.
+
+*Laubenbacher, Reinhard C.; Woodburn, Cynthia J.*' A new algorithm for
+the Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
+23--31.
 
 and in the more general case of a module over a monomial ring in
 
