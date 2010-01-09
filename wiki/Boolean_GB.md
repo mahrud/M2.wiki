@@ -16,7 +16,8 @@ bit-wise operations we don't have to do a complex reduction.
     elimination of duplicates
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
 
-`addition, multiplication, division for br`  
+addition, multiplication, division for br
+
 `* package format, including tests`
 
 -   Implement Buchberger's algorithm on Brps
