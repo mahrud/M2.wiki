@@ -23,7 +23,7 @@
 
 == [[Primary Decomposition]] == 
 *Frank Moore
-*Brandon Stone
+*Branden Stone
 *Adam Boocher
 
 == [[Reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB]] == 
