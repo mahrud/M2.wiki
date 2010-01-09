@@ -2,11 +2,11 @@
 *Amelia Taylor
 *Tina O'Keefe
 
-==[[Toric Cohomology and Related]]==
+==[[Toric Varieties and Related]]==
 *Rene Birkner
 *Alexandra Seceleanu
 *Megumi Harada
-*Roy Joshua 
+*Roy Joshua
 
 == [[Posets and Cohomology for Multi-graded Rings]] ==
 * Sonja Mapes

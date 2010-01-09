@@ -10,8 +10,8 @@ layout: wiki
 -   Amelia Taylor
 -   Tina O'Keefe
 
-[Toric Cohomology and Related](/wiki/Toric_Cohomology_and_Related "wikilink")
------------------------------------------------------------------------
+[Toric Varieties and Related](/wiki/Toric_Varieties_and_Related "wikilink")
+---------------------------------------------------------------------
 
 -   Rene Birkner
 -   Alexandra Seceleanu
