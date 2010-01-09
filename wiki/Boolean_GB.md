@@ -8,9 +8,18 @@ Boolean Gröbner Basis
 
 Compute Gröbner Basis over F2/\<x^2+x\>
 
-Bitwise representatin of polynomials:
+We use a bit-wise representation of polynomials. Since x^2 = x, by using
+bit-wise operations we don't have to do a complex reduction.
 
-Example: xy + yz + z is represented by 110-011-001
+-   Representation: xy + yz + z is represented by 110-011-001
+-   Multiplication is bitwise OR, Addition is concatenation and
+    elimination of duplicates
+-   Implement Class Brp in BitwiseRepresentationPolynomials.m2
 
-Multiplication is bitwise OR, Addition is concatenation and elimination
-of dublicates
+`   - addition, multiplication, division for brp`  
+`   - package format, including tests`
+
+-   Implement Buchberger's algorithm on Brps
+
+`   - use bit-wise operations when computing S-polynomials    `  
+`   - use special rules to compute S(x^2+x, f) (x^2 cannot be represented as Brp)`
