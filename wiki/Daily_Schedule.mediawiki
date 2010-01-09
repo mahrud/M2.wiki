@@ -109,7 +109,7 @@
 
 *Saturday
 **Roy Joshua --- Stanley's Algorithm for Group Embeddings
-**Christian Graf v. Bothmer
+**Christian Graf v. Bothmer -- Finite Field Experiments, Representation Theory
 
 *Sunday AM
 **Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist

@@ -402,7 +402,8 @@ Dinner on your own
 
 -   Saturday
     -   Roy Joshua --- Stanley's Algorithm for Group Embeddings
-    -   Christian Graf v. Bothmer
+    -   Christian Graf v. Bothmer -- Finite Field Experiments,
+        Representation Theory
 
 <!-- -->
 
