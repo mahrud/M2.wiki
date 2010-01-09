@@ -6,7 +6,7 @@ layout: wiki
 
 Boolean Gröbner Basis
 
-Compute Gröbner Basis over 2 + 2
+Compute Gröbner Basis over F2/\<x^2+x\>
 
 Bitwise representatin of polynomials:
 
