@@ -29,6 +29,14 @@ Hikes
     (view this \*.kmz file with [Google
     Earth](http://earth.google.com/download-earth.html)).
 
+Dinner reservations
+-------------------
+
+-   Dan Grayson has a reservation for 8 people at 8:30pm on Monday,
+    January 11, at the [Wood Tavern](http://www.woodtavern.net/), which
+    is about a 20 minute walk from the Rose Garden. Bouillabaisse is on
+    the menu. Sign up here by Sunday: Dan Grayson, ...
+
 The participants
 ----------------
 

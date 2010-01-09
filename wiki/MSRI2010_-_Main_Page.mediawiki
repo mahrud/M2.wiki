@@ -13,6 +13,10 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 * [http://www.math.uiuc.edu/~dan/Running/msri-to-RoseGarden.kmz walking the fire trail to the Rose Garden Inn] (view this *.kmz file with [http://earth.google.com/download-earth.html Google Earth]).
 
+== Dinner reservations ==
+
+* Dan Grayson has a reservation for 8 people at 8:30pm on Monday, January 11, at the [http://www.woodtavern.net/ Wood Tavern], which is about a 20 minute walk from the Rose Garden.  Bouillabaisse is on the menu.  Sign up here by Sunday: Dan Grayson, ...
+
 ==The participants==
 
 * [mailto:arnoldea@math.jmu.edu Elizabeth Arnold]
