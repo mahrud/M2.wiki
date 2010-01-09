@@ -1,0 +1,16 @@
+== Current stage and some noticed bugs. ==
+
+# Macaulay2 via Sage notebook. Noticed problems: "help matrix" seems to break the interaction at the beginning of examples, <TAB> completion does not include functions from loaded packages.
+# Macaulay2 via Sage command macaulay2("Macaulay2-code"). Noticed problems: "help matrix" still breaks the interaction.
+# Specialized commands:
+## macaulay2.help("matrix") works fine.
+## S = macaulay2.ring('ZZ/101', '[t_1 .. t_9, u_1 .. u_9]') does not work, error message contains IN:sage0=ZZ/101[symbol t..symbol 9, MonomialSize=>16, MonomialOrder=>Lex];
+## S = macaulay2("ZZ/101[t_1 .. t_9, u_1 .. u_9]") does work and prints S as a polynomial ring, but view(S) typesets "sage1"
+## For a matrix m[1,2] does not work.
+## <TAB> completion for Macaulay2 objects does not include functions from loaded packages, but does include all the other stuff, including irrelevant.
+
+
+== Goals. ==
+
+# Make smart <TAB> completion: show only usable methods and show methods from loaded packages. (Cache results between sections if this is taking too long?)
+# Make a wrapper for NormalToricVariety allowing work without explicit usage of Macaulay2 commands.

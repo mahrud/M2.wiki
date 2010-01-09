@@ -1,0 +1,34 @@
+---
+title: Integrating M2 and Sage
+permalink: wiki/Integrating_M2_and_Sage/
+layout: wiki
+---
+
+Current stage and some noticed bugs.
+------------------------------------
+
+1.  Macaulay2 via Sage notebook. Noticed problems: "help matrix" seems
+    to break the interaction at the beginning of examples, <TAB>
+    completion does not include functions from loaded packages.
+2.  Macaulay2 via Sage command macaulay2("Macaulay2-code"). Noticed
+    problems: "help matrix" still breaks the interaction.
+3.  Specialized commands:
+    1.  macaulay2.help("matrix") works fine.
+    2.  S = macaulay2.ring('ZZ/101', '\[t\_1 .. t\_9, u\_1 .. u\_9\]')
+        does not work, error message contains IN:sage0=ZZ/101\[symbol
+        t..symbol 9, MonomialSize=\>16, MonomialOrder=\>Lex\];
+    3.  S = macaulay2("ZZ/101\[t\_1 .. t\_9, u\_1 .. u\_9\]") does work
+        and prints S as a polynomial ring, but view(S) typesets "sage1"
+    4.  For a matrix m\[1,2\] does not work.
+    5.  <TAB> completion for Macaulay2 objects does not include
+        functions from loaded packages, but does include all the other
+        stuff, including irrelevant.
+
+Goals.
+------
+
+1.  Make smart <TAB> completion: show only usable methods and show
+    methods from loaded packages. (Cache results between sections if
+    this is taking too long?)
+2.  Make a wrapper for NormalToricVariety allowing work without explicit
+    usage of Macaulay2 commands.
