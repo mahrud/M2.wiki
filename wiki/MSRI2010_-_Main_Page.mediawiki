@@ -23,7 +23,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:abo@uidaho.edu Hirotachi Abo]
 * [mailto:daffyd@math.berkeley.edu David Berlekamp]
 * [mailto:aboocher@gmail.com Adam Boocher]
-* [mailto:rbirkner@mi.fu-berlin.de Rene Birkner]
+* [mailto:rbirkner@mi.fu-berlin.de René Birkner]
 * [mailto:bothmer@math.uni-hannover.de Hans-Christian Graf v. Bothmer]
 * [mailto:dcook@ms.uky.edu David Cook]
 * [mailto:cjc258@cornell.edu Chris Cunningham]

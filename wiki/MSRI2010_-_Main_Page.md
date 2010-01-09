@@ -44,7 +44,7 @@ The participants
 -   [Hirotachi Abo](mailto:abo@uidaho.edu)
 -   [David Berlekamp](mailto:daffyd@math.berkeley.edu)
 -   [Adam Boocher](mailto:aboocher@gmail.com)
--   [Rene Birkner](mailto:rbirkner@mi.fu-berlin.de)
+-   [René Birkner](mailto:rbirkner@mi.fu-berlin.de)
 -   [Hans-Christian Graf v.
     Bothmer](mailto:bothmer@math.uni-hannover.de)
 -   [David Cook](mailto:dcook@ms.uky.edu)
