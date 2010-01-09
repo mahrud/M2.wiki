@@ -21,6 +21,14 @@ first).
 [Macaulay 2 wish list](/wiki/Macaulay_2_wish_list "wikilink")
 -------------------------------------------------------
 
+Hikes
+-----
+
+-   [walking the fire trail to the Rose Garden
+    Inn](http://www.math.uiuc.edu/~dan/Running/msri-to-RoseGarden.kmz)
+    (view this \*.kmz file with [Google
+    Earth](http://earth.google.com/download-earth.html)).
+
 The participants
 ----------------
 
