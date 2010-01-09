@@ -19,4 +19,4 @@ Things to add or change in NormalToricVarieties.m2
     NormalToricVarieties.m2</s> (Alexandra)
 -   Add new option to makeSmooth and resolve (Alexandra)
 -   Documentation needed for halfspaces, stellarSubdivision, fan,
-    isComplete, isPure
+    isComplete, isPure, insertCone, normalToricVariety(Polyhedron)
