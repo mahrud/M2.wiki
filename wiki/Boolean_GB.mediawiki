@@ -13,5 +13,6 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
   - addition, multiplication, division for Brps
   - package format, including tests
 * Implement Buchberger's algorithm on Brps
-  - use bit-wise operations when computing S-polynomials    
+  - use bit-wise operations when computing S-polynomials
+  - use bit-wise operations when making reductions    
   - use special rules to compute S(x^2+x, f) (x^2 cannot be represented as Brp)

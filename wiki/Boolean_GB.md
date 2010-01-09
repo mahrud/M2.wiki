@@ -24,5 +24,6 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 
 -   Implement Buchberger's algorithm on Brps
 
-` - use bit-wise operations when computing S-polynomials    `  
+` - use bit-wise operations when computing S-polynomials`  
+` - use bit-wise operations when making reductions    `  
 ` - use special rules to compute S(x^2+x, f) (x^2 cannot be represented as Brp)`
