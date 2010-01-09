@@ -8,8 +8,12 @@ Graphs.m2 needs
 ---------------
 
 -   displayGraph needs fixing for type Graph --- o.k. for type Digraph
+    -   displayGraph works!
 
-`         * displayGraph works!`
+<!-- -->
 
 -   documentation -- don't forget examples!
+
+<!-- -->
+
 -   tests
