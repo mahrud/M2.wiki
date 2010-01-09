@@ -7,6 +7,8 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[How-To]] ==
 
+== [[Macaulay 2 wish list]] ==
+
 ==The participants==
 
 * [mailto:arnoldea@math.jmu.edu Elizabeth Arnold]
