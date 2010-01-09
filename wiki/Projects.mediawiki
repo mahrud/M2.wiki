@@ -53,3 +53,6 @@
 
 == [[Puiseux expansions and integralBasis]] == 
 *Mark van Hoeij
+
+== [[DG Algebras]] ==
+*Frank Moore
