@@ -401,18 +401,26 @@ Dinner on your own
 <!-- -->
 
 -   Saturday
-    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist
     -   Roy Joshua --- Stanley's Algorithm for Group Embeddings
     -   Christian Graf v. Bothmer
 
 <!-- -->
 
--   Sunday
+-   Sunday AM
+    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist
 
 <!-- -->
 
--   Monday
+-   Sunday PM
 
 <!-- -->
 
--   Tuesday
+-   Monday AM
+
+<!-- -->
+
+-   Monday PM
+
+<!-- -->
+
+-   Tuesday AM
