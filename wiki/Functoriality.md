@@ -29,9 +29,11 @@ implementations of connectingHomomorphism are getting worked out. Ext
 and Tor should now both be able to take maps. Things to do:
 
 -   connectingTor and connectingExt optimization is necessary for doing
-    only one piece of the connecting map.
+    only one piece of the connecting map. \[Chris+Jason for math, Chris
+    for code\]
 -   coneInjectTarget et al need to be worked into the
     connectingHomomorphism code \[Chris\]
 -   coneInjectTarget et al need documentation. \[Jason\]
 -   @TO in the documentation. \[Chris\]
--   Needs TEST assertions.
+-   Needs TEST assertions. \[Jason\]
+-   change of rings functions maybe. \[Jason\]
