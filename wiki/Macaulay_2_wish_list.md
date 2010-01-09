@@ -20,7 +20,7 @@ layout: wiki
 
     <!-- -->
 
-    -   *Laubenbacher, Reinhard C.; Woodburn, Cynthia J.*' A new
+    -   **Laubenbacher, Reinhard C.; Woodburn, Cynthia J.** A new
         algorithm for the Quillen-Suslin theorem. Beiträge Algebra Geom.
         41 (2000), no. 1, 23--31.
 
