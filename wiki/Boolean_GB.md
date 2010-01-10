@@ -19,6 +19,7 @@ Applications
 1.  Sudokus (Beth)
 2.  Gene Regulatory Networks (Franzi)
 3.  Exact cover problems
+4.  Hashing Algorithms
 
 Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials
 FP (x^2 + x) to I, and modding FPs out at the end.
