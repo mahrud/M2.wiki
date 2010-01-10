@@ -9,7 +9,15 @@ Boolean Gröbner Basis
 Compute Gröbner Basis over F2/\<x^2+x\>
 
 We use a bit-wise representation of polynomials. Since x^2 = x, by using
-bit-wise operations we don't have to do a complex reduction.
+bit-wise operations we don't have to do a complex reduction. Our goal is
+to be faster than the current implementation. For demonstration
+purposes, we first implement a class for the bit-wise represented
+polynomials in M2, which later should be rewritten in C.
+
+Applications
+
+1.  Sudokus (Beth)
+2.  Gene Regulatory Networks (Franzi)
 
 Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials
 FP (x^2 + x) to I, and modding FPs out at the end.
