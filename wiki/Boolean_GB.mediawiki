@@ -68,11 +68,14 @@ Hence S(x_i^2 + x_i, f) reduces to gx_i + g with respect to x_i^2 + x_i and f. (
 
 So as soon as we encounter an S-polynomial which involves a field polynomial, we perform this substitution rule.
 
-* How to perform multiplication efficiently (for the upcoming C-implementation)
+* How to perform multiplication efficiently (important for the upcoming C-implementation)
+
+Keeping the monomials in a polynomial sorted during a Gröbner basis computation is important. 
 
 Since we have the rule x_i^2 -> x_i implicit in our representation, multiplication will not respect the ordering. For instance, the polynomial
 x_1 + x_2 is sorted in decreasing order with respect to pure Lex, but
 x_1 * (x_1 + x_2) = x_1 + x_1x_2, which is not sorted in decreasing order. If we perform a sort after each multiplication, this would require comparing
-O(n log(n)) monomials. A better way is as follows.
+O(m log(m)) monomials (m is the number of monomials in f). A better way is as follows.
 
-Say that we want to multiply f by x_i. We
+Say that we want to multiply f by x_i. Write f = hx_i + g, where again, x_i does not divide h or g. Then x_i f = hx_i + gx_i. Now BOTH hx_i and gx_i are sorted!
+So to obtain the sorted version of x_if, we only need to merge h_xi and g_xi. This is to prefer since merging two sorted lists is an O(m)-operation.

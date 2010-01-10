@@ -106,15 +106,22 @@ further).
 So as soon as we encounter an S-polynomial which involves a field
 polynomial, we perform this substitution rule.
 
--   How to perform multiplication efficiently (for the upcoming
-    C-implementation)
+-   How to perform multiplication efficiently (important for the
+    upcoming C-implementation)
+
+Keeping the monomials in a polynomial sorted during a Gröbner basis
+computation is important.
 
 Since we have the rule x\_i^2 -\> x\_i implicit in our representation,
 multiplication will not respect the ordering. For instance, the
 polynomial x\_1 + x\_2 is sorted in decreasing order with respect to
 pure Lex, but x\_1 \* (x\_1 + x\_2) = x\_1 + x\_1x\_2, which is not
 sorted in decreasing order. If we perform a sort after each
-multiplication, this would require comparing O(n log(n)) monomials. A
-better way is as follows.
+multiplication, this would require comparing O(m log(m)) monomials (m is
+the number of monomials in f). A better way is as follows.
 
-Say that we want to multiply f by x\_i. We
+Say that we want to multiply f by x\_i. Write f = hx\_i + g, where
+again, x\_i does not divide h or g. Then x\_i f = hx\_i + gx\_i. Now
+BOTH hx\_i and gx\_i are sorted! So to obtain the sorted version of
+x\_if, we only need to merge h\_xi and g\_xi. This is to prefer since
+merging two sorted lists is an O(m)-operation.
