@@ -7,5 +7,7 @@ layout: wiki
 QthPower.m2: To do list
 -----------------------
 
--   Fix memory leaks (David)
--   Documentation (Doug)
+-   Fix memory leaks
+-   Reform code to be cleaner
+-   Characteristic zero case
+-   Documentation
