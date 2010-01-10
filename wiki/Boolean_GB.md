@@ -135,5 +135,5 @@ process above. In the case when the degree of the monomial is in
 magnitude with log(m), then it might be a better choice to perform the
 multiplication in the naive way, and then use an O(m log(m)) sort. In
 practise however, m will be very large and the degree of the monomial we
-will very small, indicating that it is the method above that is to
+will very small, indicating that the iteration process is the one to
 prefer.
