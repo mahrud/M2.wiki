@@ -22,6 +22,12 @@ that each power series knows how to increase its own precision at will
 Sunday
 ------
 
+The goal here is for a Series to have only a finite amount computed
+while retaining enough information to increase precision at-will without
+re-calculating anything that was already done. This is challenging, for
+example, when making sure that the product of a generating function with
+a rational function still has efficiently-growable precision.
+
 The data structure for a Series has the following:
 
 -   Keys in our Type
@@ -32,7 +38,10 @@ The data structure for a Series has the following:
     5.  setDegree (a function that facilitates efficiently increasing or
         decreasing the degree of the power series, when possible.)
 
-<!-- -->
+This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to
+computedDegree 2 with maxDegree infinity. This can then have its
+precision lowered, with the computations cached. So it may be displayed
+as 1+x+O(2) even though the second term has already been calculated.
 
 -   There are three ways to construct a Series:
     1.  Giving a finite-precision series, so giving a polynomial and a

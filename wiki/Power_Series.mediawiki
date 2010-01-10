@@ -6,6 +6,8 @@ After more work it was decided that instead a power series should have a certain
 
 == Sunday ==
 
+The goal here is for a Series to have only a finite amount computed while retaining enough information to increase precision at-will without re-calculating anything that was already done. This is challenging, for example, when making sure that the product of a generating function with a rational function still has efficiently-growable precision.
+
 The data structure for a Series has the following:
 * Keys in our Type
 *# Polynomial (as much of the polynomial as has been computed)
@@ -13,6 +15,8 @@ The data structure for a Series has the following:
 *# MaxDegree (highest degree allowed, ZZ or infinity)
 *# Degree (displayed degree, one less than the O)
 *# setDegree (a function that facilitates efficiently increasing or decreasing the degree of the power series, when possible.)
+
+This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDegree 2 with maxDegree infinity. This can then have its precision lowered, with the computations cached. So it may be displayed as 1+x+O(2) even though the second term has already been calculated.
 
 * There are three ways to construct a Series:
 *# Giving a finite-precision series, so giving a polynomial and a degree. This  allows the user to directly enter "x + O(x^3)".
