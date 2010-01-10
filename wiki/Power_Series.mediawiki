@@ -7,6 +7,9 @@ After more work it was decided that instead a power series should have a certain
 
 * Keys in our Type
 *# Polynomial (how much of the polynomial that has been computed)
-*# Computed Degree (highest computed degree)
+*# ComputedDegree (highest computed degree)
 *# MaxDegree (highest degree allowed, ZZ or infinity)
 *# Degree (displayed degree, one less than the O)
+
+* Operations
+*# finishing degree is min(MaxDegree1, MaxDegree2, max(ComputedDegree1, ComputedDegree2))

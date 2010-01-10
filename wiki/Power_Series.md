@@ -21,6 +21,12 @@ that each power series knows how to increase its own precision at will
 
 -   Keys in our Type
     1.  Polynomial (how much of the polynomial that has been computed)
-    2.  Computed Degree (highest computed degree)
+    2.  ComputedDegree (highest computed degree)
     3.  MaxDegree (highest degree allowed, ZZ or infinity)
     4.  Degree (displayed degree, one less than the O)
+
+<!-- -->
+
+-   Operations
+    1.  finishing degree is min(MaxDegree1, MaxDegree2,
+        max(ComputedDegree1, ComputedDegree2))
