@@ -5,6 +5,7 @@ layout: wiki
 ---
 
 Boolean Gröbner Basis
+---------------------
 
 Compute Gröbner Basis over F2\[x\]/\<x^2+x\>
 
