@@ -13,6 +13,8 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 * [http://www.math.uiuc.edu/~dan/Running/msri-to-RoseGarden.kmz walking the fire trail to the Rose Garden Inn] (view this *.kmz file with [http://earth.google.com/download-earth.html Google Earth]).
 
+* [http://maps.google.com/maps?f=d&source=s_d&saddr=1000+Centennial+Drive,+Berkeley,+CA+94720-0001+(Mathematical+Sciences+Research+Institute+(MSRI))&daddr=2+Ajax+Pl,+Berkeley,+CA+94708&hl=en&geocode=CR9FXLGoR-XgFbEAQgIddbO2-CFl96H3NYq-7A%3BFX8fQgIdMp22-Cn3TDJtEXyFgDEsRyNa5GvYjg&mra=pe&mrcr=0&sll=37.644921,-121.989936&sspn=0.642642,1.41037&ie=UTF8&ll=37.884033,-122.248414&spn=0.011144,0.030212&z=16 to David's house]
+
 == Dinner reservations ==
 
 * Dan Grayson has a reservation for 8 people at 8:30pm on Monday, January 11, at the [http://www.woodtavern.net/ Wood Tavern], which is about a 20 minute walk from the Rose Garden.  Bouillabaisse is on the menu.  Sign up here by Sunday: Dan Grayson, Bill Furnish, ...
