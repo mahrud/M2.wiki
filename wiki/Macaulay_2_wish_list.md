@@ -43,3 +43,5 @@ layout: wiki
     expected module generating set". This is a module of rank 9, given
     with 10 generators. The desired algorithm would produce a
     9-generator presentation (with no relations.)
+
+-   **`Implement`` ``a`` ``type`` ``Divisor`**` `

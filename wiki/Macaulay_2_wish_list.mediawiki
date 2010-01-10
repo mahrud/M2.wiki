@@ -23,4 +23,8 @@ Potential Application: If A is a 2-dimensional ring with Noether Normalization k
 larger than expected module generating set". This is a module of rank 9, given with 10 generators. The desired algorithm would produce a 9-generator presentation (with no relations.)
 
 </li>
+
+<li>
+ '''Implement a type Divisor''' 
+</li>
 </ul>
