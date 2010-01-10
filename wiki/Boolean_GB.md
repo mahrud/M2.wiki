@@ -28,7 +28,7 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 -   Representation: xy + yz + z is represented by 110-011-001 in the
     ring with 3 variables x,y,z
 -   Multiplication is bitwise OR, Addition is concatenation and
-    elimination of duplicates
+    elimination of duplicate pairs
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
     1.  <s>addition, multiplication, division for Brps</s>
     2.  <s>package format, including tests</s>
