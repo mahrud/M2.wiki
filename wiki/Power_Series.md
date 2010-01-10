@@ -40,8 +40,9 @@ The data structure for a Series has the following:
 
 This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to
 computedDegree 2 with maxDegree infinity. This can then have its
-precision lowered, with the computations cached. So it may be displayed
-as 1+x+O(2) even though the second term has already been calculated.
+precision lowered, with the computations cached. So it may be
+temporarily displayed as 1+x+O(2), but if the precision is later
+increased to 5, the second term will not need to be re-calculated.
 
 -   There are three ways to construct a Series:
     1.  Giving a finite-precision series, so giving a polynomial and a
