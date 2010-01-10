@@ -57,12 +57,14 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     4.  Minimize G
 -   Generate HTML Documentation
 
-**Mathematical background** The variety of an arbitrary ideal I in
-F\_p\[x\_1,...,x\_n\] may contain non-rational points. But the variety
-of I + (x\_1^p -x\_1, ..., x\_n^p - x\_n) contains only rational points.
-To see this, suppose that (a\_1, ..., a\_n) is a point on the variety.
-Then a\_i^p - a\_i = 0 and hence a\_i is in F\_p since x^p - x splits
-over F\_p\[x\]. We also have the weak Nullstellensats although F\_p is
-not algebraically closed. That is V(I + (x\_1^p -x\_1, ..., x\_n^p -
-x\_n)) is empty if and only if I +(x\_1^p -x\_1, ..., x\_n^p - x\_n) =
-(1).
+**Mathematical background**
+
+The variety of an arbitrary ideal I in F\_p\[x\_1,...,x\_n\] may contain
+non-rational points. But the variety of I + J, where J = (x\_1^p -x\_1,
+..., x\_n^p - x\_n) contains only rational points. To see this, suppose
+that (a\_1, ..., a\_n) is a point on the variety. Then a\_i^p - a\_i = 0
+and hence a\_i is in F\_p since x^p - x splits over F\_p\[x\]. We also
+have the weak Nullstellensats although F\_p is not algebraically closed.
+That is, V(I + J) is empty if and only if I + J = (1). The The reason
+why we add J to the input ideal is that we are only interested in the
+rational solution.

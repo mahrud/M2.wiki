@@ -40,7 +40,9 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 * Generate HTML Documentation
 
 '''Mathematical background'''
+
 The variety of an arbitrary ideal I in F_p[x_1,...,x_n] may contain non-rational points. But the variety of 
-I + (x_1^p -x_1, ..., x_n^p - x_n) contains only rational points. To see this, suppose that (a_1, ..., a_n) is a point on the variety.
+I + J, where J = (x_1^p -x_1, ..., x_n^p - x_n) contains only rational points. To see this, suppose that (a_1, ..., a_n) is a point on the variety.
 Then a_i^p - a_i = 0 and hence a_i is in F_p since x^p - x splits over F_p[x]. We also have the weak Nullstellensats although F_p is not algebraically closed. 
-That is V(I + (x_1^p -x_1, ..., x_n^p - x_n)) is empty if and only if I +(x_1^p -x_1, ..., x_n^p - x_n) = (1).
+That is, V(I + J) is empty if and only if I + J = (1). The 
+The reason why we add J to the input ideal is that we are only interested in the rational solution.
