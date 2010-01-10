@@ -57,4 +57,7 @@ h = l(h) + tail(h). We have l(h)x_i = l(f).
 
 S(x_i^2 + x_i, f) = S(x_i^2 + x_i, l(h)x_i + tail(h)x_i + g) 
 = l(h) (x_i^2 + x_i) - x_i (  l(h)x_i + tail(h)x_i + g) = l(h)x_i + tail(h)x_i^2 + gx_i 
--> (reduce by (x_i^2+x_i))  l(h)x_i + tail(h)x_i + gx_i -> (reduce by f) (tail(h)x_i + g)+g) -
+
+Reduce  l(h)x_i + tail(h)x_i^2 + gx_i by x_i^2+x_i to get l(h)x_i + tail(h)x_i + gx_i.
+
+Reduce l(h)x_i + tail(h)x_i + gx_i by f to get tail(h)x_i + g)+g) -

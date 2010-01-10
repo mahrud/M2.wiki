@@ -89,5 +89,9 @@ S(x\_i^2 + x\_i, f) = S(x\_i^2 + x\_i, l(h)x\_i + tail(h)x\_i + g)
 l(h) (x\_i^2 + x\_i) - x\_i ( l(h)x\_i + tail(h)x\_i + g)
 =========================================================
 
-l(h)x\_i + tail(h)x\_i^2 + gx\_i -\> (reduce by (x\_i^2+x\_i)) l(h)x\_i
-+ tail(h)x\_i + gx\_i -\> (reduce by f) (tail(h)x\_i + g)+g) -
+l(h)x\_i + tail(h)x\_i^2 + gx\_i
+
+Reduce l(h)x\_i + tail(h)x\_i^2 + gx\_i by x\_i^2+x\_i to get l(h)x\_i +
+tail(h)x\_i + gx\_i.
+
+Reduce l(h)x\_i + tail(h)x\_i + gx\_i by f to get tail(h)x\_i + g)+g) -
