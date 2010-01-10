@@ -7,4 +7,5 @@ layout: wiki
 QthPower.m2: To do list
 -----------------------
 
--   Everything!
+-   Fix memory leaks (David)
+-   Documentation (Doug)
