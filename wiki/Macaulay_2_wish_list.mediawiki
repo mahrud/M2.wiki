@@ -7,7 +7,7 @@
 
 <br/>
 
-If M is a projective module over a polynomial ring k[x1,..,xn], the Quillen-Suslin Theorem asserts that M is free. However, given a presentation of M by generators and relations, it is not trivial to find a set of free generators. Algorithms for doing this are contained in the papers:
+If M is a projective module over a polynomial ring k[x1,..,xn], the Quillen-Suslin Theorem asserts that M is free. However, given a presentation of M by generators and relations, it is not trivial to find a set of free generators. There is a Maple implementation: [http://wwwb.math.rwth-aachen.de/QuillenSuslin/], based on the first paper below (thanks to Bernd Sturmfels for the link). Algorithms for doing this are contained in the papers:
 
 <br/>
 
