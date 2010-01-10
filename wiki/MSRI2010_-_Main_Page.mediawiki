@@ -9,6 +9,8 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Macaulay 2 wish list]] ==
 
+== [[Bugs]] ==
+
 == Hikes ==
 
 * [http://www.math.uiuc.edu/~dan/Running/msri-to-RoseGarden.kmz walking the fire trail to the Rose Garden Inn] (view this *.kmz file with [http://earth.google.com/download-earth.html Google Earth]).

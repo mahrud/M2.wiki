@@ -21,6 +21,9 @@ first).
 [Macaulay 2 wish list](/wiki/Macaulay_2_wish_list "wikilink")
 -------------------------------------------------------
 
+[Bugs](/wiki/Bugs "wikilink")
+-----------------------
+
 Hikes
 -----
 
