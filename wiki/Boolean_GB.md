@@ -68,7 +68,18 @@ have the weak Nullstellensats although F\_p is not algebraically closed.
 That is, V(I + J) is empty if and only if I + J = (1). This follows by
 arguing that if I + J is not equal to (1) but V(I+J) does not contain
 any rational points, then dim\_(F\_p)(F\_p\[x\_1,...,x\_n\]/(I+J)) \>0,
-hence there is at least one solution (a\_1, ..., a\_n) in the closure of
-F\_p. But since each a\_i satisfies x\_i^p - x\_i, this solution must be
-rational, which is a contradiction. The reason why we add J to the input
-ideal is that we are only interested in the rational solutions.
+hence there is at least one solution (a\_1, ..., a\_n), where each a\_i
+is in the closure of F\_p. But since each a\_i satisfies x\_i^p - x\_i,
+this solution must be rational, which is a contradiction.
+
+Finally, the reason why we add J to the input ideal is that we are only
+interested in the rational solutions.
+
+**Technical remarks**
+
+-   The computation of S(x\_i^2 - x\_i, f).
+
+We can suppose that x\_i divides l(f) (if it does not, then x\_i and
+l(f) are relatively prime). Write f = x\_i h + g, where neither h nor g
+is divisible by x\_i and h = l(h) + tail(h). S(x\_i^2 + x\_i, f) =
+S(x\_i^2 + x\_i, l(h)x\_i + tail(h)x\_i + g) =

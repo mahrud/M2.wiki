@@ -45,6 +45,13 @@ The variety of an arbitrary ideal I in F_p[x_1,...,x_n] may contain non-rational
 I + J, where J = (x_1^p -x_1, ..., x_n^p - x_n) contains only rational points. To see this, suppose that (a_1, ..., a_n) is a point on the variety.
 Then a_i^p - a_i = 0 and hence a_i is in F_p since x^p - x splits over F_p[x]. We also have the weak Nullstellensats although F_p is not algebraically closed. 
 That is, V(I + J) is empty if and only if I + J = (1). This follows by arguing that if I + J is not equal to (1) but V(I+J) does not contain any rational points, then
-dim_(F_p)(F_p[x_1,...,x_n]/(I+J)) >0, hence there is at least one solution (a_1, ..., a_n) in the closure of F_p. But since each a_i satisfies x_i^p - x_i, this solution 
-must be rational, which is a contradiction.
-The reason why we add J to the input ideal is that we are only interested in the rational solutions.
+dim_(F_p)(F_p[x_1,...,x_n]/(I+J)) >0, hence there is at least one solution (a_1, ..., a_n), where each a_i is in the closure of F_p. But since each a_i satisfies x_i^p - x_i, this solution must be rational, which is a contradiction.
+
+Finally, the reason why we add J to the input ideal is that we are only interested in the rational solutions.
+
+'''Technical remarks'''
+
+* The computation of S(x_i^2 - x_i, f). 
+We can suppose that x_i divides l(f) (if it does not, then x_i and l(f) are relatively prime). Write f = x_i h + g, where neither h nor g is divisible by x_i and
+h = l(h) + tail(h).
+S(x_i^2 + x_i, f) = S(x_i^2 + x_i, l(h)x_i + tail(h)x_i + g) =
