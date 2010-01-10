@@ -19,15 +19,31 @@ certain amount of data "known" and also have a "growMe" function, so
 that each power series knows how to increase its own precision at will
 (or knows that it cannot!).
 
+Sunday
+------
+
+The data structure for a Series has the following:
+
 -   Keys in our Type
-    1.  Polynomial (how much of the polynomial that has been computed)
+    1.  Polynomial (as much of the polynomial as has been computed)
     2.  ComputedDegree (highest computed degree)
     3.  MaxDegree (highest degree allowed, ZZ or infinity)
     4.  Degree (displayed degree, one less than the O)
+    5.  setDegree (a function that facilitates efficiently increasing or
+        decreasing the degree of the power series, when possible.)
 
 <!-- -->
 
--   Operations
+-   There are three ways to construct a Series:
+    1.  Giving a finite-precision series, so giving a polynomial and a
+        degree. This allows the user to directly enter "x + O(x^3)".
+    2.  Giving a generating function. This allows the power series in x
+        with coefficients i -\> i!
+    3.  Giving a rational function. \[still to be implemented\].
+
+<!-- -->
+
+-   Notes-to-self:
     1.  finishing degree is min(MaxDegree1, MaxDegree2,
         max(ComputedDegree1, ComputedDegree2))
     2.  we'll need to use something like Karatsuba Multiplication
@@ -36,5 +52,8 @@ that each power series knows how to increase its own precision at will
 <!-- -->
 
 -   Functions Needed
-    1.  makeCompatible (make two series compatible for binary
-        operations)
+    1.  <s>makeCompatible (make two series compatible for binary
+        operations) </s>
+    2.  Addition
+    3.  Multiplication
+    4.  Equality-test a la floating-point numbers.
