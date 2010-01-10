@@ -36,7 +36,7 @@
 *Li Li
 
 == [[Multiplicities, Derived Categories, Spectral Sequences]] == 
-*Jason Macullough
+*Jason McCullough
 *Manoj Kummini
 *Chris Cunningham
 *Krishna Hanumanthu
@@ -59,6 +59,6 @@
 *Branden Stone
 
 == [[Power Series]] ==
-*Jason Macullough
+*Jason McCullough
 *Bart Snapp
 *Chris Cunningham
