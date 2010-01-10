@@ -18,12 +18,12 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 -   Multiplication is bitwise OR, Addition is concatenation and
     elimination of duplicates
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
-
-` - addition, multiplication, division for Brps`  
-` - package format, including tests`
-
+    1.  addition, multiplication, division for Brps
+    2.  package format, including tests
 -   Implement Buchberger's algorithm on Brps
+    1.  use bit-wise operations when computing S-polynomials
+    2.  use bit-wise operations when making reductions
+    3.  use special rules to compute S(x^2+x, f) (x^2 cannot be
+        represented as Brp)
 
-` - use bit-wise operations when computing S-polynomials`  
-` - use bit-wise operations when making reductions    `  
-` - use special rules to compute S(x^2+x, f) (x^2 cannot be represented as Brp)`
+Further methods to be implemented in the package NormalToricVariety:
