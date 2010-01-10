@@ -13,3 +13,7 @@ After more work it was decided that instead a power series should have a certain
 
 * Operations
 *# finishing degree is min(MaxDegree1, MaxDegree2, max(ComputedDegree1, ComputedDegree2))
+
+
+* Functions Needed
+*# makeCompatible (make two series compatible for binary operations)

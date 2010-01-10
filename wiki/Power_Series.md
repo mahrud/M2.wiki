@@ -30,3 +30,9 @@ that each power series knows how to increase its own precision at will
 -   Operations
     1.  finishing degree is min(MaxDegree1, MaxDegree2,
         max(ComputedDegree1, ComputedDegree2))
+
+<!-- -->
+
+-   Functions Needed
+    1.  makeCompatible (make two series compatible for binary
+        operations)
