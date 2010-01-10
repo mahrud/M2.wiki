@@ -1,0 +1,12 @@
+# The output of "describe" on polynomial rings is not documented, e.g. it is not clear what does "Degrees {2:1}" mean.
+# There is a problem with large exponents, the following was obtained on a 64-bit Ubuntu 9.10 installation:
+  i15 : R = QQ[x];
+  i16 : describe R
+  o16 = QQ[x, Degrees => {1}, Heft => {1}, MonomialOrder => {MonomialSize => 32}, DegreeRank => 1]
+                                                            {GRevLex => {1}    }
+                                                            {Position => Up    }
+  i17 : x^(2^32)
+  o17 = 1
+  o17 : R
+  i18 : x^(2^64)
+  stdio:17:2:(3):[0]: error: exponent too large
