@@ -1,5 +1,6 @@
 Boolean Gröbner Basis 
 
+
 Compute Gröbner Basis over F2/<x^2+x>
 
 
@@ -13,7 +14,17 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 *# addition, multiplication, division for Brps
 *# <s>package format, including tests</s>
 *# Mock class to get started, later polynomials will be represented by integers (e.g., 15 = 1111=xyzw) (in engine)
-* Implement Buchberger's algorithm on Brps
+* Implement Buchberger's algorithm on Brps, BuchbergerForBrp.m2
 *# use bit-wise operations when computing S-polynomials
 *# use bit-wise operations when making reductions    
 *# use special rules to compute S(x^2+x, f) (x^2 cannot be represented as Brp)
+
+Next Steps
+* write a functional test, input list of polynomials, output Gröbner Basis
+* write a test for SPolynomials
+*# for FPs
+*# for not FPs
+* in BuchbergerForBrp.m2
+*# HashTable for Polynomials
+*# SPolynomials 
+*# Reduce G

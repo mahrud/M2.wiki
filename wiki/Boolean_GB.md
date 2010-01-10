@@ -22,8 +22,20 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     2.  <s>package format, including tests</s>
     3.  Mock class to get started, later polynomials will be represented
         by integers (e.g., 15 = 1111=xyzw) (in engine)
--   Implement Buchberger's algorithm on Brps
+-   Implement Buchberger's algorithm on Brps, BuchbergerForBrp.m2
     1.  use bit-wise operations when computing S-polynomials
     2.  use bit-wise operations when making reductions
     3.  use special rules to compute S(x^2+x, f) (x^2 cannot be
         represented as Brp)
+
+Next Steps
+
+-   write a functional test, input list of polynomials, output Gröbner
+    Basis
+-   write a test for SPolynomials
+    1.  for FPs
+    2.  for not FPs
+-   in BuchbergerForBrp.m2
+    1.  HashTable for Polynomials
+    2.  SPolynomials
+    3.  Reduce G
