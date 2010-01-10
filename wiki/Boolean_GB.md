@@ -124,11 +124,12 @@ multiplication, this would require comparing O(m log(m)) monomials (m is
 the number of monomials in f). A better way is as follows.
 
 Say that we want to multiply f by x\_i. Write f = hx\_i + g, where
-again, x\_i does not divide h or g. Then x\_i f = hx\_i + gx\_i. Now
-BOTH hx\_i and gx\_i are sorted! So to obtain the sorted version of
-x\_if, we only need to merge h\_xi and g\_xi. This is to prefer since
-merging two sorted lists is an O(m)-operation. Notice that writing f as
-hx\_i + g is also an O(m)-operation.
+again, x\_i does not divide h or g. Then x\_i f = hx\_i + gx\_i. Now,
+since neither h nor g is divisble by x\_i, BOTH hx\_i and gx\_i are
+sorted! So to obtain the sorted version of x\_if, we only need to merge
+h\_xi and g\_xi. This is to prefer since merging two sorted lists is an
+O(m)-operation. Notice that writing f as hx\_i + g is also an
+O(m)-operation.
 
 To perform the multiplication with a monomial, we have to iterate the
 process above. In the case when the degree of the monomial is in

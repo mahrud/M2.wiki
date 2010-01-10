@@ -78,7 +78,7 @@ x_1 + x_2 is sorted in decreasing order with respect to pure Lex, but
 x_1 * (x_1 + x_2) = x_1 + x_1x_2, which is not sorted in decreasing order. If we perform a sort after each multiplication, this would require comparing
 O(m log(m)) monomials (m is the number of monomials in f). A better way is as follows.
 
-Say that we want to multiply f by x_i. Write f = hx_i + g, where again, x_i does not divide h or g. Then x_i f = hx_i + gx_i. Now BOTH hx_i and gx_i are sorted!
+Say that we want to multiply f by x_i. Write f = hx_i + g, where again, x_i does not divide h or g. Then x_i f = hx_i + gx_i. Now, since neither h nor g is divisble by x_i, BOTH hx_i and gx_i are sorted!
 So to obtain the sorted version of x_if, we only need to merge h_xi and g_xi. This is to prefer since merging two sorted lists is an O(m)-operation. Notice that writing f as hx_i + g is also an O(m)-operation.
 
 To perform the multiplication with a monomial, we have to iterate the process above. In the case when the degree of the monomial is in magnitude with log(m), then it might be a better choice
