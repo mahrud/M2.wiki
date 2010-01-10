@@ -38,3 +38,7 @@ Results.
 
 1.  Fixed an interface bug with long input
     [1](http://trac.sagemath.org/sage_trac/ticket/5467)
+2.  Fixed an interface bug with returns from Macaulay2 help command
+    [2](http://trac.sagemath.org/sage_trac/ticket/7882)
+3.  Fixed an interface bug related to comment lines
+    [3](http://trac.sagemath.org/sage_trac/ticket/7888)
