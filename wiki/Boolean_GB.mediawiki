@@ -51,9 +51,9 @@ Finally, the reason why we add J to the input ideal is that we are only interest
 
 '''Technical remarks'''
 
-* The computation of S(x_i^2 - x_i, f). 
+* The computation of S(x_i^2 + x_i, f). 
 
-There is a nice formula for computing S(x_i^2 - x_i, f) which we believe will have great impact on the speed of the algorithm. 
+There is a nice formula for computing S(x_i^2 + x_i, f) which we believe will have great impact on the speed of the algorithm. 
 We can suppose that x_i divides l(f) (if it does not, then x_i and l(f) are relatively prime). Write f = x_i h + g, where neither h nor g is divisible by x_i. Write also
 h = l(h) + tail(h). We have l(h)x_i = l(f).
 
@@ -64,6 +64,15 @@ Reduce  l(h)x_i + tail(h)x_i^2 + gx_i by x_i^2+x_i to get l(h)x_i + tail(h)x_i +
 
 Reduce l(h)x_i + tail(h)x_i + gx_i by f to get tail(h)x_i + g + tail(h)x_i + gx_i = g_xi + g.
 
-Hence S(x_i^2 - x_i, f) reduces to gx_i + g with respect to x_i^2 + x_i and f. (Of course, this does not mean that f can not be reduced further).
+Hence S(x_i^2 + x_i, f) reduces to gx_i + g with respect to x_i^2 + x_i and f. (Of course, this does not mean that f can not be reduced further).
 
 So as soon as we encounter an S-polynomial which involves a field polynomial, we perform this substitution rule.
+
+* How to perform multiplication efficiently (for the upcoming C-implementation)
+
+Since we have the rule x_i^2 -> x_i implicit in our representation, multiplication will not respect the ordering. For instance, the polynomial
+x_1 + x_2 is sorted in decreasing order with respect to pure Lex, but
+x_1 * (x_1 + x_2) = x_1 + x_1x_2, which is not sorted in decreasing order. If we perform a sort after each multiplication, this would require comparing
+O(n log(n)) monomials. A better way is as follows.
+
+Say that we want to multiply f by x_i. We

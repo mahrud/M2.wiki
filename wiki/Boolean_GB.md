@@ -77,9 +77,9 @@ interested in the rational solutions.
 
 **Technical remarks**
 
--   The computation of S(x\_i^2 - x\_i, f).
+-   The computation of S(x\_i^2 + x\_i, f).
 
-There is a nice formula for computing S(x\_i^2 - x\_i, f) which we
+There is a nice formula for computing S(x\_i^2 + x\_i, f) which we
 believe will have great impact on the speed of the algorithm. We can
 suppose that x\_i divides l(f) (if it does not, then x\_i and l(f) are
 relatively prime). Write f = x\_i h + g, where neither h nor g is
@@ -99,9 +99,22 @@ tail(h)x\_i + gx\_i.
 Reduce l(h)x\_i + tail(h)x\_i + gx\_i by f to get tail(h)x\_i + g +
 tail(h)x\_i + gx\_i = g\_xi + g.
 
-Hence S(x\_i^2 - x\_i, f) reduces to gx\_i + g with respect to x\_i^2 +
+Hence S(x\_i^2 + x\_i, f) reduces to gx\_i + g with respect to x\_i^2 +
 x\_i and f. (Of course, this does not mean that f can not be reduced
 further).
 
 So as soon as we encounter an S-polynomial which involves a field
 polynomial, we perform this substitution rule.
+
+-   How to perform multiplication efficiently (for the upcoming
+    C-implementation)
+
+Since we have the rule x\_i^2 -\> x\_i implicit in our representation,
+multiplication will not respect the ordering. For instance, the
+polynomial x\_1 + x\_2 is sorted in decreasing order with respect to
+pure Lex, but x\_1 \* (x\_1 + x\_2) = x\_1 + x\_1x\_2, which is not
+sorted in decreasing order. If we perform a sort after each
+multiplication, this would require comparing O(n log(n)) monomials. A
+better way is as follows.
+
+Say that we want to multiply f by x\_i. We
