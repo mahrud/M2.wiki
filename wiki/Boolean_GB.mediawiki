@@ -53,7 +53,7 @@ Finally, the reason why we add J to the input ideal is that we are only interest
 
 '''The computation of S(x_i^2 + x_i, f)''' 
 
-There is a nice formula for computing S(x_i^2 + x_i, f) which we believe will have great impact on the speed of the algorithm. 
+We have discovered a nice formula for computing S(x_i^2 + x_i, f) which we believe will have great impact on the speed of the algorithm. 
 We can suppose that x_i divides l(f) (if it does not, then x_i and l(f) are relatively prime). Write f = x_i h + g, where neither h nor g is divisible by x_i. Write also
 h = l(h) + tail(h). We have l(h)x_i = l(f).
 
