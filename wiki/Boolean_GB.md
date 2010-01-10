@@ -57,7 +57,8 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     4.  Minimize G
 -   Generate HTML Documentation
 
-**Mathematical background**
+Mathematical background
+-----------------------
 
 The variety of an arbitrary ideal I in F\_p\[x\_1,...,x\_n\] may contain
 non-rational points. But the variety of I + J, where J = (x\_1^p -x\_1,

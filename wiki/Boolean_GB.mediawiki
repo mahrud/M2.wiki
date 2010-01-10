@@ -1,4 +1,4 @@
-Boolean Gröbner Basis 
+Boolean Gröbner Basis
 
 
 Compute Gröbner Basis over F2/<x^2+x>
@@ -39,7 +39,7 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 *# Minimize G
 * Generate HTML Documentation
 
-'''Mathematical background'''
+==Mathematical background==
 
 The variety of an arbitrary ideal I in F_p[x_1,...,x_n] may contain non-rational points. But the variety of 
 I + J, where J = (x_1^p -x_1, ..., x_n^p - x_n) contains only rational points. To see this, suppose that (a_1, ..., a_n) is a point on the variety.
