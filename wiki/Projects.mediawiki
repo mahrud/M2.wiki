@@ -28,7 +28,7 @@
 
 == [[Reverse engineering polynomial dynamical systems using Groebner fans, especially addressing issue of memory leaking --- Boolean GB]] == 
 *Elizabeth Arnold
-*Franziska Hinkleman
+*Franziska Hinkelmann
 *Samuel Lundqvist
 
 == [[Linear algebra, formal power series and improving NoetherNormalization and Depth]] == 

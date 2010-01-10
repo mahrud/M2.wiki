@@ -48,7 +48,7 @@ layout: wiki
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 -   Elizabeth Arnold
--   Franziska Hinkleman
+-   Franziska Hinkelmann
 -   Samuel Lundqvist
 
 [Linear algebra, formal power series and improving NoetherNormalization and Depth](/wiki/Linear_algebra,_formal_power_series_and_improving_NoetherNormalization_and_Depth "wikilink")
