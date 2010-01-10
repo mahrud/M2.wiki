@@ -31,8 +31,8 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 *# for FPs
 *# for not FPs
 * in BuchbergerForBrp.m2
-*# HashTable for Polynomials
-*# SPolynomials 
-*# Reduce (S,G)
+*# HashTable for list of GB Polynomials
+*# SPolynomial Computation
+*# Reduce of S via G
 *# Minimize G
 * Generate HTML Documentation

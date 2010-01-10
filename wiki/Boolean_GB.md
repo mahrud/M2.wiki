@@ -49,8 +49,8 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     1.  for FPs
     2.  for not FPs
 -   in BuchbergerForBrp.m2
-    1.  HashTable for Polynomials
-    2.  SPolynomials
-    3.  Reduce (S,G)
+    1.  HashTable for list of GB Polynomials
+    2.  SPolynomial Computation
+    3.  Reduce of S via G
     4.  Minimize G
 -   Generate HTML Documentation
