@@ -106,7 +106,8 @@ x\_i and f. (Of course, this does not mean that f can not be reduced
 further).
 
 So as soon as we encounter an S-polynomial which involves a field
-polynomial, we perform this substitution rule.
+polynomial, we perform this substitution rule. Notice that we have a
+reduction to zero in the case when g = 0 in the decomposition.
 
 **How to perform multiplication efficiently (important for the upcoming
 C-implementation)**
@@ -128,3 +129,11 @@ BOTH hx\_i and gx\_i are sorted! So to obtain the sorted version of
 x\_if, we only need to merge h\_xi and g\_xi. This is to prefer since
 merging two sorted lists is an O(m)-operation. Notice that writing f as
 hx\_i + g is also an O(m)-operation.
+
+To perform the multiplication with a monomial, we have to iterate the
+process above. In the case when the degree of the monomial is in
+magnitude with log(m), then it might be a better choice to perform the
+multiplication in the naive way, and then use an O(m log(m)) sort. In
+practise however, m will be very large and the degree of the monomial we
+will very small, indicating that it is the method above that is to
+prefer.
