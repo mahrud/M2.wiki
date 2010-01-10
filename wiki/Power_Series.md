@@ -30,6 +30,8 @@ that each power series knows how to increase its own precision at will
 -   Operations
     1.  finishing degree is min(MaxDegree1, MaxDegree2,
         max(ComputedDegree1, ComputedDegree2))
+    2.  we'll need to use something like Karatsuba Multiplication
+        <http://en.wikipedia.org/wiki/Karatsuba_algorithm>
 
 <!-- -->
 
