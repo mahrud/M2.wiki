@@ -18,25 +18,30 @@ Applications
 
 1.  Sudokus (Beth)
 2.  Gene Regulatory Networks (Franzi)
+3.  Exact cover problems
 
 Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials
 FP (x^2 + x) to I, and modding FPs out at the end.
 
--   Representation: xy + yz + z is represented by 110-011-001
+-   Representation: xy + yz + z is represented by 110-011-001 in the
+    ring with 3 variables x,y,z
 -   Multiplication is bitwise OR, Addition is concatenation and
     elimination of duplicates
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
-    1.  addition, multiplication, division for Brps
+    1.  <s>addition, multiplication, division for Brps</s>
     2.  <s>package format, including tests</s>
     3.  Mock class to get started, later polynomials will be represented
         by integers (e.g., 15 = 1111=xyzw) (in engine)
+
+<!-- -->
+
 -   Implement Buchberger's algorithm on Brps, BuchbergerForBrp.m2
     1.  use bit-wise operations when computing S-polynomials
     2.  use bit-wise operations when making reductions
     3.  use special rules to compute S(x^2+x, f) (x^2 cannot be
         represented as Brp)
 
-Next Steps
+**Next Steps**
 
 -   write a functional test, input list of polynomials, output Gröbner
     Basis
@@ -46,5 +51,6 @@ Next Steps
 -   in BuchbergerForBrp.m2
     1.  HashTable for Polynomials
     2.  SPolynomials
-    3.  Reduce G
+    3.  Reduce (S,G)
+    4.  Minimize G
 -   Generate HTML Documentation
