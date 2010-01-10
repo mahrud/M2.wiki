@@ -23,3 +23,5 @@ layout: wiki
 -   cross cut complexes
 -   find maximal anti-chains
 -   test that P is actually a poset
+-   compatible linear orders
+-   bruhat partial order hardwired in
