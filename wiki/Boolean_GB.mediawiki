@@ -54,4 +54,7 @@ Finally, the reason why we add J to the input ideal is that we are only interest
 * The computation of S(x_i^2 - x_i, f). 
 We can suppose that x_i divides l(f) (if it does not, then x_i and l(f) are relatively prime). Write f = x_i h + g, where neither h nor g is divisible by x_i and
 h = l(h) + tail(h).
-S(x_i^2 + x_i, f) = S(x_i^2 + x_i, l(h)x_i + tail(h)x_i + g) =
+
+S(x_i^2 + x_i, f) = S(x_i^2 + x_i, l(h)x_i + tail(h)x_i + g) 
+= l(h) (x_i^2 + x_i) - x_i (  l(h)x_i + tail(h)x_i + g) = l(h)x_i + tail(h)x_i^2 + gx_i 
+->_(x_i^2+x_i) l(h)x_i + tail(h)x_i + gx_i ->_f (tail(h)x_i + g)+g)

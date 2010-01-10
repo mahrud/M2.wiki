@@ -81,5 +81,12 @@ interested in the rational solutions.
 
 We can suppose that x\_i divides l(f) (if it does not, then x\_i and
 l(f) are relatively prime). Write f = x\_i h + g, where neither h nor g
-is divisible by x\_i and h = l(h) + tail(h). S(x\_i^2 + x\_i, f) =
-S(x\_i^2 + x\_i, l(h)x\_i + tail(h)x\_i + g) =
+is divisible by x\_i and h = l(h) + tail(h).
+
+S(x\_i^2 + x\_i, f) = S(x\_i^2 + x\_i, l(h)x\_i + tail(h)x\_i + g)
+
+l(h) (x\_i^2 + x\_i) - x\_i ( l(h)x\_i + tail(h)x\_i + g)
+=========================================================
+
+l(h)x\_i + tail(h)x\_i^2 + gx\_i -\>\_(x\_i^2+x\_i) l(h)x\_i +
+tail(h)x\_i + gx\_i -\>\_f (tail(h)x\_i + g)+g)
