@@ -79,9 +79,11 @@ interested in the rational solutions.
 
 -   The computation of S(x\_i^2 - x\_i, f).
 
-We can suppose that x\_i divides l(f) (if it does not, then x\_i and
-l(f) are relatively prime). Write f = x\_i h + g, where neither h nor g
-is divisible by x\_i. Write also h = l(h) + tail(h). We have l(h)x\_i =
+There is a nice formula for computing S(x\_i^2 - x\_i, f) which we
+believe will have great impact on the speed of the algorithm. We can
+suppose that x\_i divides l(f) (if it does not, then x\_i and l(f) are
+relatively prime). Write f = x\_i h + g, where neither h nor g is
+divisible by x\_i. Write also h = l(h) + tail(h). We have l(h)x\_i =
 l(f).
 
 S(x\_i^2 + x\_i, f) = S(x\_i^2 + x\_i, l(h)x\_i + tail(h)x\_i + g)
@@ -94,4 +96,12 @@ l(h)x\_i + tail(h)x\_i^2 + gx\_i
 Reduce l(h)x\_i + tail(h)x\_i^2 + gx\_i by x\_i^2+x\_i to get l(h)x\_i +
 tail(h)x\_i + gx\_i.
 
-Reduce l(h)x\_i + tail(h)x\_i + gx\_i by f to get tail(h)x\_i + g)+g) -
+Reduce l(h)x\_i + tail(h)x\_i + gx\_i by f to get tail(h)x\_i + g +
+tail(h)x\_i + gx\_i = g\_xi + g.
+
+Hence S(x\_i^2 - x\_i, f) reduces to gx\_i + g with respect to x\_i^2 +
+x\_i and f. (Of course, this does not mean that f can not be reduced
+further).
+
+So as soon as we encounter an S-polynomial which involves a field
+polynomial, we perform this substitution rule.
