@@ -6,7 +6,7 @@ layout: wiki
 
 Boolean Gröbner Basis
 
-Compute Gröbner Basis over F2/\<x^2+x\>
+Compute Gröbner Basis over F2\[x\]/\<x^2+x\>
 
 We use a bit-wise representation of polynomials. Since x^2 = x, by using
 bit-wise operations we don't have to do a complex reduction. Our goal is
