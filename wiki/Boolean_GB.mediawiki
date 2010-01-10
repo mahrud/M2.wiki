@@ -78,4 +78,4 @@ x_1 * (x_1 + x_2) = x_1 + x_1x_2, which is not sorted in decreasing order. If we
 O(m log(m)) monomials (m is the number of monomials in f). A better way is as follows.
 
 Say that we want to multiply f by x_i. Write f = hx_i + g, where again, x_i does not divide h or g. Then x_i f = hx_i + gx_i. Now BOTH hx_i and gx_i are sorted!
-So to obtain the sorted version of x_if, we only need to merge h_xi and g_xi. This is to prefer since merging two sorted lists is an O(m)-operation.
+So to obtain the sorted version of x_if, we only need to merge h_xi and g_xi. This is to prefer since merging two sorted lists is an O(m)-operation. Notice that writing f as hx_i + g is also an O(m)-operation.

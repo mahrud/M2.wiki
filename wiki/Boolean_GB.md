@@ -124,4 +124,5 @@ Say that we want to multiply f by x\_i. Write f = hx\_i + g, where
 again, x\_i does not divide h or g. Then x\_i f = hx\_i + gx\_i. Now
 BOTH hx\_i and gx\_i are sorted! So to obtain the sorted version of
 x\_if, we only need to merge h\_xi and g\_xi. This is to prefer since
-merging two sorted lists is an O(m)-operation.
+merging two sorted lists is an O(m)-operation. Notice that writing f as
+hx\_i + g is also an O(m)-operation.
