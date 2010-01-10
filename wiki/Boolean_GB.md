@@ -60,7 +60,7 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 Mathematical background
 -----------------------
 
-The variety of an arbitrary ideal I in F\_p\[x\_1,...,x\_n\] may contain
+The variety of an arbitrary ideal I of F\_p\[x\_1,...,x\_n\] may contain
 non-rational points. But the variety of I + J, where J = (x\_1^p -x\_1,
 ..., x\_n^p - x\_n) contains only rational points. To see this, suppose
 that (a\_1, ..., a\_n) is a point on the variety. Then a\_i^p - a\_i = 0
