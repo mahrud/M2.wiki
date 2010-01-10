@@ -22,3 +22,4 @@ layout: wiki
 -   find meet-irreducibles
 -   cross cut complexes
 -   find maximal anti-chains
+-   test that P is actually a poset
