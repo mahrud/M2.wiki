@@ -89,3 +89,10 @@ layout: wiki
 
 -   Frank Moore
 -   Branden Stone
+
+[Power Series](/wiki/Power_Series "wikilink")
+---------------------------------------
+
+-   Jason Macullough
+-   Bart Snapp
+-   Chris Cunningham
