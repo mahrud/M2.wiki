@@ -21,3 +21,4 @@ Things to add or change in NormalToricVarieties.m2
 -   Add new option to makeSmooth and resolve (Alexandra)
 -   Documentation needed for halfspaces, stellarSubdivision, fan,
     isComplete, isPure, insertCone, normalToricVariety(Polyhedron)
+-   give the option to let the user choose the variables of ring NTV
