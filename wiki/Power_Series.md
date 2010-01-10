@@ -15,6 +15,6 @@ series \[analogous to \#significant figures for a real number\] and the
 preferred display precision.
 
 After more work it was decided that instead a power series should have a
-certain amount of data \`\`known'' and also have a \`\`growMe''
-function, so that each power series knows how to increase its own
-precision at will (or knows that it cannot!).
+certain amount of data "known" and also have a "growMe" function, so
+that each power series knows how to increase its own precision at will
+(or knows that it cannot!).
