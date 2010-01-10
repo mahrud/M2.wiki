@@ -65,6 +65,10 @@ non-rational points. But the variety of I + J, where J = (x\_1^p -x\_1,
 that (a\_1, ..., a\_n) is a point on the variety. Then a\_i^p - a\_i = 0
 and hence a\_i is in F\_p since x^p - x splits over F\_p\[x\]. We also
 have the weak Nullstellensats although F\_p is not algebraically closed.
-That is, V(I + J) is empty if and only if I + J = (1). (This follows
-from the The reason why we add J to the input ideal is that we are only
-interested in the rational solutions.
+That is, V(I + J) is empty if and only if I + J = (1). This follows by
+arguing that if I + J is not equal to (1) but V(I+J) does not contain
+any rational points, then dim\_(F\_p)(F\_p\[x\_1,...,x\_n\]/(I+J)) \>0,
+hence there is at least one solution (a\_1, ..., a\_n) in the closure of
+F\_p. But since each a\_i satisfies x\_i^p - x\_i, this solution must be
+rational, which is a contradiction. The reason why we add J to the input
+ideal is that we are only interested in the rational solutions.
