@@ -54,7 +54,7 @@ Finally, the reason why we add J to the input ideal is that we are only interest
 '''The computation of S(x_i^2 + x_i, f)''' 
 
 We have discovered a nice formula for computing S(x_i^2 + x_i, f) which we believe will have great impact on the speed of the algorithm. 
-We can suppose that x_i divides l(f) (if it does not, then x_i and l(f) are relatively prime). Write f = x_i h + g, where neither h nor g is divisible by x_i. Write also
+We can suppose that x_i divides the leading element l(f) of f (if it does not, then x_i^2 and l(f) are relatively prime and hence the pair is redundant). Write f = x_i h + g, where neither h nor g is divisible by x_i. Write also
 h = l(h) + tail(h). We have l(h)x_i = l(f).
 
 S(x_i^2 + x_i, f) = S(x_i^2 + x_i, l(h)x_i + tail(h)x_i + g) 
