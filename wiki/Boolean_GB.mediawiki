@@ -11,7 +11,8 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 * Multiplication is bitwise OR, Addition is concatenation and elimination of duplicates
 * Implement Class Brp in BitwiseRepresentationPolynomials.m2
 *# addition, multiplication, division for Brps
-*# package format, including tests
+*# <s>package format, including tests</s>
+*# Mock class to get started, later polynomials will be represented by integers (e.g., 15 = 1111=xyzw) (in engine)
 * Implement Buchberger's algorithm on Brps
 *# use bit-wise operations when computing S-polynomials
 *# use bit-wise operations when making reductions    

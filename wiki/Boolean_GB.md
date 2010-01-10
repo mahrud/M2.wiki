@@ -19,7 +19,9 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     elimination of duplicates
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
     1.  addition, multiplication, division for Brps
-    2.  package format, including tests
+    2.  <s>package format, including tests</s>
+    3.  Mock class to get started, later polynomials will be represented
+        by integers (e.g., 15 = 1111=xyzw) (in engine)
 -   Implement Buchberger's algorithm on Brps
     1.  use bit-wise operations when computing S-polynomials
     2.  use bit-wise operations when making reductions
