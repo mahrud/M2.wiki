@@ -47,3 +47,4 @@ Next Steps
     1.  HashTable for Polynomials
     2.  SPolynomials
     3.  Reduce G
+-   Generate HTML Documentation

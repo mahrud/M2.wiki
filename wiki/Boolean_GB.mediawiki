@@ -32,3 +32,4 @@ Next Steps
 *# HashTable for Polynomials
 *# SPolynomials 
 *# Reduce G
+* Generate HTML Documentation
