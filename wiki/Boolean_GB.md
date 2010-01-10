@@ -75,9 +75,10 @@ this solution must be rational, which is a contradiction.
 Finally, the reason why we add J to the input ideal is that we are only
 interested in the rational solutions.
 
-**Technical remarks**
+Technical remarks
+-----------------
 
--   The computation of S(x\_i^2 + x\_i, f).
+**The computation of S(x\_i^2 + x\_i, f)**
 
 There is a nice formula for computing S(x\_i^2 + x\_i, f) which we
 believe will have great impact on the speed of the algorithm. We can
@@ -106,8 +107,8 @@ further).
 So as soon as we encounter an S-polynomial which involves a field
 polynomial, we perform this substitution rule.
 
--   How to perform multiplication efficiently (important for the
-    upcoming C-implementation)
+**How to perform multiplication efficiently (important for the upcoming
+C-implementation)**
 
 Keeping the monomials in a polynomial sorted during a Gröbner basis
 computation is important.
