@@ -39,3 +39,6 @@ and Tor should now both be able to take maps. Things to do:
 -   @TO in the documentation. \[Chris\]
 -   Needs TEST assertions. \[Jason\]
 -   change of rings functions maybe. \[Jason\]
+
+**ExtFunctor** is getting completed finally, one of Chris' ongoing
+projects.

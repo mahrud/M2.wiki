@@ -16,3 +16,5 @@ This group split off for Friday afternoon into other groups, some working on Pow
 * @TO in the documentation. [Chris]
 * Needs TEST assertions. [Jason]
 * change of rings functions maybe. [Jason]
+
+'''ExtFunctor''' is getting completed finally, one of Chris' ongoing projects.
