@@ -21,6 +21,6 @@ To Do
 1.  <s>isShelling: actually determine if it is a shelling.</s>
 2.  <s>shellingOrder: actually find a shelling order</s>
 3.  <s>Add tests for isShelling, isSimplex, hVector, isShellable</s>.
-4.  shellingOrder: Use a less naive approach!
-5.  Add the more general k-decomposability routine.
-6.  Add tests for the k-decomposability routines.
+4.  <s>Add the more general k-decomposability routine.</s>
+5.  <s>Add tests for the k-decomposability routines.</s>
+6.  shellingOrder: Use a less naive approach!
