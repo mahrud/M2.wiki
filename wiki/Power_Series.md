@@ -149,6 +149,14 @@ New things we have realized we need:
     12. QQ + Series; QQ \* Series
     13. Currently multiplication calculates a pile of unnecessary
         product bits. :(
+    14. We should output series (or at least have an option to output
+        series) in the reverse order with the "O( n )" on the right.
+    15. Make setDegree with too-high degree throw an error, not a
+        warning.
+    16. When doing series operations, only compute the visible sum/diff
+        etc, not the maxComputed sum/diff etc.
+    17. Have some way to input log, sin, cos, etc.
+    18. Middle product algorithm?
 
 A lot of success today. Inverses, Rational Functions, Sums, Products,
 etc. and interfacing with ring elements. We have a couple design things
