@@ -1,4 +1,4 @@
-== Things to d0 in NormalToricVarieties.m2 ==
+== Things to do in NormalToricVarieties.m2 ==
 
 * <s> Write a function to compute the hilbert polynomial of the ideal of the surface from its  hilbert polynomial </s> (hilbIdealFromHilbStructureSheaf ). 
 * <s> Write a function to compute the hilbert polynomial using the invariants of the surface </s> (hilbertPolynomialFromInvariants).
@@ -8,3 +8,6 @@
 * <s> Write a function to construct a surface in projective fourspace with prescribed invariants </s> (constructSurface).
 * <s> Modify constructSurfac to write a command to construct a space curve with prescribed invariants</s> (constructSpaceCurve).
 * <s> Write a function to compute the image of the surface in projective fourspace under the first adjunction map </s> (firstAdjoint ).
+* Write a function to compute the image of the next adjunction map.
+* Write a function to check smoothness of the surface.
+* Make the list of existing surface in projective fourspace.

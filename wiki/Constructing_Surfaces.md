@@ -4,7 +4,7 @@ permalink: wiki/Constructing_Surfaces/
 layout: wiki
 ---
 
-Things to d0 in NormalToricVarieties.m2
+Things to do in NormalToricVarieties.m2
 ---------------------------------------
 
 -   <s> Write a function to compute the hilbert polynomial of the ideal
@@ -26,3 +26,6 @@ Things to d0 in NormalToricVarieties.m2
 -   <s> Write a function to compute the image of the surface in
     projective fourspace under the first adjunction map </s>
     (firstAdjoint ).
+-   Write a function to compute the image of the next adjunction map.
+-   Write a function to check smoothness of the surface.
+-   Make the list of existing surface in projective fourspace.
