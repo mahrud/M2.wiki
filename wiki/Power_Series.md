@@ -115,3 +115,10 @@ New things we have realized we need:
 -   g = i -\> j -\> k -\> (i,j,k)
 -   (g 4) 5
 -   code oo
+
+### Top Priorities
+
+-   toPolynomial(Series, Degree=\>ZZ)
+-   inverse
+-   division
+-   improve caching
