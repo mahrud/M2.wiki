@@ -99,8 +99,8 @@ Some goals for the project during the remainder of the conference are:
     will have a bigrading: one from the homological degree, and the
     grading induced from the input ring.
 14. I would like to make the calculation of the Koszul homology algebra
-    smarter by using the knowledge of the homology from the built in
-    code for the Koszul complex if possible.
+    of a ring smarter by using the knowledge of the homology from the
+    built in code for the Koszul complex if possible.
 15. Documentation!
 
 Goal is to implement DG algebras of the form R<X> where X is a set of
