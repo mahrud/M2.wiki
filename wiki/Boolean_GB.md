@@ -72,6 +72,9 @@ the code in the engine)*'
 Mathematical background
 -----------------------
 
+The reason that we are working modulo x^2+x is that we are only
+interested in the rational solutions. Below we motivate this.
+
 The variety of an arbitrary ideal I of F\_p\[x\_1,...,x\_n\] may contain
 non-rational points. But the variety of I + J, where J = (x\_1^p -x\_1,
 ..., x\_n^p - x\_n) contains only rational points. To see this, suppose
@@ -84,9 +87,6 @@ any rational points, then dim\_(F\_p)(F\_p\[x\_1,...,x\_n\]/(I+J)) \>0,
 hence there is at least one solution (a\_1, ..., a\_n), where each a\_i
 is in the closure of F\_p. But since each a\_i satisfies x\_i^p - x\_i,
 this solution must be rational, which is a contradiction.
-
-Finally, the reason why we add J to the input ideal is that we are only
-interested in the rational solutions.
 
 Technical remarks
 -----------------
