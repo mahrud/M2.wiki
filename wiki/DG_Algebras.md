@@ -29,7 +29,7 @@ A DGAlgebra is a HashTable with the following keys:
 
 Some methods that have been implemented are given below. It is worth
 mentioning that many of the below examples are only guaranteed to work
-when *H*<sub>0</sub>(*A*) is the residue field of A.ring.
+when H\_0(A) is the residue field of A.ring.
 
 1.  koszulAlgebraDGA(Ring) := (R) -\> Returns the Koszul complex of a
     set of generators of the maximal ideal of R as a DGAlgebra.
