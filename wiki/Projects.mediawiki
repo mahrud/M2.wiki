@@ -9,8 +9,8 @@
 *Roy Joshua
 
 == [[Posets]] ==
-* Sonja Mapes
-* Manoj Kummini
+*Sonja Mapes
+*Kristine Fisher
 
 == [[Schubert2 --- Intersection Theory]] == 
 *David Eisenbud
@@ -34,7 +34,6 @@
 *Hans Christian V. Bothmer
 *Florian Geiss
 *Hiro Abo
-*Kristine Fischer
 
 == [[Integrating M2 and Sage]] == 
 *Bill Furnish

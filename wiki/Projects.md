@@ -22,7 +22,7 @@ layout: wiki
 ---------------------------
 
 -   Sonja Mapes
--   Manoj Kummini
+-   Kristine Fisher
 
 [Schubert2 --- Intersection Theory](/wiki/Schubert2_---_Intersection_Theory "wikilink")
 ---------------------------------------------------------------------------------
@@ -56,7 +56,6 @@ layout: wiki
 -   Hans Christian V. Bothmer
 -   Florian Geiss
 -   Hiro Abo
--   Kristine Fischer
 
 [Integrating M2 and Sage](/wiki/Integrating_M2_and_Sage "wikilink")
 -------------------------------------------------------------
