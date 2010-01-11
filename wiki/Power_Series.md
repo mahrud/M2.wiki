@@ -7,12 +7,12 @@ layout: wiki
 Saturday
 --------
 
-**Series**.m2 is getting going. We know we will want to create power
-series from rational functions, or by inputting the general term, or by
-simply inputting a few terms. After some time we decided to have two
-types of precision for each series: the actual precision of the power
-series \[analogous to \#significant figures for a real number\] and the
-preferred display precision.
+**PowerSeries**.m2 is getting going. We know we will want to create
+power series from rational functions, or by inputting the general term,
+or by simply inputting a few terms. After some time we decided to have
+two types of precision for each series: the actual precision of the
+power series \[analogous to \#significant figures for a real number\]
+and the preferred display precision.
 
 After more work it was decided that instead a power series should have a
 certain amount of data "known" and also have a "growMe" function, so
