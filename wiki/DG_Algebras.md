@@ -4,6 +4,9 @@ permalink: wiki/DG_Algebras/
 layout: wiki
 ---
 
+Some major steps have been made in producing a basic DG Algebra object.
+A DGAlgebra is a HashTable with the following keys:
+
 Goal is to implement DG algebras of the form R<X> where X is a set of
 graded commutative variables and R is a ring. Once this is done, then
 proceed to compute a presentation of the algebra H(R<X>). Perhaps at
