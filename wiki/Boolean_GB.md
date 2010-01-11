@@ -58,6 +58,7 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     4.  Minimize G
 -   <s>Generate HTML Documentation</s>
 -   remove brpOR because it's the same as multiplication
+-   upload presentation to Wiki
 
 *' Optimizing the M2 code (perhaps not necessary since we plan to put
 the code in the engine)*'
@@ -148,4 +149,4 @@ magnitude with log(m), then it might be a better choice to perform the
 multiplication in the naive way, and then use an O(m log(m)) sort. In
 practise however, m will be very large and the degree of the monomial we
 will very small, indicating that the iteration process is the one to
-prefer.
+prefer. [Media:Example.ogg](/wiki/Media:Example.ogg "wikilink")
