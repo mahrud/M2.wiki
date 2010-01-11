@@ -98,7 +98,10 @@ Some goals for the project during the remainder of the conference are:
     get finer invariants; Notably the generators in the polynomial ring
     will have a bigrading: one from the homological degree, and the
     grading induced from the input ring.
-14. Documentation!
+14. I would like to make the calculation of the Koszul homology algebra
+    smarter by using the knowledge of the homology from the built in
+    code for the Koszul complex if possible.
+15. Documentation!
 
 Goal is to implement DG algebras of the form R<X> where X is a set of
 graded commutative variables and R is a ring. Once this is done, then

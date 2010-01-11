@@ -35,6 +35,7 @@ Some goals for the project during the remainder of the conference are:
 # Change A.algebra from a polynomial ring to a divided powers algebra.  Maybe rewrite how the code currently works to facilitate this change when it is ready.
 # Return the deviations (a-la Avramov in the Infinite Free Resolutions notes) of an input ring
 # Currently, if the ring is graded, that information is ignored in all the calculations.  I would like to keep track of this eventually to get finer invariants;  Notably the generators in the polynomial ring will have a bigrading: one from the homological degree, and the grading induced from the input ring.
+# I would like to make the calculation of the Koszul homology algebra smarter by using the knowledge of the homology from the built in code for the Koszul complex if possible.
 # Documentation!
 
 Goal is to implement DG algebras of the form R<X> where X is a set of graded commutative variables and R is a ring.  Once this is done, then proceed to compute a presentation of the algebra H(R<X>).  Perhaps at some point one can compute implement the construction of a minimal Sullivan model of a DG algebra as well.
