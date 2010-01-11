@@ -4,8 +4,8 @@ permalink: wiki/Constructing_Surfaces/
 layout: wiki
 ---
 
-Things to add or change in NormalToricVarieties.m2
---------------------------------------------------
+Things to d0 in NormalToricVarieties.m2
+---------------------------------------
 
 -   <s> Write a function to compute the hilbert polynomial of the ideal
     of the surface from its hilbert polynomial </s>
@@ -23,3 +23,6 @@ Things to add or change in NormalToricVarieties.m2
     with prescribed invariants </s> (constructSurface).
 -   <s> Modify constructSurfac to write a command to construct a space
     curve with prescribed invariants</s> (constructSpaceCurve).
+-   <s> Write a function to compute the image of the surface in
+    projective fourspace under the first adjunction map </s>
+    (firstAdjoint ).
