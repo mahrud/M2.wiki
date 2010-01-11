@@ -23,7 +23,9 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 *# Giving a finite-precision series, so giving a polynomial and a degree. This  allows the user to directly enter "x + O(x^3)".
 *# Giving a generating function. This allows the power series in x with coefficients i -> i!
 *# Giving a rational function. <s>[still to be implemented]</s> [This exists now].
- 
+*# (Another possibility) giving a function the computes the nth degree approximation of the series. This is essentially how we work with rational functions.
+
+
 * Notes-to-self:
 *# The end degree when a binary operation is used on two series  is min(MaxDegree1, MaxDegree2, max(ComputedDegree1, ComputedDegree2))
 *# we'll need to use something like Karatsuba Multiplication http://en.wikipedia.org/wiki/Karatsuba_algorithm

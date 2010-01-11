@@ -56,6 +56,9 @@ increased to 5, the second term will not need to be re-calculated.
         with coefficients i -\> i!
     3.  Giving a rational function. <s>\[still to be implemented\]</s>
         \[This exists now\].
+    4.  (Another possibility) giving a function the computes the nth
+        degree approximation of the series. This is essentially how we
+        work with rational functions.
 
 <!-- -->
 
