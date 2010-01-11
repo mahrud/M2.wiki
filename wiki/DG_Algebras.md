@@ -84,7 +84,8 @@ Some goals for the project during the remainder of the conference are:
 7.  torAlgebra
 8.  Can one write a function that determines if R is strong Golod or
     not? May not need DGAlgebras for this.
-9.  Trivial Massey operations on a DGAlgebra?
+9.  Can one write code to find a trivial Massey operation on a
+    DGAlgebra, should one exist?
 10. Given a trivial Massey operation on the homotopy fiber of a morphism
     R --\> S, construct the Golod resolution of k over R using this and
     the resolution of k over R

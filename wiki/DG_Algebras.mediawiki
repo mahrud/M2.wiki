@@ -30,7 +30,7 @@ Some goals for the project during the remainder of the conference are:
 # ekResolutionDGA (Eliahou-Kervaire resolution of a Borel ideal is a DGA by Peeva)
 # torAlgebra
 # Can one write a function that determines if R is strong Golod or not?  May not need DGAlgebras for this.
-# Trivial Massey operations on a DGAlgebra?
+# Can one write code to find a trivial Massey operation on a DGAlgebra, should one exist?
 # Given a trivial Massey operation on the homotopy fiber of a morphism R --> S, construct the Golod resolution of k over R using this and the resolution of k over R
 # Change A.algebra from a polynomial ring to a divided powers algebra.  Maybe rewrite how the code currently works to facilitate this change when it is ready.
 # Return the deviations (a-la Avramov in the Infinite Free Resolutions notes) of an input ring
