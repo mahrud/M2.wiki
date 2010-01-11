@@ -10,6 +10,7 @@ All simplicial complexes are assumed pure.  The working file is SimplicialDecomp
 
 # <s>isShelling: actually determine if it is a shelling.</s>
 # <s>shellingOrder: actually find a shelling order</s>
+# <s>Add tests for isShelling, isSimplex, hVector, isShellable</s>.
 # shellingOrder: Use a less naive approach!
 # Add the more general k-decomposability routine.
-# Add tests.
+# Add tests for the k-decomposability routines.
