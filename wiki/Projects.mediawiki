@@ -31,10 +31,6 @@
 *Franziska Hinkelmann
 *Samuel Lundqvist
 
-== [[Linear algebra, formal power series and improving NoetherNormalization and Depth]] == 
-*Bart Snapp
-*Li Li
-
 == [[Multiplicities, Derived Categories, Spectral Sequences]] == 
 *Jason McCullough
 *Manoj Kummini

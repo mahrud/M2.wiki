@@ -51,12 +51,6 @@ layout: wiki
 -   Franziska Hinkelmann
 -   Samuel Lundqvist
 
-[Linear algebra, formal power series and improving NoetherNormalization and Depth](/wiki/Linear_algebra,_formal_power_series_and_improving_NoetherNormalization_and_Depth "wikilink")
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
--   Bart Snapp
--   Li Li
-
 [Multiplicities, Derived Categories, Spectral Sequences](/wiki/Multiplicities,_Derived_Categories,_Spectral_Sequences "wikilink")
 ---------------------------------------------------------------------------------------------------------------------------
 
