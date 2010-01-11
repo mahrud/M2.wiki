@@ -66,5 +66,5 @@
 ==[[k-Decomposability of Simplicial Complexes]] ==
 *David Cook II
 
-==[[Quillen-Suslin algorithm]]
+==[[Quillen-Suslin algorithm]]==
 *Alexandra Seceleanu
