@@ -37,3 +37,4 @@ Things to add or change in NormalToricVarieties.m2
     -   isVeryAmple (René)
     -   polytope(divisor(List),NTV) (René)
     -   polytope NTV (René)
+    -   makeSimplicial
