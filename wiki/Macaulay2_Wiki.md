@@ -17,3 +17,7 @@ Workshops
 
 Projects
 --------
+
+Add your projects to this list, to inform the community of the future of
+Macaulay2 and to coordinate efforts with your colleagues around the
+world.

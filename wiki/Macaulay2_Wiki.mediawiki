@@ -6,3 +6,5 @@ This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].
 * [[MSRI2010 - Main Page]], MSRI workshop, January 8-12, 2010.
 
 == Projects ==
+
+Add your projects to this list, to inform the community of the future of Macaulay2 and to coordinate efforts with your colleagues around the world.
