@@ -1,4 +1,4 @@
-All simplicial complexes are assumed pure.
+All simplicial complexes are assumed pure.  The working file is SimplicialDecomposability.m2.
 
 == Goals ==
 

@@ -4,7 +4,8 @@ permalink: wiki/K-Decomposability_of_Simplicial_Complexes/
 layout: wiki
 ---
 
-All simplicial complexes are assumed pure.
+All simplicial complexes are assumed pure. The working file is
+SimplicialDecomposability.m2.
 
 Goals
 -----
