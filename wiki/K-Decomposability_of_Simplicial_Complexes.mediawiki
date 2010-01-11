@@ -2,12 +2,12 @@ All simplicial complexes are assumed pure.  The working file is SimplicialDecomp
 
 == Goals ==
 
-# Compute whether or not a simplicial complex is k-decomposable.
-# Compute whether or not a simplicial complex is shellable [(d-1)-decomposable].
 # Compute a shelling order of a shellable simplicial complex.
+# Compute whether or not a simplicial complex is shellable [(d-1)-decomposable].
+# Compute whether or not a simplicial complex is k-decomposable.
 
 == To Do ==
 
-# shellingOrder: actually find a shelling order
 # isShelling: actually determine if it is a shelling.
-# Add general k-decomposability routine.
+# shellingOrder: actually find a shelling order
+# Add the more general k-decomposability routine.
