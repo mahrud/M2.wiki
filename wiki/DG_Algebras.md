@@ -25,6 +25,8 @@ variables.
 2.  A.degreeList : A list of integers that gives the degrees of the
     variables.
 
+...
+
 Goal is to implement DG algebras of the form R<X> where X is a set of
 graded commutative variables and R is a ring. Once this is done, then
 proceed to compute a presentation of the algebra H(R<X>). Perhaps at
