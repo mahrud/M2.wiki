@@ -80,5 +80,8 @@ increased to 5, the second term will not need to be re-calculated.
     8.  What if people try to make a power series in (x-1)?
     9.  When we add or multiply things with lots of cached (but
         undisplayed) information,how much should actually be computed?
-
-"Features" include that \[1+O(1)\] + \[1+x+O(2)\] = \[2+O(1)\].
+    10. We really need the setDegree() for rational functions to utilize
+        all of the infrastructure we built, i.e. not re-calculate the
+        whole power series upon being asked to add one more term. Such
+        time-saving techniques are already implemented for all other
+        ways of creating series.
