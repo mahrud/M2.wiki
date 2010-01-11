@@ -24,10 +24,10 @@ Things to add or change in NormalToricVarieties.m2
 -   Documentation needed for
     -   halfspaces, (René)
     -   hyperplanes, (René)
-    -   stellarSubdivision, (Alexandra)
+    -   <s>stellarSubdivision</s>, (Alexandra)
     -   fan, (René)
-    -   isComplete, (Alexandra)
-    -   isPure, (Alexandra)
+    -   <s>isComplete</s>, (Alexandra)
+    -   <s>isPure</s>, (Alexandra)
     -   insertCone, (René)
     -   <s>normalToricVariety(Polyhedron/Fan), </s> (René)
     -   <s>isFano, </s> (René)
@@ -37,6 +37,6 @@ Things to add or change in NormalToricVarieties.m2
     -   isVeryAmple (René)
     -   polytope(divisor(List),NTV) (René)
     -   polytope NTV (René)
-    -   makeSimplicial
+    -   makeSimplicial (Alexandra)
     -   isProjective
     -   examples for dim(Cone,NTV)
