@@ -34,9 +34,9 @@ Things to add or change in NormalToricVarieties.m2
     -   <s>isCartier,</s> (René)
     -   <s>isQQCartier,</s> (René)
     -   <s>isAmple, </s> (René)
-    -   isVeryAmple (René)
-    -   polytope(divisor(List),NTV) (René)
-    -   polytope NTV (René)
+    -   <s>isVeryAmple</s> (René)
+    -   <s>polytope(divisor(List),NTV)</s> (René)
+    -   <s>polytope NTV</s> (René)
     -   <s>makeSimplicial</s> (Alexandra)
     -   isProjective
     -   <s>examples for dim(Cone,NTV)</s>(Alexandra)
