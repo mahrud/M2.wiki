@@ -12,6 +12,9 @@ There are three good ways (1-4) to avoid doing this --- and one (5) that isn't e
 # use apply --- this has some reasonable garbage collection and reuse of memory, but is not quite as fast as list with for, for example <br>apply(10000, i -> i+1)<br>
 # use a "lisp" approach --- This is not the fastest and as it gets larger you could overflow the stack the way this is being executed, so this is not ideal. <br> x = ();  for i to 10 do (x = (x,i);) length deepSplice x  <br>
 
+
+= lists vs. sequences =
+
 * Sequences are designed to be fast for input to functions while lists are designed to be fast for applying functions to the list.  
 
 Some good commands for working with sequences and lists to remove nesting.  
