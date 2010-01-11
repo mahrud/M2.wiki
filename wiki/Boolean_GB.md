@@ -48,13 +48,13 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 
 -   write a functional test, input list of polynomials, output Gröbner
     Basis
--   write a test for SPolynomials
-    1.  for FPs
-    2.  for not FPs
+-   <s>write a test for SPolynomials</s>
+    1.  <s>for FPs</s>
+    2.  <s>for not FPs</s>
 -   in BuchbergerForBrp.m2
     1.  <s>HashTable for list of GB Polynomials</s>
-    2.  SPolynomial Computation
-    3.  Reduce of S via G
+    2.  <s>SPolynomial Computation</s>
+    3.  <s>Reduce of S via G</s>
     4.  Minimize G
 -   <s>Generate HTML Documentation</s>
 -   remove brpOR because it's the same as multiplication

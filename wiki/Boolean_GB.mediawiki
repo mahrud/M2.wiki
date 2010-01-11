@@ -29,13 +29,13 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 
 '''Next Steps'''
 * write a functional test, input list of polynomials, output Gröbner Basis
-* write a test for SPolynomials
-*# for FPs
-*# for not FPs
+* <s>write a test for SPolynomials</s>
+*# <s>for FPs</s>
+*# <s>for not FPs</s>
 * in BuchbergerForBrp.m2
 *# <s>HashTable for list of GB Polynomials</s>
-*# SPolynomial Computation
-*# Reduce of S via G
+*# <s>SPolynomial Computation</s>
+*# <s>Reduce of S via G</s>
 *# Minimize G
 * <s>Generate HTML Documentation</s>
 * remove brpOR because it's the same as multiplication
