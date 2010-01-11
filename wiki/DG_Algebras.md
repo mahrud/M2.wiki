@@ -17,7 +17,9 @@ A DGAlgebra is a HashTable with the following keys:
     have an underlying algebra that is a (graded commutative) polynomial
     ring.
 
-` This means that A.algebra is the tensor product of the exterior algebra on the set of odd variables and the symmetric algebra on the set of even variables.`
+This means that A.algebra is the tensor product of the exterior algebra
+on the set of odd variables and the symmetric algebra on the set of even
+variables.
 
 1.  A.diff : A list that describes the differential of the variables.
 2.  A.degreeList : A list of integers that gives the degrees of the

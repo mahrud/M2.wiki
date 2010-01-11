@@ -6,7 +6,7 @@ Some major steps have been made in producing a basic DG Algebra object.  A DGAlg
 
 # A.ring       : The ring over which you are defining the DG Algebra.
 # A.algebra    : The underlying algebra.  Currently, a DG algebra must have an underlying algebra that is a (graded commutative) polynomial ring.
-  This means that A.algebra is the tensor product of the exterior algebra on the set of odd variables and the symmetric algebra on the set of even variables.
+This means that A.algebra is the tensor product of the exterior algebra on the set of odd variables and the symmetric algebra on the set of even variables.
 # A.diff       : A list that describes the differential of the variables.
 # A.degreeList : A list of integers that gives the degrees of the variables.
 
