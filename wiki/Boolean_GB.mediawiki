@@ -39,6 +39,9 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 *# Minimize G
 * Generate HTML Documentation
 
+''' Optimizing the M2 code (perhaps not necessary since we plan to put the code in the engine)'''
+* Use MutableHashTables instead of Lists for representing polynomials.
+
 ==Mathematical background==
 
 The variety of an arbitrary ideal I of F_p[x_1,...,x_n] may contain non-rational points. But the variety of 

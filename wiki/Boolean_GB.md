@@ -58,6 +58,11 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     4.  Minimize G
 -   Generate HTML Documentation
 
+*' Optimizing the M2 code (perhaps not necessary since we plan to put
+the code in the engine)*'
+
+-   Use MutableHashTables instead of Lists for representing polynomials.
+
 Mathematical background
 -----------------------
 
