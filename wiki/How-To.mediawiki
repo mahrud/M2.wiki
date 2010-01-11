@@ -4,22 +4,20 @@
 
 x = new HashTable from {a => 4, 6 => a}
 
-The most low level way to get items from the hash table is using #
+The most low level way to get items from the hash table is using #<br>
 
-x#a
-x#6
-x#7
-x#?7
+x#a<br>
+x#6<br>
+x#7<br>
+x#?7<br>
 
 x_6 does returns an error, but if working with a ring there is a high level operation that uses _ to return a generator.  This is high level, so others are welcome implement using this.  
 
 On the other hand . is low level like # and the difference is that what ever comes to the right of . is NOT executed -- it takes the information as a symbol, where as with # what ever comes to the right of # is evaluated.  For example, 
 
+x#a === x#(symbol a) 
 
-
-x.a use as key the symbol whose name 
-
-# takes value
+will always return true, where as x.a is not the same as x.(symbol a) since symbol a is not executed.  The key is the execution.  
 
 === For Packages: Tests vs. examples given in the documentation ===
 

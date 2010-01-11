@@ -11,10 +11,11 @@ Monday, January 10, 2010
 
 x = new HashTable from {a =\> 4, 6 =\> a}
 
-The most low level way to get items from the hash table is using \#
-
-x\#a x\#6 x\#7 x\#?7
-
+The most low level way to get items from the hash table is using \#  
+x\#a  
+x\#6  
+x\#7  
+x\#?7  
 x\_6 does returns an error, but if working with a ring there is a high
 level operation that uses \_ to return a generator. This is high level,
 so others are welcome implement using this.
@@ -24,9 +25,10 @@ ever comes to the right of . is NOT executed -- it takes the information
 as a symbol, where as with \# what ever comes to the right of \# is
 evaluated. For example,
 
-x.a use as key the symbol whose name
+x\#a === x\#(symbol a)
 
-1.  takes value
+will always return true, where as x.a is not the same as x.(symbol a)
+since symbol a is not executed. The key is the execution.
 
 ### For Packages: Tests vs. examples given in the documentation
 
