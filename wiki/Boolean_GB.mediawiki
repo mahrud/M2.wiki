@@ -33,11 +33,12 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 *# for FPs
 *# for not FPs
 * in BuchbergerForBrp.m2
-*# HashTable for list of GB Polynomials
+*# <s>HashTable for list of GB Polynomials</s>
 *# SPolynomial Computation
 *# Reduce of S via G
 *# Minimize G
-* Generate HTML Documentation
+* <s>Generate HTML Documentation</s>
+* remove brpOR because it's the same as multiplication
 
 ''' Optimizing the M2 code (perhaps not necessary since we plan to put the code in the engine)'''
 * Use MutableHashTables instead of Lists for representing polynomials.

@@ -52,11 +52,12 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     1.  for FPs
     2.  for not FPs
 -   in BuchbergerForBrp.m2
-    1.  HashTable for list of GB Polynomials
+    1.  <s>HashTable for list of GB Polynomials</s>
     2.  SPolynomial Computation
     3.  Reduce of S via G
     4.  Minimize G
--   Generate HTML Documentation
+-   <s>Generate HTML Documentation</s>
+-   remove brpOR because it's the same as multiplication
 
 *' Optimizing the M2 code (perhaps not necessary since we plan to put
 the code in the engine)*'
