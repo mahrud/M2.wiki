@@ -69,12 +69,15 @@ are marked below with a \* on the DGAlgebra argument.
     ring defined over the residue field of A.ring, and it has an entry
     in its cache that gives you the actual cycles in the DGAlgebra A
     that correspond to the variables in the presentation.
+9.  homologyAlgebra(\*DGAlgebra) := (A) -\> If the generators of
+    A.algebra are all in odd degrees, then this command computes all
+    generators and relations of the homology algebra without having to
+    specify the degrees of the generators and relations.
 
 Some goals for the project during the remainder of the conference are:
 
 1.  Cache the differentials.
-2.  Finish the code that computes the whole homology algebra of a
-    DGAlgebra provided all the generators of A are in odd degrees.
+2.  toComplex function
 3.  Write a boolean function that returns whether the multiplication of
     H(A) is trivial or not.
 4.  tateResolutionDGA

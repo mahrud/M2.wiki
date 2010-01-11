@@ -20,10 +20,11 @@ Some methods that have been implemented are given below.  It is worth mentioning
 # polyHomology(DGAlgebra,ZZ) := (A,N) ->  Returns the Nth degree homology of the input DGAlgebra A.
 # representativeCycles(DGAlgebra,ZZ) := (A,N) -> Finds a set of cycles in degree N that generate the Nth homology as an A.ring module.
 # homologyAlgebra(*DGAlgebra,ZZ,ZZ) := (A,genDegreeLimit,relDegreeLimit) -> By the Leibniz rule, the cycles of the DGAlgebra Z(A) is a subring of A, and the boundaries B(A) of A are a DG Ideal of Z(A).  Therefore, the homology H(A) carries the structure of a graded algebra.  This routine finds (part of a) presentation of H(A) by finding all its algebra generators up to degree genDegreeLimit and (necessarily homogeneous) relations up to degree relDegreeLimit.  The result is a quotient of a polynomial ring defined over the residue field of A.ring, and it has an entry in its cache that gives you the actual cycles in the DGAlgebra A that correspond to the variables in the presentation.
+# homologyAlgebra(*DGAlgebra) := (A) -> If the generators of A.algebra are all in odd degrees, then this command computes all generators and relations of the homology algebra without having to specify the degrees of the generators and relations.
 
 Some goals for the project during the remainder of the conference are:
 # Cache the differentials.
-# Finish the code that computes the whole homology algebra of a DGAlgebra provided all the generators of A are in odd degrees.
+# toComplex function
 # Write a boolean function that returns whether the multiplication of H(A) is trivial or not.
 # tateResolutionDGA
 # taylorResolutionDGA
