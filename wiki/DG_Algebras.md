@@ -4,10 +4,10 @@ permalink: wiki/DG_Algebras/
 layout: wiki
 ---
 
-A DG Algebra is simply a (nonnegatively Z-graded) algebra A, together
-with a map d : A --\> A of degree -1 that satisfies the Leibniz rule.
-The prototypical example that arises in commutative algebra is the
-Koszul complex of a set of elements in a ring.
+A differential graded (DG) Algebra is simply a (nonnegatively Z-graded)
+algebra A, together with a map d : A --\> A of degree -1 that satisfies
+the Leibniz rule. The prototypical example that arises in commutative
+algebra is the Koszul complex of a set of elements in a ring.
 
 Some major steps have been made in producing a basic DG Algebra object.
 A DGAlgebra is a HashTable with the following keys:
@@ -31,18 +31,31 @@ Some methods that have been implemented are given below. It is worth
 mentioning that many of the below examples are only guaranteed to work
 when $H\_0(A)$ is the residue field of A.ring.
 
-1.  koszulAlgebraDGA(Ring) : Returns the Koszul complex of a set of
-    generators of the maximal ideal as a DGAlgebra.
-2.  koszulAlgebra(Ideal) : The same, but for a set of generators of an
-    ideal.
-3.  killCycles(DGAlgebra) : Options are StartDegree and EndDegree,
-    defaulted to 1 and -1 respectively. The function starts looking at
-    StartDegree for the first degree thereafter with nontrivial
-    homology. Then a set of variables are added in one degree higher,
-    and the differential on these new variables is defined to be a set
-    of cycles that generate the homology as a vector space. This process
-    is continued up until the EndDegree(if EndDegree is -1, then
-    EndDegree = StartDegree).
+1.  koszulAlgebraDGA(Ring) := (R) -\> Returns the Koszul complex of a
+    set of generators of the maximal ideal of R as a DGAlgebra.
+2.  koszulAlgebra(Ideal) := (I) -\> The same, but for a set of
+    generators of an ideal.
+3.  killCycles(DGAlgebra) := (A) -\> Options are StartDegree and
+    EndDegree, defaulted to 1 and -1 respectively. The function starts
+    looking at StartDegree for the first degree thereafter with
+    nontrivial homology. Then a set of variables are added in one degree
+    higher, and the differential on these new variables is defined to be
+    a set of cycles that generate the homology as a vector space. The
+    resulting DGAlgebra will no longer have homology in this degree,but
+    the homology may have (and often will have) changed in higher
+    degrees. This process is continued up until the EndDegree(if
+    EndDegree is -1, then EndDegree = StartDegree).
+4.  adjoinVariables(DGAlgebra,List) := (A, cycleList) -\> Adds new
+    variables of the correct degree whose differential is given by
+    cycleList.
+5.  acyclicClosure(Ring,ZZ) := (R,N) -\> Produces a minimal free
+    resolution of R up to homological degree N that has a structure of a
+    DG algebra. It is computed by applications of the killCycles command
+    on the successive outputs of koszulComplexDGA(R)
+6.  polyHomology(DGAlgebra,ZZ) := (A,N) -\> Returns the Nth degree
+    homology of the input DGAlgebra A.
+7.  representativeCycles(DGAlgebra,ZZ) := (A,N) -\> Finds a set of
+    cycles in degree n s
 
 Goal is to implement DG algebras of the form R<X> where X is a set of
 graded commutative variables and R is a ring. Once this is done, then
