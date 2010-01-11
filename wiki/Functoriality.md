@@ -42,3 +42,9 @@ and Tor should now both be able to take maps. Things to do:
 
 **ExtFunctor** is getting completed finally, one of Chris' ongoing
 projects.
+
+Sunday
+------
+
+These people spent all of Sunday on [Power
+Series](/wiki/Power_Series "wikilink").
