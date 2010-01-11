@@ -74,7 +74,7 @@ increased to 5, the second term will not need to be re-calculated.
     4.  Equality-test a la floating-point numbers. Floating-point
         numbers are == if they agree up to the precision of the
         least-precise number. 1.1 == 1.134
-    5.  Negation
+    5.  <s>Negation</s>
     6.  Inverse
     7.  Division
     8.  What if people try to make a power series in (x-1)?

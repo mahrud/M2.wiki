@@ -33,7 +33,7 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 *# <s>Addition</s>
 *# <s>Multiplication</s>
 *# Equality-test a la floating-point numbers. Floating-point numbers are == if they agree up to the precision of the least-precise number. 1.1 == 1.134
-*# Negation
+*# <s>Negation</s>
 *# Inverse
 *# Division
 *# What if people try to make a power series in (x-1)?
