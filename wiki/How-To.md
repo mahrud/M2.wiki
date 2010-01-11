@@ -33,8 +33,7 @@ isn't exceptional.
     so this is not ideal.  
     x = (); for i to 10 do (x = (x,i);) length deepSplice x  
 
-lists vs. sequences
-===================
+### lists vs. sequences
 
 -   Sequences are designed to be fast for input to functions while lists
     are designed to be fast for applying functions to the list.
