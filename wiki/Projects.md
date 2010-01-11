@@ -101,3 +101,7 @@ layout: wiki
 -------------------------------------------------------------------------------------------------
 
 -   David Cook II
+
+==[Quillen-Suslin algorithm](/wiki/Quillen-Suslin_algorithm "wikilink")
+
+-   Alexandra Seceleanu
