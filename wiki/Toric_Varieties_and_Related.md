@@ -38,3 +38,5 @@ Things to add or change in NormalToricVarieties.m2
     -   polytope(divisor(List),NTV) (René)
     -   polytope NTV (René)
     -   makeSimplicial
+    -   isProjective
+    -   examples for dim(Cone,NTV)
