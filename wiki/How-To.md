@@ -7,6 +7,8 @@ layout: wiki
 Monday, January 10, 2010
 ------------------------
 
+### different methods for building sequences
+
 x = {}; for i to 10 do x = append(x,i); x
 
 This is o.k. for lists of length 5-10, but for 100 or 1000 it gets
