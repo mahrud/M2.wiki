@@ -19,25 +19,13 @@ isn't exceptional.
 1.  Use a mutable list: x = new MutableList; x\#10000 = null; for i to
     10000 do x\#i = i; This makes a mutable list of size 10000 and then
     places the entries into the list.
-
-<!-- -->
-
-1.  use the list command with for: length for i to 10000 list i
-
-<!-- -->
-
-1.  use a mutable hash table: x = new MutableHashTable; for i to 10000
+2.  use the list command with for: length for i to 10000 list i
+3.  use a mutable hash table: x = new MutableHashTable; for i to 10000
     do x\#i = i; length keys x
-
-<!-- -->
-
-1.  use apply --- this has some reasonable garbage collection and reuse
+4.  use apply --- this has some reasonable garbage collection and reuse
     of memory, but is not quite as fast as list with for, for example:
     apply(10000, i -\> i+1)
-
-<!-- -->
-
-1.  use a "lisp" approach --- This is not the fastest and as it gets
+5.  use a "lisp" approach --- This is not the fastest and as it gets
     larger you could overflow the stack the way this is being executed,
     so this is not ideal: x = (); for i to 10 do (x = (x,i);) length
     deepSplice x
