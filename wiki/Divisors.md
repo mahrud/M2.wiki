@@ -13,6 +13,7 @@ The following things are already done:
 -   linear Equivalence
 -   effective
 -   caonicalDivisor
+-   lineBundleFromDivisor
 
 These things should be done:
 
@@ -23,3 +24,8 @@ These things should be done:
 -   **degree**: degree of divisors
 -   **computation of intersection numbers**: compute intersection
     numbers
+-   **Kodaira-dimension** compute the Kodaira-dimension of a nonsingular
+    projective variety
+-   **Ampleness** Check if a divisor is (very) ample
+-   very ambitious: **Divisor class group** find out something about the
+    divisor class group of a given variety
