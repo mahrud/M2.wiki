@@ -53,7 +53,7 @@ New things we have realized we need:
  
 * We need to fix the makeCompatible function -- we should never grow a function to perform operations on it; if anything we should shrink them. Computations should not be done which will have their results non-displayed.
 
-=== To see inside a FunctionClosure ===
+'''To see inside a FunctionClosure'''
 * g = i -> j -> k -> (i,j,k)
 * (g 4) 5
 * code oo
@@ -70,3 +70,9 @@ New things we have realized we need:
 *# When we add or multiply things with lots of cached (but undisplayed) information,how much should actually be computed? ------- we need to fix this
 *# <s>We really need the setDegree() for rational functions to utilize all of the infrastructure we built, i.e. not re-calculate the whole power series upon being asked to add one more term. Such time-saving techniques are already implemented for all other ways of creating series.</s>
 *# <s>Accessor for polynomial</s>
+*# QQ + Series; QQ * Series
+
+A lot of success today. Inverses, Rational Functions, Sums, Products, etc. and interfacing with ring elements. We have a couple design things to do:
+* A constructor that recomputes the entire series every time it grows: convenient for the user but wasteful and very recomputey. Should it be included?
+* A constructor that takes as input Function: (polynomial,degree) -> polynomial, so that the user can tell us how to recursively give us the "next term" of a series. This allows them to give bad input, for instance they could try to add 2 + 1 + 1/2 + 1/4 against our will.
+* We need to fix how sums work with finite-precision series (they pass along nonsense information in theirpolynomial, which will never be accessed anyway, but it shouldn't be there)
