@@ -29,13 +29,14 @@ A DGAlgebra is a HashTable with the following keys:
 
 Some methods that have been implemented are given below. It is worth
 mentioning that many of the below examples are only guaranteed to work
-when H\_0(A) is the residue field of A.ring.
+when H\_0(A) is the residue field of A.ring. Those that have this caveat
+are marked below with a \* on the DGAlgebra argument.
 
 1.  koszulAlgebraDGA(Ring) := (R) -\> Returns the Koszul complex of a
     set of generators of the maximal ideal of R as a DGAlgebra.
 2.  koszulAlgebra(Ideal) := (I) -\> The same, but for a set of
     generators of an ideal.
-3.  killCycles(DGAlgebra) := (A) -\> Options are StartDegree and
+3.  killCycles(\*DGAlgebra) := (A) -\> Options are StartDegree and
     EndDegree, defaulted to 1 and -1 respectively. The function starts
     looking at StartDegree for the first degree thereafter with
     nontrivial homology. Then a set of variables are added in one degree
@@ -55,7 +56,49 @@ when H\_0(A) is the residue field of A.ring.
 6.  polyHomology(DGAlgebra,ZZ) := (A,N) -\> Returns the Nth degree
     homology of the input DGAlgebra A.
 7.  representativeCycles(DGAlgebra,ZZ) := (A,N) -\> Finds a set of
-    cycles in degree n s
+    cycles in degree N that generate the Nth homology as an A.ring
+    module.
+8.  homologyAlgebra(DGAlgebra,ZZ,ZZ) :=
+    (A,genDegreeLimit,relDegreeLimit) -\> By the Leibniz rule, the
+    cycles of the DGAlgebra Z(A) is a subring of A, and the boundaries
+    B(A) of A are a DG Ideal of Z(A). Therefore, the homology H(A)
+    carries the structure of a graded algebra. This routine finds (part
+    of a) presentation of H(A) by finding all its algebra generators up
+    to degree genDegreeLimit and (necessarily homogeneous) relations up
+    to degree relDegreeLimit. The result is a quotient of a polynomial
+    ring defined over the residue field of A.ring, and it has an entry
+    in its cache that gives you the actual cycles in the DGAlgebra A
+    that correspond to the variables in the presentation.
+
+Some goals for the project during the remainder of the conference are:
+
+1.  Cache the differentials.
+2.  Finish the code that computes the whole homology algebra of a
+    DGAlgebra provided all the generators of A are in odd degrees.
+3.  Write a boolean function that returns whether the multiplication of
+    H(A) is trivial or not.
+4.  tateResolutionDGA
+5.  taylorResolutionDGA
+6.  ekResolutionDGA (Eliahou-Kervaire resolution of a Borel ideal is a
+    DGA by Peeva)
+7.  torAlgebra
+8.  Can one write a function that determines if R is strong Golod or
+    not? May not need DGAlgebras for this.
+9.  Trivial Massey operations on a DGAlgebra?
+10. Given a TMO on the homotopy fiber of a morphism R --\> S, construct
+    the Golod resolution of k over R using this and the resolution of k
+    over R
+11. Change A.algebra from a polynomial ring to a divided powers algebra.
+    Maybe rewrite how the code currently works to facilitate this change
+    when it is ready.
+12. Return the deviations (a-la Avramov in the Infinite Free Resolutions
+    notes) of an input ring
+13. Currently, if the ring is graded, that information is ignored in all
+    the calculations. I would like to keep track of this eventually to
+    get finer invariants; Notably the generators in the polynomial ring
+    will have a bigrading: one from the homological degree, and the
+    grading induced from the input ring.
+14. Documentation!
 
 Goal is to implement DG algebras of the form R<X> where X is a set of
 graded commutative variables and R is a ring. Once this is done, then
