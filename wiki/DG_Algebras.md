@@ -58,7 +58,7 @@ are marked below with a \* on the DGAlgebra argument.
 7.  representativeCycles(DGAlgebra,ZZ) := (A,N) -\> Finds a set of
     cycles in degree N that generate the Nth homology as an A.ring
     module.
-8.  homologyAlgebra(DGAlgebra,ZZ,ZZ) :=
+8.  homologyAlgebra(\*DGAlgebra,ZZ,ZZ) :=
     (A,genDegreeLimit,relDegreeLimit) -\> By the Leibniz rule, the
     cycles of the DGAlgebra Z(A) is a subring of A, and the boundaries
     B(A) of A are a DG Ideal of Z(A). Therefore, the homology H(A)
