@@ -37,5 +37,6 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 *# Inverse
 *# Division
 *# What if people try to make a power series in (x-1)?
+*# When we add or multiply things with lots of cached (but undisplayed) information,how much should actually be computed?
 
 "Features" include that [1+O(1)] + [1+x+O(2)] = [2+O(1)].
