@@ -425,3 +425,4 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday AM
+    -   David Cook --- (pure) k-Decomposability
