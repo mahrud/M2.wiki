@@ -105,6 +105,13 @@ New things we have realized we need:
     it. Since we have gone out of the way to avoid finding extra terms
     of series whenever we can, the formulas for such things can even
     involve serious computations.
+    1.  Note: This is currently implemented as function(ZZ) -\>
+        polynomial. Such a function could in theory keep track of the
+        previous polynomial itself (via caching), this might be what we
+        demand.
+
+<!-- -->
+
 -   We need to fix the makeCompatible function -- we should never grow a
     function to perform operations on it; if anything we should shrink
     them. Computations should not be done which will have their results
