@@ -69,6 +69,9 @@ Hence S(x_i^2 + x_i, f) reduces to gx_i + g with respect to x_i^2 + x_i and f. (
 So as soon as we encounter an S-polynomial which involves a field polynomial, we perform this substitution rule. Notice that we have a reduction to zero in the case when 
 g = 0 in the decomposition.
 
+Important: It is not the S-polynomial of S(x_i^2 + x_i, fx_i +g) that equals gx_i +g, it is a partial 
+''reduction'' of an S-polynomial which equals gx_i +g.
+
 '''How to perform multiplication efficiently (important for the upcoming C-implementation)'''
 
 Keeping the monomials in a polynomial sorted during a Gröbner basis computation is important. 
