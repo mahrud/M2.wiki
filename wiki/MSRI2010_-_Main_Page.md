@@ -49,7 +49,7 @@ Dinner reservations
     January 11, at the [Wood Tavern](http://www.woodtavern.net/), which
     is about a 20 minute walk from the Rose Garden. Bouillabaisse is on
     the menu. Sign up here by Sunday: Dan Grayson, Bill Furnish, Florian
-    Geiss, ...
+    Geiss, Andrey Novoseltsev, ...
 
 The participants
 ----------------
