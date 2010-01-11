@@ -45,3 +45,4 @@ layout: wiki
     9-generator presentation (with no relations.)
 
 -   **`Implement`` ``a`` ``type`` ``Divisor`**` `
+    `(this is done in the package Divisor.m2 (Florian and Krishna) )`

@@ -26,5 +26,7 @@ larger than expected module generating set". This is a module of rank 9, given w
 
 <li>
  '''Implement a type Divisor''' 
+
+ (this is done in the package Divisor.m2 (Florian and Krishna) )
 </li>
 </ul>
