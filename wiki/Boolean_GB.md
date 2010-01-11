@@ -111,7 +111,7 @@ polynomial, we perform this substitution rule. Notice that we have a
 reduction to zero in the case when g = 0 in the decomposition.
 
 Important: It is not the S-polynomial of S(x\_i^2 + x\_i, fx\_i +g) that
-equals gx\_i +g, it is a "partial reduction'' of an S-polynomial which
+equals gx\_i +g, it is a *partial reduction* of an S-polynomial which
 equals gx\_i +g.
 
 **How to perform multiplication efficiently (important for the upcoming
