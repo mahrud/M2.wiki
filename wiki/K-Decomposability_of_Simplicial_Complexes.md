@@ -18,6 +18,7 @@ Goals
 To Do
 -----
 
-1.  isShelling: actually determine if it is a shelling.
-2.  shellingOrder: actually find a shelling order
-3.  Add the more general k-decomposability routine.
+1.  <s>isShelling: actually determine if it is a shelling.</s>
+2.  <s>shellingOrder: actually find a shelling order</s>
+3.  shellingOrder: Use a less naive approach!
+4.  Add the more general k-decomposability routine.
