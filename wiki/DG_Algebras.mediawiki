@@ -10,7 +10,7 @@ Some major steps have been made in producing a basic DG Algebra object.  A DGAlg
 # A.degreeList : A list of integers that gives the degrees of the variables.
 # A.cache      : Some items will be cached after they are computed.  The homologies are all that are cached at this time, but the differentials will soon be cached as well.
 
-Some methods that have been implemented are given below.  It is worth mentioning that many of the below examples are only guaranteed to work when $H_0(A)$ is the residue field of A.ring.
+Some methods that have been implemented are given below.  It is worth mentioning that many of the below examples are only guaranteed to work when <math>H_0(A)</math> is the residue field of A.ring.
 
 # koszulAlgebraDGA(Ring) := (R) -> Returns the Koszul complex of a set of generators of the maximal ideal of R as a DGAlgebra.
 # koszulAlgebra(Ideal) := (I) -> The same, but for a set of generators of an ideal.
