@@ -8,8 +8,8 @@ layout: wiki
 
 -   <s>covering relations(andrew)</s>
 -   <s>drop elements from a poset (andrew)</s>
--   induced poset(manoj) -- needs a fix!
--   hasse diagrams and get it to work with graphs package
+-   <s>induced poset(manoj, sonja) -- needs a fix!</s>
+-   <s>hasse diagrams and get it to work with graphs package(sonja)</s>
 -   <s>mobius function(kristine, manoj)</s>
 -   <s>intervals of posets(sonja)</s> -- <s>closed intervals/open
     intervals(kristine)</s>
