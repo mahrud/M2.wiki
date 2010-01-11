@@ -63,3 +63,6 @@
 *Bart Snapp
 *Chris Cunningham
 *Li Li
+
+==[[k-Decomposability of Simplicial Complexes]] ==
+*David Cook II
