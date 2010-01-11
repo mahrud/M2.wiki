@@ -42,3 +42,11 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 *# When we add or multiply things with lots of cached (but undisplayed) information,how much should actually be computed?
 *# We really need the setDegree() for rational functions to utilize all of the infrastructure we built, i.e. not re-calculate the whole power series upon being asked to add one more term. Such time-saving techniques are already implemented for all other ways of creating series.
 *# Accessor for polynomial
+
+== Monday ==
+
+Good morning!
+
+New things we have realized we need:
+* A constructor for power series that allows the user to input simply a function (polynomial -> polynomial) which takes a polynomial approximation for their power series and computes one more term for it. Since we have gone out of the way to avoid finding extra terms of series whenever we can, the formulas for such things can even involve serious computations.
+* We need to fix the makeCompatible function -- we should never grow a function to perform operations on it; if anything we should shrink them. Computations should not be done which will have their results non-displayed.

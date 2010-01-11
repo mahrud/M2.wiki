@@ -91,3 +91,21 @@ increased to 5, the second term will not need to be re-calculated.
         time-saving techniques are already implemented for all other
         ways of creating series.
     11. Accessor for polynomial
+
+Monday
+------
+
+Good morning!
+
+New things we have realized we need:
+
+-   A constructor for power series that allows the user to input simply
+    a function (polynomial -\> polynomial) which takes a polynomial
+    approximation for their power series and computes one more term for
+    it. Since we have gone out of the way to avoid finding extra terms
+    of series whenever we can, the formulas for such things can even
+    involve serious computations.
+-   We need to fix the makeCompatible function -- we should never grow a
+    function to perform operations on it; if anything we should shrink
+    them. Computations should not be done which will have their results
+    non-displayed.
