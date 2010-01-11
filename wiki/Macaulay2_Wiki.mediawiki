@@ -1,6 +1,8 @@
-This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2] and its workshops.
+This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].
 
 == Workshops ==
 
 * [[AIM2009 - Main Page]], AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.
 * [[MSRI2010 - Main Page]], MSRI workshop, January 8-12, 2010.
+
+== Projects ==

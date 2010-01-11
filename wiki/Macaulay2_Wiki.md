@@ -4,8 +4,7 @@ permalink: wiki/Macaulay2_Wiki/
 layout: wiki
 ---
 
-This wiki is dedicated to [Macaulay 2](http://Macaulay2.com/) and its
-workshops.
+This wiki is dedicated to [Macaulay 2](http://Macaulay2.com/).
 
 Workshops
 ---------
@@ -15,3 +14,6 @@ Workshops
     26-30, 2009.
 -   [MSRI2010 - Main Page](/wiki/MSRI2010_-_Main_Page "wikilink"), MSRI
     workshop, January 8-12, 2010.
+
+Projects
+--------
