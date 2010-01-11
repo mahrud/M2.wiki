@@ -4,8 +4,8 @@ permalink: wiki/Constructing_Surfaces/
 layout: wiki
 ---
 
-Things to do in NormalToricVarieties.m2
----------------------------------------
+Things to do in SurfacesInP4.m2
+-------------------------------
 
 -   <s> Write a function to compute the hilbert polynomial of the ideal
     of the surface from its hilbert polynomial </s>
