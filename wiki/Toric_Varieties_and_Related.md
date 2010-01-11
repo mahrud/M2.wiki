@@ -25,4 +25,4 @@ Things to add or change in NormalToricVarieties.m2
     isComplete, isPure, insertCone, normalToricVariety(Polyhedron)
 -   <s>give the option to let the user choose the variables of ring
     NTV</s> -\> My bad, already possible as an option for
-    normalToricVariety
+    normalToricVariety (René)
