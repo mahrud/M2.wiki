@@ -37,7 +37,7 @@ Things to add or change in NormalToricVarieties.m2
     -   isVeryAmple (René)
     -   polytope(divisor(List),NTV) (René)
     -   polytope NTV (René)
-    -   makeSimplicial (Alexandra)
+    -   <s>makeSimplicial</s> (Alexandra)
     -   isProjective
     -   <s>examples for dim(Cone,NTV)</s>(Alexandra)
 -   Add a function that takes a polytope and returns the normal toric
