@@ -109,3 +109,9 @@ New things we have realized we need:
     function to perform operations on it; if anything we should shrink
     them. Computations should not be done which will have their results
     non-displayed.
+
+### To see inside a FunctionClosure
+
+-   g = i -\> j -\> k -\> (i,j,k)
+-   (g 4) 5
+-   code oo
