@@ -25,7 +25,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 ==The participants==
 
-* [mailto:arnoldea@math.jmu.edu Elizabeth Arnold]
+* [http://www.math.jmu.edu/~arnoldea Elizabeth Arnold]
 * [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]
 * [mailto:daffyd@math.berkeley.edu David Berlekamp]
 * [mailto:aboocher@gmail.com Adam Boocher]

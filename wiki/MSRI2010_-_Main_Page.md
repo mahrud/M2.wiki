@@ -54,7 +54,7 @@ Dinner reservations
 The participants
 ----------------
 
--   [Elizabeth Arnold](mailto:arnoldea@math.jmu.edu)
+-   [Elizabeth Arnold](http://www.math.jmu.edu/~arnoldea)
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
 -   [David Berlekamp](mailto:daffyd@math.berkeley.edu)
 -   [Adam Boocher](mailto:aboocher@gmail.com)
