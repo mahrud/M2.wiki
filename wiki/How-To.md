@@ -7,6 +7,27 @@ layout: wiki
 Monday, January 10, 2010
 ------------------------
 
+### hash tables, dot, underscore, sharp
+
+x = new HashTable from {a =\> 4, 6 =\> a}
+
+The most low level way to get items from the hash table is using \#
+
+x\#a x\#6 x\#7 x\#?7
+
+x\_6 does returns an error, but if working with a ring there is a high
+level operation that uses \_ to return a generator. This is high level,
+so others are welcome implement using this.
+
+On the other hand . is low level like \# and the difference is that what
+ever comes to the right of . is NOT executed -- it takes the information
+as a symbol, where as with \# what ever comes to the right of \# is
+evaluated. For example,
+
+x.a use as key the symbol whose name
+
+1.  takes value
+
 ### For Packages: Tests vs. examples given in the documentation
 
 All packages should have tests given using the function assert, example:
@@ -20,6 +41,8 @@ FirstPackage\#"test values" etc.
 In contrast, examples in the documentation should help users make use of
 the functions in the package. They should be illustrative and include
 text saying something about why that example is included.
+
+You could also go to the web help and look at the source code.
 
 ### seeing into functions
 
