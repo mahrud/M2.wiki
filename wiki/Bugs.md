@@ -23,3 +23,7 @@ layout: wiki
 ` o17 : R`  
 ` i18 : x^(2^64)`  
 ` stdio:17:2:(3):[0]: error: exponent too large`
+
+1.  When at a debug level input prompt (such as "ii1 : ", etc) and one
+    asks for "help RingElement", an error occurs. Other types are not
+    similarly afflicted.
