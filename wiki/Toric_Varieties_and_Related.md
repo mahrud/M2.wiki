@@ -21,6 +21,19 @@ Things to add or change in NormalToricVarieties.m2
     maximum order with respect to the quotient group of the ambient
     lattice mod the lattice spanned by the rays of a cone</s>
     (Alexandra)
--   Documentation needed for halfspaces, stellarSubdivision, fan,
-    isComplete, isPure, insertCone, normalToricVariety(Polyhedron), is
-    Fano, isCartier, isQQCartier, isAmple, isVeryAmple
+-   Documentation needed for
+    -   halfspaces,
+    -   hyperplanes,
+    -   stellarSubdivision,
+    -   fan,
+    -   isComplete,
+    -   isPure,
+    -   insertCone,
+    -   <s>normalToricVariety(Polyhedron/Fan), </s> (René)
+    -   <s>isFano, </s> (René)
+    -   <s>isCartier,</s> (René)
+    -   <s>isQQCartier,</s> (René)
+    -   <s>isAmple, </s> (René)
+    -   isVeryAmple
+    -   polytope(divisor(List),NTV)
+    -   polytope NTV
