@@ -39,4 +39,4 @@ Things to add or change in NormalToricVarieties.m2
     -   polytope NTV (René)
     -   makeSimplicial (Alexandra)
     -   isProjective
-    -   examples for dim(Cone,NTV)
+    -   <s>examples for dim(Cone,NTV)</s>(Alexandra)
