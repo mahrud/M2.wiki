@@ -46,3 +46,16 @@ layout: wiki
 
 -   **`Implement`` ``a`` ``type`` ``Divisor`**` `
     `(this is done in the package Divisor.m2 (Florian and Krishna) )`
+
+<!-- -->
+
+-   Have assert take an optional argument, the error message in case it
+    fails:
+
+assert( 1 == 2, "D'Oh, 1 is not 2") check package should then print
+something like
+
+` stdio:47:3:(3):[0]: error: assertion failed, D'Oh, 1 is not 2`  
+` /tmp/M2-64609-3.m2:0: (input file) error: ...`
+
+(Franzi)
