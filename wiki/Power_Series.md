@@ -78,3 +78,5 @@ increased to 5, the second term will not need to be re-calculated.
     6.  Inverse
     7.  Division
     8.  What if people try to make a power series in (x-1)?
+
+"Features" include that \[1+O(1)\] + \[1+x+O(2)\] = \[2+O(1)\].
