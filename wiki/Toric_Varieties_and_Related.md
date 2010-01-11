@@ -22,13 +22,13 @@ Things to add or change in NormalToricVarieties.m2
     lattice mod the lattice spanned by the rays of a cone</s>
     (Alexandra)
 -   Documentation needed for
-    -   halfspaces, (René)
-    -   hyperplanes, (René)
+    -   <s>halfspaces,</s> (René)
+    -   <s>hyperplanes,</s> (René)
     -   <s>stellarSubdivision</s>, (Alexandra)
-    -   fan, (René)
+    -   <s>fan,</s> (René)
     -   <s>isComplete</s>, (Alexandra)
     -   <s>isPure</s>, (Alexandra)
-    -   insertCone, (René)
+    -   <s>insertCone,</s> (René)
     -   <s>normalToricVariety(Polyhedron/Fan), </s> (René)
     -   <s>isFano, </s> (René)
     -   <s>isCartier,</s> (René)
