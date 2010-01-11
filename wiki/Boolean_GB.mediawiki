@@ -42,6 +42,7 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 * upload presentation to Wiki
 * UpdatePairs: implement also Buchberger's firsta criterium (also known as the chain-criteria) for useless pairs.
 * implement other kinds of orderings than pure Lex (perhaps not necessary since we plan to put the code in the engine)
+* Perform a full reduction of a polynomial instead of only topreducing it during the BB-algorithm. 
 
 ''' Optimizing the M2 code (perhaps not necessary since we plan to put the code in the engine)'''
 * Use MutableHashTables instead of Lists for representing polynomials.

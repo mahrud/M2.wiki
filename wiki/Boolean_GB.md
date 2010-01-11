@@ -63,6 +63,8 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     known as the chain-criteria) for useless pairs.
 -   implement other kinds of orderings than pure Lex (perhaps not
     necessary since we plan to put the code in the engine)
+-   Perform a full reduction of a polynomial instead of only topreducing
+    it during the BB-algorithm.
 
 *' Optimizing the M2 code (perhaps not necessary since we plan to put
 the code in the engine)*'
