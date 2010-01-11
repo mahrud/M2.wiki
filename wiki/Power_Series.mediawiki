@@ -71,6 +71,7 @@ New things we have realized we need:
 *# <s>We really need the setDegree() for rational functions to utilize all of the infrastructure we built, i.e. not re-calculate the whole power series upon being asked to add one more term. Such time-saving techniques are already implemented for all other ways of creating series.</s>
 *# <s>Accessor for polynomial</s>
 *# QQ + Series; QQ * Series
+*# Currently multiplication calculates a pile of unnecessary product bits. :(
 
 A lot of success today. Inverses, Rational Functions, Sums, Products, etc. and interfacing with ring elements. We have a couple design things to do:
 * A constructor that recomputes the entire series every time it grows: convenient for the user but wasteful and very recomputey. Should it be included?

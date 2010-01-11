@@ -147,6 +147,8 @@ New things we have realized we need:
         for all other ways of creating series.</s>
     11. <s>Accessor for polynomial</s>
     12. QQ + Series; QQ \* Series
+    13. Currently multiplication calculates a pile of unnecessary
+        product bits. :(
 
 A lot of success today. Inverses, Rational Functions, Sums, Products,
 etc. and interfacing with ring elements. We have a couple design things
