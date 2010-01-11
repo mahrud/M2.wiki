@@ -29,6 +29,9 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 
 * Functions Needed
 *# <s>makeCompatible (make two series compatible for binary operations) </s>
-*# Addition
-*# Multiplication
+*# <s>Addition</s>
+*# <s>Multiplication</s>
 *# Equality-test a la floating-point numbers.
+*# Negation
+*# Inverse
+*# Division

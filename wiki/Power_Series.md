@@ -64,6 +64,9 @@ increased to 5, the second term will not need to be re-calculated.
 -   Functions Needed
     1.  <s>makeCompatible (make two series compatible for binary
         operations) </s>
-    2.  Addition
-    3.  Multiplication
+    2.  <s>Addition</s>
+    3.  <s>Multiplication</s>
     4.  Equality-test a la floating-point numbers.
+    5.  Negation
+    6.  Inverse
+    7.  Division
