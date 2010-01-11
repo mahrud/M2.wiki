@@ -19,6 +19,12 @@ Graphs.m2 needs
 
 -   tests
 
+<!-- -->
+
+-   ancestors and descendents need to work on more general digraph.
+-   other formats for entering graphs, like incidence matrices.
+-   Do we implement graphs with loops and multiple edges?
+
 GraphicalModels.m2 needs
 ------------------------
 
