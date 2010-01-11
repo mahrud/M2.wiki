@@ -102,4 +102,7 @@ Some goals for the project during the remainder of the conference are:
     smarter by using the knowledge of the homology from the built in
     code for the Koszul complex if possible.
 15. Minimal Sullivan models of commutative (semifree at this point) DGAs
-16. Documentation!
+16. Tensor product of DGAlgebras. An important special case is when the
+    other DGAlgebra is just an A.ring-algebra concentrated in degree
+    zero.
+17. Documentation!
