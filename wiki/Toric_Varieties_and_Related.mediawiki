@@ -9,16 +9,16 @@
 * Documentation needed for 
 ** halfspaces, 
 ** hyperplanes,
-** stellarSubdivision, 
+** stellarSubdivision, (Alexandra)
 ** fan, 
-** isComplete, 
-** isPure, 
+** isComplete, (Alexandra)
+** isPure, (Alexandra)
 ** insertCone, 
 ** <s>normalToricVariety(Polyhedron/Fan), </s> (René)
 ** <s>isFano, </s> (René)
 ** <s>isCartier,</s> (René) 
 ** <s>isQQCartier,</s> (René) 
 ** <s>isAmple, </s> (René)
-** isVeryAmple
+** isVeryAmple 
 ** polytope(divisor(List),NTV)
 ** polytope NTV

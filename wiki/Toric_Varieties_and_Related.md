@@ -24,10 +24,10 @@ Things to add or change in NormalToricVarieties.m2
 -   Documentation needed for
     -   halfspaces,
     -   hyperplanes,
-    -   stellarSubdivision,
+    -   stellarSubdivision, (Alexandra)
     -   fan,
-    -   isComplete,
-    -   isPure,
+    -   isComplete, (Alexandra)
+    -   isPure, (Alexandra)
     -   insertCone,
     -   <s>normalToricVariety(Polyhedron/Fan), </s> (René)
     -   <s>isFano, </s> (René)
