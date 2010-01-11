@@ -48,8 +48,8 @@ Dinner reservations
 -   Dan Grayson has a reservation for 4 at 8:30pm on Monday, January 11,
     at the [Wood Tavern](http://www.woodtavern.net/), which is about a
     20 minute walk from the Rose Garden. Bouillabaisse is on the menu.
-    The people going are Dan Grayson, Bill Furnish, Florian Geiss,
-    Andrey Novoseltsev.
+    The people going are Dan Grayson, Bill Furnish, Florian Geiss, and
+    Andrey Novoseltsev. Let's gather in the lobby at 8:04.
 
 The participants
 ----------------
