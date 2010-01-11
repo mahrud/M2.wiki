@@ -101,15 +101,5 @@ Some goals for the project during the remainder of the conference are:
 14. I would like to make the calculation of the Koszul homology algebra
     of a ring smarter by using the knowledge of the homology from the
     built in code for the Koszul complex if possible.
-15. Documentation!
-
-Goal is to implement DG algebras of the form R<X> where X is a set of
-graded commutative variables and R is a ring. Once this is done, then
-proceed to compute a presentation of the algebra H(R<X>). Perhaps at
-some point one can compute implement the construction of a minimal
-Sullivan model of a DG algebra as well.
-
-The reason to do this is twofold. First, one can write down all the data
-for a resolution of k over a complete intersection using Tate's
-resolution. Also, one can compute the Koszul homology algebra, which
-provides interesting information regarding the singularity of the ring.
+15. Minimal Sullivan models of commutative (semifree at this point) DGAs
+16. Documentation!
