@@ -18,7 +18,10 @@ Things to add or change in NormalToricVarieties.m2
     <s>isVeryAmple</s> (René), isSemiprojective
 -   <s>Import all functions from ToricResolve.m2 into
     NormalToricVarieties.m2</s> (Alexandra)
--   Add new option to makeSmooth and resolve (Alexandra)
+-   <s>Add new option to makeSmooth and resolve which picks a ray of
+    maximum order with respect to the quotient group of the ambient
+    lattice mod the lattice spanned by the rays of a cone</s>
+    (Alexandra)
 -   Documentation needed for halfspaces, stellarSubdivision, fan,
     isComplete, isPure, insertCone, normalToricVariety(Polyhedron)
 -   give the option to let the user choose the variables of ring NTV
