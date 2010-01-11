@@ -38,7 +38,7 @@ Things to add or change in NormalToricVarieties.m2
     -   <s>polytope(divisor(List),NTV)</s> (René)
     -   <s>polytope NTV</s> (René)
     -   <s>makeSimplicial</s> (Alexandra)
-    -   isProjective
+    -   <s>isProjective</s> (René)
     -   <s>examples for dim(Cone,NTV)</s>(Alexandra)
 -   Add a function that takes a polytope and returns the normal toric
     variety of the normal fan and the given divisor
