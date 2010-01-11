@@ -37,6 +37,11 @@ The data structure for a Series has the following:
     4.  Degree (displayed degree, one less than the O)
     5.  setDegree (a function that facilitates efficiently increasing or
         decreasing the degree of the power series, when possible.)
+        1.  setDegree takes (oldPolynomial,oldComputedDegree,newDegree)
+            and returns (newPolynomial,computedDegree). computedDegree
+            is probably either the oldComputedDegree \[no computations
+            were requuired\] or newDegree \[computations were
+            required\].
 
 This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to
 computedDegree 2 with maxDegree infinity. This can then have its
