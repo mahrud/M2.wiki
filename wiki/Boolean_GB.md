@@ -59,6 +59,9 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 -   <s>Generate HTML Documentation</s>
 -   remove brpOR because it's the same as multiplication
 -   upload presentation to Wiki
+-   removing useless pairs (at least detect the prime criteria)
+-   implement other kinds of orderings than pure Lex (perhaps not
+    necessary since we plan to put the code in the engine)
 
 *' Optimizing the M2 code (perhaps not necessary since we plan to put
 the code in the engine)*'
