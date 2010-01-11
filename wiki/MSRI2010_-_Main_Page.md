@@ -55,7 +55,7 @@ The participants
 ----------------
 
 -   [Elizabeth Arnold](mailto:arnoldea@math.jmu.edu)
--   [Hirotachi Abo](mailto:abo@uidaho.edu)
+-   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
 -   [David Berlekamp](mailto:daffyd@math.berkeley.edu)
 -   [Adam Boocher](mailto:aboocher@gmail.com)
 -   [René Birkner](mailto:rbirkner@mi.fu-berlin.de)

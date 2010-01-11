@@ -26,7 +26,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 ==The participants==
 
 * [mailto:arnoldea@math.jmu.edu Elizabeth Arnold]
-* [mailto:abo@uidaho.edu Hirotachi Abo]
+* [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]
 * [mailto:daffyd@math.berkeley.edu David Berlekamp]
 * [mailto:aboocher@gmail.com Adam Boocher]
 * [mailto:rbirkner@mi.fu-berlin.de René Birkner]
