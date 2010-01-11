@@ -7,6 +7,22 @@ layout: wiki
 Monday, January 10, 2010
 ------------------------
 
+### For Packages: Tests vs. examples given in the documentation
+
+All packages should have tests given using the function assert, example:
+
+assert((2+2) === 4)
+
+To see what asserts are in a package do
+
+FirstPackage\#"test values" etc.
+
+In contrast, examples in the documentation should help users make use of
+the functions in the package. They should be illustrative and include
+text saying something about why that example is included.
+
+### seeing into functions
+
 ### different methods for building sequences
 
 x = {}; for i to 10 do x = append(x,i); x

@@ -1,5 +1,20 @@
 == Monday, January 10, 2010 ==
 
+=== For Packages: Tests vs. examples given in the documentation ===
+
+All packages should have tests given using the function assert, example:
+
+assert((2+2) === 4) 
+
+To see what asserts are in a package do 
+
+FirstPackage#"test values"
+etc. 
+
+In contrast, examples in the documentation should help users make use of the functions in the package.  They should be illustrative and include text saying something about why that example is included.  
+
+=== seeing into functions ===
+
 === different methods for building sequences ===
 
 x = {}; for i to 10 do x = append(x,i); x  
@@ -13,7 +28,6 @@ There are three good ways (1-4) to avoid doing this --- and one (5) that isn't e
 # use a mutable hash table <br> x = new MutableHashTable; for i to 10000 do x#i = i; length keys x<br>
 # use apply --- this has some reasonable garbage collection and reuse of memory, but is not quite as fast as list with for, for example <br>apply(10000, i -> i+1)<br>
 # use a "lisp" approach --- This is not the fastest and as it gets larger you could overflow the stack the way this is being executed, so this is not ideal. <br> x = ();  for i to 10 do (x = (x,i);) length deepSplice x  <br>
-
 
 === lists vs. sequences ===
 
