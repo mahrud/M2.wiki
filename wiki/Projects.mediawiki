@@ -14,8 +14,7 @@
 
 == [[Schubert2 --- Intersection Theory]] == 
 *David Eisenbud
-*Mike Stillman (and floating)
-*Dan Grayson (and floating)
+*Manoj Kummini
 
 == [[Integral Closure]] == 
 *Doug Leonard
@@ -30,12 +29,6 @@
 *Elizabeth Arnold
 *Franziska Hinkelmann
 *Samuel Lundqvist
-
-== [[Multiplicities, Derived Categories, Spectral Sequences]] == 
-*Jason McCullough
-*Manoj Kummini
-*Chris Cunningham
-*Krishna Hanumanthu
 
 == [[Constructing Surfaces]] ==
 *Hans Christian V. Bothmer
@@ -64,7 +57,6 @@
 
 ==[[Quillen-Suslin algorithm]]==
 *Alexandra Seceleanu
-
 
 == [[Divisors]] ==
 *Florian Geiss

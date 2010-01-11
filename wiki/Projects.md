@@ -28,8 +28,7 @@ layout: wiki
 ---------------------------------------------------------------------------------
 
 -   David Eisenbud
--   Mike Stillman (and floating)
--   Dan Grayson (and floating)
+-   Manoj Kummini
 
 [Integral Closure](/wiki/Integral_Closure "wikilink")
 -----------------------------------------------
@@ -50,14 +49,6 @@ layout: wiki
 -   Elizabeth Arnold
 -   Franziska Hinkelmann
 -   Samuel Lundqvist
-
-[Multiplicities, Derived Categories, Spectral Sequences](/wiki/Multiplicities,_Derived_Categories,_Spectral_Sequences "wikilink")
----------------------------------------------------------------------------------------------------------------------------
-
--   Jason McCullough
--   Manoj Kummini
--   Chris Cunningham
--   Krishna Hanumanthu
 
 [Constructing Surfaces](/wiki/Constructing_Surfaces "wikilink")
 ---------------------------------------------------------
