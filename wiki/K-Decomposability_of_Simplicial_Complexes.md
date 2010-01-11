@@ -24,3 +24,4 @@ To Do
 4.  <s>Add the more general k-decomposability routine.</s>
 5.  <s>Add tests for the k-decomposability routines.</s>
 6.  shellingOrder: Use a less naive approach!
+7.  Implement all algorithms for their impure variants.
