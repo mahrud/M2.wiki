@@ -1,4 +1,9 @@
 == Things to add or change in NormalToricVarieties.m2 ==
 
 * <s> Write a function to compute the hilbert polynomial of the ideal of the surface from its  hilbert polynomial </s> (hilbIdealFromHilbStructureSheaf ). 
-* <s> </s>
+* <s> Write a function to compute the hilbert polynomial using the invariants of the surface </s> (hilbertPolynomialFromInvariants).
+* <s> Write a function to find a plausible cohomology table in a given range from the hilbert polynomial of the surface  </s> (guessCohomologyTable). 
+* <s> Write a function to find windows of the minimal cohomology table  </s> (findMonadWindows). 
+* <s> Write a function to construct a monad of the ideal sheaf of the surface  </s> (guessDifferentials). 
+* <s> Write a function to construct a surface in projective fourspace with prescribed invariants </s> (constructSurface).
+* <s> Modify constructSurfac to write a command to construct a space curve with prescribed invariants</s> (constructSpaceCurve).
