@@ -106,3 +106,9 @@ layout: wiki
 ---------------------------------------------------------------
 
 -   Alexandra Seceleanu
+
+[Divisors](/wiki/Divisors "wikilink")
+-------------------------------
+
+-   Florian Geiss
+-   Krishna Hanumanthu
