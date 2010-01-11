@@ -22,10 +22,10 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 * There are three ways to construct a Series:
 *# Giving a finite-precision series, so giving a polynomial and a degree. This  allows the user to directly enter "x + O(x^3)".
 *# Giving a generating function. This allows the power series in x with coefficients i -> i!
-*# Giving a rational function. [still to be implemented].
+*# Giving a rational function. <s>[still to be implemented]</s> [This exists now].
  
 * Notes-to-self:
-*# finishing degree is min(MaxDegree1, MaxDegree2, max(ComputedDegree1, ComputedDegree2))
+*# The end degree when a binary operation is used on two series  is min(MaxDegree1, MaxDegree2, max(ComputedDegree1, ComputedDegree2))
 *# we'll need to use something like Karatsuba Multiplication http://en.wikipedia.org/wiki/Karatsuba_algorithm
 
 * Functions Needed
@@ -39,3 +39,4 @@ This allows the function "1/(1-x)" to be displayed as 1+x+x^2+O(3) to computedDe
 *# What if people try to make a power series in (x-1)?
 *# When we add or multiply things with lots of cached (but undisplayed) information,how much should actually be computed?
 *# We really need the setDegree() for rational functions to utilize all of the infrastructure we built, i.e. not re-calculate the whole power series upon being asked to add one more term. Such time-saving techniques are already implemented for all other ways of creating series.
+*# Accessor for polynomial

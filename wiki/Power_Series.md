@@ -54,13 +54,15 @@ increased to 5, the second term will not need to be re-calculated.
         degree. This allows the user to directly enter "x + O(x^3)".
     2.  Giving a generating function. This allows the power series in x
         with coefficients i -\> i!
-    3.  Giving a rational function. \[still to be implemented\].
+    3.  Giving a rational function. <s>\[still to be implemented\]</s>
+        \[This exists now\].
 
 <!-- -->
 
 -   Notes-to-self:
-    1.  finishing degree is min(MaxDegree1, MaxDegree2,
-        max(ComputedDegree1, ComputedDegree2))
+    1.  The end degree when a binary operation is used on two series is
+        min(MaxDegree1, MaxDegree2, max(ComputedDegree1,
+        ComputedDegree2))
     2.  we'll need to use something like Karatsuba Multiplication
         <http://en.wikipedia.org/wiki/Karatsuba_algorithm>
 
@@ -85,3 +87,4 @@ increased to 5, the second term will not need to be re-calculated.
         whole power series upon being asked to add one more term. Such
         time-saving techniques are already implemented for all other
         ways of creating series.
+    11. Accessor for polynomial
