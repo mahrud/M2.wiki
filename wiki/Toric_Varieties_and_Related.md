@@ -22,4 +22,5 @@ Things to add or change in NormalToricVarieties.m2
     lattice mod the lattice spanned by the rays of a cone</s>
     (Alexandra)
 -   Documentation needed for halfspaces, stellarSubdivision, fan,
-    isComplete, isPure, insertCone, normalToricVariety(Polyhedron)
+    isComplete, isPure, insertCone, normalToricVariety(Polyhedron), is
+    Fano, isCartier, isQQCartier, isAmple, isVeryAmple
