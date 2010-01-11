@@ -85,9 +85,9 @@ Some goals for the project during the remainder of the conference are:
 8.  Can one write a function that determines if R is strong Golod or
     not? May not need DGAlgebras for this.
 9.  Trivial Massey operations on a DGAlgebra?
-10. Given a TMO on the homotopy fiber of a morphism R --\> S, construct
-    the Golod resolution of k over R using this and the resolution of k
-    over R
+10. Given a trivial Massey operation on the homotopy fiber of a morphism
+    R --\> S, construct the Golod resolution of k over R using this and
+    the resolution of k over R
 11. Change A.algebra from a polynomial ring to a divided powers algebra.
     Maybe rewrite how the code currently works to facilitate this change
     when it is ready.
@@ -98,8 +98,8 @@ Some goals for the project during the remainder of the conference are:
     get finer invariants; Notably the generators in the polynomial ring
     will have a bigrading: one from the homological degree, and the
     grading induced from the input ring.
-14. I would like to make the calculation of the Koszul homology algebra
-    of a ring smarter by using the knowledge of the homology from the
-    built in code for the Koszul complex if possible.
+14. Make the calculation of the Koszul homology algebra of a ring
+    smarter by using the knowledge of the homology from the built in
+    code for the Koszul complex if possible.
 15. Minimal Sullivan models of commutative (semifree at this point) DGAs
 16. Documentation!
