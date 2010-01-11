@@ -19,3 +19,8 @@ layout: wiki
 ` o17 : R`  
 ` i18 : x^(2^64)`  
 ` stdio:17:2:(3):[0]: error: exponent too large`
+
+1.  There is a problem with memory management. In particular, running
+    the qthPower command from the QthPower.m2 file uses more and more
+    memory, even when running on the same input data. \[NB: The use of
+    MutableLists has been removed, so it is not that.\]
