@@ -96,7 +96,6 @@ layout: wiki
 -   Jason McCullough
 -   Bart Snapp
 -   Chris Cunningham
--   Li Li
 
 [k-Decomposability of Simplicial Complexes](k-Decomposability_of_Simplicial_Complexes "wikilink")
 -------------------------------------------------------------------------------------------------
