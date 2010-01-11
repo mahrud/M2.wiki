@@ -13,9 +13,8 @@ Things to add or change in NormalToricVarieties.m2
     NormalToricVariety. This cone should be given by a set of rays and
     must be contained in one of the cones of the fan</s>(René)
 -   Add a function isOrbifold
--   <s>Add a function isFano</s> (René)
--   Add functions <s>isCartier, isQQCartier, isAmple</s> (René),
-    <s>isVeryAmple</s> (René), isSemiprojective
+-   Add functions <s>is Fano, isCartier, isQQCartier, isAmple,
+    isVeryAmple</s> (René), isSemiprojective
 -   <s>Import all functions from ToricResolve.m2 into
     NormalToricVarieties.m2</s> (Alexandra)
 -   <s>Add new option to makeSmooth and resolve which picks a ray of
