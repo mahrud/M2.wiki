@@ -12,3 +12,4 @@ All simplicial complexes are assumed pure.  The working file is SimplicialDecomp
 # <s>shellingOrder: actually find a shelling order</s>
 # shellingOrder: Use a less naive approach!
 # Add the more general k-decomposability routine.
+# Add tests.

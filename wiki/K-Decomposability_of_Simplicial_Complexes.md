@@ -22,3 +22,4 @@ To Do
 2.  <s>shellingOrder: actually find a shelling order</s>
 3.  shellingOrder: Use a less naive approach!
 4.  Add the more general k-decomposability routine.
+5.  Add tests.
