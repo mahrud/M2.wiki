@@ -58,9 +58,15 @@ New things we have realized we need:
 * (g 4) 5
 * code oo
 
-
-=== Top Priorities ===
-* toPolynomial(Series, Degree=>ZZ)
-* inverse
-* division
-* improve caching
+* Functions Needed
+*# <s>makeCompatible (make two series compatible for binary operations) </s>
+*# <s>Addition</s>
+*# <s>Multiplication</s>
+*# <s>Equality-test a la floating-point numbers. Floating-point numbers are == if they agree up to the precision of the least-precise number. 1.1 == 1.134</s>
+*# <s>Negation</s>
+*# <s>Inverse</s>
+*# <s>Division</s>
+*# What if people try to make a power series in (x-1)?
+*# When we add or multiply things with lots of cached (but undisplayed) information,how much should actually be computed? ------- we need to fix this
+*# <s>We really need the setDegree() for rational functions to utilize all of the infrastructure we built, i.e. not re-calculate the whole power series upon being asked to add one more term. Such time-saving techniques are already implemented for all other ways of creating series.</s>
+*# <s>Accessor for polynomial</s>
