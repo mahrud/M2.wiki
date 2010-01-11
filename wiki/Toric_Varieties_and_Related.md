@@ -22,18 +22,18 @@ Things to add or change in NormalToricVarieties.m2
     lattice mod the lattice spanned by the rays of a cone</s>
     (Alexandra)
 -   Documentation needed for
-    -   halfspaces,
-    -   hyperplanes,
+    -   halfspaces, (René)
+    -   hyperplanes, (René)
     -   stellarSubdivision, (Alexandra)
-    -   fan,
+    -   fan, (René)
     -   isComplete, (Alexandra)
     -   isPure, (Alexandra)
-    -   insertCone,
+    -   insertCone, (René)
     -   <s>normalToricVariety(Polyhedron/Fan), </s> (René)
     -   <s>isFano, </s> (René)
     -   <s>isCartier,</s> (René)
     -   <s>isQQCartier,</s> (René)
     -   <s>isAmple, </s> (René)
-    -   isVeryAmple
-    -   polytope(divisor(List),NTV)
-    -   polytope NTV
+    -   isVeryAmple (René)
+    -   polytope(divisor(List),NTV) (René)
+    -   polytope NTV (René)

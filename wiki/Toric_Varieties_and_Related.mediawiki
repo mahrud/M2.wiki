@@ -7,18 +7,18 @@
 * <s>Import all functions from ToricResolve.m2 into NormalToricVarieties.m2</s> (Alexandra)
 * <s>Add new option to makeSmooth and resolve which picks a ray of maximum order with respect to the quotient group of the ambient lattice mod the lattice spanned by the rays of a cone</s> (Alexandra)
 * Documentation needed for 
-** halfspaces, 
-** hyperplanes,
+** halfspaces, (René)
+** hyperplanes, (René)
 ** stellarSubdivision, (Alexandra)
-** fan, 
+** fan, (René)
 ** isComplete, (Alexandra)
 ** isPure, (Alexandra)
-** insertCone, 
+** insertCone, (René)
 ** <s>normalToricVariety(Polyhedron/Fan), </s> (René)
 ** <s>isFano, </s> (René)
 ** <s>isCartier,</s> (René) 
 ** <s>isQQCartier,</s> (René) 
 ** <s>isAmple, </s> (René)
-** isVeryAmple 
-** polytope(divisor(List),NTV)
-** polytope NTV
+** isVeryAmple (René)
+** polytope(divisor(List),NTV) (René)
+** polytope NTV (René)
