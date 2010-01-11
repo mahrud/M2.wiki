@@ -40,3 +40,5 @@ Things to add or change in NormalToricVarieties.m2
     -   makeSimplicial (Alexandra)
     -   isProjective
     -   <s>examples for dim(Cone,NTV)</s>(Alexandra)
+-   Add a function that takes a polytope and returns the normal toric
+    variety of the normal fan and the given divisor
