@@ -443,3 +443,10 @@ Dinner on your own
     -   Gary Furnish --- Parallelizing Macaulay 2
     -   Krishna Hanumanthu, Forian Geiss -- Making divisors into a
         formal package.
+
+<!-- -->
+
+-   Tuesday PM
+    -   Brandon Stone
+    -   Gary Furnish
+    -   Infrastructure Discussion

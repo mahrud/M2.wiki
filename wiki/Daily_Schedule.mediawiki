@@ -134,3 +134,8 @@
 ** Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Groebner bases and S-polynomials that work on BRP. 
 ** Gary Furnish --- Parallelizing Macaulay 2
 ** Krishna Hanumanthu, Forian Geiss -- Making divisors into a formal package.
+
+*Tuesday PM
+** Brandon Stone 
+** Gary Furnish
+** Infrastructure Discussion
