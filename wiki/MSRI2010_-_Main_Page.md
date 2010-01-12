@@ -34,6 +34,9 @@ first).
 [Bugs](/wiki/Bugs "wikilink")
 -----------------------
 
+[Future of M2](/wiki/Future_of_M2 "wikilink")
+---------------------------------------
+
 Survey
 ------
 
