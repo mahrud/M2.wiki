@@ -15,3 +15,4 @@ Provide bookkeeping services for finite field Experiments
 * help for tangent spaces (syzygies and rank of matrices)
 * better tangent spaces with b^i instead of b_i
 * print sampleExperiment
+* print statistic regularily while the experiment is running (every 5 seconds?)

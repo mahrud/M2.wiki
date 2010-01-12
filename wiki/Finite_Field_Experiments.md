@@ -23,3 +23,5 @@ ToDo
 -   help for tangent spaces (syzygies and rank of matrices)
 -   better tangent spaces with b^i instead of b\_i
 -   print sampleExperiment
+-   print statistic regularily while the experiment is running (every 5
+    seconds?)
