@@ -151,8 +151,8 @@ New things we have realized we need:
         product bits. :(
     14. We should output series (or at least have an option to output
         series) in the reverse order with the "O( n )" on the right.
-    15. Make setDegree with too-high degree throw an error, not a
-        warning.
+    15. <s>Make setDegree with too-high degree throw an error, not a
+        warning.</s>
     16. When doing series operations, only compute the visible sum/diff
         etc, not the maxComputed sum/diff etc.
     17. Have some way to input log, sin, cos, etc.

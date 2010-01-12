@@ -73,7 +73,7 @@ New things we have realized we need:
 *# <s>QQ + Series; QQ * Series</s>
 *# Currently multiplication calculates a pile of unnecessary product bits. :(
 *# We should output series (or at least have an option to output series) in the reverse order with the "O( n )" on the right.
-*# Make setDegree with too-high degree throw an error, not a warning.
+*# <s>Make setDegree with too-high degree throw an error, not a warning.</s>
 *# When doing series operations, only compute the visible sum/diff etc, not the maxComputed sum/diff etc.
 *# Have some way to input log, sin, cos, etc.
 *# Middle product algorithm?
