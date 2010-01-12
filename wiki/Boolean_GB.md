@@ -140,7 +140,7 @@ Keeping the monomials in a polynomial sorted during a Gröbner basis
 computation is important.
 
 Since we have the rule x\_i^2 -\> x\_i implicit in our representation,
-multiplication will not respect the ordering. For instance, the
+*multiplication will not respect the ordering*. For instance, the
 polynomial x\_1 + x\_2 is sorted in decreasing order with respect to
 pure Lex, but x\_1 \* (x\_1 + x\_2) = x\_1 + x\_1x\_2, which is not
 sorted in decreasing order. If we perform a sort after each
@@ -161,4 +161,8 @@ magnitude with log(m), then it might be a better choice to perform the
 multiplication in the naive way, and then use an O(m log(m)) sort. In
 practise however, m will be very large and the degree of the monomial we
 will very small, indicating that the iteration process is the one to
-prefer. [Media:Example.ogg](/wiki/Media:Example.ogg "wikilink")
+prefer.
+
+**Multiplication does not respect order, but reduction does** Let f =
+lead(f) + second(f) + rest(f). Suppose that second(f) \| g, where g is
+an element in the Gröbner basis. Then...
