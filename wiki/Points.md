@@ -34,8 +34,8 @@ should it be? Two suggestions: "FGLM package" or "zero dimensional".
 reduce the number of variables so that they are less than m. Then call
 the pointsMat method and go back.
 
-Projective stuff
-----------------
+Projective
+----------
 
 **Projective BM-algorithm**
 
