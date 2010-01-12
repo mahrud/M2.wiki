@@ -62,7 +62,8 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 -   UpdatePairs: implement also Buchberger's firsta criterium (also
     known as the chain-criteria) for useless pairs.
 -   implement other kinds of orderings than pure Lex (perhaps not
-    necessary since we plan to put the code in the engine)
+    necessary since we plan to put the code in the engine) - naive first
+    solution is to use rsort to sort the brp:s.
 -   Perform a full reduction of a polynomial instead of only topreducing
     it during the BB-algorithm.
 
