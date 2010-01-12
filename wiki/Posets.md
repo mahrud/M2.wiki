@@ -27,6 +27,7 @@ layout: wiki
 -   <s>test that P is actually a poset (kristine)</s>
 -   compatible linear orders
 -   bruhat partial order hardwired in
+-   <s>create boolean lattices (kristine)</s>
 
 ""Bug fixes""
 
