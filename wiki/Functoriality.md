@@ -48,3 +48,12 @@ Sunday
 
 These people spent all of Sunday on [Power
 Series](/wiki/Power_Series "wikilink").
+
+Tuesday
+-------
+
+Documentation day. Jason: document the 4 cone functions and the 2 Tors
+Chris' connecting homomorphism is implemented for now, but note that
+Jason's connecting homomorphism code is twice as fast and 90% as
+correct, but only 25% as finished so it is not included. Chris:
+horseshoe documentation issue

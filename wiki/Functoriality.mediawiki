@@ -22,3 +22,10 @@ This group split off for Friday afternoon into other groups, some working on Pow
 == Sunday ==
 
 These people spent all of Sunday on [[Power Series]].
+
+
+== Tuesday ==
+Documentation day.
+Jason: document the 4 cone functions and the 2 Tors
+Chris' connecting homomorphism is implemented for now, but note that Jason's connecting homomorphism code is twice as fast and 90% as correct, but only 25% as finished so it is not included. 
+Chris: horseshoe documentation issue
