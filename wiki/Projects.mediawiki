@@ -31,7 +31,7 @@
 *Samuel Lundqvist
 
 == [[Constructing Surfaces]] ==
-*Hans Christian V. Bothmer
+*Hans Christian v. Bothmer
 *Florian Geiss
 *Hiro Abo
 
@@ -63,3 +63,6 @@
 
 == [[Curves]] ==
 *Florian Geiss
+
+== [[Finite Field Experiments]] ==
+*Hans Christian v. Bothmer

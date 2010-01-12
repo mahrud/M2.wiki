@@ -53,7 +53,7 @@ layout: wiki
 [Constructing Surfaces](/wiki/Constructing_Surfaces "wikilink")
 ---------------------------------------------------------
 
--   Hans Christian V. Bothmer
+-   Hans Christian v. Bothmer
 -   Florian Geiss
 -   Hiro Abo
 
@@ -101,3 +101,8 @@ layout: wiki
 ---------------------------
 
 -   Florian Geiss
+
+[Finite Field Experiments](/wiki/Finite_Field_Experiments "wikilink")
+---------------------------------------------------------------
+
+-   Hans Christian v. Bothmer
