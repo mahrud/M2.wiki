@@ -441,5 +441,5 @@ Dinner on your own
     -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Groebner
         bases and S-polynomials that work on BRP.
     -   Gary Furnish --- Parallelizing Macaulay 2
-    -   Krishna Hanamanthu, Forian Geiss -- Making divisors into a
+    -   Krishna Hanumanthu, Forian Geiss -- Making divisors into a
         formal package.
