@@ -16,7 +16,7 @@ first).
 -------------------------------
 
 <figure>
-<img src="IMG_0190.jpg" title="Group Photo" width="200" alt="" /><figcaption>Group Photo</figcaption>
+<img src="IMG_0190.jpg" title="Group Photo" width="500" alt="" /><figcaption>Group Photo</figcaption>
 </figure>
 
 [Projects](/wiki/Projects "wikilink")
