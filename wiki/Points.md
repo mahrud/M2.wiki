@@ -4,7 +4,7 @@ permalink: wiki/Points/
 layout: wiki
 ---
 
-Some methods to be added to the Points package.
+Some methods that should be added/are related to the Points package.
 
 Affine
 ------
