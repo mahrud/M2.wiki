@@ -43,6 +43,6 @@ layout: wiki
 -   <s>divisor Poset</s>
 -   covering relations
 -   <s>drop elements</s>
--   max chains
+-   <s>max chains</s>
 -   order complex
 -   anti chains
