@@ -137,9 +137,9 @@ New things we have realized we need:
     6.  <s>Inverse</s>
     7.  <s>Division</s>
     8.  What if people try to make a power series in (x-1)?
-    9.  When we add or multiply things with lots of cached (but
+    9.  <s>When we add or multiply things with lots of cached (but
         undisplayed) information,how much should actually be computed?
-        ------- we need to fix this
+        ------- we need to fix this</s>
     10. <s>We really need the setDegree() for rational functions to
         utilize all of the infrastructure we built, i.e. not
         re-calculate the whole power series upon being asked to add one
@@ -149,12 +149,12 @@ New things we have realized we need:
     12. <s>QQ + Series; QQ \* Series</s>
     13. Currently multiplication calculates a pile of unnecessary
         product bits. :(
-    14. We should output series (or at least have an option to output
-        series) in the reverse order with the "O( n )" on the right.
+    14. <s>We should output series (or at least have an option to output
+        series) in the reverse order with the "O( n )" on the right.</s>
     15. <s>Make setDegree with too-high degree throw an error, not a
         warning.</s>
-    16. When doing series operations, only compute the visible sum/diff
-        etc, not the maxComputed sum/diff etc.
+    16. <s>When doing series operations, only compute the visible
+        sum/diff etc, not the maxComputed sum/diff etc.</s>
     17. Have some way to input log, sin, cos, etc.
     18. Middle product algorithm?
     19. <s>This needs to be renamed to inefficientSeries(): A
@@ -167,7 +167,8 @@ New things we have realized we need:
         us the "next term" of a series is needed. This allows them to
         give bad input, for instance they could try to add 2 + 1 + 1/2 +
         1/4 against our will.</s>
-    21. We need to fix how sums work with finite-precision series (they
-        pass along nonsense information in their polynomial, which will
-        never be accessed anyway, but it shouldn't be there) \[Jason\]
+    21. <s>We need to fix how sums work with finite-precision series
+        (they pass along nonsense information in their polynomial, which
+        will never be accessed anyway, but it shouldn't be there)
+        \[Jason\]</s>
     22. Series from hilbert series
