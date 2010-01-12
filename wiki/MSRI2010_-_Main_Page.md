@@ -24,6 +24,13 @@ first).
 [Bugs](/wiki/Bugs "wikilink")
 -----------------------
 
+Survey
+------
+
+Please go to the [survey](http://www.surveymonkey.com/s/Q5F7Y7J) and let
+us know what you think. This is extremely helpful both for improving
+future workshops and for obtaining future funding.
+
 Hikes
 -----
 
