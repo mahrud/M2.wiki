@@ -16,6 +16,7 @@ The working file is SimplicialDecomposability.m2.
 * shellingOrder: Add other Strategies beyond "Naive".
 * Implement not-necessarily-pure versions of:
 **iskDecomposable
+**isSheddingFace
 **isShellable
 **isShelling
 **isVertexDecomposable

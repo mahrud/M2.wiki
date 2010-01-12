@@ -25,6 +25,7 @@ To Do
 -   shellingOrder: Add other Strategies beyond "Naive".
 -   Implement not-necessarily-pure versions of:
     -   iskDecomposable
+    -   isSheddingFace
     -   isShellable
     -   isShelling
     -   isVertexDecomposable
