@@ -408,6 +408,10 @@ Dinner on your own
 <!-- -->
 
 -   Sunday AM
+
+<!-- -->
+
+-   Sunday PM
     -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise
         Representations of Polynomials
     -   Hirotachi Abo --- Secant varieties of classically studied
@@ -415,15 +419,13 @@ Dinner on your own
 
 <!-- -->
 
--   Sunday PM
-
-<!-- -->
-
 -   Monday AM
+    -   Ask Dan and Mike
 
 <!-- -->
 
 -   Monday PM
+    -   Frank Moore --- DG - algebras
 
 <!-- -->
 

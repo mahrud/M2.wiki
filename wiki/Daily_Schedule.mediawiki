@@ -112,14 +112,16 @@
 **Christian Graf v. Bothmer -- Finite Field Experiments, Representation Theory
 
 *Sunday AM
+
+*Sunday PM
 **Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise Representations of Polynomials
 ** Hirotachi Abo --- Secant varieties of classically studied varieties
 
-*Sunday PM
-
 *Monday AM
+** Ask Dan and Mike
 
 *Monday PM
+**Frank Moore --- DG - algebras
 
 *Tuesday AM
 **David Cook --- (pure) k-Decomposability
