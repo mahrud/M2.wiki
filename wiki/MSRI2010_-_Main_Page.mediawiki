@@ -17,7 +17,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Bugs]] ==
 
-== [[Future of M2]] ==
+== [[Future of M2 / Infrastructure]] ==
 
 == Survey ==
 
