@@ -170,3 +170,4 @@ New things we have realized we need:
     21. We need to fix how sums work with finite-precision series (they
         pass along nonsense information in their polynomial, which will
         never be accessed anyway, but it shouldn't be there) \[Jason\]
+    22. Series from hilbert series
