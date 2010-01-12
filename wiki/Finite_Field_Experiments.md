@@ -10,7 +10,8 @@ ToDo
 ----
 
 -   <s>make an elaborate example</s>
--   decide how user will input functions to make and evaluate objects
+-   <s>decide how user will input functions to make and evaluate
+    objects</s>
 -   make a package
 -   define type experiment
 -   is "new experiment from ideal" possible? If so how?
