@@ -37,6 +37,12 @@ Pictures
 [Future of M2 / Infrastructure](/wiki/Future_of_M2_/_Infrastructure "wikilink")
 -------------------------------------------------------------------------
 
+List of on-going Projects
+-------------------------
+
+List of publications
+--------------------
+
 Survey
 ------
 

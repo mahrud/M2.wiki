@@ -19,6 +19,10 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Future of M2 / Infrastructure]] ==
 
+== List of on-going Projects ==
+
+== List of publications ==
+
 == Survey ==
 
 Please go to the [http://www.surveymonkey.com/s/Q5F7Y7J survey] and let us know what you think.  This is extremely helpful both for improving future workshops and for obtaining future funding. 
