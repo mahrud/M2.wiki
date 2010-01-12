@@ -77,6 +77,6 @@ New things we have realized we need:
 *# When doing series operations, only compute the visible sum/diff etc, not the maxComputed sum/diff etc.
 *# Have some way to input log, sin, cos, etc.
 *# Middle product algorithm?
-*# This needs to be renamed to inefficientSeries(): A constructor that recomputes the entire series every time it grows currently exists: this is convenient for the user but wasteful and very recomputey.
-*# This needs to be created as efficientSeries(): A constructor that takes as input Function: (polynomial,degree) -> polynomial, so that the user can tell us how to recursively give us the "next term" of a series is needed. This allows them to give bad input, for instance they could try to add 2 + 1 + 1/2 + 1/4 against our will.
+*# <s>This needs to be renamed to inefficientSeries(): A constructor that recomputes the entire series every time it grows currently exists: this is convenient for the user but wasteful and very recomputey.</s>
+*# <s>This needs to be created as efficientSeries(): A constructor that takes as input Function: (polynomial,degree) -> polynomial, so that the user can tell us how to recursively give us the "next term" of a series is needed. This allows them to give bad input, for instance they could try to add 2 + 1 + 1/2 + 1/4 against our will.</s>
 *# We need to fix how sums work with finite-precision series (they pass along nonsense information in their polynomial, which will never be accessed anyway, but it shouldn't be there) [Jason]

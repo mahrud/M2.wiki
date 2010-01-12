@@ -157,16 +157,16 @@ New things we have realized we need:
         etc, not the maxComputed sum/diff etc.
     17. Have some way to input log, sin, cos, etc.
     18. Middle product algorithm?
-    19. This needs to be renamed to inefficientSeries(): A constructor
-        that recomputes the entire series every time it grows currently
-        exists: this is convenient for the user but wasteful and very
-        recomputey.
-    20. This needs to be created as efficientSeries(): A constructor
+    19. <s>This needs to be renamed to inefficientSeries(): A
+        constructor that recomputes the entire series every time it
+        grows currently exists: this is convenient for the user but
+        wasteful and very recomputey.</s>
+    20. <s>This needs to be created as efficientSeries(): A constructor
         that takes as input Function: (polynomial,degree) -\>
         polynomial, so that the user can tell us how to recursively give
         us the "next term" of a series is needed. This allows them to
         give bad input, for instance they could try to add 2 + 1 + 1/2 +
-        1/4 against our will.
+        1/4 against our will.</s>
     21. We need to fix how sums work with finite-precision series (they
         pass along nonsense information in their polynomial, which will
         never be accessed anyway, but it shouldn't be there) \[Jason\]
