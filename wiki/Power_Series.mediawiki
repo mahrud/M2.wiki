@@ -93,3 +93,4 @@ Remaining implementation issues which will probably go unimplemented:
 * Have some way to input log, sin, cos, etc.
 * Middle product algorithm?
 * Series ^ ZZ
+* Series as functions, i.e. you can apply x+x^2 to x=1... but should you even be able to do so for x+x^2+O(3)?
