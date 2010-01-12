@@ -114,8 +114,10 @@
 *Sunday AM
 
 *Sunday PM
+**Sonja Mapes, Kristine Fisher --- The Polytopes Package
+**Hirotachi Abo --- Secant varieties of classically studied varieties
 **Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise Representations of Polynomials
-** Hirotachi Abo --- Secant varieties of classically studied varieties
+
 
 *Monday AM
 ** Ask Dan and Mike
@@ -130,3 +132,4 @@
 **Andrey Novoseltsev --- Update on Using Macaulay 2 in Sage --- things are much better now.
 **Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Groebner bases and S-polynomials that work on BRP. 
 **Gary Furnish --- Parallelizing Macaulay 2
+**Krishna Hanamanthu, Forian Geiss -- Making divisors into a formal package.

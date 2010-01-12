@@ -412,10 +412,11 @@ Dinner on your own
 <!-- -->
 
 -   Sunday PM
-    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise
-        Representations of Polynomials
+    -   Sonja Mapes, Kristine Fisher --- The Polytopes Package
     -   Hirotachi Abo --- Secant varieties of classically studied
         varieties
+    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise
+        Representations of Polynomials
 
 <!-- -->
 
@@ -438,3 +439,5 @@ Dinner on your own
     -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Groebner
         bases and S-polynomials that work on BRP.
     -   Gary Furnish --- Parallelizing Macaulay 2
+    -   Krishna Hanamanthu, Forian Geiss -- Making divisors into a
+        formal package.
