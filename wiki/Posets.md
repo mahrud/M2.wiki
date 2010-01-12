@@ -44,5 +44,5 @@ layout: wiki
 -   covering relations
 -   <s>drop elements</s>
 -   <s>max chains</s>
--   order complex
+-   <s>order complex</s>
 -   anti chains
