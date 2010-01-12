@@ -13,14 +13,14 @@ ToDo
 -   <s>decide how user will input functions to make and evaluate
     objects</s>
 -   make a package
--   define type experiment
--   is "new experiment from ideal" possible? If so how?
+-   <s>define type experiment</s>
+-   <s>is "new experiment from ideal" possible? If so how?</s>
 -   loading and saving experiment-results
 -   statistics & error estimation
 -   regression over several primes if no tangent spaces are calculated
 -   documentation
 -   make an experiment "mechanisms"
--   make experiments form ideals
+-   <s>make experiments form ideals</s>
 -   help for tangent spaces (syzygies and rank of matrices)
 -   better tangent spaces with b^i instead of b\_i
 -   print sampleExperiment
