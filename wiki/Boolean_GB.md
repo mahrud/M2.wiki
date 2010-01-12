@@ -167,6 +167,6 @@ prefer.
 
 Let f = lead(f) + second(f) + rest(f). Suppose that second(f) \|
 first(g), where g is an element in the Gröbner basis. Let first(g) = m
-second(f). Then, reduing f with g, we obtain lead(f) + m tail(g) +
+second(f). Then, reducing f with g, we obtain lead(f) + m tail(g) +
 rest(f) and it holds that lead(f) is greater than any monomial in m
-tail(f).
+tail(g).
