@@ -171,4 +171,5 @@ New things we have realized we need:
         (they pass along nonsense information in their polynomial, which
         will never be accessed anyway, but it shouldn't be there)
         \[Jason\]</s>
-    22. Series from hilbert series
+    22. <s>Series from hilbert series</s>
+    23. <s>Fix all those weird warnings when package is loaded twice</s>
