@@ -36,7 +36,7 @@ layout: wiki
 ""Tests needed"
 
 -   meet irred
--   subPoset
+-   <s>subPoset</s>
 -   open/closed intervals
 -   divisor Poset
 -   covering relations
