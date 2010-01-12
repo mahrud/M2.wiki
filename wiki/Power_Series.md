@@ -180,9 +180,9 @@ Tuesday
 Documentation day!
 
 -   <s>opening PowerSeries package page.</s>
--   "Operations on power series"
+-   "Operations on power series" -- this is 3/4-done by Jason
 -   <s>"Constructing power series"</s>
--   Examples\*7 for all the constructors
+-   <s>Examples\*7 for all the constructors</s>
 -   toPolynomial
 -   setDegree
 -   dominantTerm
