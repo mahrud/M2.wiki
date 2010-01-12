@@ -27,7 +27,7 @@ by using the matrix returned by pointsMat O(min(m,n)m^3 + nm^2). (n =
 
 <s> Matrix method </s>
 
-`Combinatorial method`
+Combinatorial method
 
 -   FGLM - Compute a Gröbner basis wrt to a monomial order \>\> from a
     Gröbner basis wrt to a monomial order \>'''
