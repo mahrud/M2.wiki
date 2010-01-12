@@ -1,17 +1,22 @@
-All simplicial complexes are assumed pure.  The working file is SimplicialDecomposability.m2.
+The working file is SimplicialDecomposability.m2.
 
 == Goals ==
 
-# Compute a shelling order of a shellable simplicial complex.
-# Compute whether or not a simplicial complex is shellable [(d-1)-decomposable].
-# Compute whether or not a simplicial complex is k-decomposable.
+* Compute a shelling order of a shellable simplicial complex.
+* Compute whether or not a simplicial complex is shellable [(d-1)-decomposable].
+* Compute whether or not a simplicial complex is k-decomposable.
 
 == To Do ==
 
-# <s>isShelling: actually determine if it is a shelling.</s>
-# <s>shellingOrder: actually find a shelling order</s>
-# <s>Add tests for isShelling, isSimplex, hVector, isShellable</s>.
-# <s>Add the more general k-decomposability routine.</s>
-# <s>Add tests for the k-decomposability routines.</s>
-# shellingOrder: Use a less naive approach!
-# Implement all algorithms for their impure variants.
+* <s>isShelling: actually determine if it is a shelling.</s>
+* <s>shellingOrder: actually find a shelling order</s>
+* <s>Add tests for isShelling, isSimplex, hVector, isShellable</s>.
+* <s>Add the more general k-decomposability routine.</s>
+* <s>Add tests for the k-decomposability routines.</s>
+* shellingOrder: Add other Strategies beyond "Naive".
+* Implement not-necessarily-pure versions of:
+**iskDecomposable
+**isShellable
+**isShelling
+**isVertexDecomposable
+**shellingOrder
