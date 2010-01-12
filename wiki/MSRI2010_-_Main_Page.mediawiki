@@ -4,7 +4,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 == [[Daily Schedule]] ==
 
 ==[[Pictures]]==
-*Group Photo [[File:IMG 0190.jpg|500px|thumb|left|Group Photo]]
+*Group Photo [[File:IMG 0190.jpg|500px|thumb|center|Group Photo]]
 *Link to more photos on Picasaweb [http://picasaweb.google.com/deisen/Macaulay2WorkgroupAtMSRIJanuary2010?authkey=Gv1sRgCNCehsmv-4TEfg#]
 
 ----
