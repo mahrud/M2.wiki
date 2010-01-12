@@ -173,3 +173,17 @@ New things we have realized we need:
         \[Jason\]</s>
     22. <s>Series from hilbert series</s>
     23. <s>Fix all those weird warnings when package is loaded twice</s>
+
+Tuesday
+-------
+
+Documentation day!
+
+Remaining implementation issues which will probably go unimplemented:
+
+-   What if people try to make a power series in (x-1)?
+-   Currently multiplication calculates a pile of unnecessary product
+    bits. :(
+-   Have some way to input log, sin, cos, etc.
+-   Middle product algorithm?
+-   Series ^ ZZ

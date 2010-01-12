@@ -82,3 +82,14 @@ New things we have realized we need:
 *# <s>We need to fix how sums work with finite-precision series (they pass along nonsense information in their polynomial, which will never be accessed anyway, but it shouldn't be there) [Jason]</s>
 *# <s>Series from hilbert series</s>
 *# <s>Fix all those weird warnings when package is loaded twice</s>
+
+== Tuesday ==
+
+Documentation day!
+
+Remaining implementation issues which will probably go unimplemented:
+* What if people try to make a power series in (x-1)?
+* Currently multiplication calculates a pile of unnecessary product bits. :(
+* Have some way to input log, sin, cos, etc.
+* Middle product algorithm?
+* Series ^ ZZ
