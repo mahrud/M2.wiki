@@ -4,6 +4,10 @@ permalink: wiki/Integrating_M2_and_Sage/
 layout: wiki
 ---
 
+Visit [Sage homepage](http://www.sagemath.org) for more information on
+it. There are links in its top-right corner to public notebook servers
+allowing you to use Sage without actually installing it.
+
 Initial stage and some noticed bugs.
 ------------------------------------
 

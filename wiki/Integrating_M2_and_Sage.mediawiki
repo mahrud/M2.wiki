@@ -1,3 +1,5 @@
+Visit [http://www.sagemath.org Sage homepage] for more information on it. There are links in its top-right corner to public notebook servers allowing you to use Sage without actually installing it. 
+
 == Initial stage and some noticed bugs. ==
 
 # Macaulay2 via Sage notebook. Noticed problems: "help matrix" seems to break the interaction at the beginning of examples, <TAB> completion does not include functions from loaded packages.
