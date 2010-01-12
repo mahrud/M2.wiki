@@ -6,14 +6,16 @@ layout: wiki
 
 Some methods to be added to the Points package.
 
-Affine stuff
-------------
+Affine
+------
 
-**Computing normal forms** Computing normal forms with respect to a
-vanishing ideal of points should be done by linear algebra and not by
-means of a Gröbner basis. The method pointsMat in the package returns a
-matrix which is the standard monomials evaluated on the input points. To
-obtain the normal form from this matrix is a simple task.
+**Computing normal forms**
+
+Computing normal forms with respect to a vanishing ideal of points
+should be done by linear algebra and not by means of a Gröbner basis.
+The method pointsMat in the package returns a matrix which is the
+standard monomials evaluated on the input points. To obtain the normal
+form from this matrix is a simple task.
 
 **Computing separators**
 
