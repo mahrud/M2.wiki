@@ -91,10 +91,10 @@ hence there is at least one solution (a\_1, ..., a\_n), where each a\_i
 is in the closure of F\_p. But since each a\_i satisfies x\_i^p - x\_i,
 this solution must be rational, which is a contradiction.
 
-In our case (p = 2), the ideal I + J is radical. To follows since f^2 =
+In our case (p = 2), the ideal I + J is radical. To follows since f^n =
 f for an arbitrary element f in F\_2\[x\_1,...,x\_n\]. But this does not
-hold in general. An easy counterexample is over F\_3\[x\], where (x^2,
-x^3 -x) = (x\_2^2), but rad((x\_2^2)) = (x\_2).
+hold in general, consider for instance F\_3\[x\] and the ideal (x^2, x^3
+-x) = (x\_2^2), for which rad((x\_2^2)) = (x\_2).
 
 Technical remarks
 -----------------
