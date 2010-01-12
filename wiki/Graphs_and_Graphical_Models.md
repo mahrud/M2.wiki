@@ -29,6 +29,12 @@ GraphicalModels.m2 needs
 ------------------------
 
 -   Bring into compliance with the new Graphs.m2 package.
+    -   Graphical models works fine with Digraphs given with numerical
+        nodes, entered in a rigid way. However, digraph now allows for
+        general node names and the functions do not yet work with that.
+        TO DO --- get Graphical Models functions to work with general
+        node names --- Two ways to do this: (1) Write a label conversion
+        function, (2) fix the general code. Doing (1) first, then 2.
 
 <!-- -->
 
