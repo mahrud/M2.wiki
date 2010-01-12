@@ -40,9 +40,9 @@ layout: wiki
 -   meet irred
 -   <s>subPoset</s>
 -   open/closed intervals
--   divisor Poset
+-   <s>divisor Poset</s>
 -   covering relations
--   drop elements
+-   <s>drop elements</s>
 -   max chains
 -   order complex
 -   anti chains
