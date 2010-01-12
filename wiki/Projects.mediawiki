@@ -68,3 +68,7 @@
 
 == [[Finite Field Experiments]] ==
 *Hans Christian v. Bothmer
+
+== [[Functoriality]] ==
+* Jason McCullough
+* Chris Cunningham

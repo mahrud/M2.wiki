@@ -110,3 +110,9 @@ layout: wiki
 ---------------------------------------------------------------
 
 -   Hans Christian v. Bothmer
+
+[Functoriality](/wiki/Functoriality "wikilink")
+-----------------------------------------
+
+-   Jason McCullough
+-   Chris Cunningham
