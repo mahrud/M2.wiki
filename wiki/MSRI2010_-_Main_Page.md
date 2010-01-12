@@ -12,8 +12,8 @@ first).
 [Daily Schedule](/wiki/Daily_Schedule "wikilink")
 -------------------------------------------
 
-[Pictures](/wiki/Pictures "wikilink")
--------------------------------
+Pictures
+--------
 
 -   Group Photo
     <img src="IMG_0190.jpg" title="fig:Group Photo" width="500" alt="Group Photo" />
