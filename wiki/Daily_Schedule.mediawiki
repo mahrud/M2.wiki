@@ -121,7 +121,8 @@
 ** Ask Dan and Mike
 
 *Monday PM
-**Frank Moore --- DG - algebras
+**Frank Moore --- DG Algebras
+**Jason McCollough, Chris Cunningham, Bart Snapp --- Power Series
 
 *Tuesday AM
 **David Cook --- (pure) k-Decomposability

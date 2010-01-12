@@ -425,7 +425,8 @@ Dinner on your own
 <!-- -->
 
 -   Monday PM
-    -   Frank Moore --- DG - algebras
+    -   Frank Moore --- DG Algebras
+    -   Jason McCollough, Chris Cunningham, Bart Snapp --- Power Series
 
 <!-- -->
 
