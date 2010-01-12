@@ -96,3 +96,8 @@ layout: wiki
 
 -   Florian Geiss
 -   Krishna Hanumanthu
+
+[Curves](/wiki/Curves "wikilink")
+---------------------------
+
+-   Florian Geiss
