@@ -414,7 +414,7 @@ Dinner on your own
 <!-- -->
 
 -   Sunday PM
-    -   Sonja Mapes, Kristine Fisher --- The Polytopes Package
+    -   Sonja Mapes, Kristine Fisher --- The Posets Package
     -   Hirotachi Abo --- Secant varieties of classically studied
         varieties
     -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise
