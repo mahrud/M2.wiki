@@ -112,7 +112,7 @@
 ** Christian Graf v. Bothmer -- Finite Field Experiments, Representation Theory
 
 * Sunday AM
-** Rene Birkner --- NormalToricVarieties
+** Rene Birkner, Alexandra Seceleanu --- NormalToricVarieties
 ** Amelia Taylor, Tina O'Keefe --- The Graphs Package
 
 * Sunday PM
