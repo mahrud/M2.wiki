@@ -16,3 +16,7 @@ These things should be done:
 * '''Kodaira-dimension''' compute the Kodaira-dimension of a nonsingular projective variety
 * '''Ampleness''': Check if a divisor is (very) ample
 * very ambitious: '''Divisor class group''': find out something about the divisor class group of a given variety
+
+
+Note:
+* The divisors in NormalToricVarieties will be implemented as type ToricDivisor which will for now be completely different from type Divisor
