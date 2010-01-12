@@ -52,10 +52,13 @@ Results.
 Demo worksheets.
 ----------------
 
-These are two worksheets from the last day presentation and their
-printouts (which do not look quite as good as actual worksheets).
+These are the worksheets (sws links) from the last day presentation and
+their printouts (pdf links), which do not look quite as good as actual
+worksheets.
 
--   [Media:M2 via notebook.sws](/wiki/Media:M2_via_notebook.sws "wikilink")
--   [Media:M2 via notebook.pdf](/wiki/Media:M2_via_notebook.pdf "wikilink")
--   [Media:M2 via interface.sws](/wiki/Media:M2_via_interface.sws "wikilink")
--   [Media:M2 via interface.pdf](/wiki/Media:M2_via_interface.pdf "wikilink")
+-   Using Macaulay2 inside of Sage notebook:
+    [sws](/wiki/Media:M2_via_notebook.sws "wikilink")
+    [pdf](/wiki/Media:M2_via_notebook.pdf "wikilink")
+-   Using Macaulay2 from Sage code for real interaction:
+    [sws](/wiki/Media:M2_via_interface.sws "wikilink")
+    [pdf](/wiki/Media:M2_via_interface.pdf "wikilink")

@@ -26,8 +26,6 @@
 # Dynamic <TAB>-completion works: new methods become visible and only usable methods are visible for objects (not submitted yet).
 
 == Demo worksheets. ==
-These are two worksheets from the last day presentation and their printouts (which do not look quite as good as actual worksheets).
-* [[Media:M2 via notebook.sws]]
-* [[Media:M2 via notebook.pdf]]
-* [[Media:M2 via interface.sws]]
-* [[Media:M2 via interface.pdf]]
+These are the worksheets (sws links) from the last day presentation and their printouts (pdf links), which do not look quite as good as actual worksheets.
+* Using Macaulay2 inside of Sage notebook: [[Media:M2 via notebook.sws|sws]] [[Media:M2 via notebook.pdf|pdf]]
+* Using Macaulay2 from Sage code for real interaction: [[Media:M2 via interface.sws|sws]] [[Media:M2 via interface.pdf|pdf]]
