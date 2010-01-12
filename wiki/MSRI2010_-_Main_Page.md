@@ -17,6 +17,10 @@ first).
 
 -   Group Photo
     <img src="IMG_0190.jpg" title="fig:Group Photo" width="500" alt="Group Photo" />
+-   Link to more photos on Picasaweb
+    [1](http://picasaweb.google.com/deisen/Macaulay2WorkgroupAtMSRIJanuary2010?authkey=Gv1sRgCNCehsmv-4TEfg#)
+
+------------------------------------------------------------------------
 
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
