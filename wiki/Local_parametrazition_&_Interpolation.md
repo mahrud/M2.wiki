@@ -8,3 +8,7 @@ layout: wiki
     degree d on V(I) (or return "V(I) is singular at P")
 -   Given a number of random arcs, interpolate a low degree
     hypersurfaces passing through them.
+
+A example of this is contained in
+
+`localParametrizationExample.m2`
