@@ -42,3 +42,11 @@ Things to add or change in NormalToricVarieties.m2
     -   <s>examples for dim(Cone,NTV)</s>(Alexandra)
 -   Add a function that takes a polytope and returns the normal toric
     variety of the normal fan and the given divisor
+
+Divisors on NormalToricVarieties
+--------------------------------
+
+-   Create a new type ToricDivisor. This should be a hashTable with keys
+    coefficients,variety,cache
+-   Make all existing functions that consider divisors given by just a
+    list access ToricDivisor s
