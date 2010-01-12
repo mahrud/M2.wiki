@@ -4,8 +4,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 == [[Daily Schedule]] ==
 
 ==[[Pictures]]==
-[[File:IMG 0190.png|left|Group Photo]]
-[[File:IMG 0190.jpg]]
+[[File:IMG 0190.jpg|200px|thumb|left|Group Photo]]
 
 == [[Projects]] ==
 
