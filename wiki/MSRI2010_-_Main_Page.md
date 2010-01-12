@@ -77,7 +77,7 @@ The participants
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Krishna Hanumanthu](mailto:khanuma@math.ku.edu)
 -   [Megumi Harada](mailto:Megumi.Harada@math.mcmaster.ca)
--   [Franziska Hinkelmann](mailto:fhinkel@vt.edu)
+-   [Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   [Mark van Hoeij](mailto:hoeij@mail.math.fsu.edu)
 -   [Roy Joshua](mailto:rrjoshua@gmail.com)
 -   [Manoj Kummini](mailto:nkummini@math.purdue.edu)
