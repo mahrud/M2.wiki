@@ -163,6 +163,10 @@ practise however, m will be very large and the degree of the monomial we
 will very small, indicating that the iteration process is the one to
 prefer.
 
-**Multiplication does not respect order, but reduction does** Let f =
-lead(f) + second(f) + rest(f). Suppose that second(f) \| g, where g is
-an element in the Gröbner basis. Then...
+**Multiplication does not respect order, but reduction does**
+
+Let f = lead(f) + second(f) + rest(f). Suppose that second(f) \|
+first(g), where g is an element in the Gröbner basis. Let first(g) = m
+second(f). Then, reduing f with g, we obtain lead(f) + m tail(g) +
+rest(f) and it holds that lead(f) is greater than any monomial in m
+tail(f).
