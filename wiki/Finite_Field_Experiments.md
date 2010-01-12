@@ -1,0 +1,24 @@
+---
+title: Finite Field Experiments
+permalink: wiki/Finite_Field_Experiments/
+layout: wiki
+---
+
+Provide bookkeeping services for finite field Experiments
+
+ToDo
+----
+
+-   <s>make an elaborate example</s>
+-   decide how user will input functions to make and evaluate objects
+-   make a package
+-   define type experiment
+-   is "new experiment from ideal" possible? If so how?
+-   loading and saving experiment-results
+-   statistics & error estimation
+-   documentation
+-   make an experiment "mechanisms"
+-   make experiments form ideals
+-   help for tangent spaces (syzygies and rank of matrices)
+-   better tangent spaces with b^i instead of b\_i
+-   print sampleExperiment
