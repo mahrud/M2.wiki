@@ -20,7 +20,7 @@ layout: wiki
 -   <s>maximal chains (andrew) </s>
 -   <s>order complex (andrew) </s>
 -   <s>height(manoj, sonja) </s>
--   find meet-irreducibles(sonja) - needs a fix
+-   <s>find meet-irreducibles(sonja) - needs a fix</s>
 -   cross cut complexes
 -   find maximal anti-chains -- <s>test if a subposet is an antichain
     (kristine)</s>
