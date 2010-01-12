@@ -1,4 +1,4 @@
-== Current stage and some noticed bugs. ==
+== Initial stage and some noticed bugs. ==
 
 # Macaulay2 via Sage notebook. Noticed problems: "help matrix" seems to break the interaction at the beginning of examples, <TAB> completion does not include functions from loaded packages.
 # Macaulay2 via Sage command macaulay2("Macaulay2-code"). Noticed problems: "help matrix" still breaks the interaction.
@@ -12,7 +12,8 @@
 
 == Goals. ==
 
-# Make smart <TAB> completion: show only usable methods and show methods from loaded packages. (Cache results between sections if this is taking too long?)
+# Fix some bugs.
+# Make smart <TAB> completion: show only usable methods and show methods from loaded packages. <s>(Cache results between sections if this is taking too long?)</s>
 # Make a wrapper for NormalToricVariety allowing work without explicit usage of Macaulay2 commands.
 
 == Results. ==

@@ -4,7 +4,7 @@ permalink: wiki/Integrating_M2_and_Sage/
 layout: wiki
 ---
 
-Current stage and some noticed bugs.
+Initial stage and some noticed bugs.
 ------------------------------------
 
 1.  Macaulay2 via Sage notebook. Noticed problems: "help matrix" seems
@@ -27,10 +27,11 @@ Current stage and some noticed bugs.
 Goals.
 ------
 
-1.  Make smart <TAB> completion: show only usable methods and show
-    methods from loaded packages. (Cache results between sections if
-    this is taking too long?)
-2.  Make a wrapper for NormalToricVariety allowing work without explicit
+1.  Fix some bugs.
+2.  Make smart <TAB> completion: show only usable methods and show
+    methods from loaded packages. <s>(Cache results between sections if
+    this is taking too long?)</s>
+3.  Make a wrapper for NormalToricVariety allowing work without explicit
     usage of Macaulay2 commands.
 
 Results.
