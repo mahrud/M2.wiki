@@ -409,9 +409,8 @@ Dinner on your own
 
 -   Sunday AM
     -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist
-
-<!-- -->
-
+    -   Hirotachi Abo -- Secant varieties of classically studied
+        varieties
 -   Sunday PM
 
 <!-- -->
