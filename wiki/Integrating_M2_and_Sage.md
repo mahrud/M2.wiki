@@ -48,3 +48,9 @@ Results.
     disappear. [4](http://trac.sagemath.org/sage_trac/ticket/7897)
 6.  Dynamic <TAB>-completion works: new methods become visible and only
     usable methods are visible for objects (not submitted yet).
+
+Demo worksheets.
+----------------
+
+These are two worksheets from the last day presentation and their
+printouts (which do not look quite as good as actual worksheets).
