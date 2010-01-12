@@ -31,7 +31,8 @@ layout: wiki
 
 ""Bug fixes""
 
--   subPoset (and possibly dropElements) can eliminate all relations
+-   <s>subPoset (and possibly dropElements) can eliminate all
+    relations</s>
 -   meetIrreduicbles returns wrong info for non lattices
 
 ""Tests needed"
