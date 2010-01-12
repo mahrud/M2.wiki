@@ -242,7 +242,7 @@ Presentations
 </td>
 <td>
 
-Projects
+Presentations and Future of M2
 
 </td>
 </tr>

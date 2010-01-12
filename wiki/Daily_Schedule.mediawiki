@@ -60,7 +60,7 @@
 <td> Hike </td>
 <td> Presentations</td>
 <td> Presentations</td>
-<td> Projects </td>
+<td> Presentations and Future of M2</td>
 </tr>
 <tr>
 <td>3:30-4:15</td>
