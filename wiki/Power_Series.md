@@ -179,16 +179,17 @@ Tuesday
 
 Documentation day!
 
--   opening PowerSeries package page.
+-   <s>opening PowerSeries package page.</s>
 -   "Operations on power series"
--   "Constructing power series"
+-   <s>"Constructing power series"</s>
+-   Examples\*7 for all the constructors
 -   toPolynomial
 -   setDegree
 -   dominantTerm
 
 Things to do:
 
--   Clean the file
+-   <s>Clean the file</s>
 
 Remaining implementation issues which will probably go unimplemented:
 
