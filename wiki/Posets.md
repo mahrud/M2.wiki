@@ -45,4 +45,4 @@ layout: wiki
 -   <s>drop elements</s>
 -   <s>max chains</s>
 -   <s>order complex</s>
--   anti chains
+-   <s>anti chains</s>
