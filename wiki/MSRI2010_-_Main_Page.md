@@ -12,6 +12,11 @@ first).
 [Daily Schedule](/wiki/Daily_Schedule "wikilink")
 -------------------------------------------
 
+[Pictures](/wiki/Pictures "wikilink")
+-------------------------------
+
+![](IMG_0190.jpg_Group_Photo "IMG_0190.jpg_Group_Photo")
+
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
 
