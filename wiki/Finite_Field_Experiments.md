@@ -17,6 +17,7 @@ ToDo
 -   is "new experiment from ideal" possible? If so how?
 -   loading and saving experiment-results
 -   statistics & error estimation
+-   regression over several primes if no tangent spaces are calculated
 -   documentation
 -   make an experiment "mechanisms"
 -   make experiments form ideals
