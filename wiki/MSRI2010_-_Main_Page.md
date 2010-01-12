@@ -15,7 +15,8 @@ first).
 [Pictures](/wiki/Pictures "wikilink")
 -------------------------------
 
-![](IMG_0190.jpg_Group_Photo "IMG_0190.jpg_Group_Photo")
+![](IMG_0190.jpg_Group_Photo "fig:IMG_0190.jpg_Group_Photo") ![Group
+Photo](IMG_0190.jpg "fig:Group Photo")
 
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
