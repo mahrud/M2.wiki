@@ -11,7 +11,7 @@ Yet no timeplan for the projective methods.
 Affine
 ------
 
-\*\# <s> Computing normal forms by linear algebra </s>
+-   <s> Computing normal forms by linear algebra </s>
 
 Computing normal forms with respect to a vanishing ideal of points
 should be done by linear algebra and not by means of a Gröbner basis.
@@ -19,7 +19,7 @@ The method pointsMat in the package returns a matrix which is the
 standard monomials evaluated on the input points. To obtain the normal
 form from this matrix is a simple task.
 
-\*\# Computing separators
+-   Computing separators
 
 Two ways to do that: Either use a combinatorial O(nm+m^2) algorithm, or
 by using the matrix returned by pointsMat O(min(m,n)m^3 + nm^2). (n =
@@ -29,8 +29,8 @@ by using the matrix returned by pointsMat O(min(m,n)m^3 + nm^2). (n =
 
 `Combinatorial method`
 
-\*\# FGLM - Compute a Gröbner basis wrt to a monomial order \>\> from a
-Gröbner basis wrt to a monomial order \>'''
+-   FGLM - Compute a Gröbner basis wrt to a monomial order \>\> from a
+    Gröbner basis wrt to a monomial order \>'''
 
 The FGLM algorithm is obtained by a minor change in the Points method.
 Unfortunately, the FGLM method shouldn't be in the points package. Where
