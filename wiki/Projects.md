@@ -57,10 +57,14 @@ layout: wiki
 -   Florian Geiss
 -   Hiro Abo
 
+[Parallelizing](/wiki/Parallelizing "wikilink")
+-----------------------------------------
+
+-   Bill Furnish
+
 [Integrating M2 and Sage](/wiki/Integrating_M2_and_Sage "wikilink")
 -------------------------------------------------------------
 
--   Bill Furnish
 -   Andrey Novoseltsev
 
 [Puiseux expansions and integralBasis](/wiki/Puiseux_expansions_and_integralBasis "wikilink")

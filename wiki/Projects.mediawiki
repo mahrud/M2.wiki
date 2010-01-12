@@ -35,8 +35,10 @@
 *Florian Geiss
 *Hiro Abo
 
-== [[Integrating M2 and Sage]] == 
+== [[Parallelizing]] ==
 *Bill Furnish
+
+== [[Integrating M2 and Sage]] == 
 *Andrey Novoseltsev
 
 == [[Puiseux expansions and integralBasis]] == 
