@@ -109,7 +109,17 @@ layout: wiki
 [Finite Field Experiments](/wiki/Finite_Field_Experiments "wikilink")
 ---------------------------------------------------------------
 
--   Hans Christian v. Bothmer
+-   Hans-Christian v. Bothmer
+
+[local parametrazition & Interpolation](local_parametrazition_&_Interpolation "wikilink")
+-----------------------------------------------------------------------------------------
+
+-   Hans-Christian v. Bothmer
+
+[factoring Groebnerbasis](factoring_Groebnerbasis "wikilink")
+-------------------------------------------------------------
+
+-   Hans-Christian v. Bothmer
 
 [Functoriality](/wiki/Functoriality "wikilink")
 -----------------------------------------

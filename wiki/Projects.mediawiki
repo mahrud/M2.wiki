@@ -67,7 +67,13 @@
 *Florian Geiss
 
 == [[Finite Field Experiments]] ==
-*Hans Christian v. Bothmer
+*Hans-Christian v. Bothmer
+
+== [[local parametrazition & Interpolation]] ==
+*Hans-Christian v. Bothmer
+
+== [[factoring Groebnerbasis]] ==
+*Hans-Christian v. Bothmer
 
 == [[Functoriality]] ==
 * Jason McCullough
