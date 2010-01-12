@@ -119,7 +119,6 @@
 ** Hirotachi Abo --- Secant varieties of classically studied varieties
 ** Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise Representations of Polynomials
 
-
 * Monday AM
 ** Ask Dan and Mike
 
