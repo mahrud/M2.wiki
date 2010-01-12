@@ -27,3 +27,20 @@ layout: wiki
 -   <s>test that P is actually a poset (kristine)</s>
 -   compatible linear orders
 -   bruhat partial order hardwired in
+
+""Bug fixes""
+
+-   subPoset (and possibly dropElements) can eliminate all relations
+-   meetIrreduicbles returns wrong info for non lattices
+
+""Tests needed"
+
+-   meet irred
+-   subPoset
+-   open/closed intervals
+-   divisor Poset
+-   covering relations
+-   drop elements
+-   max chains
+-   order complex
+-   anti chains
