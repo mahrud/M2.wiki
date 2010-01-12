@@ -42,8 +42,7 @@ layout: wiki
     qth-power algorithm with two free variables and a larger than
     expected module generating set". This is a module of rank 9, given
     with 10 generators. The desired algorithm would produce a
-    9-generator presentation (with no relations.)
-
+    9-generator presentation (with no relations.)  
     This suggestion will be implemented in the package QuillenSuslin.m2
     (Alexandra).
 

@@ -21,7 +21,7 @@ and in the more general case of a module over a monomial ring in
 
 Potential Application: If A is a 2-dimensional ring with Noether Normalization k[x,y], then the integral closure B of A is a free module over k[x,y]. Current algorithms to produce module generators of B may produce sets of generators that are too large. An example is given by Doug Leonard at his site[http://www.dms.auburn.edu/~leonada], under "example of the qth-power algorithm with two free variables and a
 larger than expected module generating set". This is a module of rank 9, given with 10 generators. The desired algorithm would produce a 9-generator presentation (with no relations.)
-
+<br>
 This suggestion will be implemented in the package QuillenSuslin.m2 (Alexandra).
 </li>
 
