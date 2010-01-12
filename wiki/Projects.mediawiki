@@ -72,3 +72,6 @@
 == [[Functoriality]] ==
 * Jason McCullough
 * Chris Cunningham
+
+== [[Points]] ==
+* Samuel Lundqvist
