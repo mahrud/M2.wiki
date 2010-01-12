@@ -408,9 +408,13 @@ Dinner on your own
 <!-- -->
 
 -   Sunday AM
-    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist
-    -   Hirotachi Abo -- Secant varieties of classically studied
+    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Bitwise
+        Representations of Polynomials
+    -   Hirotachi Abo --- Secant varieties of classically studied
         varieties
+
+<!-- -->
+
 -   Sunday PM
 
 <!-- -->
@@ -425,3 +429,9 @@ Dinner on your own
 
 -   Tuesday AM
     -   David Cook --- (pure) k-Decomposability
+    -   David Eisenbud --- Computing Segre Classes
+    -   Andrey Novoseltsev --- Update on Using Macaulay 2 in Sage ---
+        things are much better now.
+    -   Beth Arnold, Franziska Hinkelmann, Samuel Lundqvist --- Groebner
+        bases and S-polynomials that work on BRP.
+    -   Gary Furnish --- Parallelizing Macaulay 2
