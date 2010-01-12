@@ -179,6 +179,17 @@ Tuesday
 
 Documentation day!
 
+-   opening PowerSeries package page.
+-   "Operations on power series"
+-   "Constructing power series"
+-   toPolynomial
+-   setDegree
+-   dominantTerm
+
+Things to do:
+
+-   Clean the file
+
 Remaining implementation issues which will probably go unimplemented:
 
 -   What if people try to make a power series in (x-1)?
