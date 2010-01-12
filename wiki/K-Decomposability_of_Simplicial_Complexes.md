@@ -24,9 +24,9 @@ To Do
 -   <s>Add tests for the k-decomposability routines.</s>
 -   <s>shellingOrder: Add other Strategies beyond "Naive".</s>
 -   Implement not-necessarily-pure versions of:
-    -   <s>iskDecomposable</s>
-    -   <s>isSheddingFace</s>
+    -   iskDecomposable
+    -   isSheddingFace
     -   isShellable
     -   isShelling
-    -   <s>isVertexDecomposable</s>
+    -   isVertexDecomposable
     -   shellingOrder
