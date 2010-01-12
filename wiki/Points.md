@@ -11,7 +11,7 @@ Yet no timeplan for the projective methods.
 Affine
 ------
 
-**Computing normal forms**
+\*\#Computing normal forms by linear algebra
 
 Computing normal forms with respect to a vanishing ideal of points
 should be done by linear algebra and not by means of a Gröbner basis.
@@ -21,9 +21,13 @@ form from this matrix is a simple task.
 
 **Computing separators**
 
-Two ways to do that: Either use a fast O(nm+m^2) algorithm, or by using
-the matrix returned by pointsMat O(min(m,n)m^3 + nm^2). (n = \#vars, m =
-\#points). Both methods should be implemented.
+Two ways to do that: Either use a combinatorial O(nm+m^2) algorithm, or
+by using the matrix returned by pointsMat O(min(m,n)m^3 + nm^2). (n =
+\#vars, m = \#points).
+
+\*\# Matrix method
+
+-   Combinatorial method
 
 **FGLM - Compute a Gröbner basis wrt to a monomial order \>\> from a
 Gröbner basis wrt to a monomial order \>**
