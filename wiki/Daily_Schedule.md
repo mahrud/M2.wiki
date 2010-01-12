@@ -408,6 +408,7 @@ Dinner on your own
 <!-- -->
 
 -   Sunday AM
+    -   Rene Birkner --- NormalToricVarieties
     -   Amelia Taylor, Tina O'Keefe --- The Graphs Package
 
 <!-- -->
