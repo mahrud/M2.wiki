@@ -1,6 +1,6 @@
 == Tuesday, January 11, 2010 ==
 
-How to run code in paralell! (by Dan)
+How to run code in paralell! (by Dan and Bill)
 
 * difficult to handle, for example 
 ** if a global variable is changed inside the body of a function and different threads try to edit it. so two threads take the value of a global variable and change it and save it. Then the result of one of the htreads might get lost.

@@ -7,7 +7,7 @@ layout: wiki
 Tuesday, January 11, 2010
 -------------------------
 
-How to run code in paralell! (by Dan)
+How to run code in paralell! (by Dan and Bill)
 
 -   difficult to handle, for example
     -   if a global variable is changed inside the body of a function
