@@ -48,3 +48,9 @@ GraphicalModels.m2 needs
 <!-- -->
 
 -   Garcia is working on Gaussian models.
+
+Bugs
+----
+
+-   displayGraphs does not like nodes/vertices which are monomials (i.e.
+    subscripts/superscripts)

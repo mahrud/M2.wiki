@@ -22,3 +22,6 @@
 * Code for graphical models that are not digraphs for discrete.
 
 * Garcia is working on Gaussian models.
+
+== Bugs ==
+*  displayGraphs does not like nodes/vertices which are monomials (i.e. subscripts/superscripts)
