@@ -1,0 +1,4 @@
+== To Do ==
+
+* Look up statistics for quick and dirty irreducibility test
+* write high level routine using this.
