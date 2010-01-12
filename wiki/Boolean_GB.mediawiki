@@ -57,6 +57,8 @@ Then a_i^p - a_i = 0 and hence a_i is in F_p since x^p - x splits over F_p[x]. W
 That is, V(I + J) is empty if and only if I + J = (1). This follows by arguing that if I + J is not equal to (1) but V(I+J) does not contain any rational points, then
 dim_(F_p)(F_p[x_1,...,x_n]/(I+J)) >0, hence there is at least one solution (a_1, ..., a_n), where each a_i is in the closure of F_p. But since each a_i satisfies x_i^p - x_i, this solution must be rational, which is a contradiction.
 
+In our case (p = 2), the ideal I + J is radical. To follows since f^2 = f for an arbitrary element f in F_2[x_1,...,x_n]. But this does not hold in general. An easy counterexample is over F_3[x], where (x^2, x^3 -x) = (x_2^2), but rad((x_2^2)) = (x_2).
+
 ==Technical remarks==
 
 '''The computation of S(x_i^2 + x_i, f)''' 
