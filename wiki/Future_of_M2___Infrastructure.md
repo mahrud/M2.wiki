@@ -4,12 +4,16 @@ permalink: wiki/Future_of_M2_/_Infrastructure/
 layout: wiki
 ---
 
-List of on-going Projects
--------------------------
+List of on-going Projects and interaction
+-----------------------------------------
 
--   List of projects page is not regularly updated
+-   List of projects page on the M2 page is not regularly updated
 -   There is a project page on the wiki that should now be used for that
     (http://wiki.macaulay2.com/Macaulay2/index.php?title=Main\_Page)
+-   There is an M2 mailing lists
+-   A separate google group Macaulay 2 announcements
+-   Statistics on package use by volunteering M2 users (automatic
+    feedback)
 
 List of publications
 --------------------
@@ -57,3 +61,39 @@ M2 Documentation Wiki
         by doc/bug/whatever
     -   There should be "rules" for the maintainers of using the tickets
     -   We need a M2 doc page or wiki page on using the bug tracker
+
+Package authors/maintainers
+---------------------------
+
+-   The people working on a package might change over time
+-   How to give credit to those who have been working or are working on
+    a package
+-   When submitting to JSAG, the paper will have the name of the authors
+    who wrote this paper, the package has different description of
+    "author types"
+
+<!-- -->
+
+-   There might be a beginning version and end version
+-   There should be a distinction and new fields in newPackage:
+    -   current developers
+    -   past developers
+    -   contributors
+    -   acknowledgement
+    -   which all people involved have to decide on
+
+<!-- -->
+
+-   code going into the engine needs new credit and acknowledgement
+-   Set up a distinction betweem current and past...
+
+JSAG
+----
+
+-   Set up adenda to journal articles
+-   Broken links on the journal
+
+Misc.
+-----
+
+-   Remind everybody to use the googlegroup
