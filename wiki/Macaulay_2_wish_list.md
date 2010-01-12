@@ -44,6 +44,9 @@ layout: wiki
     with 10 generators. The desired algorithm would produce a
     9-generator presentation (with no relations.)
 
+    This suggestion will be implemented in the package QuillenSuslin.m2
+    (Alexandra).
+
 -   **`Implement`` ``a`` ``type`` ``Divisor`**` `
     `(this is done in the package Divisor.m2 (Florian and Krishna) )`
 
