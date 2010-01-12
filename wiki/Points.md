@@ -5,6 +5,8 @@ layout: wiki
 ---
 
 Some methods that should be added/are related to the Points package.
+Timeplan: The affine methods will be implemented either 13 january, or
+during week 5 2010. Yet no timeplan for the projective methods.
 
 Affine
 ------
