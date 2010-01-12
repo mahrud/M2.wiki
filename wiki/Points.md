@@ -32,9 +32,10 @@ The FGLM algorithm is obtained by a minor change in the Points method.
 Unfortunately, the FGLM method shouldn't be in the points package. Where
 should it be? Two suggestions: "FGLM package" or "zero dimensional".
 
-**Biological applications (m \<\< n)** Use an isomorphism of rings to
-reduce the number of variables so that they are less than m. Then call
-the pointsMat method and go back.
+**Biological applications (m \<\< n)**
+
+Use an isomorphism of rings to reduce the number of variables so that
+they are less than m. Then call the pointsMat method and go back.
 
 Projective
 ----------
