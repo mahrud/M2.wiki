@@ -36,13 +36,14 @@ Goals.
 Results.
 --------
 
-1.  Fixed an interface bug with long input.
+1.  Productive discussions!
+2.  Fixed an interface bug with long input.
     [1](http://trac.sagemath.org/sage_trac/ticket/5467)
-2.  <s>Fixed an interface bug with returns from Macaulay2 help command.
+3.  <s>Fixed an interface bug with returns from Macaulay2 help command.
     [2](http://trac.sagemath.org/sage_trac/ticket/7882)</s>
-3.  <s>Fixed an interface bug related to comment lines.
+4.  <s>Fixed an interface bug related to comment lines.
     [3](http://trac.sagemath.org/sage_trac/ticket/7888)</s>
-4.  Made the interface more robust. In particular, two bugs above
+5.  Made the interface more robust. In particular, two bugs above
     disappear. [4](http://trac.sagemath.org/sage_trac/ticket/7897)
-5.  Dynamic global TAB-completion works (not submitted yet). Object
-    TAB-completion requires some thinking...
+6.  Dynamic <TAB>-completion works: new methods become visible and only
+    usable methods are visible for objects (not submitted yet).
