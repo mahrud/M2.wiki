@@ -4,6 +4,30 @@ permalink: wiki/How-To/
 layout: wiki
 ---
 
+Tuesday, January 11, 2010
+-------------------------
+
+How to run code in paralell! (by Dan)
+
+-   difficult to handle, for example
+    -   if a global variable is changed inside the body of a function
+        and different threads try to edit it. so two threads take the
+        value of a global variable and change it and save it. Then the
+        result of one of the htreads might get lost.
+    -   to be able to run it in paralell put in some new object local to
+        the functions running in paralell
+-   if applied in paralell to list, the entries should not be dependent
+    upon each other
+-   recursive functions will come later
+-   it will be possible to spread different functions on the different
+    cores
+    -   take the result of that which finishes first
+    -   there has to be an order on the different functions
+-   the number of cores will be detected automatical
+-   once that runs it should be also possible to paralellise your
+    processes on multiple machines
+-   A demo is coming up
+
 Monday, January 10, 2010
 ------------------------
 
@@ -16,7 +40,7 @@ x\#a
 x\#6  
 x\#7  
 x\#?7  
-x\_6 does returns an error, but if working with a ring there is a high
+x\_6 does return an error, but if working with a ring there is a high
 level operation that uses \_ to return a generator. This is high level,
 so others are welcome implement using this.
 
