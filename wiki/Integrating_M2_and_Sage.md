@@ -44,3 +44,5 @@ Results.
     [3](http://trac.sagemath.org/sage_trac/ticket/7888)</s>
 4.  Made the interface more robust. In particular, two bugs above
     disappear. [4](http://trac.sagemath.org/sage_trac/ticket/7897)
+5.  Dynamic global TAB-completion works (not submitted yet). Object
+    TAB-completion requires some thinking...
