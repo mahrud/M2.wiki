@@ -29,4 +29,6 @@ Things to do in SurfacesInP4.m2
 -   Write a function to compute the image of the next adjunction map.
 -   Write a quick test for smoothness of the surface.
 -   Make the list of existing surface in projective fourspace.
+    -   Most of the surfaces were constructed (see
+        surfaces\_examples.m2).
 -   <s> BUG: The field is assumed to be K </s> (fixed)
