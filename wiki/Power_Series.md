@@ -146,7 +146,7 @@ New things we have realized we need:
         more term. Such time-saving techniques are already implemented
         for all other ways of creating series.</s>
     11. <s>Accessor for polynomial</s>
-    12. QQ + Series; QQ \* Series
+    12. <s>QQ + Series; QQ \* Series</s>
     13. Currently multiplication calculates a pile of unnecessary
         product bits. :(
     14. We should output series (or at least have an option to output

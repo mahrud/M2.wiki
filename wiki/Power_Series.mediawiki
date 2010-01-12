@@ -70,7 +70,7 @@ New things we have realized we need:
 *# When we add or multiply things with lots of cached (but undisplayed) information,how much should actually be computed? ------- we need to fix this
 *# <s>We really need the setDegree() for rational functions to utilize all of the infrastructure we built, i.e. not re-calculate the whole power series upon being asked to add one more term. Such time-saving techniques are already implemented for all other ways of creating series.</s>
 *# <s>Accessor for polynomial</s>
-*# QQ + Series; QQ * Series
+*# <s>QQ + Series; QQ * Series</s>
 *# Currently multiplication calculates a pile of unnecessary product bits. :(
 *# We should output series (or at least have an option to output series) in the reverse order with the "O( n )" on the right.
 *# Make setDegree with too-high degree throw an error, not a warning.
