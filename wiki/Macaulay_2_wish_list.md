@@ -59,4 +59,5 @@ layout: wiki
 ` /tmp/M2-64609-3.m2:0: (input file) error: ...`
 
 -   double linked lists (Franzi). But I think you'd be happier with
-    height balanced trees (Dan).
+    height balanced trees, and I've added that to my list of things to
+    do (Dan).

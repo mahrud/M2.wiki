@@ -35,4 +35,4 @@ This suggestion will be implemented in the package QuillenSuslin.m2 (Alexandra).
 * Have '''assert''' take an optional argument, the error message in case it fails. Example: assert( 1 == 2, "D'Oh, 1 is not 2")<br>check package should then print something like (Franzi)
   stdio:47:3:(3):[0]: error: assertion failed, D'Oh, 1 is not 2
   /tmp/M2-64609-3.m2:0: (input file) error: ...
-* double linked lists (Franzi).  But I think you'd be happier with height balanced trees (Dan).
+* double linked lists (Franzi).  But I think you'd be happier with height balanced trees, and I've added that to my list of things to do (Dan).
