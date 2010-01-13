@@ -92,6 +92,36 @@ JSAG
 
 -   Set up adenda to journal articles
 -   Broken links on the journal
+-   email sign-up does not work
+
+<!-- -->
+
+-   State of the journal:
+    -   Very well
+    -   Next announcement will be soon, because the editors are waiting
+        for current submitted papers which are refereed
+    -   Plan is to extend to other software
+    -   good thing that works for the journal is the package structure
+
+<!-- -->
+
+-   Goal of the journal
+    -   Referee packages and evaluate packages
+
+<!-- -->
+
+-   What is published?
+    -   Cutting-edge research
+    -   contains a lot of mathematics
+    -   should "low-level mathematics" package be considered or should
+        there be a second class of packages that come without a paper
+        but are refereed and certified?
+    -   Deep in the computer science view but low mathematics is good
+    -   Deep in the quality of exposition is also considered
+
+<!-- -->
+
+-   What about recertification after many changes?
 
 Misc.
 -----
