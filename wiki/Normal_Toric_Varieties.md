@@ -28,3 +28,9 @@ Further methods to be implemented in the package NormalToricVariety:
     3.  Chow ring on complete simplicial toric varieties (Greg)
 -   General to-do
     1.  <s>Fix isSmooth for non-full-dimensional</s> (Greg)
+
+<!-- -->
+
+-   There have been a lot of additions to NormalToricVarieties during
+    the MSRI2010 workshop, see
+    <http://wiki.macaulay2.com/Macaulay2/index.php?title=Toric_Varieties_and_Related>
