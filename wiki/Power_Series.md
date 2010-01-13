@@ -183,9 +183,9 @@ Documentation day!
 -   "Operations on power series" -- this is 3/4-done by Jason
 -   <s>"Constructing power series"</s>
 -   <s>Examples\*7 for all the constructors</s>
--   toPolynomial
--   setDegree
--   dominantTerm
+-   <s>toPolynomial</s>
+-   <s>setDegree</s>
+-   <s>dominantTerm</s>
 
 Things to do:
 
@@ -201,3 +201,5 @@ Remaining implementation issues which will probably go unimplemented:
 -   Series ^ ZZ
 -   Series as functions, i.e. you can apply x+x^2 to x=1... but should
     you even be able to do so for x+x^2+O(3)?
+
+The documentation is pretty!! You should look at it.
