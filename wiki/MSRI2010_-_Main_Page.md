@@ -59,6 +59,11 @@ Hikes
 
 <!-- -->
 
+-   [hike down the fire trail from MSRI to the Botanical Garden and
+    back](http://www.math.uiuc.edu/~dan/Running/msri-to-botanical-garden.kmz)
+
+<!-- -->
+
 -   [to David's
     house](http://maps.google.com/maps?f=d&source=s_d&saddr=1000+Centennial+Drive,+Berkeley,+CA+94720-0001+(Mathematical+Sciences+Research+Institute+(MSRI))&daddr=2+Ajax+Pl,+Berkeley,+CA+94708&hl=en&geocode=CR9FXLGoR-XgFbEAQgIddbO2-CFl96H3NYq-7A%3BFX8fQgIdMp22-Cn3TDJtEXyFgDEsRyNa5GvYjg&mra=pe&mrcr=0&sll=37.644921,-121.989936&sspn=0.642642,1.41037&ie=UTF8&ll=37.884033,-122.248414&spn=0.011144,0.030212&z=16)
 
