@@ -51,7 +51,8 @@ Results.
 5.  Made the interface more robust. In particular, two bugs above
     disappear. [4](http://trac.sagemath.org/sage_trac/ticket/7897)
 6.  Dynamic <TAB>-completion works: new methods become visible and only
-    usable methods are visible for objects (not submitted yet).
+    usable methods are visible for objects.
+    [5](http://trac.sagemath.org/sage_trac/ticket/7915)
 
 Demo worksheets.
 ----------------
