@@ -58,4 +58,5 @@ layout: wiki
 ` stdio:47:3:(3):[0]: error: assertion failed, D'Oh, 1 is not 2`  
 ` /tmp/M2-64609-3.m2:0: (input file) error: ...`
 
--   double linked lists (Franzi)
+-   double linked lists (Franzi). But I think you'd be happier with
+    height balanced trees (Dan).
