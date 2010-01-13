@@ -47,6 +47,6 @@ Divisors on NormalToricVarieties
 --------------------------------
 
 -   Create a new type ToricDivisor. This should be a hashTable with keys
-    coefficients,variety,cache
+    coefficients,variety,cache *Done (René)*
 -   Make all existing functions that consider divisors given by just a
-    list access ToricDivisor s
+    list access ToricDivisor s *Done (René)*
