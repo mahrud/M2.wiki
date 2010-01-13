@@ -130,4 +130,4 @@ Misc.
 
 <!-- -->
 
--   Thank you Amelia!!!!
+-   Thank you Amelia for your work on this workshop!!!!
