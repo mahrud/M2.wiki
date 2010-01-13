@@ -27,3 +27,25 @@ layout: wiki
 1.  When at a debug level input prompt (such as "ii1 : ", etc) and one
     asks for "help RingElement", an error occurs. Other types are not
     similarly afflicted.
+2.  gens is a bit mysterious and hard to get for the purposes of
+    <TAB>-completion. Wouldn't it be natural to have it listed always
+    whenever generators are visible?
+
+`i126 : gens`  
+`o126 = generators`  
+`o126 : MethodFunctionWithOptions`  
+`i127 : methods gens`  
+`o127 = {(generators, EngineRing)          }`  
+`       {(generators, FractionField)       }`  
+`       {(generators, GaloisField)         }`  
+`       {(generators, GeneralOrderedMonoid)}`  
+`       {(generators, GroebnerBasis)       }`  
+`       {(generators, Ideal)               }`  
+`       {(generators, InexactField)        }`  
+`       {(generators, Module)              }`  
+`       {(generators, MonomialIdeal)       }`  
+`       {(generators, PolynomialRing)      }`  
+`       {(generators, QuotientRing)        }`  
+`       {(generators, Ring)                }`  
+`i128 : apropos "gens"`  
+`o128 = {generators, gens2, mingens, numgens}`
