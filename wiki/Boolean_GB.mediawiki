@@ -36,7 +36,7 @@ Compute Boolean Gröbner Basis for ideal I, by adding Field Polynomials FP (x^2 
 *# <s>HashTable for list of GB Polynomials</s>
 *# <s>SPolynomial Computation</s>
 *# <s>Reduce of S via G</s>
-*# Minimize G
+*# <s>Minimize G</s>
 * <s>Generate HTML Documentation</s>
 * remove brpOR because it's the same as multiplication
 * upload presentation to Wiki

@@ -55,7 +55,7 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     1.  <s>HashTable for list of GB Polynomials</s>
     2.  <s>SPolynomial Computation</s>
     3.  <s>Reduce of S via G</s>
-    4.  Minimize G
+    4.  <s>Minimize G</s>
 -   <s>Generate HTML Documentation</s>
 -   remove brpOR because it's the same as multiplication
 -   upload presentation to Wiki
