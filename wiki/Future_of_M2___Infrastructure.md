@@ -128,6 +128,5 @@ Misc.
 
 -   Remind everybody to use the googlegroup
 
-<!-- -->
-
--   Thank you Amelia for your work on this workshop!!!!
+Thank you Amelia for your work on this workshop!!!!
+---------------------------------------------------
