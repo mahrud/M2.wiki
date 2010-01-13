@@ -87,8 +87,8 @@ Package authors/maintainers
 -   code going into the engine needs new credit and acknowledgement
 -   Set up a distinction betweem current and past...
 
-JSAG
-----
+JSAG (http://j-sag.org/)
+------------------------
 
 -   Set up adenda to journal articles
 -   Broken links on the journal
