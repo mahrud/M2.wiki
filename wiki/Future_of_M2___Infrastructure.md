@@ -128,5 +128,7 @@ Misc.
 
 -   Remind everybody to use the googlegroup
 
+<http://groups.google.com/group/macaulay2>
+
 Thank you Amelia for your work on this workshop!!!!
 ---------------------------------------------------
