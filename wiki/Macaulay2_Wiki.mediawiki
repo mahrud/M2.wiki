@@ -1,18 +1,11 @@
-This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].
+This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].  
+Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first: if the administrators recognize you as a Macaulay2 user, you will be made a member of the wiki and given page writing permission).
 
 == Workshops ==
 
 * [[AIM2009 - Main Page]], AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.
 * [[MSRI2010 - Main Page]], MSRI workshop, January 8-12, 2010.
 
-== Projects ==
+== [[Projects]] ==
 
-Add your projects to this list, to inform the community of the future of Macaulay2 and to coordinate efforts with your colleagues around the world.
-
-* put the first entry here
-
-== Recent publications ==
-
-Add your recent publications, or your publications you wish to advertise, to this list.  Older publications and preprints on arxiv.org are gathered in a semi-automated fashion and displayed on the Macaulay2 [http://macaulay2.com/Publications/ publications page].
-
-* put the first entry here
+== [[Recent publications]] ==
