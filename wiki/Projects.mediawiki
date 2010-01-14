@@ -37,6 +37,7 @@
 
 == [[Parallelizing]] ==
 *Bill Furnish
+*Dan Grayson
 
 == [[Integrating M2 and Sage]] == 
 *Andrey Novoseltsev

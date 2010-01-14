@@ -61,6 +61,7 @@ layout: wiki
 -----------------------------------------
 
 -   Bill Furnish
+-   Dan Grayson
 
 [Integrating M2 and Sage](/wiki/Integrating_M2_and_Sage "wikilink")
 -------------------------------------------------------------
