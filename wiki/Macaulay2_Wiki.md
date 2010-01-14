@@ -4,10 +4,7 @@ permalink: wiki/Macaulay2_Wiki/
 layout: wiki
 ---
 
-This wiki is dedicated to [Macaulay 2](http://Macaulay2.com/). Add
-useful information here ([create your
-account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
-first).
+This wiki is dedicated to [Macaulay 2](http://Macaulay2.com/).
 
 Workshops
 ---------

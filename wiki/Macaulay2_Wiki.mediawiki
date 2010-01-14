@@ -1,5 +1,4 @@
-This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].   
-Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
+This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].
 
 == Workshops ==
 
