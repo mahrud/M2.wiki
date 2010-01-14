@@ -1,0 +1,5 @@
+== Recent publications ==
+
+Add your recent publications, or your publications you wish to advertise, to this list.  Older publications and preprints on arxiv.org are gathered in a semi-automated fashion and displayed on the Macaulay2 [http://macaulay2.com/Publications/ publications page].
+
+* put the first entry here
