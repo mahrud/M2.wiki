@@ -4,9 +4,6 @@ permalink: wiki/Parallelizing/
 layout: wiki
 ---
 
-Parallelizing
--------------
-
 Bill Furnish has made a good start modifying the source code of
 Macaulay2 to allow the use of multiple threads. This involves, for
 example, putting the pointer to the vector of values for the local
