@@ -29,3 +29,5 @@ To Do
     -   <s>isShelling</s>
     -   <s>isVertexDecomposable</s>
     -   <s>shellingOrder</s>
+-   Thorough testing
+-   Optimise the code

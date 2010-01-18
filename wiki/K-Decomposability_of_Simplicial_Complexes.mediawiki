@@ -21,3 +21,5 @@ The working file is msri2010/SimplicialDecomposability.m2.
 ** <s>isShelling</s>
 ** <s>isVertexDecomposable</s>
 ** <s>shellingOrder</s>
+* Thorough testing
+* Optimise the code
