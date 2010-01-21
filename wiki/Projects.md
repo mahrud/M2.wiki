@@ -73,6 +73,7 @@ layout: wiki
 ---------------------------------------------------------------------------------------
 
 -   Mark van Hoeij
+-   Mike Stillman
 
 [DG Algebras](/wiki/DG_Algebras "wikilink")
 -------------------------------------

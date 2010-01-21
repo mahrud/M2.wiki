@@ -45,6 +45,7 @@
 
 == [[Puiseux expansions and integralBasis]] == 
 *Mark van Hoeij
+*Mike Stillman
 
 == [[DG Algebras]] ==
 *Frank Moore
