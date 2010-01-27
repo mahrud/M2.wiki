@@ -56,7 +56,7 @@
 *Bart Snapp
 *Chris Cunningham
 
-==[[k-Decomposability of Simplicial Complexes]] ==
+==[[Shellability & Decomposability of Simplicial Complexes]] ==
 *David Cook II
 
 ==[[Quillen-Suslin algorithm]]==

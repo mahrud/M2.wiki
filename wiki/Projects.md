@@ -88,8 +88,8 @@ layout: wiki
 -   Bart Snapp
 -   Chris Cunningham
 
-[k-Decomposability of Simplicial Complexes](k-Decomposability_of_Simplicial_Complexes "wikilink")
--------------------------------------------------------------------------------------------------
+[Shellability & Decomposability of Simplicial Complexes](/wiki/Shellability_&_Decomposability_of_Simplicial_Complexes "wikilink")
+---------------------------------------------------------------------------------------------------------------------------
 
 -   David Cook II
 
