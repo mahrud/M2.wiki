@@ -4,14 +4,17 @@ permalink: wiki/K-Decomposability_of_Simplicial_Complexes/
 layout: wiki
 ---
 
-The working file is msri2010/SimplicialDecomposability.m2.
+The working file is
+\[trunk/M2/Macaulay2/packages/development/msri2010/SimplicialDecomposability.m2\]
+on the SVN repository.
 
 Goals
 -----
 
 -   Compute a shelling order of a shellable simplicial complex.
 -   Compute whether or not a simplicial complex is shellable.
--   Compute whether or not a simplicial complex is k-decomposable.
+-   Compute whether or not a simplicial complex is vertex-decomposable.
+-   Compute whether or not a pure simplicial complex is k-decomposable.
 
 To Do
 -----
@@ -29,5 +32,7 @@ To Do
     -   <s>isShelling</s>
     -   <s>isVertexDecomposable</s>
     -   <s>shellingOrder</s>
--   Thorough testing
--   Optimise the code
+-   <s>Thorough testing</s>
+-   <s>Cache shelling order</s>
+-   <s>Add fTriangle and hTriangle routines</s>
+-   Optimise the code -- Always needed!
