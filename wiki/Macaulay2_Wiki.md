@@ -22,5 +22,9 @@ Workshops
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
 
+-   [Algebraic Statistic - Main
+    Page](/wiki/Algebraic_Statistic_-_Main_Page "wikilink"), Algebraic
+    Statistics and Macaulay2
+
 [Recent publications](/wiki/Recent_publications "wikilink")
 -----------------------------------------------------
