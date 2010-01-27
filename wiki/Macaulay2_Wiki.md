@@ -23,8 +23,8 @@ Workshops
 -------------------------------
 
 -   [Algebraic Statistic - Main
-    Page](/wiki/Algebraic_Statistic_-_Main_Page "wikilink"), Algebraic
-    Statistics and Macaulay2
+    Page](/wiki/Algebraic_Statistic_-_Main_Page "wikilink"), Coordinating
+    efforts between Algebraic Statistics and Macaulay2
 
 [Recent publications](/wiki/Recent_publications "wikilink")
 -----------------------------------------------------
