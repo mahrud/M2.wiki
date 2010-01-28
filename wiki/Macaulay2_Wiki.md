@@ -22,8 +22,8 @@ Workshops
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
 
--   [Algebraic Statistic - Main
-    Page](/wiki/Algebraic_Statistic_-_Main_Page "wikilink"), Coordinating
+-   [Algebraic Statistics - Main
+    Page](/wiki/Algebraic_Statistics_-_Main_Page "wikilink"), Coordinating
     efforts between Algebraic Statistics and Macaulay2
 
 [Recent publications](/wiki/Recent_publications "wikilink")
