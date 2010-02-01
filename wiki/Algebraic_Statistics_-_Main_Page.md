@@ -7,29 +7,34 @@ layout: wiki
 This page is intended to coordinate efforts for Algebraic Statistics and
 Macaulay2.
 
-**Projects**
+Projects
+--------
 
--   finished
+### Finished
 
-[Markov -- Markov ideals, arising from Bayesian networks in
-statistics](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.2/share/doc/Macaulay2/Markov/html/)
+-   [Markov -- Markov ideals, arising from Bayesian networks in
+    statistics](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.2/share/doc/Macaulay2/Markov/html/)
 
--   in progress
+### In progress
 
-[Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink") at AIM 2009
+-   [Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink") at AIM 2009
 
-[Graphs and Graphical Models](/wiki/Graphs_and_Graphical_Models "wikilink") at
-MSRI 2010
+<!-- -->
 
--   planned
+-   [Graphs and Graphical
+    Models](/wiki/Graphs_and_Graphical_Models "wikilink") at MSRI 2010
+
+### Planned
 
 Likelihood Inference (Franziska)
 
-**Wishlist**
+Wishlist
+--------
 
 Please be as detailed as you wish, including sample input and expected
 output format
 
-**People**
+People
+------
 
 [Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
