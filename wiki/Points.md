@@ -46,5 +46,3 @@ Projective
 
 **Minimal degree of a non-vanishing form wrt a set of points i P(k)^n, k
 finite field**
-
-Week 5 2010: The work will be continued Week 9 2010.
