@@ -5,7 +5,12 @@ layout: wiki
 ---
 
 Some methods that should be added/are related to the Points package. The
-working name of the package is PointsNew.
+working name of the package is PointsNew. Timeplan: Work will be
+performed once a month on average. Week 5 2010 add FGLM and both
+separators. Result: added FGLM and one separator algorithm. Week 9 2010
+add full assertions for FGLM, perform the ring maps for the biological
+apps. Week 14 2010: Adding the remaining separators algorithm for affine
+points and the separator algorithm for projective points.
 
 Affine
 ------
