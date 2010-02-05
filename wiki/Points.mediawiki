@@ -1,4 +1,4 @@
-Some methods that should be added/are related to the Points package. Timeplan: The remaining affine methods will be implemented during week 5, 2010. Yet no timeplan for the projective methods. The working name of the package is PointsNew.
+Some methods that should be added/are related to the Points package. The working name of the package is PointsNew.
 
 
 ==Affine==
@@ -11,9 +11,9 @@ Computing normal forms with respect to a vanishing ideal of points should be don
 
 Two ways to do that: Either use a combinatorial O(nm+m^2) algorithm, or by <s> using the matrix returned by pointsMat </s> O(min(m,n)m^3 + nm^2). (n = #vars, m = #points). 
 
-* FGLM - Compute a Gröbner basis wrt to a monomial order >> from a Gröbner basis wrt to a monomial order >'''
+*<s> FGLM - Compute a Gröbner basis wrt to a monomial order >> from a Gröbner basis wrt to a monomial order > </s> ''
 
-The FGLM algorithm is obtained by a minor change in the Points method. Unfortunately, the FGLM method shouldn't be in the points package. Where should it be? Two suggestions: "FGLM package" or "zero dimensional".
+The FGLM method shouldn't be in the points package. Where should it be? Two suggestions. Either move the FGLM method to a new package called "FGLM", or rename the Points package to "zero dimensional". The drawback of the latter is that projective points does not fit (perhaps "Zero dimensional proj/aff".  
 
 '''Biological applications (m << n)'''
 
@@ -26,3 +26,5 @@ Use an isomorphism of rings to reduce the number of variables so that they are l
 '''Projective separators'''
 
 '''Minimal degree of a non-vanishing form wrt a set of points i P(k)^n, k finite field'''
+
+Week 5 2010: The work will be continued Week 9 2010.
