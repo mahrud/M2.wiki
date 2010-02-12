@@ -8,6 +8,13 @@ The working file is
 \[trunk/M2/Macaulay2/packages/development/msri2010/SimplicialDecomposability.m2\]
 on the SVN repository.
 
+Milestones
+----------
+
+-   04\. February 2010: Version 1.0 -- available on the SVN repository and on
+    [my
+    site](http://www.ms.uky.edu/~dcook/files/SimplicialDecomposability.m2).
+
 Goals
 -----
 
