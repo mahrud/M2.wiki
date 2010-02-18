@@ -33,8 +33,8 @@ FP (x^2 + x) to I, and modding FPs out at the end.
 -   Implement Class Brp in BitwiseRepresentationPolynomials.m2
     1.  <s>addition, multiplication, division for Brps</s>
     2.  <s>package format, including tests</s>
-    3.  Mock class to get started, later polynomials will be represented
-        by integers (e.g., 15 = 1111=xyzw) (in engine)
+    3.  <s>Mock class to get started, later polynomials will be
+        represented by integers (e.g., 15 = 1111=xyzw) (in engine)</s>
 
 <!-- -->
 
@@ -57,20 +57,22 @@ FP (x^2 + x) to I, and modding FPs out at the end.
     3.  <s>Reduce of S via G</s>
     4.  <s>Minimize G</s>
 -   <s>Generate HTML Documentation</s>
--   remove brpOR because it's the same as multiplication
+-   <s>remove brpOR because it's the same as multiplication, obsolete
+    because rewritten in C++</s>
 -   upload presentation to Wiki
--   UpdatePairs: implement also Buchberger's firsta criterium (also
-    known as the chain-criteria) for useless pairs.
+-   <s>UpdatePairs: implement also Buchberger's firsta criterium (also
+    known as the chain-criteria) for useless pairs.</s>
 -   implement other kinds of orderings than pure Lex (perhaps not
     necessary since we plan to put the code in the engine) - naive first
     solution is to use rsort to sort the brp:s.
--   Perform a full reduction of a polynomial instead of only topreducing
-    it during the BB-algorithm.
+-   <s>Perform a full reduction of a polynomial instead of only
+    topreducing it during the BB-algorithm. </s>
 
 *' Optimizing the M2 code (perhaps not necessary since we plan to put
 the code in the engine)*'
 
--   Use MutableHashTables instead of Lists for representing polynomials.
+-   <s>Use MutableHashTables instead of Lists for representing
+    polynomials. obsolete</s>
 
 Mathematical background
 -----------------------
