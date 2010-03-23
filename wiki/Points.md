@@ -12,11 +12,9 @@ Timeplan: Work will be performed once a month on average.
 Week 5 2010: Add FGLM and both separators. Result: added FGLM and one
 separator algorithm.
 
-Week 9 2010: Add full assertions for FGLM, perform the ring maps for the
-biological apps.
-
-Week 14 2010: Add the remaining separator algorithm for affine points
-and the separator algorithm for projective points.
+Week 14 2010: Add full assertions for FGLM, perform the ring maps for
+the biological apps. Add the remaining separator algorithm for affine
+points and the separator algorithm for projective points.
 
 Affine
 ------
