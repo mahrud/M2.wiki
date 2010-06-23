@@ -19,6 +19,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [http://www.math.vt.edu/people/fhinkel/ Franziska Hinkelmann]
 * [mailto:kastner@math.fu-berlin.de Lars Kastner]
 * [mailto:leykin@math.gatech.edu Anton Leykin]
+* [mailto:shaowei@gmail.com Shaowei Lin]
 * [mailto:samuel@math.su.se Samuel Lundqvist]
 * [mailto:asanchez@math.tamu.edu Abraham Martin del Campo]
 * [mailto:dmoore@ms.uky.edu Dennis Moore]

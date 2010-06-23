@@ -26,6 +26,7 @@ The participants
 -   [Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   [Lars Kastner](mailto:kastner@math.fu-berlin.de)
 -   [Anton Leykin](mailto:leykin@math.gatech.edu)
+-   [Shaowei Lin](mailto:shaowei@gmail.com)
 -   [Samuel Lundqvist](mailto:samuel@math.su.se)
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
 -   [Dennis Moore](mailto:dmoore@ms.uky.edu)
