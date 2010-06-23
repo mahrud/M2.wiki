@@ -32,5 +32,5 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:mike@math.cornell.edu Michael Stillman]
 * [mailto:davids@math.uga.edu David Swarinski]
 * [mailto:torrance@vandals.uidaho.edu Doug Torrance]
-* [mailto:torrance@vandals.uidaho.edu Josephine Yu]
+* [mailto:josephine.yu@gmail.com Josephine Yu]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]

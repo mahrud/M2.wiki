@@ -40,5 +40,5 @@ The participants
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [David Swarinski](mailto:davids@math.uga.edu)
 -   [Doug Torrance](mailto:torrance@vandals.uidaho.edu)
--   [Josephine Yu](mailto:torrance@vandals.uidaho.edu)
+-   [Josephine Yu](mailto:josephine.yu@gmail.com)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
