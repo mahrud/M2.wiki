@@ -23,7 +23,6 @@ The participants
 -   [Courtney Gibbons](mailto:s-cgibbon5@math.unl.edu)
 -   [Dan Grayson](http://dangrayson.com/)
 -   [David Eisenbud](mailto:de@msri.org)
--   [Megumi Harada](mailto:Megumi.Harada@math.mcmaster.ca)
 -   [Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   [Lars Kastner](mailto:kastner@math.fu-berlin.de)
 -   [Anton Leykin](mailto:leykin@math.gatech.edu)

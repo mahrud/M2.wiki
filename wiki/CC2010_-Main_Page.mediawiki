@@ -16,7 +16,6 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:s-cgibbon5@math.unl.edu Courtney Gibbons]
 * [http://dangrayson.com/ Dan Grayson]
 * [mailto:de@msri.org David Eisenbud]
-* [mailto:Megumi.Harada@math.mcmaster.ca Megumi Harada]
 * [http://www.math.vt.edu/people/fhinkel/ Franziska Hinkelmann]
 * [mailto:kastner@math.fu-berlin.de Lars Kastner]
 * [mailto:leykin@math.gatech.edu Anton Leykin]
