@@ -1,0 +1,40 @@
+This page is dedicated to the Macaulay2 workshop at Colorado College, August 8-12, 2010.
+Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
+
+
+
+==The participants==
+
+
+* [http://www.math.jmu.edu/~arnoldea Elizabeth Arnold]
+* [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]
+* [mailto:BARWICJB@mailbox.sc.edu Brett Barwick]
+* [mailto:bates@math.colostate.edu Dan Bates]
+* [mailto:charleyc@gmail.com Charley Crissman]
+* [mailto:ACD008@SHSU.EDU  Alex Diaz]
+* [mailto:dcook@ms.uky.edu David Cook]
+* [mailto:cjc258@cornell.edu Chris Cunningham]
+* [mailto:kej27@cornell.edu Kristine Fisher]
+* [mailto:gfurnish@gfurnish.net Bill Gary Furnish]
+* [mailto:fg@math.uni-sb.de Florian Geiss]
+* [http://dangrayson.com/ Dan Grayson]
+* [mailto:de@msri.org David Eisenbud]
+* [mailto:khanuma@math.ku.edu Krishna Hanumanthu]
+* [mailto:Megumi.Harada@math.mcmaster.ca Megumi Harada]
+* [http://www.math.vt.edu/people/fhinkel/ Franziska Hinkelmann]
+* [mailto:hoeij@mail.math.fsu.edu Mark van Hoeij]
+* [mailto:rrjoshua@gmail.com Roy Joshua]
+* [mailto:nkummini@math.purdue.edu Manoj Kummini]
+* [mailto:leonada@auburn.edu Douglas Leonard]
+* [mailto:llpku2007@gmail.com Li Li]
+* [mailto:samuel@math.su.se Samuel Lundqvist]
+* [mailto:smapes@math.duke.edu Sonja Mapes]
+* [mailto:jason.g.mccullough@gmail.com Jason McCullough]
+* [mailto:frankmoore@math.cornell.edu Frank Moore]
+* [mailto:novoselt@ualberta.ca Andrey Novoseltsev]
+* [mailto:aokeefe@tulane.edu Augustine (Tina) O'Keefe]
+* [mailto:asecele2@illinois.edu Alexandra Seceleanu]
+* [mailto:snapp@math.ohio-state.edu Bart Snapp]
+* [mailto:mike@math.cornell.edu Michael Stillman]
+* [http://www.math.ku.edu/~bstone Branden Stone]
+* [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
