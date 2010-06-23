@@ -18,6 +18,8 @@ Workshops
     26-30, 2009.
 -   [MSRI2010 - Main Page](/wiki/MSRI2010_-_Main_Page "wikilink"), MSRI
     workshop, January 8-12, 2010.
+-   [CC2010 -Main Page](/wiki/CC2010_-Main_Page "wikilink"), Colorado College
+    workshop, August 8-12, 2010.
 
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
