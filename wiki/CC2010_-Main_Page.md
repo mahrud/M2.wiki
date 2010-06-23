@@ -12,8 +12,8 @@ first).
 The participants
 ----------------
 
--   [Elizabeth Arnold](http://www.math.jmu.edu/~arnoldea)
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
+-   [Elizabeth Arnold](http://www.math.jmu.edu/~arnoldea)
 -   [Brett Barwick](mailto:BARWICJB@mailbox.sc.edu)
 -   [Dan Bates](mailto:bates@math.colostate.edu)
 -   [Charley Crissman](mailto:charleyc@gmail.com)
@@ -31,10 +31,14 @@ The participants
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
 -   [Dennis Moore](mailto:dmoore@ms.uky.edu)
 -   [Matt Niemerg](mailto:niemerg@math.colostate.edu)
--   [Andrey Novoseltsev](mailto:novoselt@ualberta.ca)
--   [Augustine (Tina) O'Keefe](mailto:aokeefe@tulane.edu)
--   [Alexandra Seceleanu](mailto:asecele2@illinois.edu)
--   [Bart Snapp](mailto:snapp@math.ohio-state.edu)
+-   [Sonja Petrovic](mailto:petrovic@math.uic.edu)
+-   [Claudiu Raicu](mailto:claudiu@math.berkeley.edu)
+-   [Eduardo
+    Saenz-de-Cabezon](mailto:eduardo.saenz-de-cabezon@unirioja.es)
+-   [Jessica Sidman](mailto:jsidman@mtholyoke.edu)
+-   [Greg Smith](mailto:ggsmith@mast.queensu.ca)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
--   [Branden Stone](http://www.math.ku.edu/~bstone)
+-   [David Swarinski](mailto:davids@math.uga.edu)
+-   [Doug Torrance](mailto:torrance@vandals.uidaho.edu)
+-   [Josephine Yu](mailto:torrance@vandals.uidaho.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
