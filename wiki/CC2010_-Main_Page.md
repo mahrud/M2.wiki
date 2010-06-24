@@ -13,7 +13,7 @@ The participants
 ----------------
 
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
--   [Elizabeth Arnold](mailto:arnoldea@math.jmu.edu)
+-   [Elizabeth Arnold](http://www.math.jmu.edu/~arnoldea/)
 -   [Brett Barwick](mailto:BARWICJB@mailbox.sc.edu)
 -   [Dan Bates](mailto:bates@math.colostate.edu)
 -   [Charley Crissman](mailto:charleyc@gmail.com)
