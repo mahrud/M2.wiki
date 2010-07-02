@@ -41,4 +41,4 @@ The participants
 -   [David Swarinski](mailto:davids@math.uga.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Doug Torrance](mailto:torrance@vandals.uidaho.edu)
--   [Josephine Yu](mailto:josephine.yu@gmail.com)
+-   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
