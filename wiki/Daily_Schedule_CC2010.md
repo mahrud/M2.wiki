@@ -13,16 +13,6 @@ Day
 </td>
 <td>
 
-Thursday
-
-</td>
-<td>
-
-Friday
-
-</td>
-<td>
-
 Saturday
 
 </td>
@@ -39,6 +29,16 @@ Monday
 <td>
 
 Tuesday
+
+</td>
+<td>
+
+Wednesday
+
+</td>
+<td>
+
+Thursday
 
 </td>
 </tr>
@@ -242,7 +242,7 @@ Presentations
 </td>
 <td>
 
-Presentations and Future of M2
+Projects
 
 </td>
 </tr>
@@ -347,7 +347,7 @@ Projects
 </td>
 <td>
 
-Projects
+Future of M2
 
 </td>
 </tr>
@@ -397,20 +397,30 @@ Dinner on your own
 
 <!-- -->
 
--   Monday
+-   Monday AM
     -   -   -   
 
 <!-- -->
 
--   Tuesday
+-   Monday PM
     -   -   -   
 
 <!-- -->
 
--   Wednesday
+-   Tuesday AM
     -   -   -   
 
 <!-- -->
 
--   Thursday
+-   Wednesday AM
+    -   -   -   
+
+<!-- -->
+
+-   Wednesday PM
+    -   -   -   
+
+<!-- -->
+
+-   Thursday AM
     -   -   -   

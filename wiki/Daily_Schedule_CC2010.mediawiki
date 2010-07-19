@@ -1,12 +1,12 @@
 <table border="1">
 <tr>
 <td>Day</td>
-<td>Thursday</td>
-<td>Friday</td>
-<td>Saturday </td>
+<td>Saturday</td>
 <td>Sunday</td>
 <td>Monday</td>
-<td>Tuesday</td>
+<td>Tuesday </td>
+<td>Wednesday</td>
+<td>Thursday</td>
 </tr>
 <tr>
 <td>7:30-8:30 </td>
@@ -60,7 +60,7 @@
 <td> Presentations </td>
 <td> Hike </td>
 <td> Presentations</td>
-<td> Presentations and Future of M2</td>
+<td> Projects </td>
 </tr>
 <tr>
 <td>3:30-4:15</td>
@@ -87,7 +87,7 @@
 <td> Projects </td>
 <td> Hike </td>
 <td> Projects </td>
-<td> Projects </td>
+<td> Future of M2 </td>
 </tr>
 <tr>
 <td>6:00 - ?</td>
@@ -106,22 +106,32 @@
 ** 
 ** 
 
-* Monday 
+* Monday AM
 ** 
 ** 
 ** 
 
-* Tuesday 
+* Monday PM
 ** 
 ** 
 ** 
 
-* Wednesday
+* Tuesday AM
 ** 
 ** 
 ** 
 
-* Thursday 
+* Wednesday AM
+** 
+** 
+** 
+
+* Wednesday PM
+** 
+** 
+** 
+
+* Thursday AM
 ** 
 ** 
 **
