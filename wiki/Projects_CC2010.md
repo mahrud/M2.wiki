@@ -28,6 +28,7 @@ layout: wiki
 -------------------------------------------
 
 -   Brett Barwick
+-   Branden Stone
 
 [Numerical Algebraic Geometry CC2010](/wiki/Numerical_Algebraic_Geometry_CC2010 "wikilink")
 -------------------------------------------------------------------------------------

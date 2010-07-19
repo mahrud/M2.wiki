@@ -14,6 +14,7 @@
 
 ==[[Quillen-Suslin]]==
 * Brett Barwick
+* Branden Stone
 
 ==[[Numerical Algebraic Geometry CC2010]]==
 *Anton Leykin
