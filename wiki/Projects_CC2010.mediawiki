@@ -1,4 +1,32 @@
-==[[Graphical Models]]==
+==[[Graphical Models and Algebraic Statistics]]==
+*Alex Diaz
 *Luis Garcia
 *Sonja Petrovic
 *Amelia Taylor
+*Shaowei Lin
+
+==[[Cayley Factorization]]==
+*Jessica Sidman
+*Josephine Yu
+
+==[[Boolean Polynomials and Boolean Ideals]]==
+
+==[[Quillen-Suslin]]==
+
+==[[Numerical Algebraic Geometry]]==
+
+==[[Parallelization]]==
+
+Enumerative Geometry
+Local Coordinates on Hilbert Schemes, Riemann-Roch Spaces
+Polynomial Equations over Finite Fields and Algebraic Statistics
+Points Package and Non-Commutative Algebra
+Strongly Stable Ideals 
+Shubert2 and Finite Equivalence Relations
+
+==[[Monomial Ideals and related Homological and numerical Invariants]]==
+*Eduardo Sáenz-de-Cabezón
+*Courtney Gibbons
+ 
+Toric Algebraic Geometry and Homological Algebra, Resultants, and Chow Forms
+==[[Graph Theory and Posets]]==
