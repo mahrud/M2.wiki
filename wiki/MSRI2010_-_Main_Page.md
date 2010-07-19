@@ -9,11 +9,11 @@ This page is dedicated to the Macaulay2 workshop at MSRI, January 8-12,
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
-[Daily Schedule](/wiki/Daily_Schedule "wikilink")
--------------------------------------------
+[Daily Schedule MSRI2010](/wiki/Daily_Schedule_MSRI2010 "wikilink")
+-------------------------------------------------------------
 
-Pictures
---------
+Pictures MSRI2010
+-----------------
 
 -   Group Photo
     <img src="IMG_0190.jpg" title="fig:Group Photo" width="500" alt="Group Photo" />
@@ -22,20 +22,20 @@ Pictures
 
 ------------------------------------------------------------------------
 
-[Projects](/wiki/Projects "wikilink")
--------------------------------
+[Projects MSRI2010](/wiki/Projects_MSRI2010 "wikilink")
+-------------------------------------------------
 
-[How-To](/wiki/How-To "wikilink")
----------------------------
+[How-To MSRI2010](/wiki/How-To_MSRI2010 "wikilink")
+---------------------------------------------
 
 [Macaulay 2 wish list](/wiki/Macaulay_2_wish_list "wikilink")
 -------------------------------------------------------
 
-[Bugs](/wiki/Bugs "wikilink")
------------------------
+[Bugs MSRI2010](/wiki/Bugs_MSRI2010 "wikilink")
+-----------------------------------------
 
-[Future of M2 / Infrastructure](/wiki/Future_of_M2_/_Infrastructure "wikilink")
--------------------------------------------------------------------------
+[Future of M2 / Infrastructure MSRI2010](/wiki/Future_of_M2_/_Infrastructure_MSRI2010 "wikilink")
+-------------------------------------------------------------------------------------------
 
 Survey
 ------
