@@ -39,10 +39,13 @@ layout: wiki
 [Parallelization](/wiki/Parallelization "wikilink")
 ---------------------------------------------
 
-Enumerative Geometry Local Coordinates on Hilbert Schemes, Riemann-Roch
-Spaces Polynomial Equations over Finite Fields and Algebraic Statistics
-Points Package and Non-Commutative Algebra Strongly Stable Ideals
-Shubert2 and Finite Equivalence Relations
+-   Gary Furnish
+
+[Weakly and strongly stable monomial ideals](/wiki/Weakly_and_strongly_stable_monomial_ideals "wikilink")
+---------------------------------------------------------------------------------------------------
+
+-   Jason McCullough
+-   Dennis Moore
 
 [Monomial Ideals and related Homological and numerical Invariants](/wiki/Monomial_Ideals_and_related_Homological_and_numerical_Invariants "wikilink")
 -----------------------------------------------------------------------------------------------------------------------------------------------
@@ -50,8 +53,7 @@ Shubert2 and Finite Equivalence Relations
 -   Eduardo Sáenz-de-Cabezón
 -   Courtney Gibbons
 
-Toric Algebraic Geometry and Homological Algebra, Resultants, and Chow
-Forms
-
 [Graph Theory and Posets](/wiki/Graph_Theory_and_Posets "wikilink")
 -------------------------------------------------------------
+
+-   Doug Torrence
