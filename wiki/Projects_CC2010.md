@@ -22,6 +22,8 @@ layout: wiki
 [Boolean Polynomials and Boolean Ideals](/wiki/Boolean_Polynomials_and_Boolean_Ideals "wikilink")
 -------------------------------------------------------------------------------------------
 
+-   Elizabeth Arnold
+
 [Quillen-Suslin](/wiki/Quillen-Suslin "wikilink")
 -------------------------------------------
 

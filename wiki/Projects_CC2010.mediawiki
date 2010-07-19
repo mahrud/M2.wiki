@@ -10,6 +10,7 @@
 *Josephine Yu
 
 ==[[Boolean Polynomials and Boolean Ideals]]==
+*Elizabeth Arnold
 
 ==[[Quillen-Suslin]]==
 * Brett Barwick
