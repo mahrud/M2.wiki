@@ -44,6 +44,7 @@ The participants
 -   [Shaowei Lin](mailto:shaowei@gmail.com)
 -   [Samuel Lundqvist](mailto:samuel@math.su.se)
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
+-   [Jason McCullough](http://www.math.ucr.edu/~jmccullo)
 -   [Dennis Moore](mailto:dmoore@ms.uky.edu)
 -   [Matt Niemerg](mailto:niemerg@math.colostate.edu)
 -   [Sonja Petrovic](http://www.math.uic.edu/~petrovic/)

@@ -30,6 +30,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:shaowei@gmail.com Shaowei Lin]
 * [mailto:samuel@math.su.se Samuel Lundqvist]
 * [mailto:asanchez@math.tamu.edu Abraham Martin del Campo]
+* [http://www.math.ucr.edu/~jmccullo Jason McCullough]
 * [mailto:dmoore@ms.uky.edu Dennis Moore]
 * [mailto:niemerg@math.colostate.edu Matt Niemerg]
 * [http://www.math.uic.edu/~petrovic/ Sonja Petrovic]
