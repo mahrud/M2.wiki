@@ -9,8 +9,8 @@ August 8-12, 2010. Add useful information here ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
-[Daily Schedule](/wiki/Daily_Schedule "wikilink")
--------------------------------------------
+[Daily Schedule CC2010](/wiki/Daily_Schedule_CC2010 "wikilink")
+---------------------------------------------------------
 
 The participants
 ----------------
