@@ -1,7 +1,7 @@
 This page is dedicated to the Macaulay2 workshop at Colorado College, August 8-12, 2010.
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
 
-==Daily Schedule==
+==[[Daily Schedule]]==
 
 ==The participants==
 
