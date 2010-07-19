@@ -16,6 +16,9 @@
 * Brett Barwick
 
 ==[[Numerical Algebraic Geometry]]==
+*Anton Leykin
+*Dan Bates
+*Abraham Martin del Campo
 
 ==[[Parallelization]]==
 

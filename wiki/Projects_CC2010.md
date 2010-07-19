@@ -32,6 +32,10 @@ layout: wiki
 [Numerical Algebraic Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
 -----------------------------------------------------------------------
 
+-   Anton Leykin
+-   Dan Bates
+-   Abraham Martin del Campo
+
 [Parallelization](/wiki/Parallelization "wikilink")
 ---------------------------------------------
 
