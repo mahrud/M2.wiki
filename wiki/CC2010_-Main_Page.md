@@ -12,6 +12,18 @@ first).
 [Daily Schedule CC2010](/wiki/Daily_Schedule_CC2010 "wikilink")
 ---------------------------------------------------------
 
+[Projects CC2010](/wiki/Projects_CC2010 "wikilink")
+---------------------------------------------
+
+[How-To CC2010](/wiki/How-To_CC2010 "wikilink")
+-----------------------------------------
+
+[Bugs CC2010](/wiki/Bugs_CC2010 "wikilink")
+-------------------------------------
+
+[Future of M2 / Infrastructure CC2010](/wiki/Future_of_M2_/_Infrastructure_CC2010 "wikilink")
+---------------------------------------------------------------------------------------
+
 The participants
 ----------------
 

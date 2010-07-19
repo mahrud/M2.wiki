@@ -3,6 +3,14 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 ==[[Daily Schedule CC2010]]==
 
+== [[Projects CC2010]] ==
+
+== [[How-To CC2010]] ==
+
+== [[Bugs CC2010]] ==
+
+== [[Future of M2 / Infrastructure CC2010]] ==
+
 ==The participants==
 
 * [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]
