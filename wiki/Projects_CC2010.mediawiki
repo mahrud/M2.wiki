@@ -1,4 +1,4 @@
-==[[Graphical Models and Algebraic Statistics]]==
+==[[Algebraic Statistics]]==
 *Alex Diaz
 *Luis Garcia
 *Sonja Petrovic

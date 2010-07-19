@@ -4,8 +4,8 @@ permalink: wiki/Projects_CC2010/
 layout: wiki
 ---
 
-[Graphical Models and Algebraic Statistics](/wiki/Graphical_Models_and_Algebraic_Statistics "wikilink")
--------------------------------------------------------------------------------------------------
+[Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
+-------------------------------------------------------
 
 -   Alex Diaz
 -   Luis Garcia
