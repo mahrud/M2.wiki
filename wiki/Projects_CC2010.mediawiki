@@ -15,7 +15,7 @@
 ==[[Quillen-Suslin]]==
 * Brett Barwick
 
-==[[Numerical Algebraic Geometry]]==
+==[[Numerical Algebraic Geometry CC2010]]==
 *Anton Leykin
 *Dan Bates
 *Abraham Martin del Campo
