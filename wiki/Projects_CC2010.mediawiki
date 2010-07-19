@@ -12,6 +12,7 @@
 ==[[Boolean Polynomials and Boolean Ideals]]==
 
 ==[[Quillen-Suslin]]==
+* Brett Barwick
 
 ==[[Numerical Algebraic Geometry]]==
 

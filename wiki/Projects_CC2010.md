@@ -25,6 +25,8 @@ layout: wiki
 [Quillen-Suslin](/wiki/Quillen-Suslin "wikilink")
 -------------------------------------------
 
+-   Brett Barwick
+
 [Numerical Algebraic Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
 -----------------------------------------------------------------------
 
