@@ -78,7 +78,7 @@
 <td> Break </td>
 <td> Hike </td>
 <td> Break </td>
-<td> Break </td>
+<td> Future of M2 </td>
 </tr>
 <tr>
 <td>4:45-6:00</td>
@@ -87,7 +87,7 @@
 <td> Projects </td>
 <td> Hike </td>
 <td> Projects </td>
-<td> Future of M2 </td>
+<td> Future of M2 (Finish between 5 and 5:30) </td>
 </tr>
 <tr>
 <td>6:00 - ?</td>

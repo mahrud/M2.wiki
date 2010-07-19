@@ -313,7 +313,7 @@ Break
 </td>
 <td>
 
-Break
+Future of M2
 
 </td>
 </tr>
@@ -347,7 +347,7 @@ Projects
 </td>
 <td>
 
-Future of M2
+Future of M2 (Finish between 5 and 5:30)
 
 </td>
 </tr>
