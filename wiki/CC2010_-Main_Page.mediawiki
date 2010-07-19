@@ -32,7 +32,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:asanchez@math.tamu.edu Abraham Martin del Campo]
 * [mailto:dmoore@ms.uky.edu Dennis Moore]
 * [mailto:niemerg@math.colostate.edu Matt Niemerg]
-* [mailto:petrovic@math.uic.edu Sonja Petrovic]
+* [http://www.math.uic.edu/~petrovic/ Sonja Petrovic]
 * [mailto:claudiu@math.berkeley.edu Claudiu Raicu]
 * [mailto:eduardo.saenz-de-cabezon@unirioja.es Eduardo Saenz-de-Cabezon]
 * [mailto:jsidman@mtholyoke.edu Jessica Sidman]

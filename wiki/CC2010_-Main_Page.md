@@ -46,7 +46,7 @@ The participants
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
 -   [Dennis Moore](mailto:dmoore@ms.uky.edu)
 -   [Matt Niemerg](mailto:niemerg@math.colostate.edu)
--   [Sonja Petrovic](mailto:petrovic@math.uic.edu)
+-   [Sonja Petrovic](http://www.math.uic.edu/~petrovic/)
 -   [Claudiu Raicu](mailto:claudiu@math.berkeley.edu)
 -   [Eduardo
     Saenz-de-Cabezon](mailto:eduardo.saenz-de-cabezon@unirioja.es)
