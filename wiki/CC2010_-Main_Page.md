@@ -54,6 +54,7 @@ The participants
 -   [Jessica Sidman](mailto:jsidman@mtholyoke.edu)
 -   [Greg Smith](mailto:ggsmith@mast.queensu.ca)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
+-   [Branden Stone](http://www.math.ku.edu/~bstone/)
 -   [David Swarinski](mailto:davids@math.uga.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Doug Torrance](mailto:torrance@vandals.uidaho.edu)

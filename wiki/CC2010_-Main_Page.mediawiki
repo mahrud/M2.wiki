@@ -39,6 +39,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:jsidman@mtholyoke.edu Jessica Sidman]
 * [mailto:ggsmith@mast.queensu.ca Greg Smith]
 * [mailto:mike@math.cornell.edu Michael Stillman]
+* [http://www.math.ku.edu/~bstone/ Branden Stone]
 * [mailto:davids@math.uga.edu David Swarinski]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [mailto:torrance@vandals.uidaho.edu Doug Torrance]
