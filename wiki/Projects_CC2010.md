@@ -58,4 +58,4 @@ layout: wiki
 [Graph Theory and Posets](/wiki/Graph_Theory_and_Posets "wikilink")
 -------------------------------------------------------------
 
--   Doug Torrence
+-   Doug Torrance

@@ -34,4 +34,4 @@
 *Courtney Gibbons
 
 ==[[Graph Theory and Posets]]==
-*Doug Torrence
+*Doug Torrance
