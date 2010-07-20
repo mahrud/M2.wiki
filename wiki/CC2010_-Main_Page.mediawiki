@@ -35,7 +35,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:niemerg@math.colostate.edu Matt Niemerg]
 * [http://www.math.uic.edu/~petrovic/ Sonja Petrovic]
 * [mailto:claudiu@math.berkeley.edu Claudiu Raicu]
-* [http://belenus.unirioja.es/~esaenz-d]
+* [http://belenus.unirioja.es/~esaenz-d Eduardo Sáenz-de-Cabezón]
 * [mailto:jsidman@mtholyoke.edu Jessica Sidman]
 * [http://www.mast.queensu.ca/~ggsmith Greg Smith]
 * [mailto:mike@math.cornell.edu Michael Stillman]

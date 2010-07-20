@@ -49,7 +49,7 @@ The participants
 -   [Matt Niemerg](mailto:niemerg@math.colostate.edu)
 -   [Sonja Petrovic](http://www.math.uic.edu/~petrovic/)
 -   [Claudiu Raicu](mailto:claudiu@math.berkeley.edu)
--   [1](http://belenus.unirioja.es/~esaenz-d)
+-   [Eduardo Sáenz-de-Cabezón](http://belenus.unirioja.es/~esaenz-d)
 -   [Jessica Sidman](mailto:jsidman@mtholyoke.edu)
 -   [Greg Smith](http://www.mast.queensu.ca/~ggsmith)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
