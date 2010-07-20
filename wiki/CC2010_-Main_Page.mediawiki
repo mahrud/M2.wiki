@@ -37,7 +37,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:claudiu@math.berkeley.edu Claudiu Raicu]
 * [mailto:eduardo.saenz-de-cabezon@unirioja.es Eduardo Saenz-de-Cabezon]
 * [mailto:jsidman@mtholyoke.edu Jessica Sidman]
-* [mailto:ggsmith@mast.queensu.ca Greg Smith]
+* [http://www.mast.queensu.ca/~ggsmith Greg Smith]
 * [mailto:mike@math.cornell.edu Michael Stillman]
 * [http://www.math.ku.edu/~bstone/ Branden Stone]
 * [mailto:davids@math.uga.edu David Swarinski]
