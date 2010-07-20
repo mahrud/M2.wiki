@@ -15,6 +15,7 @@
 ==[[Quillen-Suslin]]==
 * Brett Barwick
 * Branden Stone
+* Hirotachi Abo
 
 ==[[Numerical Algebraic Geometry CC2010]]==
 *Anton Leykin
