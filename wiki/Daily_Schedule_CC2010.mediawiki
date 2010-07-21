@@ -13,7 +13,7 @@
 <td></td>
 <td>Breakfast</td>
 <td>Breakfast</td>
-<td>Breakfast</td>
+<td>Breakfast/Hike</td>
 <td>Breakfast</td>
 <td>Breakfast</td>
 </tr>
@@ -22,7 +22,7 @@
 <td></td>
 <td>Intro to the workshop</td>
 <td> Presentations</td>
-<td> Presentations</td>
+<td> Hike </td>
 <td> Presentations</td>
 <td> Presentations</td>
 </tr>
@@ -31,7 +31,7 @@
 <td></td>
 <td> Break </td>
 <td> Break </td>
-<td> Break </td>
+<td> Hike </td>
 <td> Break </td>
 <td> Break </td>
 </tr>
@@ -40,7 +40,7 @@
 <td> </td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Projects </td>
+<td> Hike </td>
 <td> Projects </td>
 <td> Projects </td>
 </tr>
@@ -58,7 +58,7 @@
 <td></td>
 <td> Presentations</td>
 <td> Presentations </td>
-<td> Hike </td>
+<td> Presentations </td>
 <td> Presentations</td>
 <td> Projects </td>
 </tr>
@@ -67,7 +67,7 @@
 <td> </td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Hike </td>
+<td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
 </tr>
@@ -76,7 +76,7 @@
 <td> Arriving </td>
 <td> Break </td>
 <td> Break </td>
-<td> Hike </td>
+<td> Break </td>
 <td> Break </td>
 <td> Future of M2 </td>
 </tr>
@@ -85,7 +85,7 @@
 <td> </td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Hike </td>
+<td> Projects </td>
 <td> Projects </td>
 <td> Future of M2 (Finish between 5 and 5:30) </td>
 </tr>
@@ -116,7 +116,7 @@
 ** 
 ** 
 
-* Tuesday AM
+* Tuesday PM
 ** 
 ** 
 ** 

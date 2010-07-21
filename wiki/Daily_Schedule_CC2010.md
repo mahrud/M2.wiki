@@ -62,7 +62,7 @@ Breakfast
 </td>
 <td>
 
-Breakfast
+Breakfast/Hike
 
 </td>
 <td>
@@ -96,7 +96,7 @@ Presentations
 </td>
 <td>
 
-Presentations
+Hike
 
 </td>
 <td>
@@ -130,7 +130,7 @@ Break
 </td>
 <td>
 
-Break
+Hike
 
 </td>
 <td>
@@ -164,7 +164,7 @@ Projects
 </td>
 <td>
 
-Projects
+Hike
 
 </td>
 <td>
@@ -232,7 +232,7 @@ Presentations
 </td>
 <td>
 
-Hike
+Presentations
 
 </td>
 <td>
@@ -266,7 +266,7 @@ Projects
 </td>
 <td>
 
-Hike
+Projects
 
 </td>
 <td>
@@ -303,7 +303,7 @@ Break
 </td>
 <td>
 
-Hike
+Break
 
 </td>
 <td>
@@ -337,7 +337,7 @@ Projects
 </td>
 <td>
 
-Hike
+Projects
 
 </td>
 <td>
@@ -407,7 +407,7 @@ Dinner on your own
 
 <!-- -->
 
--   Tuesday AM
+-   Tuesday PM
     -   -   -   
 
 <!-- -->
