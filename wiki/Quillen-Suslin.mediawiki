@@ -1,1 +1,17 @@
-The most interesting algorithm to me which seems to currently be missing from Macaulay 2 and is listed on the "Macaulay 2 Wish List" is an implementation of the constructive proof of the Quillen-Suslin Theorem for computing a minimal free generating set for a projective module M over k[x_1,...,x_n].  It seems that someone has started developing this package in the past, but I can't find any record online of it being completed and published.  It would also be nice if Macaulay 2 could compute factorizations of ideals in Dedekind domains such as rings of integers of number fields.
+The Quillen-Suslin Theorem states that any projective module <math>$M$</math> over a polynomial ring <math>$k[x_1,\ldots,x_n]$<\math> is free.  Given a presentation of a projective module <math>$M$<\math> by generators and relations, one would like to be able to compute a free generating set for <math>$M$<\math>.  Our goal is to implement such an algorithm into a new package for Macaulay2.
+
+
+Recommended reading:
+
+- Logar, Alessandro; Sturmfels, Bernd, Algorithms for the Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239.
+
+- Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for the Quillen-Suslin theorem.  Beiträge Algebra Geom.  41 (2000), no. 1, 23--31.
+
+
+An algorithm to compute such a generating set for a projective module has already been implemented in Maple, and the documentation for the Maple package can be found at:
+
+[http://wwwb.math.rwth-aachen.de/QuillenSuslin/ QuillenSuslin Maple Package Documentation]
+
+The author of this package also has some notes about the relevant algorithms, which can be found on pages 25-43 of the following PhD thesis:
+
+[http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf]
