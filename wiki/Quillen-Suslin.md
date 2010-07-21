@@ -4,12 +4,11 @@ permalink: wiki/Quillen-Suslin/
 layout: wiki
 ---
 
-The Quillen-Suslin Theorem states that any projective module *M* over a
+The Quillen-Suslin Theorem states that any projective module M over a
 polynomial ring k\[x\_1,\\ldots,x\_n\] is free. Given a presentation of
-a projective module <math>$M$\<\\math\> by generators and relations, one
-would like to be able to compute a free generating set for M. Our goal
-is to begin implementing such an algorithm into a new package for
-Macaulay2.
+a projective module M by generators and relations, one would like to be
+able to compute a free generating set for M. Our goal is to begin
+implementing such an algorithm into a new package for Macaulay2.
 
 Recommended reading:
 
