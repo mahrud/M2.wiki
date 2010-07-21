@@ -24,6 +24,11 @@ Projects
 -   [Graphs and Graphical
     Models](/wiki/Graphs_and_Graphical_Models "wikilink") at MSRI 2010
 
+<!-- -->
+
+-   CAVEAT: The package linked under "Finished" is being replaced by the
+    package GraphicalModels in the very near future. (Amelia 21.7.2010)
+
 ### Planned
 
 Likelihood Inference (Franziska)
