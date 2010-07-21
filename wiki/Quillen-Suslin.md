@@ -15,9 +15,9 @@ Recommended reading:
 \- Logar, Alessandro; Sturmfels, Bernd, Algorithms for the
 Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239.
 
-\- Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for
+\- [Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for
 the Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
-23--31.
+23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
 
 An algorithm to compute such a generating set for a projective module
 has already been implemented in Maple, and the documentation for the
