@@ -29,7 +29,7 @@ The participants
 
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
 -   [Elizabeth Arnold](http://www.math.jmu.edu/~arnoldea/)
--   [Brett Barwick](mailto:BARWICJB@mailbox.sc.edu)
+-   [Brett Barwick](http://www.math.sc.edu/~barwicjb/)
 -   [Dan Bates](mailto:bates@math.colostate.edu)
 -   [Charley Crissman](mailto:charleyc@gmail.com)
 -   [Alex Diaz](mailto:ACD008@SHSU.EDU)
