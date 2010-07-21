@@ -19,3 +19,11 @@ distributions, and further the completion of a single useful package.
 -   Question: GraphicalModels is currently for discrete models, right?
     What is the phrase "work done for normal distributions" referring
     to? (Sonja, 21.7.2010.)
+-   Answer: GraphicalModels works, as it is, in theory, for discrete
+    models (I put these qualifiers here as it is not well tested yet and
+    probably needs work -- by me, of course), but Luis and his student
+    Alex have been doing lots of work for normal distributions (Gaussian
+    models) and one big goal Luis and I have for this workshop is to get
+    all of that into GraphicalModels and get the whole package working
+    in a way that makes it ready for public consumption. (Amelia,
+    21.7.2010)
