@@ -18,4 +18,4 @@ distributions, and further the completion of a single useful package.
 
 -   Question: GraphicalModels is currently for discrete models, right?
     What is the phrase "work done for normal distributions" referring
-    to?
+    to? (Sonja, 21.7.2010.)
