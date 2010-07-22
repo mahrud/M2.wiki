@@ -35,7 +35,7 @@ The participants
 -   [Alex Diaz](mailto:ACD008@SHSU.EDU)
 -   [Bill Gary Furnish](mailto:gfurnish@gfurnish.net)
 -   [Luis Garcia-Puente](mailto:LDG005@SHSU.EDU)
--   [Courtney Gibbons](mailto:s-cgibbon5@math.unl.edu)
+-   [Courtney Gibbons](http://www.math.unl.edu/~s-gibbon5)
 -   [Dan Grayson](http://dangrayson.com/)
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
