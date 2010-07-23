@@ -21,7 +21,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [mailto:ACD008@SHSU.EDU  Alex Diaz]
 * [mailto:gfurnish@gfurnish.net Bill Gary Furnish]
 * [mailto:LDG005@SHSU.EDU Luis Garcia-Puente]
-* [http://www.math.unl.edu/~s_gibbon5/ Courtney Gibbons]
+* [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons]
 * [http://dangrayson.com/ Dan Grayson]
 * [mailto:de@msri.org David Eisenbud]
 * [http://www.math.vt.edu/people/fhinkel/ Franziska Hinkelmann]
