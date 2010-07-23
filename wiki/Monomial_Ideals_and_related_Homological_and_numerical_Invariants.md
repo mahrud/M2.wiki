@@ -9,8 +9,9 @@ for monomial ideals and this group might focus on implementation of such
 algorithms.
 
 The basic algorithm is based on computing the support of the mapping
-cone resolution, which is not always minimal, but gives normally quite
-some information about the homological invariants of the ideal.
+cone resolution (computed using Mayer-Vietoris trees), which is not
+always minimal, but gives normally quite some information about the
+homological invariants of the ideal.
 
 The basics of this algorithm are described in
 
