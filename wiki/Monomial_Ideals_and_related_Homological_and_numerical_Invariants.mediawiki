@@ -1,1 +1,19 @@
 Eduardo has recent results for fast computations of numerical invariants for monomial ideals and this group might focus on implementation of such algorithms.
+
+The basic algorithm is based on computing the support of the mapping cone resolution, which is not always minimal, but gives normally quite some information about the homological invariants of the ideal.
+
+The basics of this algorithm are described in
+<ul>
+<li>
+[http://www.sciencedirect.com/science?_ob=ArticleURL&_udi=B6WM7-509XPT0-1&_user=10&_coverDate=06%2F16%2F2010&_rdoc=26&_fmt=high&_orig=browse&_srch=doc-info(%23toc%236927%239999%23999999999%2399999%23FLA%23display%23Articles)&_cdi=6927&_sort=d&_docanchor=&_ct=30&_acct=C000050221&_version=1&_urlVersion=0&_userid=10&md5=9c1c2237ce4d088142827c7a61735c89 Computing the support of monomial iterated mapping cones, JSC in press, 2010.]</li>
+<li>
+[http://www.springerlink.com/content/u849l03819776jr2/?p=9a2bb5dca158426db4e98f73f8fcfc7c&pi=7 Multigraded Betti numbers without computing minimal free resolutions, AAECC 20(5-6), 2009.]</li>
+</ul>
+
+The idea is very simple and quite easy to implement. 
+
+Some things that the group could consider:
+<ul>
+<li>The adequate data types for Mayer-Vietoris trees, how to associate one to a monomial ideal once we have computed the tree, so that it doesn't need to be computed again to obtain the invariants. I would like to know how this can be done in Macaulay2 (Eduardo)</li>
+<li>The algorithms are really very simple, so that it would be worth trying to implement them at C++level, so that they can be efficient. I would like to know if and how this can be done in Macaulay2 (Eduardo)</li>
+</ul>
