@@ -13,11 +13,12 @@ Representation of monomials and polynomials. Can we reuse code from
 commutative algebra? Should we allow inhomogeneous input? Which
 orderings should be allowed?
 
-### About non-commutative Gröbner bases
+About non-commutative Gröbner bases
+-----------------------------------
 
 The algorithm is similar to the Buchberger algorithm, S-polynomials are
 constructed, reduction is performed and the algorithm terminates when
-there are no more S-polynomials to reduce. Some differences:
+all S-polynomials are computed. Some differences:
 
 -   In general, the algorithm does not terminate.
 -   A single polynomial can give rise to an S-polynomial.
