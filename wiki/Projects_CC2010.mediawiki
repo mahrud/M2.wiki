@@ -35,3 +35,6 @@
 
 ==[[Graph Theory and Posets]]==
 *Doug Torrance
+
+==[[Non-commutative algebra]]==
+*Samuel Lundqvist

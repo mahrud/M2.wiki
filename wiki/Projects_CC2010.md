@@ -59,3 +59,8 @@ layout: wiki
 -------------------------------------------------------------
 
 -   Doug Torrance
+
+[Non-commutative algebra](/wiki/Non-commutative_algebra "wikilink")
+-------------------------------------------------------------
+
+-   Samuel Lundqvist
