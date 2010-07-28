@@ -2,7 +2,7 @@ This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first: if the administrators recognize you as a Macaulay2 user, you will be made a member of the wiki and given page writing permission).
 
 == Workshops ==
-* Snowbird 2008, http://wiki.macaulay2.com/Snowbird/index.php?title=Main_Page
+* [http://wiki.macaulay2.com/Snowbird/index.php?title=Main_Page Snowbird 2008], Snowbird workshop, June 2008. 
 * [[AIM2009 - Main Page]], AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.
 * [[MSRI2010 - Main Page]], MSRI workshop, January 8-12, 2010.
 * [[CC2010 -Main Page]], Colorado College workshop, August 8-12, 2010.
