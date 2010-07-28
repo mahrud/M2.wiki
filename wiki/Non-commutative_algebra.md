@@ -9,9 +9,10 @@ Non commutative algebra
 
 ### Issues
 
-Representation of monomials and polynomials. Can we reuse code from
-commutative algebra? Should we allow inhomogeneous input? Which
-orderings should be allowed?
+-   Representation of monomials and polynomials.
+-   Can we reuse code from commutative algebra?
+-   Should we allow inhomogeneous input?
+-   Which orderings should be allowed?
 
 ### About non-commutative Gröbner bases
 
