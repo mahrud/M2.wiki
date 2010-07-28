@@ -13,6 +13,8 @@ be made a member of the wiki and given page writing permission).
 Workshops
 ---------
 
+-   Snowbird 2008,
+    <http://wiki.macaulay2.com/Snowbird/index.php?title=Main_Page>
 -   [AIM2009 - Main Page](/wiki/AIM2009_-_Main_Page "wikilink"), AIM workshop
     on Implementing Algorithms in Algebraic Geometry, October
     26-30, 2009.
