@@ -24,8 +24,8 @@ first).
 [Future of M2 / Infrastructure CC2010](/wiki/Future_of_M2_/_Infrastructure_CC2010 "wikilink")
 ---------------------------------------------------------------------------------------
 
-[Tuesday Hike](/wiki/Tuesday_Hike "wikilink")
----------------------------------------
+[Area Hikes/Runs Etc.](/wiki/Area_Hikes/Runs_Etc. "wikilink")
+-------------------------------------------------------
 
 The participants
 ----------------
