@@ -10,10 +10,34 @@ or the South. In either direction it eventually links up to many other
 trails in town. Amelia knows this trail well, so if you have any
 questions, please ask her.
 
-On Tuesday we have time scheduled for a hike.
+On Tuesday we have time scheduled for a hike. There are many trails in
+the Colorado Springs area and after some exploration and thinking about
+the diverse levels of experience and fitness in our group here is my
+suggestion --- that you choose one of the following (all of these
+basically start from the same location and thus works well for the whole
+group). The ratings are based on length and strenuousness of the hike.
 
-I am going to suggest that the group consider doing some combination
-(depending on your fitness level and desires) of Helen Hunt Falls (easy
-hike, pretty falls), St. Mary's Falls (6 miles round trip with some very
-steep and somewhat rocky trail --- expect at least 3 hours round trip),
-Mt. Rosa (via St. Mary's falls)
+-   \[Easiest\] Helen Hunt Falls. Pretty falls that are easy to access.
+    We can basically park at these and there is a nice short (steep in
+    parts, but very short) hike around these falls. The parking area for
+    the other hikes is nearby and sharing access might mean adding a
+    short hike down or up to the falls. But all short and not too
+    strenuous. This hike can be easily extended a bit to go up higher to
+    the "Silver Cascade Falls" Basically part of the same system. You
+    can't get too far on this trail, so no worries exploring a bit.
+-   \[Medium\] St. Mary's Falls. They are not huge, but pretty and you
+    get a great view of the city and surrounding canyon. Some say one of
+    the best falls in Colorado (we don't have lots of water in Colorado,
+    so we are pretty protective of what we have...). It is about 6 miles
+    round trip. It is a pretty hike, but does have some strenuous (e.g.
+    steep and rocky) sections. Most of you should allow a bare minimum
+    of 3 hours for this round trip and 4 or more is probably more
+    realistic.
+-   \[Hard\] Mt. Rosa via St. Mary's Falls. If you bag the peak (the
+    view is pretty spectacular) it is about 13 miles round trip with
+    several very strenuous (e.g. steep and rocky) sections. It is a gain
+    of over 4000 vertical ft (and it happens in short bursts, so they
+    are steep). You should expect it to take you a minimum of 5.5 hours
+    (unless you are running some of it) and even then you are probably
+    moving at a pretty stiff clip --- but it is worth it, in my opinion.
+    I'll likely run this one --- depending on the needs of the group.
