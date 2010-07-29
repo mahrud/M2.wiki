@@ -13,3 +13,6 @@ an F4-type Boolean GB algorithm to try to improve the speed and, if
 possible, to extend the Boolean algorithm to an algorithm that computes
 over Boolean rings that are direct products of F₂’s. This has
 applications for hashing algorithms and Sudoku.
+
+We need to try different monomial orders, so far Lex is the only
+implemented order.
