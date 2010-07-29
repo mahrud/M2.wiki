@@ -23,6 +23,7 @@ layout: wiki
 -------------------------------------------------------------------------------------------
 
 -   Elizabeth Arnold
+-   Franziska Hinkelmann
 
 [Quillen-Suslin](/wiki/Quillen-Suslin "wikilink")
 -------------------------------------------

@@ -11,6 +11,7 @@
 
 ==[[Boolean Polynomials and Boolean Ideals]]==
 *Elizabeth Arnold
+*Franziska Hinkelmann
 
 ==[[Quillen-Suslin]]==
 * Brett Barwick
