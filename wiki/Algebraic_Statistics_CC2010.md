@@ -27,3 +27,4 @@ distributions, and further the completion of a single useful package.
     all of that into GraphicalModels and get the whole package working
     in a way that makes it ready for public consumption. (Amelia,
     21.7.2010)
+-   Great. I'd be happy to help if needed. (Sonja, 29.7.2010)
