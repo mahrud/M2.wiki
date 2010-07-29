@@ -28,14 +28,15 @@ group). The ratings are based on length and strenuousness of the hike.
 
 <!-- -->
 
--   \[Medium\] St. Mary's Falls. They are not huge, but pretty and you
-    get a great view of the city and surrounding canyon. Some say one of
-    the best falls in Colorado (we don't have lots of water in Colorado,
-    so we are pretty protective of what we have...). It is about 6 miles
-    round trip. It is a pretty hike, but does have some strenuous (e.g.
-    steep and rocky) sections. Most of you should allow a bare minimum
-    of 3 hours for this round trip and 4 or more is probably more
-    realistic.
+-   \[Medium\] [St. Mary's
+    Falls](http://findarticles.com/p/articles/mi_qn4191/is_20060310/ai_n16146573/).
+    They are not huge, but pretty and you get a great view of the city
+    and surrounding canyon. Some say one of the best falls in Colorado
+    (we don't have lots of water in Colorado, so we are pretty
+    protective of what we have...). It is about 6 miles round trip. It
+    is a pretty hike, but does have some strenuous (e.g. steep and
+    rocky) sections. Most of you should allow a bare minimum of 3 hours
+    for this round trip and 4 or more is probably more realistic.
 
 <!-- -->
 
@@ -54,3 +55,12 @@ group). The ratings are based on length and strenuousness of the hike.
     that there are some spectacular views in several places along this
     hike, so it is worth even just doing as much as you can past St.
     Mary's falls and not reaching the top of the peak.
+
+<!-- -->
+
+-   \[Medium\] Seven Bridges. This is another really pretty trail
+    accessible from the same parking lot. In this case I recommend
+    setting the 7th bridge as your goal. There are good trails above
+    this, but they have no clear "destination" like the ones above. The
+    trip to the seventh bridge and back is a workout, but shorter than
+    St. Mary's falls.
