@@ -33,11 +33,13 @@ group). The ratings are based on length and strenuousness of the hike.
     steep and rocky) sections. Most of you should allow a bare minimum
     of 3 hours for this round trip and 4 or more is probably more
     realistic.
--   \[Hard\] Mt. Rosa via St. Mary's Falls. If you bag the peak (the
-    view is pretty spectacular) it is about 13 miles round trip with
-    several very strenuous (e.g. steep and rocky) sections. It is a gain
-    of over 4000 vertical ft (and it happens in short bursts, so they
-    are steep). You should expect it to take you a minimum of 5.5 hours
-    (unless you are running some of it) and even then you are probably
-    moving at a pretty stiff clip --- but it is worth it, in my opinion.
-    I'll likely run this one --- depending on the needs of the group.
+-   \[Hard\] [Mt. Rosa via St. Mary's
+    Falls](http://findarticles.com/p/articles/mi_qn4191/is_20041112/ai_n10042126/).
+    If you bag the peak (the view is pretty spectacular) it is about 15
+    miles round trip with several very strenuous (e.g. steep and rocky)
+    sections. It is a gain of over 4000 vertical ft (and it happens in
+    short bursts, so they are steep). You should expect it to take you a
+    minimum of 5.5 hours (unless you are running some of it) and even
+    then you are probably moving at a pretty stiff clip --- but it is
+    worth it, in my opinion. I'll likely run this one --- depending on
+    the needs of the group.
