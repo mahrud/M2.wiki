@@ -38,8 +38,8 @@ group). The ratings are based on length and strenuousness of the hike.
     If you bag the peak (the view is pretty spectacular) it is about 15
     miles round trip with several very strenuous (e.g. steep and rocky)
     sections. It is a gain of over 4000 vertical ft (and it happens in
-    short bursts, so they are steep). You should expect it to take you a
-    minimum of 5.5 hours (unless you are running some of it) and even
-    then you are probably moving at a pretty stiff clip --- but it is
-    worth it, in my opinion. I'll likely run this one --- depending on
-    the needs of the group.
+    short bursts, so they are steep). You should expect it to take you
+    at least 6 hours (maybe more, even if you are fit, unless you are
+    running some of it) and even then you are probably moving at a
+    pretty stiff clip --- but it is worth it, in my opinion. I'll likely
+    run this one --- depending on the needs of the group.
