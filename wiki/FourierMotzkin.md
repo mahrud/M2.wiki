@@ -4,4 +4,5 @@ permalink: wiki/FourierMotzkin/
 layout: wiki
 ---
 
-The idea is to add an optional interface to lrs and cdd .
+The idea is to add an optional interface to
+[lrs](http://cgm.cs.mcgill.ca/~avis/C/lrslib/lrslib.html) and cdd .
