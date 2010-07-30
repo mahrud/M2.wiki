@@ -65,3 +65,9 @@ layout: wiki
 -------------------------------------------------------------
 
 -   Samuel Lundqvist
+
+[FourierMotzkin](/wiki/FourierMotzkin "wikilink")
+-------------------------------------------
+
+-   Lars Kastner
+-   Greg Smith

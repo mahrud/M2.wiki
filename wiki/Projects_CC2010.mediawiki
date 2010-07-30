@@ -39,3 +39,7 @@
 
 ==[[Non-commutative algebra]]==
 *Samuel Lundqvist
+
+==[[FourierMotzkin]]==
+*Lars Kastner
+*Greg Smith
