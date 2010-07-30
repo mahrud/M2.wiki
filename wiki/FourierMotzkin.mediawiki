@@ -1,1 +1,1 @@
-The idea is to add an optional interface to [http://cgm.cs.mcgill.ca/~avis/C/lrslib/lrslib.html lrs] and [http://www.ifor.math.ethz.ch/~fukuda/cdd_home/cdd.html cdd].
+The idea is to add an optional interface into the existing FourierMotzkin package to both [http://cgm.cs.mcgill.ca/~avis/C/lrslib/lrslib.html lrs] and [http://www.ifor.math.ethz.ch/~fukuda/cdd_home/cdd.html cdd].
