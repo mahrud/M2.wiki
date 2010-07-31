@@ -76,3 +76,9 @@ layout: wiki
 -------------------------------------------------------
 
 -   David Eisenbud
+
+[Intersection Theory (Schubert2)](/wiki/Intersection_Theory_(Schubert2) "wikilink")
+-----------------------------------------------------------------------------
+
+-   David Eisenbud
+-   Charley Crissman

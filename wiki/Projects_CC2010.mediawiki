@@ -46,3 +46,7 @@
 
 ==[[Higher Direct Images]]==
 *David Eisenbud
+
+==[[Intersection Theory (Schubert2)]]==
+*David Eisenbud
+*Charley Crissman
