@@ -50,3 +50,6 @@
 ==[[Intersection Theory (Schubert2)]]==
 *David Eisenbud
 *Charley Crissman
+
+==[[Symmetric Functions]]==
+*Claudiu Raicu

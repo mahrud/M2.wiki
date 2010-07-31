@@ -82,3 +82,8 @@ layout: wiki
 
 -   David Eisenbud
 -   Charley Crissman
+
+[Symmetric Functions](/wiki/Symmetric_Functions "wikilink")
+-----------------------------------------------------
+
+-   Claudiu Raicu
