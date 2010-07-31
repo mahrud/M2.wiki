@@ -43,3 +43,6 @@
 ==[[FourierMotzkin]]==
 *Lars Kastner
 *Greg Smith
+
+==[[Higher Direct Images]]==
+*David Eisenbud

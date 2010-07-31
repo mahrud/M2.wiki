@@ -71,3 +71,8 @@ layout: wiki
 
 -   Lars Kastner
 -   Greg Smith
+
+[Higher Direct Images](/wiki/Higher_Direct_Images "wikilink")
+-------------------------------------------------------
+
+-   David Eisenbud
