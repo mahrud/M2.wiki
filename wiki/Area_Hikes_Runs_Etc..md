@@ -64,3 +64,11 @@ group). The ratings are based on length and strenuousness of the hike.
     this, but they have no clear "destination" like the ones above. The
     trip to the seventh bridge and back is a workout, but shorter than
     St. Mary's falls.
+
+------------------------------------------------------------------------
+
+**Weather**
+
+-   [accuweather](http://www.accuweather.com/us/co/colorado-springs/80901/city-weather-forecast.asp)
+-   [wunderground](http://www.wunderground.com/US/CO/Colorado_Springs.html)
+-   [weather channel](http://www.weather.com/weather/today/USCO0078)
