@@ -28,3 +28,11 @@ distributions, and further the completion of a single useful package.
     in a way that makes it ready for public consumption. (Amelia,
     21.7.2010)
 -   Great. I'd be happy to help if needed. (Sonja, 29.7.2010)
+
+<!-- -->
+
+-   Question: Where can I find the lastest version of
+    GraphicalModels.m2? I'm looking at its predecessor, Markov.m2.
+    Personally, I would like to have a function that gives the
+    parametrization of a graphical model, because currently Markov.m2
+    only gives its Markov ideal. (Shaowei, 2.8.2010)

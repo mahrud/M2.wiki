@@ -5,3 +5,5 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 *Question: GraphicalModels is currently for discrete models, right? What is the phrase "work done for normal distributions" referring to? (Sonja, 21.7.2010.)
 *Answer: GraphicalModels works, as it is, in theory, for discrete models (I put these qualifiers here as it is not well tested yet and probably needs work -- by me, of course), but Luis and his student Alex have been doing lots of work for normal distributions (Gaussian models) and one big goal Luis and I have for this workshop is to get all of that into GraphicalModels and get the whole package working in a way that makes it ready for public consumption. (Amelia, 21.7.2010)
 *Great. I'd be happy to help if needed. (Sonja, 29.7.2010)
+
+*Question: Where can I find the lastest version of GraphicalModels.m2? I'm looking at its predecessor, Markov.m2. Personally, I would like to have a function that gives the parametrization of a graphical model, because currently Markov.m2 only gives its Markov ideal. (Shaowei, 2.8.2010)
