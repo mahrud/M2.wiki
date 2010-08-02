@@ -18,3 +18,15 @@ Comments
     felt the need to complete it on its own. We plan to be done by the
     end of August. Ultimately, there should be some kind of a merger.
     (Sonja Petrovic, 19.Jul.'10.)
+
+<!-- -->
+
+-   <i>On interfaces:</i> developing/finishing interfaces would be one
+    of the main activities in the group: Dan(Bates) would look at the
+    one for Bertini and it looks like PHC interface grew quite a bit
+    (from the primitive one I have written). The "merger" or rather the
+    ability to easily substitute one homotopy solver with another has
+    already happened for some functions in NumericalAlgebraicGeometry.
+    Abraham is working on numericalSchubertCalculus, which also should
+    have an ability to work with any homotopy software. <i>(Anton, Aug
+    2)</i>
