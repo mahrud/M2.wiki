@@ -46,7 +46,7 @@ Things to add or change in NormalToricVarieties.m2
 Divisors on NormalToricVarieties
 --------------------------------
 
--   Create a new type ToricDivisor. This should be a hashTable with keys
-    coefficients,variety,cache *Done (René)*
--   Make all existing functions that consider divisors given by just a
-    list access ToricDivisor s *Done (René)*
+-   <s>Create a new type ToricDivisor. This should be a hashTable with
+    keys coefficients,variety,cache</s> *(René)*
+-   <s>Make all existing functions that consider divisors given by just
+    a list access ToricDivisor s</s> *(René)*
