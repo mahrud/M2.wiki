@@ -82,6 +82,7 @@ layout: wiki
 
 -   David Eisenbud
 -   Charley Crissman
+-   Dave Swinarski
 
 [Symmetric Functions](/wiki/Symmetric_Functions "wikilink")
 -----------------------------------------------------
