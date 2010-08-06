@@ -394,8 +394,9 @@ Dinner on your own
 
 -   Sunday
     -   Luis Garcia-Puente --- Graphical Models
-    -   Cladiu Raicu ---
-    -   Eduardo Saenz de Cabezon ---
+    -   Cladiu Raicu --- Symmetric Functions
+    -   Eduardo Saenz de Cabezon --- Efficient Monomial Ideal
+        Computations
 
 <!-- -->
 
