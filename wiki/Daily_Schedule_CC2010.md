@@ -393,9 +393,9 @@ Dinner on your own
 ### Presentation Speakers
 
 -   Sunday
-    -   Luis Garcia-Puente
-    -   Cladiu
-    -   Eduardo Saenz de Cabezon
+    -   Luis Garcia-Puente --- Graphical Models
+    -   Cladiu Raicu ---
+    -   Eduardo Saenz de Cabezon ---
 
 <!-- -->
 
