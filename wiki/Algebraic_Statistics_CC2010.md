@@ -36,3 +36,10 @@ distributions, and further the completion of a single useful package.
     Personally, I would like to have a function that gives the
     parametrization of a graphical model, because currently Markov.m2
     only gives its Markov ideal. (Shaowei, 2.8.2010)
+
+<!-- -->
+
+-   Note: the Betti numbers give (partial) information about Markov
+    basis for a hierarchical model. What Eduardo and the "monomial
+    ideals" group will do needs to be linked to AlgStats. (Sonja,
+    7.8.2010)
