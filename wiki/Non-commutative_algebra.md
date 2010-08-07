@@ -6,13 +6,16 @@ layout: wiki
 
 ### About non-commutative Gröbner bases
 
-The algorithm is similar to the Buchberger algorithm, S-polynomials are
-constructed, reduction is performed and the algorithm terminates when
-all S-polynomials are computed. Some differences:
+The algorithm for computing non-commutative Gröbner bases is often
+referred to as the Bergman-Buchberger algorithm. It is similar to the
+Buchberger algorithm, S-polynomials are constructed, reductions are
+performed and when all S-polynomials are computed, we are left with a
+Gröbner basis for the ideal. Some differences:
 
 -   In general, the algorithm does not terminate.
--   A single polynomial can give rise to an S-polynomial; a^2 - b^2
-    gives rise to a (a^2 - b^2) - (a^2 - b^2) a = -ab^2 + b^2a.
+-   A single polynomial can give rise to an S-polynomial - a so called
+    self-obstruction; a^2 - b^2 gives rise to a (a^2 - b^2) - (a^2 -
+    b^2) a = -ab^2 + b^2a.
 -   Several S-polynomials can be constructed from a pair of polynomials;
     the pair (ababa - b^5, aba^2 - b^4) give rise to the three
     expressions
