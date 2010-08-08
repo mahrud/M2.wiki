@@ -23,7 +23,7 @@ Some things that the group could consider:
 
 <h5>Main functions</h5>
 <ul>
-<li>Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree</li>
+<li>Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree <strong> Done! (Sunday)</strong</li>
 <li>Extracting information from the tree: The repeated and non-repeated generators of relevant nodes</li>
 <li>Obtaining invariants of the ideal from the tree:
      <ul>
