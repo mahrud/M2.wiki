@@ -14,7 +14,7 @@ as well as Cayley factorizations. For background check out:
 Cayley Factorization Algorithm
 ------------------------------
 
-<b>Input:</b> Bracket polynomial P (rank d, n points)
+<b>Input:</b> Bracket polynomial P (rank d, n+1 points)
 
 <b> Output:</b> "polynomial" in "n points" with meet and join
 operations, or "polynomial" in Plucker coordinates Grassmannians (k,n),
@@ -22,20 +22,26 @@ operations, or "polynomial" in Plucker coordinates Grassmannians (k,n),
 
 **Step 1:** To find all atomic extensors of P.
 
-INPUT:(element of Grassmannian ring P, d, n) OUTPUT: list of lists
-AtomicExt containing equivalence classes of points of rank d.
+`INPUT:(element of Grassmannian ring P, d, n)`  
+`OUTPUT: list of lists AtomicExt containing equivalence classes of points of rank d.`
 
-**Step 2:** Factor out step (d+1)-extensors. INPUT: AtomicExt (from Step
-1) OUTPUT: (List of step (d+1)-extensors, P')
+**Step 2:** Factor out step (d+1)-extensors.
 
-For every step d+1 extensor, apply:
+`INPUT: AtomicExt (from Step 1)`  
+`OUTPUT: (List of step (d+1)-extensors, P')`
 
-INPUT:(P,E = step d+1 extensor) OUTPUT: P' such that P = E meet P'
+`For every step d+1 extensor, apply:`
 
-Permute indices and straighten Re-permute indices.
+`INPUT:(P,E = step d+1 extensor)`  
+`OUTPUT: P' such that P = E meet P'`
 
-**Step 3:** Factor out pairs E meet F
+`Permute indices and straighten`  
+`Re-permute indices.`
 
-Apply this to all pairs of atomic extensors E,F, with steps k,l, found
-in Step 1, s.t. k+l \> d. Straighten w.r.t. linear order having E and F
-at the beginning, and check the first 2 variables in each monomial.
+**Step 3:** Find a factor E meet F
+
+`INPUT: (AtomicExtensor from Step 1, P' = output of Step 2)`  
+`OUTPUT: (E, F)`  
+`For every pair E,F in AtomicExt such that E is of step k < d+1 and F is of step l < d+1 and k+l > d+1.  Permute with E and F first.  Check the condition that for each monomial (tableaux) that E comes first and then F comes next.  If true, re-permute and out put (E,F).  `
+
+""Step 4:""
