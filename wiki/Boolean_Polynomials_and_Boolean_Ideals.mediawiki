@@ -8,9 +8,9 @@ However, Grevlex ordering using the quotient ring is much faster.  Since we cann
 
 Example:  Shidoku is a 4x4 variation of 9x9 Sudoku.  The rules of the game are easily written as a system of Boolean equations.  If enough initial clues are given with the constraints, there will be one solution to the puzzle.  If no initial clues are given, then there are exactly 288 distinct 4x4 Shidoku boards.
 Timings:  
--gbBoolean takes 10 seconds to compute a Lex GB for the Shidoku ideal.
--gb on the quotient ideal with Lex takes 218 seconds!  If we use a sugarless algorithm, it only takes 21 seconds.
--gb on the quotient ideal with Grevlex takes .07 seconds (sugarless),  but then converting to Lex takes 11 seconds.
+*gbBoolean takes 10 seconds to compute a Lex GB for the Shidoku ideal.
+*gb on the quotient ideal with Lex takes 218 seconds!  If we use a sugarless algorithm, it only takes 21 seconds.
+*gb on the quotient ideal with Grevlex takes .07 seconds (sugarless),  but then converting to Lex takes 11 seconds.
 In all cases, gbBoolean is faster to compute a Lex GB.
 
 Our plan:
