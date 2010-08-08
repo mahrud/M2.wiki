@@ -47,7 +47,7 @@ Main functions
 
 -   Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the
     relevant nodes of its Mayer-Vietoris tree
-    -   Done! (Sunday) Functions: MVT(I), RelevantNodes(M). Where I is a
+    -   Done! (Sunday) Functions: MVT(I), relevantNodes(M). Where I is a
         monomial ideal, M is a Mayer-Vietoris tree
 -   Extracting information from the tree: The repeated and non-repeated
     generators of relevant nodes
