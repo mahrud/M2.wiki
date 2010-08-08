@@ -4,7 +4,8 @@ permalink: wiki/How-To_CC2010/
 layout: wiki
 ---
 
--   Subversion instructions:
+Subversion instructions
+-----------------------
 
 -- First you need to install "subversion" --this will give you a program
 called svn. Macs already have this.
