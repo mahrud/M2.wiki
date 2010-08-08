@@ -31,5 +31,3 @@ algorithms, which can be found on pages 25-43 of the following PhD
 thesis:
 
 [<http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf>](http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf)
-
-5 − *x*…4
