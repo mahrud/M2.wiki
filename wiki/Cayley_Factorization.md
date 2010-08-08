@@ -20,14 +20,22 @@ Cayley Factorization Algorithm
 operations, or "polynomial" in Plucker coordinates Grassmannians (k,n),
 0 \<= k \<= n, with meet operations.
 
-**Step 1:** To find all atomic extensors of P, by "substituting"
-variables (ring homomorphism) and keeping track of equivalence classes.
+**Step 1:** To find all atomic extensors of P.
 
-**Step 2:** Apply this to all step-d extensors found in Step 1. Write a
-function that permute points (inducing homomorphism from bracket ring to
-itself), straighten, then apply the inverse permutation.
+INPUT:(element of Grassmannian ring P, d, n) OUTPUT: list of lists
+AtomicExt containing equivalence classes of points of rank d.
 
-**Step 3:** Apply this to all pairs of atomic extensors E,F, with steps
-k,l, found in Step 1, s.t. k+l \> d. Straighten w.r.t. linear order
-having E and F at the beginning, and check the first 2 variables in each
-monomial.
+**Step 2:** Factor out step (d+1)-extensors. INPUT: AtomicExt (from Step
+1) OUTPUT: (List of step (d+1)-extensors, P')
+
+For every step d+1 extensor, apply:
+
+INPUT:(P,E = step d+1 extensor) OUTPUT: P' such that P = E meet P'
+
+Permute indices and straighten Re-permute indices.
+
+**Step 3:** Factor out pairs E meet F
+
+Apply this to all pairs of atomic extensors E,F, with steps k,l, found
+in Step 1, s.t. k+l \> d. Straighten w.r.t. linear order having E and F
+at the beginning, and check the first 2 variables in each monomial.
