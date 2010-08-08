@@ -3,3 +3,4 @@ Much work has been done on this topic at previous workshops.  So the first task 
 == Possibilities ==
 * Merge Digraph from Graphs package and DirectedGraph from Posets package.
 * Incidence/adjacency matrices for graphs
+* What about EdgeIdeals?  Already lots of graph stuff.  Don't want to reinvent the wheel.

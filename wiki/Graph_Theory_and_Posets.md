@@ -15,3 +15,5 @@ Possibilities
 -   Merge Digraph from Graphs package and DirectedGraph from Posets
     package.
 -   Incidence/adjacency matrices for graphs
+-   What about EdgeIdeals? Already lots of graph stuff. Don't want to
+    reinvent the wheel.
