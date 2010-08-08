@@ -25,6 +25,7 @@
 
 ==[[Parallelization]]==
 *Gary Furnish
+*Dan Grayson
 
 ==[[Weakly and strongly stable monomial ideals]]==
 *Jason McCullough

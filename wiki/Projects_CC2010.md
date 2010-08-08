@@ -43,6 +43,7 @@ layout: wiki
 ---------------------------------------------
 
 -   Gary Furnish
+-   Dan Grayson
 
 [Weakly and strongly stable monomial ideals](/wiki/Weakly_and_strongly_stable_monomial_ideals "wikilink")
 ---------------------------------------------------------------------------------------------------
