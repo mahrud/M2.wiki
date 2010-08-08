@@ -24,9 +24,9 @@ Some things that the group could consider:
 <h5>Main functions</h5>
 <ul>
 <li>Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree 
-  <ol>
+  <ul>
     <li> Done! (Sunday) Functions: MVT(I), RelevantNodes(M). Where I is a monomial ideal, M is a Mayer-Vietoris tree</li>
-  </ol>
+  </ul>
  </li>
 <li>Extracting information from the tree: The repeated and non-repeated generators of relevant nodes</li>
 <li>Obtaining invariants of the ideal from the tree:
