@@ -27,6 +27,9 @@ first).
 [Area Hikes/Runs Etc.](/wiki/Area_Hikes/Runs_Etc. "wikilink")
 -------------------------------------------------------
 
+[Food](/wiki/Food "wikilink")
+-----------------------
+
 The participants
 ----------------
 

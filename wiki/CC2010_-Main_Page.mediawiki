@@ -13,6 +13,8 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Area Hikes/Runs Etc.]] ==
 
+== [[Food]] ==
+
 ==The participants==
 
 * [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]
