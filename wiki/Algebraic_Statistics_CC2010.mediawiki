@@ -12,7 +12,6 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 
 
 == day 1==
-== discussions ==
-Amelia's update on current state of affairs: there is already a "Graphs.m2" package. Think about whether functions need to be in Graphs.m2 or GraphicalModels.m2. 
-
-What is GraphicalModels.m2? it is really just Luis' Markov.m2 updated to be compatible with Graphs.m2.
+*Amelia's update on current state of affairs: there is already a "Graphs.m2" package. Think about whether functions need to be in Graphs.m2 or GraphicalModels.m2. 
+*What is GraphicalModels.m2? it is really just Luis' Markov.m2 updated to be compatible with Graphs.m2.
+*TO DO: go through GraphicalModels and figure out what works and what doesn't; if there are problems, most likely has to do with compatibility with Grpahs.
