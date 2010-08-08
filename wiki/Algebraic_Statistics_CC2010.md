@@ -60,5 +60,5 @@ day 1
 
 <!-- -->
 
--   Graphs.m2: TO DO: Bigraph; Mixedgraph will have 3 hashtables (graph,
-    digraph and bigraph overlayed).
+-   Graphs.m2: TO DO: make a Bigraph. Then, mixedgraph will have 3
+    hashtables (graph, digraph and bigraph overlayed).
