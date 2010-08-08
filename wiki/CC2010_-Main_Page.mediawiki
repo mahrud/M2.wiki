@@ -18,7 +18,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 ==The participants==
 
 * [http://www.webpages.uidaho.edu/~abo/ Hirotachi Abo]
-* [http://www.math.jmu.edu/~arnoldea/ Elizabeth Arnold]
+* [http://www.math.jmu.edu/~arnoldea/ Beth Arnold]
 * [http://www.math.sc.edu/~barwicjb/ Brett Barwick]
 * [mailto:bates@math.colostate.edu Dan Bates]
 * [mailto:charleyc@gmail.com Charley Crissman]
