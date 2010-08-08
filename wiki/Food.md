@@ -28,7 +28,7 @@ dinner also.
 -   Crepes Francaise --- Crepes. I've been told not to eat here --- but
     it seems that a chef I like is now working there, so it could be
     interesting.
--   Jose Muldoun's --- Mexican. This is a chain in Colorado. We enjoy it
+-   Jose Muldoon's --- Mexican. This is a chain in Colorado. We enjoy it
     for what it is. Most dishes are $8-15.
 -   Paris Crepe Euro Cafe --- Very good, interesting crepes.
     Inexpensive, $4-6. No alcohol.
