@@ -46,3 +46,12 @@ svn stat
 of the file someone else has checked in:
 
 svn diff
+
+-- Finally, if you want the latest version of everything including
+packages from previous workshops:
+
+svn co <svn://svn.macaulay2.com/Macaulay2/trunk> M2
+
+-- Then look inside
+
+Macaulay2/packages/development/
