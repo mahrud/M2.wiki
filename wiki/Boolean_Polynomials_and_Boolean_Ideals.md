@@ -77,3 +77,5 @@ system has 64 variables.
     seconds
 -   in Quotient ring, much faster with Algorithm=\>Sugarless: grevlex 4,
     lex 20 seconds
+
+**How can we beat Sugar?**
