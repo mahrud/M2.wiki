@@ -6,10 +6,9 @@ layout: wiki
 
 Places to eat dinner in Colorado Springs. These all South of the college
 and centered around Tejon St. They go in order of increasing distance
-from campus. I'm going to miss a few, mostly random small pizza places
-or other small lunch oriented places I have never eaten or know nothing
-about. This list will be long enough. If there are now prices or little
-said, then I either haven't eaten there and/or haven't heard much.
+from campus. I've missed some, but this list will be long enough. If it
+says, "small space" they will have troubles accommodating more than 1-2
+groups of 4-5 and could not seat said groups together.
 
 For a sense of distance, La'au's and Wooglin's are within one block of
 the south edge of campus and MacKenzie's Chop house is 1 mile from the
@@ -29,9 +28,9 @@ dinner also.
     colleagues that love this place for lunch. All are about $6-9.
 -   Rasta Pasta --- Chain. New-ish. Basic pasta.
 -   Poor Richards & Rico's Cafe --- You can order off of all the menus
-    in either location. Good thin pizza, salads, cafe food. The cafe has
-    a nice atmosphere and some good moderately priced wines. Small
-    spaces.
+    in either location. Good thin pizza, salads, cafe food --- has some
+    interesting apetizers/tapas. The cafe has a nice atmosphere and some
+    good moderately priced wines. Small spaces.
 -   Tony's --- Dive bar. I would not eat here (but have), but if you
     want cheap (IMO bad) beer and fried food, this is the place to go.
 -   Crepes Francaise --- Crepes. I've been told not to eat here --- but
@@ -40,7 +39,7 @@ dinner also.
 -   Jose Muldoon's --- Mexican. This is a chain in Colorado. We enjoy it
     for what it is. Most dishes are $8-15.
 -   Paris Crepe Euro Cafe --- Very good, interesting crepes.
-    Inexpensive, $4-6. No alcohol.
+    Inexpensive, $4-6. No alcohol. Small space.
 -   La Creperie --- Typical tourist crepe trap. I'm told (by friend who
     is the food critic in town) that with this in mind, this is "o.k."
 -   Everest Nepal (Bijou west of Tejon) --- I've never eaten here and
@@ -55,7 +54,8 @@ dinner also.
     Sushi prices. Small space.
 -   The Metropolitan (address is on Tejon, but you need to go East on
     Kiowa to the subway station entrance) --- Good cocktails and food,
-    American, a bit fancy. On the pricier end.
+    American, a bit fancy. On the pricier end. I haven't been in a
+    while, not sure why.
 -   Famous Steak House --- I'm told the steaks are good. For the price,
     my partner prefers MacKenzie's for both food and atmosphere.
 -   Ritz Grill --- I don't know anyone who eats here. MacKenzie's and
@@ -98,7 +98,7 @@ dinner also.
     --- Great little cafe. Most in town call it the "place to take a
     date." If you aren't looking for tons of food, we really enjoy it.
     This is another place we eat regularly. Sandwiches and soups and
-    good cocktails. $7-10 on food, drinks are more.
+    good cocktails. $7-10 on food, drinks are more. Small Space.
 
 <!-- -->
 
@@ -111,4 +111,6 @@ dinner also.
     I STONGLY recommend the "bar" side for the atmosphere (we never eat
     on the dining side --- too stuffy and you can't get the burger).
     Tapas are usually $6-10, "bar" entrees are $11-18, "dining" entrees
-    are $20-$30. Great beer and wine selection.
+    are $20-$30. Great beer and wine selection. Plenty of seating, but
+    can't accommodate a big group on the "bar" side and would need a
+    reservation for the "dining" side.
