@@ -42,7 +42,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [http://belenus.unirioja.es/~esaenz-d Eduardo Sáenz-de-Cabezón]
 * [mailto:jsidman@mtholyoke.edu Jessica Sidman]
 * [http://www.mast.queensu.ca/~ggsmith Greg Smith]
-* [mailto:mike@math.cornell.edu Michael Stillman]
+* [mailto:mike@math.cornell.edu Michael "mikey" Stillman]
 * [http://www.math.ku.edu/~bstone/ Branden Stone]
 * [mailto:davids@math.uga.edu David Swarinski]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]

@@ -58,7 +58,7 @@ The participants
 -   [Eduardo Sáenz-de-Cabezón](http://belenus.unirioja.es/~esaenz-d)
 -   [Jessica Sidman](mailto:jsidman@mtholyoke.edu)
 -   [Greg Smith](http://www.mast.queensu.ca/~ggsmith)
--   [Michael Stillman](mailto:mike@math.cornell.edu)
+-   [Michael "mikey" Stillman](mailto:mike@math.cornell.edu)
 -   [Branden Stone](http://www.math.ku.edu/~bstone/)
 -   [David Swarinski](mailto:davids@math.uga.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
