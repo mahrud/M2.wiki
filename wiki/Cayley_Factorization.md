@@ -14,8 +14,11 @@ Algorithms in Invariant Theory by Bernd Sturmfels.
 
 Cayley Factorization:
 
-Input: Bracket polynomial (rank d, n points)
+Input: Bracket polynomial P (rank d, n points)
 
 Output: "polynomial" in "n points" with meet and join operations, or
 "polynomial" in Plucker coordinates Grassmannians (k,n), 0 \<= k \<= n,
 with meet operations.
+
+Step 1 goal: To find all atomic extensors of P, by "substituting"
+variables (ring homomorphism) and keeping track of equivalence classes.
