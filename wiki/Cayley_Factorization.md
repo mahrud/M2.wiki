@@ -12,6 +12,8 @@ as well as Cayley factorizations. For background check out:
 
 Algorithms in Invariant Theory by Bernd Sturmfels.
 
+------------------------------------------------------------------------
+
 Cayley Factorization:
 
 Input: Bracket polynomial P (rank d, n points)
