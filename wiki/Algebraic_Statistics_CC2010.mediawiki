@@ -16,3 +16,5 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 *What is GraphicalModels.m2? it is really just Luis' Markov.m2 updated to be compatible with Graphs.m2.
 *TO DO: go through GraphicalModels and figure out what works and what doesn't; if there are problems, most likely has to do with compatibility with Grpahs.
 *Ultimately, have one GraphicalModels package, including a folder with different file for discrete, Gaussian ,etc.
+
+*Graphs.m2: TO DO: Bigraph; Mixedgraph will have 3 hashtables (graph, digraph and bigraph overlayed).

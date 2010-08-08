@@ -57,3 +57,8 @@ day 1
     compatibility with Grpahs.
 -   Ultimately, have one GraphicalModels package, including a folder
     with different file for discrete, Gaussian ,etc.
+
+<!-- -->
+
+-   Graphs.m2: TO DO: Bigraph; Mixedgraph will have 3 hashtables (graph,
+    digraph and bigraph overlayed).
