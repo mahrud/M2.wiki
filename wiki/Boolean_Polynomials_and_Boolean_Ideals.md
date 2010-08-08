@@ -4,6 +4,8 @@ permalink: wiki/Boolean_Polynomials_and_Boolean_Ideals/
 layout: wiki
 ---
 
+[BooleanGB on MSRI2010
+wiki](http://wiki.macaulay2.com/Macaulay2/index.php?title=Reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB)
 We are continuing work on a Gröbner basis algorithm for Boolean
 polynomials over the Boolean ring ZZ/2. The top-level M2 code that we
 finished at the MSRI workshop runs, but is slow. Franziska translated
@@ -36,10 +38,22 @@ seconds. -gb on the quotient ideal with Grevlex takes .07 seconds
 (sugarless), but then converting to Lex takes 11 seconds. In all cases,
 gbBoolean is faster to compute a Lex GB.
 
-Our plan: --Implementing a Grevlex ordering on BRPs (Bitwise
-representation of polynomials) is considerably more expensive than Lex.
-We will do this and compare the timings for gbBoolean and hope the
-ordering will speed up the GB computations. --Implement more criteria
-for eliminating useless pairs. --Compare timings for gbBoolean with
-Grevlex and compare timings on ideals with a small number of points.
---Explore other computations using BRPs
+Our plan:
+
+-   Implementing a Grevlex ordering on BRPs (Bitwise representation of
+    polynomials) is considerably more expensive than Lex. We will do
+    this and compare the timings for gbBoolean and hope the ordering
+    will speed up the GB computations.
+
+<!-- -->
+
+-   Implement more criteria for eliminating useless pairs.
+
+<!-- -->
+
+-   Compare timings for gbBoolean with Grevlex and compare timings on
+    ideals with a small number of points.
+
+<!-- -->
+
+-   Explore other computations using BRPs
