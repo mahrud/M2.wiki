@@ -12,7 +12,8 @@ would be a good first step. Then determine a plan of action.
 Sonja's suggestions
 -------------------
 
--   Fix displayGraph for Hasse diagrams.
+-   Fix displayGraph for Hasse diagrams. (couldn't duplicate, but
+    possibly was fixed by the below item)
 -   <s>Fix displayGraph for graphs with vertices with names longer than
     one character.</s>
 -   Fix tests at the end of the Posets code.
