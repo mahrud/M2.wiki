@@ -44,8 +44,8 @@ cokernel, image, or coimage of a map between free modules.
 -   ~~Create function to test if a module is projective or not.~~
 -   A function to test if a given matrix over R\[x\_1,...,x\_n\], with R
     a PID, is unimodular.
--   Create a function to compute a free basis of a projective module
-    given a way to compute a particular unimodular matrix.
+-   ~~Create a function to compute a free basis of a projective module
+    given a way to compute a particular unimodular matrix.~~
 -   Given a unimodular row, implement the shortcut in Logar-Sturmfels
     (p233) and the one in Fabianska's dissertaion (pp 28-29)
 -   Given a unimodular matrix over a PID, find a matrix U such that MU =

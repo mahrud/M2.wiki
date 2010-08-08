@@ -17,7 +17,7 @@ This is a preliminary list of subroutines that might be useful to program in ord
 
 *<del>Create function to test if a module is projective or not.</del>
 *A function to test if a given matrix over R[x_1,...,x_n], with R a PID, is unimodular.
-*Create a function to compute a free basis of a projective module given a way to compute a particular unimodular matrix.
+*<del>Create a function to compute a free basis of a projective module given a way to compute a particular unimodular matrix.</del>
 *Given a unimodular row, implement the shortcut in Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp 28-29)
 *Given a unimodular matrix over a PID, find a matrix U such that MU = (I 0)
 **Description: Using the Smith normal form algorithm (implemented in Macaulay 2 already), one can compute invertible matrices F and G such that FMG is the Smith normal form of M, which is a diagonal matrix where the diagonal entries are elementary divisors.  One way to get U is as follows: First set H_1 := the first q columns of G and H_2 := the last p-q columns of G, then take U':= (H_1 F  |  H_2).  One can then use elementary column operations to guarantee that MU = (I 0).
