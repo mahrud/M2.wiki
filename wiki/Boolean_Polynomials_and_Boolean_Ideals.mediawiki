@@ -29,6 +29,6 @@ We have a 4*4 sudoku which we use for benchmarking (with 0 clues). This system h
 * same problem over QQ: 7 + 0 seconds for gRevLex, substituting into Lex, and gb Lex
 * same problem over QQ: ran out of memory in Lex
 * regular ring with regular sugar: Lex 2.1 seconds, gRevLex 1.8 seconds
-* in Quotient ring, much faster with Algorithm=>Sugarless: grevlex 4+13, lex 20 seconds
+* in Quotient ring with Algorithm=>Sugarless: grevlex 4+13, lex 20 seconds
 
 '''How can we beat Sugar?'''
