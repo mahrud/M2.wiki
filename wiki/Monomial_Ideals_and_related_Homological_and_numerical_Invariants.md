@@ -48,14 +48,12 @@ Main functions
 -   Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the
     relevant nodes of its Mayer-Vietoris tree
 -   Extracting information from the tree: The repeated and non-repeated
-    generators of relevant node
+    generators of relevant nodes
 -   Obtaining invariants of the ideal from the tree:
     -   Projective dimension (or bounds)
     -   Regularity (or bounds)
     -   (pseudo) Betti diagram
--   Refine the tree (reduce the list of repeated multidegrees
-
-<!-- -->
+-   Refine the tree (reduce the list of repeated multidegrees)
 
 <h5>
 

@@ -20,19 +20,19 @@ Some things that the group could consider:
 
 
 <h4>List of work to do in this project-package</h4>
+
 <h5>Main functions</h5>
 <ul>
 <li>Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree</li>
-<li>Extracting information from the tree: The repeated and non-repeated generators of relevant node</li>
+<li>Extracting information from the tree: The repeated and non-repeated generators of relevant nodes</li>
 <li>Obtaining invariants of the ideal from the tree:
      <ul>
       <li>Projective dimension (or bounds)</li>
       <li>Regularity (or bounds) </li>
       <li>(pseudo) Betti diagram</li>
     </ul>
-<li>Refine the tree (reduce the list of repeated multidegrees</li>
+<li>Refine the tree (reduce the list of repeated multidegrees)</li>
 </ul>
-<ul>
 <h5>Extensions</h5>
 <ul>
 <li>Do a version that computes the full resolution</li>
