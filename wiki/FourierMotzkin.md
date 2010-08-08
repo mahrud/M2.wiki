@@ -9,5 +9,15 @@ package to both
 [lrs](http://cgm.cs.mcgill.ca/~avis/C/lrslib/lrslib.html) and
 [cdd](http://www.ifor.math.ethz.ch/~fukuda/cdd_home/cdd.html).
 
-**Progress**: Create methods for generating appropriately formatted
-input and output files (2010-08-08)
+**Progress**:
+
+-   Created methods for generating appropriately formatted input and
+    output files (2010-08-08).
+-   Created several test examples (2010-08-08).
+
+**Future:**
+
+-   Extend all methods to correctly handle linearity spaces
+-   Correctly deal with alternative paths for lrs or cdd
+-   Add GMP options?
+-   Debug, debug, debug!
