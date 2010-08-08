@@ -9,3 +9,10 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 *Question: Where can I find the lastest version of GraphicalModels.m2? I'm looking at its predecessor, Markov.m2. Personally, I would like to have a function that gives the parametrization of a graphical model, because currently Markov.m2 only gives its Markov ideal. (Shaowei, 2.8.2010)
 
 *Note: the Betti numbers give (partial) information about Markov basis for a hierarchical model. What Eduardo and the "monomial ideals" group will do needs to be linked to AlgStats. (Sonja, 7.8.2010)
+
+
+== day 1==
+== discussions ==
+Amelia's update on current state of affairs: there is already a "Graphs.m2" package. Think about whether functions need to be in Graphs.m2 or GraphicalModels.m2. 
+
+What is GraphicalModels.m2? it is really just Luis' Markov.m2 updated to be compatible with Graphs.m2.

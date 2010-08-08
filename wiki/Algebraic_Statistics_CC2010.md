@@ -43,3 +43,16 @@ distributions, and further the completion of a single useful package.
     basis for a hierarchical model. What Eduardo and the "monomial
     ideals" group will do needs to be linked to AlgStats. (Sonja,
     7.8.2010)
+
+day 1
+-----
+
+discussions
+-----------
+
+Amelia's update on current state of affairs: there is already a
+"Graphs.m2" package. Think about whether functions need to be in
+Graphs.m2 or GraphicalModels.m2.
+
+What is GraphicalModels.m2? it is really just Luis' Markov.m2 updated to
+be compatible with Graphs.m2.
