@@ -31,6 +31,7 @@ Some things that the group could consider:
       <li>(pseudo) Betti diagram</li>
     </ul>
 <li>Refine the tree (reduce the list of repeated multidegrees</li>
+</ul>
 <ul>
 <h5>Extensions</h5>
 <ul>
