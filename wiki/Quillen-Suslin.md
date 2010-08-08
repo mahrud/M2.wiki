@@ -36,4 +36,40 @@ Documentation](http://wwwb.math.rwth-aachen.de/QuillenSuslin/)
 To Do List
 ----------
 
--   
+This is a preliminary list of subroutines that might be useful to
+program in order to build up to the large general solution of computing
+a free basis for a projective module given a presentation as a kernel,
+cokernel, image, or coimage of a map between free modules.
+
+-   ~~Create function to test if a module is projective or not.~~
+-   A function to test if a given matrix over R\[x\_1,...,x\_n\], with R
+    a PID, is unimodular.
+-   Create a function to compute a free basis of a projective module
+    given a way to compute a particular unimodular matrix.
+-   Given a unimodular row, implement the shortcut in Logar-Sturmfels
+    (p233) and the one in Fabianska's dissertaion (pp 28-29)
+-   Given a unimodular matrix over a PID, find a matrix U such that MU =
+    (I 0)
+    -   Description: Using the Smith normal form algorithm (implemented
+        in Macaulay 2 already), one can compute invertible matrices F
+        and G such that FMG is the Smith normal form of M, which is a
+        diagonal matrix where the diagonal entries are elementary
+        divisors. One way to get U is as follows: First set H\_1 := the
+        first q columns of G and H\_2 := the last p-q columns of G, then
+        take U':= (H\_1 F \| H\_2). One can then use elementary column
+        operations to guarantee that MU = (I 0).
+-   Given a unimodular row over A = R\[x\_1,\\ldots,x\_n\] with R a PID,
+    create a change of variables so that one of the entries of f is
+    monic in the last variable x\_n.
+    -   Description: If A = k\[x\_1,...,x\_n\], with k a field, then
+        this can be achieved by using a theorem of Nagata's.
+-   Given an ideal I of A = R\[x\_1,...,x\_n\] with R a PID, find a
+    maximal ideal of A containing I
+    -   Description: If k = complex numbers, then, given a set of
+        generators I = (r\_1,...,r\_k) we can find a solution
+        (a\_1,...,a\_n) to the system defined by {r\_i = 0}. Then using
+        the Nullstellensatz we know that m = (x\_1-a\_1,...,x\_n-a\_n)
+        is a maximal ideal containing I. This seems to be more
+        complicated over fields that are not algebraically closed, and
+        even more complicated over Z. See the first section of A.
+        Fabianska's dissertation.
