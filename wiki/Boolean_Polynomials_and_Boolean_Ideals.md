@@ -75,6 +75,7 @@ system has 64 variables.
 -   same problem over QQ: ran out of memory in Lex
 -   regular ring with regular sugar: Lex 2.1 seconds, gRevLex 1.8
     seconds
+-   regular ring sugarless: grevlex 4 + 7 seconds, lex 21
 -   in Quotient ring with Algorithm=\>Sugarless: grevlex 4+13, lex 20
     seconds
 
