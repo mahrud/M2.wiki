@@ -1,4 +1,5 @@
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB BooleanGB on MSRI2010 wiki]
+
 We are continuing work on a Gröbner basis algorithm for Boolean polynomials over the Boolean ring ZZ/2.  The top-level M2 code that we finished at the MSRI workshop runs, but is slow.  Franziska translated the code to  C++ code which is fast.  The C++ code is in the engine of the main svn branch.  The command is gbBoolean I, I an ideal (or gbBool for documentation).
 
 Currently, the only order implemented is the Lex ordering.  In general, gbBoolean is faster than the implemented M2 gb command for the quotient ring ZZ/2[X]/FP where FP is the ideal of field polynomials, x^2-x using the Lex ordering.

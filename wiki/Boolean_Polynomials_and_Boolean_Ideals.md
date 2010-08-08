@@ -6,6 +6,7 @@ layout: wiki
 
 [BooleanGB on MSRI2010
 wiki](http://wiki.macaulay2.com/Macaulay2/index.php?title=Reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB)
+
 We are continuing work on a Gröbner basis algorithm for Boolean
 polynomials over the Boolean ring ZZ/2. The top-level M2 code that we
 finished at the MSRI workshop runs, but is slow. Franziska translated
