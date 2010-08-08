@@ -17,3 +17,33 @@ Some things that the group could consider:
 <li>The adequate data types for Mayer-Vietoris trees, how to associate one to a monomial ideal once we have computed the tree, so that it doesn't need to be computed again to obtain the invariants. I would like to know how this can be done in Macaulay2 (Eduardo)</li>
 <li>The algorithms are really very simple, so that it would be worth trying to implement them at C++level, so that they can be efficient. I would like to know if and how this can be done in Macaulay2 (Eduardo)</li>
 </ul>
+
+
+<h4>List of work to do in this project-package</h4>
+<h5>Main functions</h5>
+<ul>
+<li>Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree</li>
+<li>Extracting information from the tree: The repeated and non-repeated generators of relevant node</li>
+<li>Obtaining invariants of the ideal from the tree:
+     <ul>
+      <li>Projective dimension (or bounds)</li>
+      <li>Regularity (or bounds) </li>
+      <li>(pseudo) Betti diagram</li>
+    </ul>
+<li>Refine the tree (reduce the list of repeated multidegrees</li>
+<ul>
+<h5>Extensions</h5>
+<ul>
+<li>Do a version that computes the full resolution</li>
+<li>Specializations of the original algorithm to compute Euler Characteristic and Irreducible Decompositions</li>
+<li>Implement different strategies for pivot selection when constructing Mayer-Vietoris trees</li>
+</ul>
+
+<h5>Versions that we plan to do</h5>
+<ul>
+ <li> Version 0: Slow but clearly works</li>
+ <li> Version 1: Improvements looking for efficiency (without sacrifying too much clarity)</li>
+ <li> Further versions: transfer the important bits to C++ code </li>
+<ul>
+
+</ul>
