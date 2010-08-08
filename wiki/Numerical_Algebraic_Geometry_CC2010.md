@@ -30,3 +30,14 @@ Comments
     Abraham is working on numericalSchubertCalculus, which also should
     have an ability to work with any homotopy software. <i>(Anton, Aug
     2)</i>
+
+TO DO
+=====
+
+-   Compute Galois Groups of Simple Schubert Problems
+    -   Create a function to compute loops between solutions using
+        homotopy continuation
+    -   Compute the Group (interface with GAP) of the permutations given
+        by the output of the previous function
+-   Expand Pieri Homotopy to work for Special Schubert Problems and not
+    just for Simple Schubert Problems.
