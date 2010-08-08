@@ -19,19 +19,17 @@ dinner also.
     back side of the building.
 -   Wooglin's Deli --- Sandwiches and related food. Most Sandwiches,
     etc. are $7-8. Coffee and a couple of good beers on tap.
--   Dale Street Cafe --- American cafe food. Good, but service is crazy
-    slow.
+-   Dale Street Cafe (on Dale St. just off of Tejon) --- American cafe
+    food. Good, but service is crazy slow.
 -   Panino's --- pizza sandwiches. Not my favorite, but I have
     colleagues that love this place for lunch. All are about $6-9.
 -   Rasta Pasta --- Chain. New-ish. Basic pasta.
 -   Poor Richards & Rico's Cafe
--   Crepes Francaise --- Crepes. I've been told not to eat here.
+-   Crepes Francaise --- Crepes. I've been told not to eat here --- but
+    it seems that a chef I like is now working there, so it could be
+    interesting.
 -   Jose Muldoun's --- Mexican. This is a chain in Colorado. We enjoy it
     for what it is. Most dishes are $8-15.
--   
-
-<!-- -->
-
 -   Paris Crepe Euro Cafe --- Very good, interesting crepes.
     Inexpensive, $4-6. No alcohol.
 -   La Creperie --- Typical tourist crepe trap. I'm told (by friend who
