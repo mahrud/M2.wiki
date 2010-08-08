@@ -9,11 +9,9 @@ first task of this group is to assess the current status of this
 project. Contacting Sonja Mapes (See MSRI2010 participant listings)
 would be a good first step. Then determine a plan of action.
 
-Possibilities
--------------
+Sonja's suggestions
+-------------------
 
--   Merge Digraph from Graphs package and DirectedGraph from Posets
-    package.
--   Incidence/adjacency matrices for graphs
--   What about EdgeIdeals? Already lots of graph stuff. Don't want to
-    reinvent the wheel.
+-   Fix displayGraph for Hasse diagrams. <s>Also, fix displayGraph for
+    graphs with vertices with names longer than one character.</s>
+-   Fix tests at the end of the code.
