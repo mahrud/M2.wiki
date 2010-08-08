@@ -28,8 +28,12 @@ dinner also.
 -   Panino's --- pizza sandwiches. Not my favorite, but I have
     colleagues that love this place for lunch. All are about $6-9.
 -   Rasta Pasta --- Chain. New-ish. Basic pasta.
--   Poor Richards & Rico's Cafe
--   Tony's
+-   Poor Richards & Rico's Cafe --- You can order off of all the menus
+    in either location. Good thin pizza, salads, cafe food. The cafe has
+    a nice atmosphere and some good moderately priced wines. Small
+    spaces.
+-   Tony's --- Dive bar. I would not eat here (but have), but if you
+    want cheap (IMO bad) beer and fried food, this is the place to go.
 -   Crepes Francaise --- Crepes. I've been told not to eat here --- but
     it seems that a chef I like is now working there, so it could be
     interesting.
@@ -38,18 +42,20 @@ dinner also.
 -   Paris Crepe Euro Cafe --- Very good, interesting crepes.
     Inexpensive, $4-6. No alcohol.
 -   La Creperie --- Typical tourist crepe trap. I'm told (by friend who
-    is the food critic in town) that with this in mind, this is o.k.
+    is the food critic in town) that with this in mind, this is "o.k."
 -   Everest Nepal (Bijou west of Tejon) --- I've never eaten here and
     don't know anyone who has.
 -   Old Chicago --- Just what you think it is.
 -   Bistro de Pinto (Kiowa west of Tejon) --- Mexican Fusion. $15-ish. I
     like it better than Sonterra Grill, but seems a little overpriced.
+    Small space.
 -   Sushi (Kiowa west of Tejon, yellow design in windows) --- I can't
     remember the name of this Sushi restaurant. I've really enjoyed it
     every time I've gone --- last time was about 6 months ago. Standard
-    Sushi prices.
+    Sushi prices. Small space.
 -   The Metropolitan (address is on Tejon, but you need to go East on
-    Kiowa to the subway station entrance) ---
+    Kiowa to the subway station entrance) --- Good cocktails and food,
+    American, a bit fancy. On the pricier end.
 -   Famous Steak House --- I'm told the steaks are good. For the price,
     my partner prefers MacKenzie's for both food and atmosphere.
 -   Ritz Grill --- I don't know anyone who eats here. MacKenzie's and
