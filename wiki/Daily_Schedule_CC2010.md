@@ -368,7 +368,6 @@ Dinner on your own
 
 -   Monday PM
     -   Brett Barwick --- Quilin-Suslin
-    -   -   
 
 <!-- -->
 

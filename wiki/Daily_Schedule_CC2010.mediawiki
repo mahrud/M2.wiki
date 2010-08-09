@@ -97,8 +97,6 @@
 
 * Monday PM
 ** Brett Barwick --- Quilin-Suslin
-** 
-** 
 
 * Tuesday PM
 ** David Swinarski -- Conformal blocks
