@@ -16,10 +16,11 @@ package to both
 -   Created several test examples (2010-08-08).
 -   Found some examples for which cdd gives incorrect output
     (2010-08-09).
+-   Extend all methods to correctly handle linearity spaces
+    (2010-08-09).
 
 **Future:**
 
--   Extend all methods to correctly handle linearity spaces
 -   Correctly deal with alternative paths for lrs or cdd
 -   Add GMP options?
 -   Add documentation.
