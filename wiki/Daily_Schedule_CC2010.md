@@ -407,7 +407,7 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   -   -   
+    -   
 
 <!-- -->
 

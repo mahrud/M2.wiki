@@ -113,8 +113,6 @@
 
 * Tuesday PM
 ** 
-** 
-** 
 
 * Wednesday AM
 ** Jessica Sidman --- Cayley factorization
