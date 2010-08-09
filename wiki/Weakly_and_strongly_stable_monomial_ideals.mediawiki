@@ -6,7 +6,7 @@ This group will need to discuss, as many others, what to focus on.  Here are two
 
 
 ----
-<del>isWeaklyStable</del> - implemented (possibly faster version possible
+<del>isWeaklyStable</del> - implemented (possibly faster version possible)
 
 isStable
 

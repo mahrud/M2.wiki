@@ -22,7 +22,7 @@ implemented:
 
 ------------------------------------------------------------------------
 
-~~isWeaklyStable~~ - implemented (possibly faster version possible
+~~isWeaklyStable~~ - implemented (possibly faster version possible)
 
 isStable
 
