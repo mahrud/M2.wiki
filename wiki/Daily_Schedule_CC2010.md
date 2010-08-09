@@ -424,4 +424,5 @@ Dinner on your own
 <!-- -->
 
 -   Thursday AM
-    -   -   -   
+    -   Anton Leykin --- Numerical Algebraic Geometry
+    -   -   

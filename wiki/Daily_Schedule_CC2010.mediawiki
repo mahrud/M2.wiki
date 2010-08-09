@@ -125,6 +125,6 @@
 ** 
 
 * Thursday AM
-** 
+** Anton Leykin --- Numerical Algebraic Geometry
 ** 
 **
