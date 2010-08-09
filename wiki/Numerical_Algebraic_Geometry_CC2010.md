@@ -46,3 +46,10 @@ TO DO
         necessarily irreducible) witness sets for a variety;
     -   Monodromy breakup: implement at top level;
     -   Linear trace test: check irreducibility of components.
+-   Deflation
+    -   Implement at top level;
+    -   Track singular homotopy paths.
+-   PHCpack interface:
+    -   Combine bits written by various people into a separate package;
+    -   Integrate selected functions of the above package into
+        NumericalAlgebraicGeometry.
