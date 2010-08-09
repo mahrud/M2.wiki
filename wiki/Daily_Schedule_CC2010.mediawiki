@@ -58,7 +58,7 @@
 <td></td>
 <td> Presentations</td>
 <td> Presentations </td>
-<td> "Ask Dan and Mike" </td>
+<td> Hike </td>
 <td> Presentations</td>
 <td> Projects </td>
 </tr>
@@ -76,7 +76,7 @@
 <td> Arriving </td>
 <td> Break </td>
 <td> Break </td>
-<td> Break </td>
+<td> Projects </td>
 <td> Break </td>
 <td> Future of M2 </td>
 </tr>
@@ -85,7 +85,7 @@
 <td> </td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Projects </td>
+<td> Projects --- "Ask Dan and Mike" (Finish between 6:30 and 7)</td>
 <td> Projects </td>
 <td> Future of M2 (Finish between 5 and 5:30) </td>
 </tr>
@@ -107,7 +107,7 @@
 ** Eduardo Saenz de Cabezon --- Efficient Monomial Ideal Computations
 
 * Monday PM
-** 
+** Brett Barwick --- Quilin-Suslin
 ** 
 ** 
 

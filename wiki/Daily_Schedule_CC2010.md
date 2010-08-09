@@ -232,7 +232,7 @@ Presentations
 </td>
 <td>
 
-"Ask Dan and Mike"
+Hike
 
 </td>
 <td>
@@ -303,7 +303,7 @@ Break
 </td>
 <td>
 
-Break
+Projects
 
 </td>
 <td>
@@ -337,7 +337,7 @@ Projects
 </td>
 <td>
 
-Projects
+Projects --- "Ask Dan and Mike" (Finish between 6:30 and 7)
 
 </td>
 <td>
@@ -401,7 +401,8 @@ Dinner on your own
 <!-- -->
 
 -   Monday PM
-    -   -   -   
+    -   Brett Barwick --- Quilin-Suslin
+    -   -   
 
 <!-- -->
 
