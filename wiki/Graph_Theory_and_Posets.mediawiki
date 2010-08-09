@@ -7,4 +7,4 @@ Much work has been done on this topic at previous workshops.  So the first task 
 * Fixed displayGraph bug.
 * Incidence/adjacency matrices.
 ==Day 2==
-* Joined forces with [[Algebraic Statistics CC2010]].  Topological sort of digraphs.
+* Joined forces with [[Algebraic Statistics CC2010]].  <s>Topological sort of digraphs.</s>
