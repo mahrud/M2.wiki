@@ -22,7 +22,7 @@
 <td></td>
 <td>Intro to the workshop</td>
 <td> Projects</td>
-<td> Hike </td>
+<td rowspan=5> Hike </td>
 <td> Presentations</td>
 <td> Presentations</td>
 </tr>
@@ -31,7 +31,6 @@
 <td></td>
 <td> Break </td>
 <td> Break </td>
-<td> Hike </td>
 <td> Break </td>
 <td> Break </td>
 </tr>
@@ -40,7 +39,6 @@
 <td> </td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Hike </td>
 <td> Projects </td>
 <td> Projects </td>
 </tr>
@@ -49,7 +47,6 @@
 <td> </td>
 <td> Lunch </td>
 <td> Lunch </td>
-<td> Lunch/Hike </td>
 <td> Lunch </td>
 <td> Lunch </td>
 </tr>
@@ -58,7 +55,6 @@
 <td></td>
 <td> Presentations</td>
 <td> Presentations </td>
-<td> Hike </td>
 <td> Presentations</td>
 <td> Projects </td>
 </tr>

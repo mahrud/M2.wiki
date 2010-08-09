@@ -94,7 +94,7 @@ Intro to the workshop
 Projects
 
 </td>
-<td>
+<td rowspan=5>
 
 Hike
 
@@ -130,11 +130,6 @@ Break
 </td>
 <td>
 
-Hike
-
-</td>
-<td>
-
 Break
 
 </td>
@@ -160,11 +155,6 @@ Projects
 <td>
 
 Projects
-
-</td>
-<td>
-
-Hike
 
 </td>
 <td>
@@ -198,11 +188,6 @@ Lunch
 </td>
 <td>
 
-Lunch/Hike
-
-</td>
-<td>
-
 Lunch
 
 </td>
@@ -228,11 +213,6 @@ Presentations
 <td>
 
 Presentations
-
-</td>
-<td>
-
-Hike
 
 </td>
 <td>
