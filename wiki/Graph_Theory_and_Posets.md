@@ -17,3 +17,16 @@ Sonja's suggestions
 -   <s>Fix displayGraph for graphs with vertices with names longer than
     one character.</s>
 -   Fix tests at the end of the Posets code.
+
+Day 1
+-----
+
+-   Fixed displayGraph bug.
+-   Incidence/adjacency matrices.
+
+Day 2
+-----
+
+-   Joined forces with [Algebraic Statistics
+    CC2010](/wiki/Algebraic_Statistics_CC2010 "wikilink"). Topological sort of
+    digraphs.
