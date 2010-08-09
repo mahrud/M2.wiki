@@ -407,14 +407,13 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   
+    -   David Swinarski -- Conformal blocks
 
 <!-- -->
 
 -   Wednesday AM
     -   Jessica Sidman --- Cayley factorization
-    -   David Swinarski -- Conformal blocks
-    -   
+    -   -   
 
 <!-- -->
 
