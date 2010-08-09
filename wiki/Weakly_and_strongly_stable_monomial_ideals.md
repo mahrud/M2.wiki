@@ -13,14 +13,16 @@ a given number of variables which have a fixed Hilbert polynomial. The
 goal would be to streamline this work and develop it into a package with
 other features.
 
-(Jason) Certain monomial ideals have nice properties which allow you to
-get at betti numbers, regularity, etc. without computing a full
+(Jason) Certain monomial ideals have nice properties which might allow
+you to get at betti numbers, regularity, etc. without computing a full
 resolution. First I'll be implementing commands for recognizing weakly
 stable, stable, and strongly stable monomial ideals. (isBorel has
 already been implemented.) Here are the immediate methods to be
 implemented:
 
-isWeaklyStable isStable isStronglyStable/isBorel (Current isBorel is
+------------------------------------------------------------------------
+
+~~isWeaklyStable~~ isStable isStronglyStable/isBorel (Current isBorel is
 really isStronglyStable)
 
 Helper methods:
