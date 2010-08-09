@@ -63,7 +63,7 @@
 </tr>
 <tr>
 <td>4:15-4:45</td>
-<td> Arriving </td>
+<td rowspan=2> Arriving </td>
 <td> Break </td>
 <td> Break </td>
 <td> Projects </td>

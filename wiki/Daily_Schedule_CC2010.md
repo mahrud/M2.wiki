@@ -254,7 +254,7 @@ Projects
 4:15-4:45
 
 </td>
-<td>
+<td rowspan=2>
 
 Arriving
 
