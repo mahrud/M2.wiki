@@ -30,3 +30,4 @@ Day 2
 -   Joined forces with [Algebraic Statistics
     CC2010](/wiki/Algebraic_Statistics_CC2010 "wikilink"). <s>Topological sort
     of digraphs.</s>
+-   Generalize EdgeIdeals functions to Graphs
