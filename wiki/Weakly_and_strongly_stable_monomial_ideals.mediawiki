@@ -9,6 +9,7 @@ This group will need to discuss, as many others, what to focus on.  Here are two
 <del>isWeaklyStable</del> - implemented (possibly faster version possible
 
 isStable
+
 isStronglyStable/isBorel (Current isBorel is really isStronglyStable)
 
 Helper methods:
@@ -23,4 +24,5 @@ After that, we can start getting at the regularity and other properties of these
 <del>Regularity-for-weakly-stable-monomial-ideals</del> - Implemented, but very slow.  We are contemplating other options
 
 EliahouKervaireResolution
+
 finding/checking filter regular sequences?

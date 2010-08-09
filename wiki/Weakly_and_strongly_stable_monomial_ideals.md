@@ -24,8 +24,9 @@ implemented:
 
 ~~isWeaklyStable~~ - implemented (possibly faster version possible
 
-isStable isStronglyStable/isBorel (Current isBorel is really
-isStronglyStable)
+isStable
+
+isStronglyStable/isBorel (Current isBorel is really isStronglyStable)
 
 Helper methods:
 
@@ -39,4 +40,6 @@ of these ideals. Possibly future methods:
 ~~Regularity-for-weakly-stable-monomial-ideals~~ - Implemented, but very
 slow. We are contemplating other options
 
-EliahouKervaireResolution finding/checking filter regular sequences?
+EliahouKervaireResolution
+
+finding/checking filter regular sequences?
