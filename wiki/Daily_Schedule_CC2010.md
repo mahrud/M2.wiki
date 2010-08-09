@@ -417,7 +417,8 @@ Dinner on your own
 <!-- -->
 
 -   Wednesday PM
-    -   -   -   
+    -   Lars Kastner --- Fourier Motzkin
+    -   -   
 
 <!-- -->
 
