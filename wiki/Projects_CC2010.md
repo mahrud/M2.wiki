@@ -36,7 +36,7 @@ layout: wiki
 -------------------------------------------------------------------------------------
 
 -   Anton Leykin
--   Dan Bates
+-   Dan Bates (could not come -- family emergency)
 -   Abraham Martin del Campo
 
 [Parallelization](/wiki/Parallelization "wikilink")

@@ -20,7 +20,7 @@
 
 ==[[Numerical Algebraic Geometry CC2010]]==
 *Anton Leykin
-*Dan Bates
+*Dan Bates (could not come -- family emergency)
 *Abraham Martin del Campo
 
 ==[[Parallelization]]==
