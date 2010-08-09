@@ -13,6 +13,11 @@ a given number of variables which have a fixed Hilbert polynomial. The
 goal would be to streamline this work and develop it into a package with
 other features.
 
+The algorithm is basically finished but should be cleaned up some and
+documented. I would like more features.
+
+------------------------------------------------------------------------
+
 (Jason) Certain monomial ideals have nice properties which might allow
 you to get at betti numbers, regularity, etc. without computing a full
 resolution. First I'll be implementing commands for recognizing weakly
