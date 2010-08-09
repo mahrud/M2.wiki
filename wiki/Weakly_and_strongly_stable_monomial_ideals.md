@@ -22,15 +22,21 @@ implemented:
 
 ------------------------------------------------------------------------
 
-~~isWeaklyStable~~ isStable isStronglyStable/isBorel (Current isBorel is
-really isStronglyStable)
+~~isWeaklyStable~~ - implemented (possibly faster version possible
+
+isStable isStronglyStable/isBorel (Current isBorel is really
+isStronglyStable)
 
 Helper methods:
 
-maxVar
+~~maxVar~~ - implemented
 
 After that, we can start getting at the regularity and other properties
 of these ideals. Possibly future methods:
 
-Regularity-for-weakly-stable-monomial-ideals EliahouKervaireResolution
-finding/checking filter regular sequences?
+------------------------------------------------------------------------
+
+~~Regularity-for-weakly-stable-monomial-ideals~~ - Implemented, but very
+slow. We are contemplating other options
+
+EliahouKervaireResolution finding/checking filter regular sequences?

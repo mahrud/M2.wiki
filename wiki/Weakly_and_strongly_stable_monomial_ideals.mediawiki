@@ -6,16 +6,21 @@ This group will need to discuss, as many others, what to focus on.  Here are two
 
 
 ----
-<del>isWeaklyStable</del>
+<del>isWeaklyStable</del> - implemented (possibly faster version possible
+
 isStable
 isStronglyStable/isBorel (Current isBorel is really isStronglyStable)
 
 Helper methods:
 
-maxVar
+<del>maxVar</del> - implemented
 
 After that, we can start getting at the regularity and other properties of these ideals.  Possibly future methods:
 
-Regularity-for-weakly-stable-monomial-ideals
+
+----
+
+<del>Regularity-for-weakly-stable-monomial-ideals</del> - Implemented, but very slow.  We are contemplating other options
+
 EliahouKervaireResolution
 finding/checking filter regular sequences?
