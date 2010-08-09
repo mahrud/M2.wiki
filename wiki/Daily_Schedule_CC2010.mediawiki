@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td>7:30-8:30 </td>
-<td></td>
+<td rowspan=7></td>
 <td>Breakfast</td>
 <td>Breakfast</td>
 <td>Breakfast/Hike</td>
@@ -19,7 +19,6 @@
 </tr>
 <tr>
 <td>9:00-10:00</td>
-<td></td>
 <td>Intro to the workshop</td>
 <td> Projects</td>
 <td rowspan=5> Hike </td>
@@ -28,7 +27,6 @@
 </tr>
 <tr>
 <td>10:00-10:15</td>
-<td></td>
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>
@@ -36,7 +34,6 @@
 </tr>
 <tr>
 <td>10:15-12:15</td>
-<td> </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
@@ -44,7 +41,6 @@
 </tr>
 <tr>
 <td>12:15-2:30</td>
-<td> </td>
 <td> Lunch </td>
 <td> Lunch </td>
 <td> Lunch </td>
@@ -52,7 +48,6 @@
 </tr>
 <tr>
 <td>2:30-3:30</td>
-<td></td>
 <td> Presentations</td>
 <td> Presentations </td>
 <td> Presentations</td>
@@ -60,7 +55,6 @@
 </tr>
 <tr>
 <td>3:30-4:15</td>
-<td> </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects  --- 1 presentation? </td>
@@ -78,7 +72,6 @@
 </tr>
 <tr>
 <td>4:45-6:00</td>
-<td> </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects --- "Ask Dan and Mike" (Finish between 6:30 and 7)</td>

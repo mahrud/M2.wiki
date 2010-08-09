@@ -48,7 +48,7 @@ Thursday
 7:30-8:30
 
 </td>
-<td>
+<td rowspan=7>
 </td>
 <td>
 
@@ -83,8 +83,6 @@ Breakfast
 
 </td>
 <td>
-</td>
-<td>
 
 Intro to the workshop
 
@@ -117,8 +115,6 @@ Presentations
 
 </td>
 <td>
-</td>
-<td>
 
 Break
 
@@ -144,8 +140,6 @@ Break
 
 10:15-12:15
 
-</td>
-<td>
 </td>
 <td>
 
@@ -175,8 +169,6 @@ Projects
 
 </td>
 <td>
-</td>
-<td>
 
 Lunch
 
@@ -204,8 +196,6 @@ Lunch
 
 </td>
 <td>
-</td>
-<td>
 
 Presentations
 
@@ -231,8 +221,6 @@ Projects
 
 3:30-4:15
 
-</td>
-<td>
 </td>
 <td>
 
@@ -302,8 +290,6 @@ Future of M2
 
 4:45-6:00
 
-</td>
-<td>
 </td>
 <td>
 
