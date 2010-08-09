@@ -21,7 +21,7 @@
 <td>9:00-10:00</td>
 <td></td>
 <td>Intro to the workshop</td>
-<td> Presentations</td>
+<td> Projects</td>
 <td> Hike </td>
 <td> Presentations</td>
 <td> Presentations</td>
@@ -105,11 +105,6 @@
 ** Luis Garcia-Puente  --- Graphical Models
 ** Cladiu Raicu --- Symmetric Functions
 ** Eduardo Saenz de Cabezon --- Efficient Monomial Ideal Computations
-
-* Monday AM
-** 
-** 
-** 
 
 * Monday PM
 ** 

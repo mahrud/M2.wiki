@@ -91,7 +91,7 @@ Intro to the workshop
 </td>
 <td>
 
-Presentations
+Projects
 
 </td>
 <td>
@@ -397,11 +397,6 @@ Dinner on your own
     -   Cladiu Raicu --- Symmetric Functions
     -   Eduardo Saenz de Cabezon --- Efficient Monomial Ideal
         Computations
-
-<!-- -->
-
--   Monday AM
-    -   -   -   
 
 <!-- -->
 
