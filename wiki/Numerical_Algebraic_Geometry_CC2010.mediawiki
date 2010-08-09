@@ -11,3 +11,7 @@ This title is broad and while this group has clear overlapping interests, they n
 ** Create a function to compute loops between solutions using homotopy continuation
 ** Compute the Group (interface with GAP) of the permutations given by the output of the previous function
 * Expand Pieri Homotopy to work for Special Schubert Problems and not just for Simple Schubert Problems.
+* Numerical irreducible decomposition:
+** Equidimensional decomposition: create a union of (not necessarily irreducible) witness sets for a variety;
+** Monodromy breakup: implement at top level;
+** Linear trace test: check irreducibility of components.

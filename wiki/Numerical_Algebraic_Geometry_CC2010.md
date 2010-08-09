@@ -41,3 +41,8 @@ TO DO
         by the output of the previous function
 -   Expand Pieri Homotopy to work for Special Schubert Problems and not
     just for Simple Schubert Problems.
+-   Numerical irreducible decomposition:
+    -   Equidimensional decomposition: create a union of (not
+        necessarily irreducible) witness sets for a variety;
+    -   Monodromy breakup: implement at top level;
+    -   Linear trace test: check irreducibility of components.
