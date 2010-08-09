@@ -14,6 +14,8 @@ package to both
 -   Created methods for generating appropriately formatted input and
     output files (2010-08-08).
 -   Created several test examples (2010-08-08).
+-   Found some examples for which cdd gives incorrect output
+    (2010-08-09).
 
 **Future:**
 
