@@ -11,9 +11,9 @@ The algorithm is basically finished but should be cleaned up some and documented
 
 
 ----
-<del>isWeaklyStable</del> - implemented (possibly faster version possible)
+<del>isWeaklyStable</del> - implemented
 
-isStable
+isStable - maybe soon
 
 isStronglyStable/isBorel (Current isBorel is really isStronglyStable)
 
@@ -21,13 +21,8 @@ Helper methods:
 
 <del>maxVar</del> - implemented
 
-After that, we can start getting at the regularity and other properties of these ideals.  Possibly future methods:
-
-
 ----
 
-<del>Regularity-for-weakly-stable-monomial-ideals</del> - Implemented, but very slow.  We are contemplating other options
+<del>Regularity-for-weakly-stable-monomial-ideals</del> - Implemented, but very slow.  This appears to be a poor way of computing regularity as computing the correction term in Caviglia's Theorem is computationally expensive.
 
-EliahouKervaireResolution
-
-finding/checking filter regular sequences?
+finding/checking filter regular sequences? - There may still be hope for this.
