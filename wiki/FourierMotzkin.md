@@ -22,4 +22,5 @@ package to both
 -   Extend all methods to correctly handle linearity spaces
 -   Correctly deal with alternative paths for lrs or cdd
 -   Add GMP options?
+-   Add documentation.
 -   Debug, debug, debug!
