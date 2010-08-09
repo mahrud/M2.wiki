@@ -36,7 +36,6 @@ The participants
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
 -   [Beth Arnold](http://www.math.jmu.edu/~arnoldea/)
 -   [Brett Barwick](http://www.math.sc.edu/~barwicjb/)
--   [Dan Bates](mailto:bates@math.colostate.edu)
 -   [Charley Crissman](mailto:charleyc@gmail.com)
 -   [Alex Diaz](mailto:ACD008@SHSU.EDU)
 -   [Bill Gary Furnish](mailto:gfurnish@gfurnish.net)
