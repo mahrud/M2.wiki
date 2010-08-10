@@ -43,7 +43,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [http://www.mast.queensu.ca/~ggsmith Greg Smith]
 * [mailto:mike@math.cornell.edu Michael Stillman]
 * [http://www.math.ku.edu/~bstone/ Branden Stone]
-* [mailto:davids@math.uga.edu David Swarinski]
+* [mailto:davids@math.uga.edu David Swinarski]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [mailto:torrance@vandals.uidaho.edu Doug Torrance]
 * [http://people.math.gatech.edu/~jyu67 Josephine Yu]

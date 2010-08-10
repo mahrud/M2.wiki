@@ -59,7 +59,7 @@ The participants
 -   [Greg Smith](http://www.mast.queensu.ca/~ggsmith)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Branden Stone](http://www.math.ku.edu/~bstone/)
--   [David Swarinski](mailto:davids@math.uga.edu)
+-   [David Swinarski](mailto:davids@math.uga.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Doug Torrance](mailto:torrance@vandals.uidaho.edu)
 -   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
