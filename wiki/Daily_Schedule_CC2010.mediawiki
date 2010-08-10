@@ -103,7 +103,7 @@
 
 * Wednesday AM
 ** Jessica Sidman --- Cayley factorization
-** 
+** Doug Torrance --- Graph Theory and Posets
 ** 
 
 * Wednesday PM
