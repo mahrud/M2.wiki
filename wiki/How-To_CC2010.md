@@ -4,6 +4,24 @@ permalink: wiki/How-To_CC2010/
 layout: wiki
 ---
 
+Ask Mike-Dan 8/10/10
+--------------------
+
+Passing a sequence as input to a method.
+
+Example
+
+f Sequence := identity
+
+f(a,b,c) fails as does f((a,b,c))
+
+So here is what you do. Method has a dispatch option --- more about
+dispatch is in the documentation.
+
+g = method(Dispatch =\> Thing) g Sequence := identity g(a,b,c)
+
+This works!
+
 Subversion instructions
 -----------------------
 
