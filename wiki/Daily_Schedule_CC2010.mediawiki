@@ -114,4 +114,4 @@
 * Thursday AM
 ** Anton Leykin --- Numerical Algebraic Geometry
 ** 
-**
+** Bill Furnish -- Parallel Computing

@@ -391,4 +391,4 @@ Dinner on your own
 
 -   Thursday AM
     -   Anton Leykin --- Numerical Algebraic Geometry
-    -   -   
+    -   -   Bill Furnish -- Parallel Computing
