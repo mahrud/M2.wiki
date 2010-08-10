@@ -8,4 +8,5 @@ Much work has been done on this topic at previous workshops.  So the first task 
 * Incidence/adjacency matrices.
 ==Day 2==
 * Joined forces with [[Algebraic Statistics CC2010]].  <s>Topological sort of digraphs.</s>
-* Generalize EdgeIdeals functions to Graphs
+==Day 3==
+* Rewrote moebiusFunction code for Posets.  (hadn't been working)
