@@ -9,4 +9,4 @@ Much work has been done on this topic at previous workshops.  So the first task 
 ==Day 2==
 * Joined forces with [[Algebraic Statistics CC2010]].  <s>Topological sort of digraphs.</s>
 ==Day 3==
-* Rewrote moebiusFunction code for Posets.  (hadn't been working)
+* <s>Rewrite moebiusFunction code for Posets.</s>

@@ -34,4 +34,4 @@ Day 2
 Day 3
 -----
 
--   Rewrote moebiusFunction code for Posets. (hadn't been working)
+-   <s>Rewrite moebiusFunction code for Posets.</s>
