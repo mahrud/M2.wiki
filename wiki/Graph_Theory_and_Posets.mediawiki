@@ -10,3 +10,4 @@ Much work has been done on this topic at previous workshops.  So the first task 
 * Joined forces with [[Algebraic Statistics CC2010]].  <s>Topological sort of digraphs.</s>
 ==Day 3==
 * <s>Rewrite moebiusFunction code for Posets.</s>
+* Fix Poset tests.  <s>3</s> 5 8 <s>11</s> <s>12</s> 13 14

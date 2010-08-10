@@ -35,3 +35,4 @@ Day 3
 -----
 
 -   <s>Rewrite moebiusFunction code for Posets.</s>
+-   Fix Poset tests. <s>3</s> 5 8 <s>11</s> <s>12</s> 13 14
