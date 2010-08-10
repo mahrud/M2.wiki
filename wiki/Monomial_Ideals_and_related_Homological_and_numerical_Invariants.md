@@ -51,6 +51,7 @@ Main functions
         monomial ideal, M is a Mayer-Vietoris tree
 -   Extracting information from the tree: The repeated and non-repeated
     generators of relevant nodes
+    -   Done! (Monday)
 -   Obtaining invariants of the ideal from the tree:
     -   Projective dimension (or bounds)
     -   Regularity (or bounds)

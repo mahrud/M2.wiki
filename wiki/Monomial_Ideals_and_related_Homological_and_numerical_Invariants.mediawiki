@@ -28,7 +28,11 @@ Some things that the group could consider:
     <li> Done! (Sunday) Functions: MVT(I), relevantNodes(M). Where I is a monomial ideal, M is a Mayer-Vietoris tree</li>
   </ul>
  </li>
-<li>Extracting information from the tree: The repeated and non-repeated generators of relevant nodes</li>
+<li>Extracting information from the tree: The repeated and non-repeated generators of relevant nodes
+    <ul>
+    <li> Done! (Monday) 
+  </ul>
+</li>
 <li>Obtaining invariants of the ideal from the tree:
      <ul>
       <li>Projective dimension (or bounds)</li>
