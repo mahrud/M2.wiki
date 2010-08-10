@@ -75,7 +75,23 @@ functionality. If we look at what we can do with VisibleLists we might
 see what would be bad to accidentally do to a partition. To see that
 list type methods VisibleLists.
 
-Maybe it should be a VisibleList?
+Maybe it should be a VisibleList? Maybe not.
+
+### Proposal for a standard method of doing type conversion.
+
+Example
+
+new List from Matrix := (List, m) -\> entries m
+
+This will make a standard syntax for type changes --- meaning that all
+type changes would be
+
+new Blah from Booo
+
+and this would do what one would expect.
+
+Do we want "make" in the syntax rather than "new"? Many people see to
+like "make."
 
 Subversion instructions
 -----------------------
