@@ -40,6 +40,29 @@ h = a -> -a
 will allow any number and type of arguments. 
 
 === How do you do optional arguments with method? ===
+---- I need to get Dan's examples for this one.  I fell behind.  
+p = method (Options 
+
+You can document options as well in simple doc and there is no limit on the number of optional arguments.  For example installPackage has a bunch.  Type 
+
+options fun 
+
+to see the optional arguments available for fun. 
+
+=== You have a method that you want to do the same thing to a bunch of different types of arguments.  How? ===
+
+lists, and many other arguments are actually VisibleLists and so this might work well, as in, 
+
+t = method(Dispatch => Thing)
+t VisibleList := 
+
+In short, and more generally, to apply the same exact method to more than one type, pick an ancestor class that contains all types of interest.
+
+=== What is the difference between BasicList and VisibleList? and why is partition a BasicList and not a VisibleList? ===
+
+BasicList is an ancestor class of VisibleList and thus has less functionality.  If we look at what we can do with VisibleLists we might see what would be bad to accidentally do to a partition.  To see that list type methods VisibleLists. 
+
+Maybe it should be a VisibleList?
 
 == Subversion instructions ==
 
