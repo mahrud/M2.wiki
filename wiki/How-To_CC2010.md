@@ -7,7 +7,7 @@ layout: wiki
 Ask Mike-Dan 8/10/10
 --------------------
 
-Passing a sequence as input to a method.
+### Passing a sequence as input to a method.
 
 Example
 
@@ -21,6 +21,30 @@ dispatch is in the documentation.
 g = method(Dispatch =\> Thing) g Sequence := identity g(a,b,c)
 
 This works!
+
+Having only one Thing for Dispatch means you want g to only look for 1
+argument. There is a limit of 4 inputs --- reason is hardcoding in C.
+
+if you do
+
+g = method(Dispatch =\> {Thing, Type}) g(a,b)
+
+returns an error since b is not a Type. g(a,ZZ)
+
+now it has a problem with a, but not ZZ.
+
+### functions with any number of arguments
+
+h = (a) -\> -a
+
+is a simple function where the () around the input variable a means you
+really only want 1 argument, but
+
+h = a -\> -a
+
+will allow any number and type of arguments.
+
+### How do you do optional arguments with method?
 
 Subversion instructions
 -----------------------
