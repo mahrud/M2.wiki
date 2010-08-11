@@ -42,6 +42,8 @@ Day 4
 
 -   Presented!
 -   Continued incidence/adjacency matrices
+-   Added isCyclic function, used to check that a digraph is indeed a
+    dag before attempting topSort.
 
 Questions
 ---------

@@ -14,6 +14,8 @@ Much work has been done on this topic at previous workshops.  So the first task 
 ==Day 4==
 * Presented!
 * Continued incidence/adjacency matrices
+* Added isCyclic function, used to check that a digraph is indeed a dag before attempting topSort.
+
 ==Questions==
 * What about hypergraphs, multigraphs, loop graphs, weighted graphs, etc?
 * What about EdgeIdeals package?
