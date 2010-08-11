@@ -112,5 +112,5 @@
 
 * Thursday AM
 ** Anton Leykin --- Numerical Algebraic Geometry
-** 
+** Beth Arnold --- Boolean GB
 ** Bill Furnish --- Parallel Computing
