@@ -15,13 +15,17 @@ package to both
     output files (2010-08-08).
 -   Created several test examples (2010-08-08).
 -   Found some examples for which cdd gives incorrect output
+    (2010-08-09); we now understand these errors as arising from
+    floating point calculations.
+-   Extended all methods to correctly handle linearity spaces
     (2010-08-09).
--   Extend all methods to correctly handle linearity spaces
-    (2010-08-09).
+-   Added exact methods for both lrs and cdd (called glrs and gcdd)
+    (2010-08-10).
+-   Requested that both lrs and cdd be added to the programs included
+    with Macaulay2 (2010-08-11).
 
 **Future:**
 
--   Correctly deal with alternative paths for lrs or cdd
--   Add GMP options?
+-   Incorporate changes into the FourierMotzkin package.
 -   Add documentation.
 -   Debug, debug, debug!
