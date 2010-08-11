@@ -93,6 +93,19 @@ and this would do what one would expect.
 Do we want "make" in the syntax rather than "new"? Many people see to
 like "make."
 
+There is a file in the svn repository with everyone's name and so you
+can add ones that are appropriate under your name. This avoids conflicts
+in the file.
+
+### For loops on sequences not necessarily as nested for loops
+
+We would like the following to work,
+
+"for i from (1,1,1,1,1) to (1,2,3,4,5) do "
+
+While you are at it, why not "for i from 2 to -2 by -1 do"? We don't
+have that either.
+
 Subversion instructions
 -----------------------
 
