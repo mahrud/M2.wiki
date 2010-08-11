@@ -22,6 +22,7 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 == day 2==
 *Topological ordering and DFS implemented in Graphs.m2; this can be used if we want to relabel the nodes in a Graph or Digraph within GraphicalModels.m2. Currently lables can be anything, but we needed a way to relabel to integers consistently.
 *Luis removed the ordering issue from almost all code from GraphicalModels.m2
+*Documentation started/continued for Graphs.m2 [Amelia]
 
 == day 3==
 *Documentation issues started to be resolved for GraphicalModels.m2

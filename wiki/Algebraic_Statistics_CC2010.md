@@ -72,6 +72,7 @@ day 2
     a way to relabel to integers consistently.
 -   Luis removed the ordering issue from almost all code from
     GraphicalModels.m2
+-   Documentation started/continued for Graphs.m2 \[Amelia\]
 
 day 3
 -----
