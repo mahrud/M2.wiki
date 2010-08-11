@@ -7,8 +7,7 @@ layout: wiki
 Infrastructure Discussion 8/10/10
 ---------------------------------
 
-How packages in the journal end up in the distribution
-------------------------------------------------------
+### How packages in the journal end up in the distribution
 
 Current --- send it to Dan and code is added noting the certification
 and it goes into the trunk and then goes out automatically with all
@@ -63,3 +62,46 @@ suggesting a keyword and suggestions --- then an html form would pop up
 and it would have the page it came from and a text box for us to submit.
 Possibly needs a math question or something to prevent spam and
 crawling.
+
+### When is the next release?
+
+Late September??
+
+### How do we measure success?
+
+Cited in papers.
+
+How do we keep track of it being used for teaching? REU's upper level
+classes? Have a wiki page about who is using it and how? Encourage
+people to contact Hiro to get on the wiki.
+
+Do we measure frequency of downloads? Use Google analytics! That seems
+like that would get us what we need. Our software is also still part of
+fedora and we wonder if they know or not how often it is installed.
+
+Another idea --- when you start a new version of the program we could
+give the user the option to provide some information. And when you
+update versions you could be asked again. Wait until the fifth time the
+person runs for the question to appear. This way they have some
+investment when it appears. Of course we need to be transparent about
+what information is sent and cached and how we use it.
+
+### Future of Conferences?
+
+Gottingen Feb 28 - Mar 4 --- information on applying is forthcoming.
+
+Frank Moore is coordinating application for funding for summer 2012. In
+principle a proposal to the NSF could be made for summer 2011, but
+rejected by NSA for 2011. NSF proposal should be submitted in the next
+1-2 months. Amelia is happy to mentor, but cannot be the coordinator.
+
+### What about using it on my ipad/iphone?
+
+One idea is to get a web based version of M2. Maybe easiest is to use
+Sage notebook. Other ideas are out there. What about an app? ipad is
+easier than iphone.
+
+### State of interface with Sage?
+
+See January, 2010 wiki. Some are interested and progress is based on
+interest.
