@@ -234,7 +234,7 @@ Projects
 </td>
 <td>
 
-Projects --- 1 presentation?
+Projects --- 1 presentation
 
 </td>
 <td>
@@ -303,7 +303,8 @@ Projects
 </td>
 <td>
 
-Projects --- "Ask Dan and Mike" (Finish between 6:30 and 7)
+Projects --- "Ask Dan and Mike" at 5:30 and Infrastructure \#1 at 6:15
+Finish at 7:15)
 
 </td>
 <td>
@@ -313,7 +314,7 @@ Projects
 </td>
 <td>
 
-Future of M2 (Finish between 5 and 5:30)
+Future of M2 & Closing (Finish between 5 and 5:30)
 
 </td>
 </tr>
