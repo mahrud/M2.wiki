@@ -49,8 +49,8 @@ To Do List
 -   applyRowShortcut - Given a unimodular row, implement the shortcut in
     Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp
     28-29).
--   qsAlgorithmPID - Given a unimodular matrix over a PID, find a matrix
-    U such that MU = (I 0)
+-   ~~qsAlgorithmPID - Given a unimodular matrix over a PID, find a
+    matrix U such that MU = (I 0).~~
     -   Description: Using the Smith normal form algorithm (implemented
         in Macaulay 2 already), one can compute invertible matrices F
         and G such that FMG is the Smith normal form of M, which is a
