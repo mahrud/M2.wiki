@@ -53,14 +53,14 @@ Main functions
     generators of relevant nodes
     -   Done! (Monday)
 -   Obtaining invariants of the ideal from the tree:
-    -   Projective dimension (or bounds)
-    -   Regularity (or bounds)
+    -   Projective dimension (or bounds) -- Done! (Tuesday)
+    -   Regularity (or bounds) -- Done! (Tuesday)
     -   (pseudo) Betti diagram
 -   Refine the tree (reduce the list of repeated multidegrees)
 
 <h5>
 
-Extensions
+(future) Extensions
 
 </h5>
 
@@ -75,6 +75,13 @@ Extensions
 Versions that we plan to do
 
 </h5>
+
+There are two types of uses of Mayer-Vietoris trees that we can think of
+at the moment:
+
+`The first one is by those people who want to see how a Mayer-Vietoris tree of an ideal looks like, to do some reasoning about the ideal, the structure and minimality of its cone resolution, etc... Typically, the ideals they will use will be rather small (otherwise the output itself will be huge). For this use of Mayer-Vietoris trees the package as it is coming out from the workshop is perfectly usable and will provide all the information they want.`
+
+`The second one is when someone has a really big ideal for which it is impossible to compute inr easonable time the minimal free resolution, so no clue about its invariants, Betti numbers, etc is available through usual methods. This usage of Mayer-Vietoris trees will need a FAST algorithm. Efficiency is a must in this case, and this can only be achieved if most of the important computations are done in the engine, at a C++ level. So far, we have not implemented anything in the engine yet. There is a CoCoALib implementation in C++ that shows the difference between the two levels of implementation.`
 
 -   Version 0: Slow but clearly works
 -   Version 1: Improvements looking for efficiency (without sacrifying
