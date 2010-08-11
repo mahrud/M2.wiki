@@ -33,3 +33,7 @@ Everyone at the workshop should write down 5 things you wanted to know and can't
 Find 5 documentation pages you don't like and suggest changes.  Also additional key words or tags that allow better searching of the documentation.  Need a search option on the local version.  Can add a piece to simple doc so that people can add the keywords/tags as they write documentation. 
 
 How do you find it, if you don't know it?
+
+Can you "crowd source" the keywords?  
+
+We are back to the suggestion to have a way to submit keywords and suggestions for changes to the documentation.  We really need to work on this one.  It has come up at more than one workshop now.  Button for suggesting a keyword and suggestions --- then an html form would pop up and it would have the page it came from and a text box for us to submit.  Possibly needs a math question or something to prevent spam and crawling.
