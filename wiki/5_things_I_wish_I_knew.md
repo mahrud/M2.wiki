@@ -109,7 +109,25 @@ Eduardo Sáenz-de-Cabezón
 Jessica Sidman
 --------------
 
-To format output for cutting and pasting, use "toString".
+-   To format output for cutting and pasting, use "toString".
+
+<!-- -->
+
+-   Suppose that you are creating an ideal in a ring with many variables
+    and you don't want the variables to print to the screen. For
+    example, typing Grassmanian(d,n) creates and ideal in a ring with
+    n+1 choose d+1 variables. If you type
+
+I = Grassmannian(2,4),
+
+will print only the ideal to the screen, but not the ring.
+
+I = Grassmannian(2,4),;
+
+will not print any output to the screen. To disable the printing of the
+ring containing an ideal for an entire session of M2, type
+
+remove (Ideal ,{Standard, AfterPrint})
 
 Greg Smith
 ----------
