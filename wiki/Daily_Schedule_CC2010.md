@@ -373,7 +373,7 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   David Swinarski -- Conformal blocks
+    -   David Swinarski --- Conformal blocks
 
 <!-- -->
 
@@ -391,4 +391,4 @@ Dinner on your own
 
 -   Thursday AM
     -   Anton Leykin --- Numerical Algebraic Geometry
-    -   -   Bill Furnish -- Parallel Computing
+    -   -   Bill Furnish --- Parallel Computing
