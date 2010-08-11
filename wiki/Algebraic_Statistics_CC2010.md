@@ -76,4 +76,4 @@ day 2
 day 3
 -----
 
--   Documentation issues started to be resolved.
+-   Documentation issues started to be resolved for GraphicalModels.m2

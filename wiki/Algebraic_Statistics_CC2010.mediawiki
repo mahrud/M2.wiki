@@ -24,4 +24,4 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 *Luis removed the ordering issue from almost all code from GraphicalModels.m2
 
 == day 3==
-*Documentation issues started to be resolved.
+*Documentation issues started to be resolved for GraphicalModels.m2
