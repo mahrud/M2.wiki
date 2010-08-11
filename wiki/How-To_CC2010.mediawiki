@@ -41,13 +41,14 @@ will allow any number and type of arguments.
 
 === How do you do optional arguments with method? ===
 ---- I need to get Dan's examples for this one.  I fell behind.  
-p = method (Options 
+p = method (Options  
+----
 
 You can document options as well in simple doc and there is no limit on the number of optional arguments.  For example installPackage has a bunch.  Type 
 
 options fun 
 
-to see the optional arguments available for fun. 
+to see the optional arguments available for fun.
 
 === You have a method that you want to do the same thing to a bunch of different types of arguments.  How? ===
 

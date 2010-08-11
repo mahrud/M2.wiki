@@ -49,6 +49,8 @@ will allow any number and type of arguments.
 ---- I need to get Dan's examples for this one. I fell behind. p =
 method (Options
 
+------------------------------------------------------------------------
+
 You can document options as well in simple doc and there is no limit on
 the number of optional arguments. For example installPackage has a
 bunch. Type
