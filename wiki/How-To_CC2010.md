@@ -108,6 +108,20 @@ We would like the following to work,
 While you are at it, why not "for i from 2 to -2 by -1 do"? We don't
 have that either. Dan is making a list of possible generalizations.
 
+---- make comments about when
+
+------------------------------------------------------------------------
+
+### What is the best way to get a submodule of a module in an efficient way
+
+M\_0 gives you the first generator, but not as a submodule. Then can do
+R\*(M\_0) which is a submodule and works as expected --- you can add,
+multiply by an ideal, and other fun things.
+
+You can also get things as the image or kernel of a matrix.
+
+To see that you have "the right thing" from a subquotient, use prune.
+
 Subversion instructions
 -----------------------
 
