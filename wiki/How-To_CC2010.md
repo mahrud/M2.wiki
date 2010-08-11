@@ -122,6 +122,13 @@ You can also get things as the image or kernel of a matrix.
 
 To see that you have "the right thing" from a subquotient, use prune.
 
+### If I have a D-module that is homogeneous over the ring with n variables, then can I get a graded piece?
+
+Good question. Maybe D-module code needs to be rewritten to work
+correctly --- e.g. take care of this situation. Could we then do
+pushForward in this situation? pushForward is, in general, being made
+more general.
+
 Subversion instructions
 -----------------------
 
