@@ -86,7 +86,7 @@ We would like the following to work,
 
 "for i from (1,1,1,1,1) to (1,2,3,4,5) do "
 
-While you are at it, why not "for i from 2 to -2 by -1 do"?  We don't have that either.
+While you are at it, why not "for i from 2 to -2 by -1 do"?  We don't have that either. Dan is making a list of possible generalizations.
 
 == Subversion instructions ==
 
