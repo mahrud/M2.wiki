@@ -62,3 +62,18 @@ day 1
 
 -   Graphs.m2: TO DO: make a Bigraph. Then, mixedgraph will have 3
     hashtables (graph, digraph and bigraph overlayed).
+
+day 2
+-----
+
+-   Topological ordering and DFS implemented in Graphs.m2; this can be
+    used if we want to relabel the nodes in a Graph or Digraph within
+    GraphicalModels.m2. Currently lables can be anything, but we needed
+    a way to relabel to integers consistently.
+-   Luis removed the ordering issue from almost all code from
+    GraphicalModels.m2
+
+day 3
+-----
+
+-   Documentation issues started to be resolved.
