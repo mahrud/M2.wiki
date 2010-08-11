@@ -95,6 +95,7 @@ layout: wiki
 
 -   Jason McCullough
 
-==[Zero Dimensional](/wiki/Zero_Dimensional "wikilink")
+[Zero Dimensional](/wiki/Zero_Dimensional "wikilink")
+-----------------------------------------------
 
 -   Samuel Lundqvist
