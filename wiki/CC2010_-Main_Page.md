@@ -24,6 +24,13 @@ first).
 [Future of M2 / Infrastructure CC2010](/wiki/Future_of_M2_/_Infrastructure_CC2010 "wikilink")
 ---------------------------------------------------------------------------------------
 
+[5 things I wish I knew](5_things_I_wish_I_knew "wikilink")
+-----------------------------------------------------------
+
+Please add to this page, under your name, 5 things you can't believe you
+did not already know about M2 and wish you had. If someone else "takes
+yours" mention this as it will let us know that one is extra useful.
+
 [Area Hikes/Runs Etc.](/wiki/Area_Hikes/Runs_Etc. "wikilink")
 -------------------------------------------------------
 
