@@ -14,11 +14,12 @@ Recommended Reading
 -------------------
 
 -   Logar, Alessandro; Sturmfels, Bernd, Algorithms for the
-    Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239:
+    Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239.
+-   [Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for
+    the Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
+    23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
 
-[Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for the
-Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
-23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
+<!-- -->
 
 -   An algorithm to compute such a generating set for a projective
     module has already been implemented in Maple, and the documentation
@@ -36,20 +37,20 @@ Documentation](http://wwwb.math.rwth-aachen.de/QuillenSuslin/)
 To Do List
 ----------
 
-This is a preliminary list of subroutines that might be useful to
-program in order to build up to the large general solution of computing
-a free basis for a projective module given a presentation as a kernel,
-cokernel, image, or coimage of a map between free modules.
-
--   ~~Create function to test if a module is projective or not.~~
--   A function to test if a given matrix over R\[x\_1,...,x\_n\], with R
-    a PID, is unimodular.
--   ~~Create a function to compute a free basis of a projective module
-    given a way to compute a particular unimodular matrix.~~
--   Given a unimodular row, implement the shortcut in Logar-Sturmfels
-    (p233) and the one in Fabianska's dissertaion (pp 28-29)
--   Given a unimodular matrix over a PID, find a matrix U such that MU =
-    (I 0)
+-   ~~maxMinors - Compute the ideal of maximal minors of a given
+    matrix.~~
+-   ~~isProjective - Create function to test if a module is projective
+    or not.~~
+-   ~~isUnimodular - A function to test if a given matrix over
+    R\[x\_1,...,x\_n\] is unimodular.~~
+-   ~~computeFreeBasis - Create a function to compute a free basis of a
+    projective module given a way to compute a particular unimodular
+    matrix.~~
+-   applyRowShortcut - Given a unimodular row, implement the shortcut in
+    Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp
+    28-29).
+-   qsAlgorithmPID - Given a unimodular matrix over a PID, find a matrix
+    U such that MU = (I 0)
     -   Description: Using the Smith normal form algorithm (implemented
         in Macaulay 2 already), one can compute invertible matrices F
         and G such that FMG is the Smith normal form of M, which is a
@@ -58,13 +59,13 @@ cokernel, image, or coimage of a map between free modules.
         first q columns of G and H\_2 := the last p-q columns of G, then
         take U':= (H\_1 F \| H\_2). One can then use elementary column
         operations to guarantee that MU = (I 0).
--   Given a unimodular row over A = R\[x\_1,\\ldots,x\_n\] with R a PID,
-    create a change of variables so that one of the entries of f is
-    monic in the last variable x\_n.
+-   normalizationStep - Given a unimodular row over A =
+    R\[x\_1,\\ldots,x\_n\] with R a PID, create a change of variables so
+    that one of the entries of f is monic in the last variable x\_n.
     -   Description: If A = k\[x\_1,...,x\_n\], with k a field, then
         this can be achieved by using a theorem of Nagata's.
--   Given an ideal I of A = R\[x\_1,...,x\_n\] with R a PID, find a
-    maximal ideal of A containing I
+-   maximalIdealContaining - Given an ideal I of A = R\[x\_1,...,x\_n\]
+    with R a PID, find a maximal ideal of A containing I
     -   Description: If k = complex numbers, then, given a set of
         generators I = (r\_1,...,r\_k) we can find a solution
         (a\_1,...,a\_n) to the system defined by {r\_i = 0}. Then using
@@ -73,3 +74,17 @@ cokernel, image, or coimage of a map between free modules.
         complicated over fields that are not algebraically closed, and
         even more complicated over Z. See the first section of A.
         Fabianska's dissertation.
+-   localSolution - Given a unimodular row f over k\[x\_1,...,x\_n\],
+    compute a unimodular matrix U over a localization R\_m at a maximal
+    ideal such that fU = (1 0 ... 0).
+-   patchingStep - Given a set of local solutions to the unimodular row
+    problem, use the patching process described in the Logar-Sturmfels
+    paper to patch them together for a solution over the original
+    polynomial ring.
+-   oneInductiveStep - Reduce a unimodular row to a unimodular row
+    involving one less variable.
+-   qsAlgorithmRow - Given a unimodular row f over k\[x\_1,...,x\_n\],
+    find a square unimodular matrix U such that fU = (1 0 ... 0).
+-   qsAlgorithm - Given an l x m unimodular matrix M over
+    k\[x\_1,...,x\_n\], find a square unimodular matrix U such that MU =
+    (I \| 0).
