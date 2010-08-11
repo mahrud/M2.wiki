@@ -49,3 +49,5 @@ Questions
 -   What about hypergraphs, multigraphs, loop graphs, weighted graphs,
     etc?
 -   What about EdgeIdeals package?
+-   Should neighbors/children of each vertex be or sets in the hash
+    table?
