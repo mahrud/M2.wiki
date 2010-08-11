@@ -6,7 +6,7 @@ The points package has a straight forward implementation of the BM-algorithm in 
 * <s> BM-algorithm naive</s>
 Already done by other authors.
 
-*<s> BM-algorithm fast </s>
+* BM-algorithm fast
 Among other thinds, an isomorphism of rings to reduce the number of variables so that they are less than m. 
 
 * <s> Computing normal forms by linear algebra </s>

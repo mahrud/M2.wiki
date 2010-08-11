@@ -14,7 +14,7 @@ BM-algorithm in the affine case.
 
 Already done by other authors.
 
--   <s> BM-algorithm fast </s>
+-   BM-algorithm fast
 
 Among other thinds, an isomorphism of rings to reduce the number of
 variables so that they are less than m.
