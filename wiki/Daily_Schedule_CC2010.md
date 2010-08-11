@@ -385,7 +385,8 @@ Dinner on your own
 
 -   Wednesday PM
     -   Lars Kastner --- Fourier Motzkin
-    -   -   
+    -   Greg Smith --- Normal Toric Varieties
+    -   
 
 <!-- -->
 
