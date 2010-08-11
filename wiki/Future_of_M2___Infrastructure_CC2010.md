@@ -7,7 +7,8 @@ layout: wiki
 Infrastructure Discussion 8/10/10
 ---------------------------------
 
-=== How packages in the journal end up in the distribution ==
+How packages in the journal end up in the distribution
+------------------------------------------------------
 
 Current --- send it to Dan and code is added noting the certification
 and it goes into the trunk and then goes out automatically with all
