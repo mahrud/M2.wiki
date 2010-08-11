@@ -15,7 +15,21 @@
 
 * '''member''' is checking whether an element is in a list, '''position''' gives the position of an element in a list. 
 
-* You can easily move polynomials from one ring to another by using '''sub''', (substitute), '''sub''' is also used to evaluate a polynomial. Instead of using a list and substituting each element, use a matrix, so it is clear in which ring constants are (all elements in a matrix are in the same ring).
+* You can easily move polynomials from one ring to another by using '''sub''', (substitute)
+
+* '''sub''' is also used to '''evaluate a polynomial'''. Instead of using a list and substituting each element, use a matrix, so it is clear in which ring constants are (all elements in a matrix are in the same ring).
+
+R = ZZ/5[x,y,z,w]
+
+F := matrix(R, \{\{x+y, x, 3, y+5\}\})
+
+G := F
+
+sub( G,F)
+
+sub( F, matrix \{\{0,1,1,0\}\})
+
+* you can have several '''tests''' in one package. To execute tests that use content from a file, put the content inside the test in a string, write it to a temporary file, and then use this file. All tests are run in a temporary directory, so they cannot access files in the current directory.
 
 == Lars Kastner ==
 == Anton Leykin ==
