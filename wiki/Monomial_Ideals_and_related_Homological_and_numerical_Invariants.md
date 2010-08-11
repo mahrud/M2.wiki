@@ -45,16 +45,17 @@ Main functions
 
 </h5>
 
--   Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the
-    relevant nodes of its Mayer-Vietoris tree
+-   <strong>Creating a Mayer-Vietoris tree</strong>: Receives a monomial
+    ideal, gives the relevant nodes of its Mayer-Vietoris tree
     -   Done! (Sunday) Functions: MVT(I), relevantNodes(M). Where I is a
         monomial ideal, M is a Mayer-Vietoris tree
--   Extracting information from the tree: The repeated and non-repeated
-    generators of relevant nodes
+-   <strong>Extracting information from the tree</strong>: The repeated
+    and non-repeated generators of relevant nodes
     -   Done! (Monday)
 -   Obtaining invariants of the ideal from the tree:
-    -   Projective dimension (or bounds) -- Done! (Tuesday)
-    -   Regularity (or bounds) -- Done! (Tuesday)
+    -   <strong>Projective dimension (or bounds)</strong> -- Done!
+        (Tuesday)
+    -   <strong>Regularity (or bounds)</strong> -- Done! (Tuesday)
     -   (pseudo) Betti diagram
 -   Refine the tree (reduce the list of repeated multidegrees)
 

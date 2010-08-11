@@ -23,20 +23,20 @@ Some things that the group could consider:
 
 <h5>Main functions</h5>
 <ul>
-<li>Creating a Mayer-Vietoris tree: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree 
+<li><strong>Creating a Mayer-Vietoris tree</strong>: Receives a monomial ideal, gives the relevant nodes of its Mayer-Vietoris tree 
   <ul>
     <li> Done! (Sunday) Functions: MVT(I), relevantNodes(M). Where I is a monomial ideal, M is a Mayer-Vietoris tree</li>
   </ul>
  </li>
-<li>Extracting information from the tree: The repeated and non-repeated generators of relevant nodes
+<li><strong>Extracting information from the tree</strong>: The repeated and non-repeated generators of relevant nodes
     <ul>
     <li> Done! (Monday) 
   </ul>
 </li>
 <li>Obtaining invariants of the ideal from the tree:
      <ul>
-      <li>Projective dimension (or bounds) -- Done! (Tuesday)</li>
-      <li>Regularity (or bounds) -- Done! (Tuesday)</li>
+      <li><strong>Projective dimension (or bounds)</strong> -- Done! (Tuesday)</li>
+      <li><strong>Regularity (or bounds)</strong> -- Done! (Tuesday)</li>
       <li>(pseudo) Betti diagram</li>
     </ul>
 <li>Refine the tree (reduce the list of repeated multidegrees)</li>
