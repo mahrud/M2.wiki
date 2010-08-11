@@ -61,9 +61,6 @@ Jason McCullough
 Dennis Moore
 ------------
 
-Matt Niemerg
-------------
-
 Sonja Petrovic
 --------------
 
