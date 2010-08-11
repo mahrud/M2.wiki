@@ -4,7 +4,8 @@ permalink: wiki/5_things_I_wish_I_knew/
 layout: wiki
 ---
 
-### Please find your name and write, like and answer to a FAQ, 5 things you can't believe you did not know about M2.
+<b> Please find your name and write, like an answer to a FAQ, 5 things
+you can't believe you did not know about M2. </b>
 
 Hirotachi Abo
 -------------
