@@ -11,6 +11,12 @@
 == Dan Grayson ==
 == David Eisenbud ==
 == Franziska Hinkelmann ==
+* The package '''RationalPoints''' solves polynomial systems over finite fields.
+
+* '''member''' is checking whether an element is in a list, '''position''' gives the position of an element in a list. 
+
+* You can easily move polynomials from one ring to another by using '''sub''', (substitute), '''sub''' is also used to evaluate a polynomial. Instead of using a list and substituting each element, use a matrix, so it is clear in which ring constants are (all elements in a matrix are in the same ring).
+
 == Lars Kastner ==
 == Anton Leykin ==
 == Shaowei Lin == 
