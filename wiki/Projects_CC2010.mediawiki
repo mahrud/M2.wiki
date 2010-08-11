@@ -58,3 +58,6 @@
 
 ==[[Functoriality]]==
 *Jason McCullough
+
+==[[Zero Dimensional]]
+*Samuel Lundqvist
