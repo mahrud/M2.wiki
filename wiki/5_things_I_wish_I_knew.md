@@ -66,9 +66,9 @@ F := matrix(R, \\{\\{x+y, x, 3, y+5\\}\\})
 
 G := F
 
-sub( G,F)
+sub( G,F) -- composition of functions
 
-sub( F, matrix \\{\\{0,1,1,0\\}\\})
+sub( F, matrix \\{\\{0,1,1,0\\}\\}) -- evaluation
 
 -   you can have several **tests** in one package. To execute tests that
     use content from a file, put the content inside the test in a
