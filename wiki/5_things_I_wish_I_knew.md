@@ -73,6 +73,8 @@ Eduardo Sáenz-de-Cabezón
 Jessica Sidman
 --------------
 
+To format output for cutting and pasting, use "toString".
+
 Greg Smith
 ----------
 
