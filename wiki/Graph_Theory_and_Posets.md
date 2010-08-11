@@ -46,5 +46,6 @@ Day 4
 Questions
 ---------
 
--   What about multigraphs, loop graphs, weighted graphs, etc?
+-   What about hypergraphs, multigraphs, loop graphs, weighted graphs,
+    etc?
 -   What about EdgeIdeals package?

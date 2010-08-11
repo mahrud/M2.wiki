@@ -15,5 +15,5 @@ Much work has been done on this topic at previous workshops.  So the first task 
 * Presented!
 * Continued incidence/adjacency matrices
 ==Questions==
-* What about multigraphs, loop graphs, weighted graphs, etc?
+* What about hypergraphs, multigraphs, loop graphs, weighted graphs, etc?
 * What about EdgeIdeals package?
