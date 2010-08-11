@@ -55,3 +55,6 @@
 
 ==[[Symmetric Functions]]==
 *Claudiu Raicu
+
+==[[Functoriality]]==
+*Jason McCullough
