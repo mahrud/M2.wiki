@@ -380,7 +380,6 @@ Dinner on your own
 -   Wednesday AM
     -   Jessica Sidman --- Cayley factorization
     -   Doug Torrance --- Graph Theory and Posets
-    -   
 
 <!-- -->
 
