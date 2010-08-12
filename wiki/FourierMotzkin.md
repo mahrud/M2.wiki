@@ -26,7 +26,7 @@ package to both
 -   Started incorporating changes into FourierMotzkin package
     (2010-08-11).
 
-**Questions for Dan**
+**Questions for Dan:**
 
 -   Lifting RR's to QQ's stalls on some examples; why?
 -   How suppress the console output?
