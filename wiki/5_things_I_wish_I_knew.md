@@ -79,10 +79,12 @@ presented by default:
 
 `                           i3 : M = coker random(S^1,S^{5:-3})`  
 `                           o3 = cokernel | -11xy2-5y3 -33xy2-19y3 32xy2-25y3 26xy2-y3 -32xy2+46y3 |`  
-`                           o3 : S-module, quotient of S1`  
+`                                                       1`  
+`                           o3 : S-module, quotient of S`  
 `                           i4 : prune M`  
 `                           o4 = cokernel | y3 xy2 |`  
-`                           o4 : S-module, quotient of S1`
+`                                                       1`  
+`                           o4 : S-module, quotient of S`
 
 At this workshop, I learned two very useful commands: **apply** and
 **peek**. With respect to **apply**, I may never write a **for** loop
