@@ -73,6 +73,11 @@ sub( F, matrix \{\{0,1,1,0\}\}) -- evaluation
 
 == Lars Kastner ==
 == Anton Leykin ==
+
+* (Types inherited from) Hashtables make much better design choice than List/Sequence/Matrix/etc even for data structures that seem simple in the beginning of the project. 
+
+* I wish I knew how to merge branches correctly with svn: here is a link [http://www.sepcot.com/blog/2007/04/SVN-Merge-Branch-Trunk].
+
 == Shaowei Lin == 
 == Samuel Lundqvist ==
 == Abraham Martin del Campo ==

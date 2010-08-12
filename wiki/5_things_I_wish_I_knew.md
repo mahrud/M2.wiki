@@ -142,6 +142,15 @@ Lars Kastner
 Anton Leykin
 ------------
 
+-   (Types inherited from) Hashtables make much better design choice
+    than List/Sequence/Matrix/etc even for data structures that seem
+    simple in the beginning of the project.
+
+<!-- -->
+
+-   I wish I knew how to merge branches correctly with svn: here is a
+    link [1](http://www.sepcot.com/blog/2007/04/SVN-Merge-Branch-Trunk).
+
 Shaowei Lin
 -----------
 
