@@ -237,3 +237,4 @@ Josephine Yu
 -   sub, promote, lift
 -   terms, listForm, support, baseName, coefficient, coefficients,
     monomials
+-   peek
