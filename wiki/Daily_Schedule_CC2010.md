@@ -392,5 +392,5 @@ Dinner on your own
 
 -   Thursday AM
     -   Anton Leykin --- Numerical Algebraic Geometry
-    -   Beth Arnold --- Boolean GB
+    -   Beth Arnold --- Boolean GBs
     -   Bill Furnish --- Parallel Computing
