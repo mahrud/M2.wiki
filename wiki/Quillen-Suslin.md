@@ -46,9 +46,9 @@ To Do List
 -   ~~computeFreeBasis - Create a function to compute a free basis of a
     projective module given a way to compute a particular unimodular
     matrix.~~
--   applyRowShortcut - Given a unimodular row, implement the shortcut in
-    Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp
-    28-29).
+-   ~~applyRowShortcut - Given a unimodular row, implement the shortcut
+    in Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp
+    28-29).~~
 -   ~~qsAlgorithmPID - Given a unimodular matrix over a PID, find a
     matrix U such that MU = (I 0).~~
     -   Description: Using the Smith normal form algorithm (implemented
@@ -59,13 +59,15 @@ To Do List
         first q columns of G and H\_2 := the last p-q columns of G, then
         take U':= (H\_1 F \| H\_2). One can then use elementary column
         operations to guarantee that MU = (I 0).
--   normalizationStep - Given a unimodular row over A =
+-   ~~normalizationStep - Given a unimodular row over A =
     R\[x\_1,\\ldots,x\_n\] with R a PID, create a change of variables so
-    that one of the entries of f is monic in the last variable x\_n.
+    that one of the entries of f is monic in the last variable x\_n.~~
     -   Description: If A = k\[x\_1,...,x\_n\], with k a field, then
         this can be achieved by using a theorem of Noether's.
 -   maximalIdealContaining - Given an ideal I of A = R\[x\_1,...,x\_n\]
     with R a PID, find a maximal ideal of A containing I.
+    -   **This is partly done thanks to Jason. We still need to
+        implement this using Janet bases or something similar.**
     -   Description: If k = complex numbers, then, given a set of
         generators I = (r\_1,...,r\_k) we can find a solution
         (a\_1,...,a\_n) to the system defined by {r\_i = 0}. Then using
@@ -82,9 +84,7 @@ To Do List
     (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and Suslin's
     Lemma to find a unimodular matrix U over R such that fU = (1 0 ...
     0).
--   localSolution - Given a unimodular row f over k\[x\_1,...,x\_n\],
-    compute a unimodular matrix U over a localization R\_m at a maximal
-    ideal such that fU = (1 0 ... 0).
+-   ~~getLocalSolutions - gets local solutions.~~
 -   patchingStep - Given a set of local solutions to the unimodular row
     problem, use the patching process described in the Logar-Sturmfels
     paper to patch them together for a solution over the original
@@ -93,6 +93,6 @@ To Do List
     involving one less variable.
 -   qsAlgorithmRow - Given a unimodular row f over k\[x\_1,...,x\_n\],
     find a square unimodular matrix U such that fU = (1 0 ... 0).
--   qsAlgorithm - Given an l x m unimodular matrix M over
+-   ~~qsAlgorithm - Given an l x m unimodular matrix M over
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that MU =
-    (I \| 0).
+    (I \| 0).~~
