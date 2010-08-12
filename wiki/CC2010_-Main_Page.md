@@ -40,8 +40,8 @@ yours" mention this as it will let us know that one is extra useful.
 Evaluations
 -----------
 
-<a href="http://www.surveymonkey.com/s/FZYNJPK">Click here to take
-survey</a>
+[Click here to fill out the
+evaluation](http://www.surveymonkey.com/s/FZYNJPK)
 
 The participants
 ----------------
