@@ -76,8 +76,8 @@ To Do List
         Fabianska's dissertation.
 -   suslinLemma - Given a commutative ring R and polynomials f,g in
     B\[y\] with f(y) monic, deg(f) = s, deg(g) \<= s-1, and one of the
-    coefficients b\_i of g a unit in B, find a polynomial in the ideal
-    (f,g) whose leading coefficient is b\_i.
+    coefficients of g a unit in B, find a polynomial in the ideal (f,g)
+    whose leading coefficient is 1.
 -   horrocksTheorem - Given a unimodular row f over R =
     (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and Suslin's
     Lemma to find a unimodular matrix U over R such that fU = (1 0 ...
