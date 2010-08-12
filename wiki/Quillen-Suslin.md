@@ -39,20 +39,19 @@ Documentation](http://wwwb.math.rwth-aachen.de/QuillenSuslin/)
 Accomplished During Workshop
 ----------------------------
 
--   ~~maxMinors - Compute the ideal of maximal minors of a given
-    matrix.~~
--   ~~isProjective - Create function to test if a module is projective
-    or not.~~
--   ~~isUnimodular - A function to test if a given matrix over
-    R\[x\_1,...,x\_n\] is unimodular.~~
--   ~~computeFreeBasis - Create a function to compute a free basis of a
+-   maxMinors - Compute the ideal of maximal minors of a given matrix.
+-   isProjective - Create function to test if a module is projective or
+    not.
+-   isUnimodular - A function to test if a given matrix over
+    R\[x\_1,...,x\_n\] is unimodular.
+-   computeFreeBasis - Create a function to compute a free basis of a
     projective module given a way to compute a particular unimodular
-    matrix.~~
--   ~~applyRowShortcut - Given a unimodular row, implement the shortcut
-    in Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp
-    28-29).~~
--   ~~qsAlgorithmPID - Given a unimodular matrix over a PID, find a
-    matrix U such that MU = (I 0).~~
+    matrix.
+-   applyRowShortcut - Given a unimodular row, implement the shortcut in
+    Logar-Sturmfels (p233) and the one in Fabianska's dissertaion (pp
+    28-29).
+-   qsAlgorithmPID - Given a unimodular matrix over a PID, find a matrix
+    U such that MU = (I 0).
     -   Description: Using the Smith normal form algorithm (implemented
         in Macaulay 2 already), one can compute invertible matrices F
         and G such that FMG is the Smith normal form of M, which is a
@@ -61,9 +60,9 @@ Accomplished During Workshop
         first q columns of G and H\_2 := the last p-q columns of G, then
         take U':= (H\_1 F \| H\_2). One can then use elementary column
         operations to guarantee that MU = (I 0).
--   ~~normalizationStep - Given a unimodular row over A =
+-   normalizationStep - Given a unimodular row over A =
     R\[x\_1,\\ldots,x\_n\] with R a PID, create a change of variables so
-    that one of the entries of f is monic in the last variable x\_n.~~
+    that one of the entries of f is monic in the last variable x\_n.
     -   Description: If A = k\[x\_1,...,x\_n\], with k a field, then
         this can be achieved by using a theorem of Noether's.
 -   maximalIdealContaining - Given an ideal I of A = R\[x\_1,...,x\_n\]
@@ -81,10 +80,10 @@ Accomplished During Workshop
 
 <!-- -->
 
--   ~~getLocalSolutions - gets local solutions.~~
--   ~~qsAlgorithm - Given an l x m unimodular matrix M over
+-   getLocalSolutions - gets local solutions.
+-   qsAlgorithm - Given an l x m unimodular matrix M over
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that MU =
-    (I \| 0).~~
+    (I \| 0).
 
 To Do List for after the Workshop
 ---------------------------------
