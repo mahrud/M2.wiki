@@ -85,5 +85,25 @@ day 4
 day 5
 -----
 
--   Alex and I (Shaowei) has been working on mixed graphs and structural
-    equation modeling (SEM).
+-   Alex and I (Shaowei) have been working on mixed graphs and
+    structural equation modeling (SEM). The main work is converting
+    Luis' Singular "Gaussian.lib" code to M2 code. The code is stored in
+    SEM.m2, and will be merged with GraphicalModels.m2 when everything
+    is ready.
+    -   we added a type 'MixedGraph' and its constructor in Graphs.m2
+    -   we added a type 'Bigraph' in SEM.m2, because it is specific to
+        SEMs. It is really just a special type of Graph.
+    -   we wrote a function "identify" which checks if an SEM is
+        identifiable or d-identifiable.
+    -   we wrote a function "trekSeparation" which computes the list of
+        'maximal' trek separation conditional independence statements up
+        to symmetry.
+    -   we wrote a function "trekIdeal" which converts the trek
+        separation statements into polynomial equations.
+    -   we added helper functions in Graphs.m2.
+        -   'pathConnected(A,G)' which computes the vertices which can
+            be reached from a vertex set A by directed paths within the
+            directed graph G.
+        -   'adjacencyHashTable' which creates a hash table instead of a
+            matrix for the adjacency matrix, since the vertices may not
+            be labeled by numbers.
