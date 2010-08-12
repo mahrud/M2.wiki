@@ -56,8 +56,9 @@ Main functions
     -   <strong>Projective dimension (or bounds)</strong> -- Done!
         (Tuesday)
     -   <strong>Regularity (or bounds)</strong> -- Done! (Tuesday)
-    -   (pseudo) Betti diagram
--   Refine the tree (reduce the list of repeated multidegrees)
+    -   <strong>(pseudo) Betti diagram</strong> -- Done! (Wednesday)
+-   <strong>Refine the tree</strong> (reduce the list of repeated
+    multidegrees) -- Done! (Wednesday)
 
 <h5>
 

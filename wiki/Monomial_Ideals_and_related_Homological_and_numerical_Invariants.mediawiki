@@ -37,9 +37,9 @@ Some things that the group could consider:
      <ul>
       <li><strong>Projective dimension (or bounds)</strong> -- Done! (Tuesday)</li>
       <li><strong>Regularity (or bounds)</strong> -- Done! (Tuesday)</li>
-      <li>(pseudo) Betti diagram</li>
+      <li><strong>(pseudo) Betti diagram</strong> -- Done! (Wednesday)</li>
     </ul>
-<li>Refine the tree (reduce the list of repeated multidegrees)</li>
+<li><strong>Refine the tree</strong> (reduce the list of repeated multidegrees) -- Done! (Wednesday)</li>
 </ul>
 <h5>(future) Extensions</h5>
 <ul>
