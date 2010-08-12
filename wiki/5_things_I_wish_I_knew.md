@@ -233,8 +233,8 @@ Josephine Yu
 ------------
 
 -   Method functions cannot take more than four parameters
--   Use of underscore \_ to specify which ring an element lives in
--   sub, promote, lift
--   terms, listForm, support, baseName, coefficient, coefficients,
-    monomials
+-   Moving things around: sub, promote, lift, use of underscore \_ to
+    specify which ring an element lives in
+-   Getting pieces of a polynomial: terms, listForm, support, baseName,
+    coefficient, coefficients, monomials
 -   peek
