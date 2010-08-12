@@ -25,6 +25,11 @@ stable, stable, and strongly stable monomial ideals. (isBorel has
 already been implemented.) Here are the immediate methods to be
 implemented:
 
+Update: The algorithms implemented so far do not have any computational
+advantage over the built-in methods so this project has been suspended.
+wsRegularity works correctly but sadly does not compare with the built
+in regularity function.
+
 ------------------------------------------------------------------------
 
 ~~isWeaklyStable~~ - implemented
