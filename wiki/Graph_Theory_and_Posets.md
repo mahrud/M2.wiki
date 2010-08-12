@@ -53,6 +53,8 @@ Day 5
 
 -   Added showTikZ function, which uses dot2tex to display TikZ (or pgf)
     code for a graph.
+-   Fixed adjacencyMatrix conflicts by moving everything to Graphs
+    (including Floyd-Marshall algorithm)
 
 Questions
 ---------

@@ -18,6 +18,7 @@ Much work has been done on this topic at previous workshops.  So the first task 
 * Fixed the rest of the original Posets tests, although now there is a conflict between adjacencyMatrix in Graphs and adjacencyMatrix in Posets.
 ==Day 5==
 * Added showTikZ function, which uses dot2tex to display TikZ (or pgf) code for a graph.
+* Fixed adjacencyMatrix conflicts by moving everything to Graphs (including Floyd-Marshall algorithm)
 
 ==Questions==
 * What about hypergraphs, multigraphs, loop graphs, weighted graphs, etc?
