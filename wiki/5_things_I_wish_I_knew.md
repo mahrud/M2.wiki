@@ -35,6 +35,15 @@ Brett Barwick
 Charley Crissman
 ----------------
 
+-   **sub** is dangerous in that it performs unexpected coercions, e.g.
+    `sub((1/2)*x,x=>2)` returns 2, not 1. I wish I had known this
+    before, because I use sub all the time and now I'm afraid that many
+    of my computations may have been wrong.
+-   Rings come with a special MutableHashTable called a CacheTable; if A
+    is a ring, its CacheTable is stored at `A.cache`. This is where you
+    should store objects that you want to attach to a ring for later
+    use.
+
 Alex Diaz
 ---------
 
