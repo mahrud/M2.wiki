@@ -114,6 +114,10 @@ day 5
     -   LabeledGraph does not seem to be working in Graphs.m2 because it
         is declared to be of type Graph, but it really is a hashTable
         with two keys "graphData" and "labels".
+    -   SimpleGraph returns a Graph, but the edges do not repeat. I
+        think it is better to return a Digraph. I took the liberty of
+        correcting this, but I hope this does not conflict with any
+        other packages.
 
 <!-- -->
 
