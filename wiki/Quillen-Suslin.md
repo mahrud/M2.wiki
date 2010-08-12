@@ -4,6 +4,9 @@ permalink: wiki/Quillen-Suslin/
 layout: wiki
 ---
 
+[Back to CC2010 main
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
+
 The Quillen-Suslin Theorem states that any projective module M over a
 polynomial ring k\[x\_1,\\ldots,x\_n\] is free. Given a presentation of
 a projective module M by generators and relations, one would like to be
@@ -15,11 +18,10 @@ Recommended Reading
 
 -   Logar, Alessandro; Sturmfels, Bernd, Algorithms for the
     Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239.
--   [Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for
-    the Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
-    23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
 
-<!-- -->
+[Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for the
+Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
+23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
 
 -   An algorithm to compute such a generating set for a projective
     module has already been implemented in Maple, and the documentation
@@ -34,8 +36,8 @@ Documentation](http://wwwb.math.rwth-aachen.de/QuillenSuslin/)
 
 [<http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf>](http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf)
 
-To Do List
-----------
+Accomplished During Workshop
+----------------------------
 
 -   ~~maxMinors - Compute the ideal of maximal minors of a given
     matrix.~~
@@ -76,23 +78,44 @@ To Do List
         complicated over fields that are not algebraically closed, and
         even more complicated over Z. See the first section of A.
         Fabianska's dissertation.
--   suslinLemma - Given a commutative ring R and polynomials f,g in
-    B\[y\] with f(y) monic, deg(f) = s, deg(g) \<= s-1, and one of the
-    coefficients of g a unit in B, find a polynomial in the ideal (f,g)
-    whose leading coefficient is 1.
--   horrocksTheorem - Given a unimodular row f over R =
-    (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and Suslin's
-    Lemma to find a unimodular matrix U over R such that fU = (1 0 ...
-    0).
+
+<!-- -->
+
 -   ~~getLocalSolutions - gets local solutions.~~
--   patchingStep - Given a set of local solutions to the unimodular row
-    problem, use the patching process described in the Logar-Sturmfels
-    paper to patch them together for a solution over the original
-    polynomial ring.
--   oneInductiveStep - Reduce a unimodular row to a unimodular row
-    involving one less variable.
--   qsAlgorithmRow - Given a unimodular row f over k\[x\_1,...,x\_n\],
-    find a square unimodular matrix U such that fU = (1 0 ... 0).
 -   ~~qsAlgorithm - Given an l x m unimodular matrix M over
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that MU =
     (I \| 0).~~
+
+To Do List
+----------
+
+-   **horrocksTheorem (Branden, Brett)** - Given a unimodular row f over
+    R = (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and
+    Suslin's Lemma to find a unimodular matrix U over R such that fU =
+    (1 0 ... 0).
+-   **suslinLemma (Branden, Brett)** - Given a commutative ring R and
+    polynomials f,g in B\[y\] with f(y) monic, deg(f) = s, deg(g) \<=
+    s-1, and one of the coefficients of g a unit in B, find a polynomial
+    in the ideal (f,g) whose leading coefficient is 1.
+-   **maximalIdealContaining (Hiro, Branden)** - Given an ideal I of A =
+    R\[x\_1,...,x\_n\] with R a PID, find a maximal ideal of A
+    containing I.
+    -   **This is partly done thanks to Jason. We still need to
+        implement this using Janet bases or something similar.**
+    -   Description: If k = complex numbers, then, given a set of
+        generators I = (r\_1,...,r\_k) we can find a solution
+        (a\_1,...,a\_n) to the system defined by {r\_i = 0}. Then using
+        the Nullstellensatz we know that m = (x\_1-a\_1,...,x\_n-a\_n)
+        is a maximal ideal containing I. This seems to be more
+        complicated over fields that are not algebraically closed, and
+        even more complicated over Z. See the first section of A.
+        Fabianska's dissertation.
+-   **patchingStep (Brett)** - Given a set of local solutions to the
+    unimodular row problem, use the patching process described in the
+    Logar-Sturmfels paper to patch them together for a solution over the
+    original polynomial ring.
+-   **inductiveStep (Brett)** - Reduce a unimodular row to a unimodular
+    row involving one less variable.
+-   **qsAlgorithmRow (Brett)** - Given a unimodular row f over
+    k\[x\_1,...,x\_n\], find a square unimodular matrix U such that fU =
+    (1 0 ... 0).
