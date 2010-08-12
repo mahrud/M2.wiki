@@ -23,9 +23,16 @@ package to both
     (2010-08-10).
 -   Requested that both lrs and cdd be added to the programs included
     with Macaulay2 (2010-08-11).
+-   Started incorporating changes into FourierMotzkin package
+    (2010-08-11).
+
+**Bold text**
+
+-   Lifting RR's to QQ's stalls on some examples; why?
+-   How suppress the console output?
 
 **Future:**
 
--   Incorporate changes into the FourierMotzkin package.
+-   Finish incorporate changes into the FourierMotzkin package.
 -   Add documentation.
 -   Debug, debug, debug!
