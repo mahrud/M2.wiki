@@ -44,6 +44,9 @@ Day 4
 -   Continued incidence/adjacency matrices
 -   Added isCyclic function, used to check that a digraph is indeed a
     dag before attempting topSort.
+-   Fixed the rest of the original Posets tests, although now there is a
+    conflict between adjacencyMatrix in Graphs and adjacencyMatrix in
+    Posets.
 
 Questions
 ---------

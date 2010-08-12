@@ -15,6 +15,7 @@ Much work has been done on this topic at previous workshops.  So the first task 
 * Presented!
 * Continued incidence/adjacency matrices
 * Added isCyclic function, used to check that a digraph is indeed a dag before attempting topSort.
+* Fixed the rest of the original Posets tests, although now there is a conflict between adjacencyMatrix in Graphs and adjacencyMatrix in Posets.
 
 ==Questions==
 * What about hypergraphs, multigraphs, loop graphs, weighted graphs, etc?
