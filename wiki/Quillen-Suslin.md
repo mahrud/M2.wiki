@@ -119,3 +119,6 @@ To Do List
 -   **qsAlgorithmRow (Brett)** - Given a unimodular row f over
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that fU =
     (1 0 ... 0).
+
+[Back to CC2010 main
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
