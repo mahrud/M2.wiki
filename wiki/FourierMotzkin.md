@@ -27,6 +27,7 @@ package to both
     (2010-08-11).
 -   Found a bug in the method (lift,RR,QQ); (2010-08-11).
 -   Suppressed the console output (2010-08-12).
+-   Added more tests (2010-08-12).
 
 **Future:**
 
