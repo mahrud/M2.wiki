@@ -29,6 +29,8 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 
 == day 4==
 
+we were so busy working, i forgot to update all the documentation changes. [sonja]
+
 == day 5==
 *Alex and I (Shaowei) have been working on mixed graphs and structural equation modeling (SEM). The main work is converting Luis' Singular "Gaussian.lib" code to M2 code. The code is stored in SEM.m2, and will be merged with GraphicalModels.m2 when everything is ready.
 ** we added a type 'MixedGraph' and its constructor in Graphs.m2

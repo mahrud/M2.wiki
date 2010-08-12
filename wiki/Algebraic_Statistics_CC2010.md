@@ -82,6 +82,9 @@ day 3
 day 4
 -----
 
+we were so busy working, i forgot to update all the documentation
+changes. \[sonja\]
+
 day 5
 -----
 
