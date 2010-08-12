@@ -63,9 +63,9 @@ To Do List
     R\[x\_1,\\ldots,x\_n\] with R a PID, create a change of variables so
     that one of the entries of f is monic in the last variable x\_n.
     -   Description: If A = k\[x\_1,...,x\_n\], with k a field, then
-        this can be achieved by using a theorem of Nagata's.
+        this can be achieved by using a theorem of Noether's.
 -   maximalIdealContaining - Given an ideal I of A = R\[x\_1,...,x\_n\]
-    with R a PID, find a maximal ideal of A containing I
+    with R a PID, find a maximal ideal of A containing I.
     -   Description: If k = complex numbers, then, given a set of
         generators I = (r\_1,...,r\_k) we can find a solution
         (a\_1,...,a\_n) to the system defined by {r\_i = 0}. Then using
@@ -74,6 +74,14 @@ To Do List
         complicated over fields that are not algebraically closed, and
         even more complicated over Z. See the first section of A.
         Fabianska's dissertation.
+-   suslinLemma - Given a commutative ring R and polynomials f,g in
+    B\[y\] with f(y) monic, deg(f) = s, deg(g) \<= s-1, and one of the
+    coefficients b\_i of g a unit in B, find a polynomial in the ideal
+    (f,g) whose leading coefficient is b\_i.
+-   horrocksTheorem - Given a unimodular row f over R =
+    (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and Suslin's
+    Lemma to find a unimodular matrix U over R such that fU = (1 0 ...
+    0).
 -   localSolution - Given a unimodular row f over k\[x\_1,...,x\_n\],
     compute a unimodular matrix U over a localization R\_m at a maximal
     ideal such that fU = (1 0 ... 0).
