@@ -44,7 +44,11 @@ standard monomials evaluated on the input points.
 
 To get the fast implementation of the FGLM - algorithm, we need
 
--   Border basis algorithm
+-   <s> Border basis algorithm naive </s>
+
+<!-- -->
+
+-   Border basis algorithm fast
 
 Projective points, perhaps in the points package
 ------------------------------------------------
