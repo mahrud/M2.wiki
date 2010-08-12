@@ -37,6 +37,12 @@ yours" mention this as it will let us know that one is extra useful.
 [Food](/wiki/Food "wikilink")
 -----------------------
 
+Evaluations
+-----------
+
+<a href="http://www.surveymonkey.com/s/FZYNJPK">Click here to take
+survey</a>
+
 The participants
 ----------------
 
