@@ -78,3 +78,12 @@ day 3
 -----
 
 -   Documentation issues started to be resolved for GraphicalModels.m2
+
+day 4
+-----
+
+day 5
+-----
+
+-   Alex and I (Shaowei) has been working on mixed graphs and structural
+    equation modeling (SEM).
