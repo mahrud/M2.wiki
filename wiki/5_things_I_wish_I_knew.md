@@ -147,5 +147,8 @@ Amelia Taylor
 Doug Torrance
 -------------
 
+-   scan and apply
+-   the Projective=\>False option for hilbertPolynomial
+
 Josephine Yu
 ------------
