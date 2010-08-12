@@ -4,9 +4,13 @@ permalink: wiki/Boolean_Polynomials_and_Boolean_Ideals/
 layout: wiki
 ---
 
+Results
+-------
+
 We finished a fast implementation of Buchberger's algorithm for
 polynomials in the Boolean ring in lexicographic order. The function
-**gbBoolean** is available after loading the package **BooleanGB**.
+**gbBoolean** is available after loading the package **BooleanGB** (in
+trunk, will soon be in 1.3.1.2).
 
 After installing the package, the documentation is available: viewHelp
 BooleanGB and viewHelp gbBoolean.
@@ -21,6 +25,9 @@ particular example in PolyBoRi and it ran out of memory.
 
 As future work we plan to implement the Sugar strategy and improve the
 gRevLex order.
+
+Progress
+--------
 
 [BooleanGB on MSRI2010
 wiki](http://wiki.macaulay2.com/Macaulay2/index.php?title=Reverse_engineering_polynomial_dynamical_systems_using_Groebner_fans,_especially_addressing_issue_of_memory_leaking_---_Boolean_GB)
