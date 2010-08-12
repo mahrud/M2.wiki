@@ -16,12 +16,12 @@ To Do List
 -   ~~Add h-basis and improve conversion between e-, p- and h- bases.~~
 -   ~~Allow memoization for Jacobi-Trudi.~~
 -   ~~Implement two methods for conversion to s-basis~~
-    -   ~~using Stembridge's idea~~
-    -   ~~using the facilities of the schurRing type, already
-        implemented in an earlier version of SchurRings.~~
+    -   ~~using Stembridge's idea.~~
+    -   ~~using the facilities of the schurRing type.~~
 -   ~~Plethysm.~~
 -   ~~Characters of the symmetric group.~~
     -   ~~Conversion between characters and symmetric functions.~~
     -   ~~Inner tensor product of S\_n-representations/symmetric
         functions.~~
+    -   ~~Scalar product of characters/symmetric functions.~~
 -   Allow schurRings over arbitrary base rings.

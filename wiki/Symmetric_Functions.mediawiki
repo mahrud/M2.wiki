@@ -5,10 +5,11 @@ Expand the [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.2/share/doc/Macau
 *<del>Add h-basis and improve conversion between e-, p- and h- bases.</del>
 *<del>Allow memoization for Jacobi-Trudi.</del>
 *<del>Implement two methods for conversion to s-basis</del>
-**<del>using Stembridge's idea</del>
-**<del>using the facilities of the schurRing type, already implemented in an earlier version of SchurRings.</del>
+**<del>using Stembridge's idea.</del>
+**<del>using the facilities of the schurRing type.</del>
 *<del>Plethysm.</del>
 *<del>Characters of the symmetric group.</del>
 **<del>Conversion between characters and symmetric functions.</del>
 **<del>Inner tensor product of S_n-representations/symmetric functions.</del>
+**<del>Scalar product of characters/symmetric functions.</del>
 *Allow schurRings over arbitrary base rings.
