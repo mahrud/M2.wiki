@@ -251,6 +251,22 @@ David Swinarski
 -   Say f is a polynomial, i.e. x^2 +3 in R=QQ\[x\]. To compute f(3),
     you can use substitute.
 
+<!-- -->
+
+-   Say you want to call an external function, and it needs some input.
+    You can use temporaryFilename to write the input file, and then use
+    get to send a command and get the output, and this is perfectly
+    allowable according to Dan. (I always wondered if there was a better
+    way.)
+
+<!-- -->
+
+-   describe
+
+<!-- -->
+
+-   entries
+
 Amelia Taylor
 -------------
 
