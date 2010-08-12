@@ -57,3 +57,40 @@ Chris' connecting homomorphism is implemented for now, but note that
 Jason's connecting homomorphism code is twice as fast and 90% as
 correct, but only 25% as finished so it is not included. Chris:
 horseshoe documentation issue
+
+Wednesday 8/12/2010
+-------------------
+
+Work on the Functoriality package has been revived. After discussions
+with Dan Grayson and Mike Stillman, we are making Tor and Ext properly
+functorial, with an optional "Prune" argument. This argument will
+default to 'false' so that Tor\_0(M,N) and M \*\* N will be equal and
+Ext^0(M,N) and Hom(M,N) will be as well. This code will either go in the
+Functoriality package or just directly into the core code. Here are the
+methods already implemented: ~~Tor(ZZ,Module,Module)~~
+
+~~Tor(ZZ,Matrix,Module)~~
+
+~~Tor(ZZ,Module,Matrix)~~
+
+~~Ext(ZZ,Module,Module)~~
+
+~~Ext(ZZ,Matrix,Module)~~
+
+~~Ext(ZZ,Module,Matrix)~~
+
+Methods yet to be implemented/updated:
+
+connectingTor
+
+connectingExt
+
+Other finished methods:
+
+~~toHom~~
+
+~~horseshoe~~
+
+Also maybe:
+
+Change of rings type methods for Hom,tensor,Tor,Ext
