@@ -91,6 +91,12 @@ Samuel Lundqvist
 Abraham Martin del Campo
 ------------------------
 
+-   Manipulate matrices using "mutableMatrix"
+-   Create lists using for loops: for instance
+
+`  x = new List;`  
+`  x = for i from 0 to 10 list i;`
+
 Jason McCullough
 ----------------
 
