@@ -3,11 +3,18 @@
 == Hirotachi Abo ==
 == Beth Arnold ==
 == Brett Barwick == 
-* Using '''coefficients''' to find the leading coefficient of a multivariate polynomial with respect to a particular variable. (Instead of using sub to treat it as an element of k[x_1,...,x_{n-1}][x_n] and using leadCoefficient.)
+* (Also mentioned by Franziska) Using the '''sub''' command to consider a polynomial as an element of a different ring.
+
+* Using '''coefficients''' to find the leading coefficient of a multivariate polynomial with respect to a particular variable. (My first idea was to use sub to treat it as an element of k[x_1,...,x_{n-1}][x_n] and then use leadCoefficient.)
+
+Example: The following code
+      R = QQ[x,y]
+      f = 2*x*y^3+3*y^2
+      (flatten coefficients(f,Variables => {y}))#1_(0,0)
+
+returns the leading coefficient 2*x of f being viewed as an element of QQ[x][y], although this is probably not the best way of achieving this.
 
 * Using '''mutableIdentity''' to create a mutable identity matrix of a given size.  This is nice if you want to directly input a specific elementary matrix.
-
-* (Also mentioned by Franziska) Using the '''sub''' command to consider a polynomial as an element of a different ring.
 
 == Charley Crissman ==
 # '''sub''' is dangerous in that it performs unexpected coercions, e.g. <code>sub((1/2)*x,x=>2)</code> returns 2, not 1.  I wish I had known this before, because I use sub all the time and now I'm afraid that many of my computations may have been wrong.

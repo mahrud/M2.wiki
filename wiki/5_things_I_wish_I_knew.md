@@ -16,21 +16,29 @@ Beth Arnold
 Brett Barwick
 -------------
 
--   Using **coefficients** to find the leading coefficient of a
-    multivariate polynomial with respect to a particular variable.
-    (Instead of using sub to treat it as an element of
-    k\[x\_1,...,x\_{n-1}\]\[x\_n\] and using leadCoefficient.)
+-   (Also mentioned by Franziska) Using the **sub** command to consider
+    a polynomial as an element of a different ring.
 
 <!-- -->
+
+-   Using **coefficients** to find the leading coefficient of a
+    multivariate polynomial with respect to a particular variable. (My
+    first idea was to use sub to treat it as an element of
+    k\[x\_1,...,x\_{n-1}\]\[x\_n\] and then use leadCoefficient.)
+
+Example: The following code
+
+`     R = QQ[x,y]`  
+`     f = 2*x*y^3+3*y^2`  
+`     (flatten coefficients(f,Variables => {y}))#1_(0,0)`
+
+returns the leading coefficient 2\*x of f being viewed as an element of
+QQ\[x\]\[y\], although this is probably not the best way of achieving
+this.
 
 -   Using **mutableIdentity** to create a mutable identity matrix of a
     given size. This is nice if you want to directly input a specific
     elementary matrix.
-
-<!-- -->
-
--   (Also mentioned by Franziska) Using the **sub** command to consider
-    a polynomial as an element of a different ring.
 
 Charley Crissman
 ----------------
