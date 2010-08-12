@@ -63,19 +63,26 @@ Our plan:
 
 -   Explore other computations using BRPs
 
+<!-- -->
+
+-   Implement Sugar Strategy
+
+<!-- -->
+
+-   Expand the number of variables available
+
 Run Time Results
 ----------------
 
 We have a 4\*4 sudoku which we use for benchmarking (with 0 clues). This
 system has 64 variables.
 
--   gbBoolean 10 seconds
+-   gbBoolean ~~10 seconds~~ 3.7 seconds!
 -   same problem over QQ: 7 + 0 seconds for gRevLex, substituting into
     Lex, and gb Lex
 -   same problem over QQ: ran out of memory in Lex
--   regular ring with regular sugar: Lex 2.1 seconds, gRevLex 1.8
-    seconds
--   regular ring sugarless: grevlex 4 + 7 seconds, lex 21
+-   base ring with regular sugar: Lex 2.1 seconds, gRevLex 1.8 seconds
+-   base ring sugarless: grevlex 4 + 7 seconds, lex 21
 -   in Quotient ring with Algorithm=\>Sugarless: grevlex 4+13, lex 20
     seconds
 
