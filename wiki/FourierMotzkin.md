@@ -28,9 +28,9 @@ package to both
 -   Found a bug in the method (lift,RR,QQ); (2010-08-11).
 -   Suppressed the console output (2010-08-12).
 -   Added more tests (2010-08-12).
+-   Added new documentation (2010-09-12).
 
 **Future:**
 
--   Add documentation.
 -   Streamline code.
 -   Debug, debug, debug!
