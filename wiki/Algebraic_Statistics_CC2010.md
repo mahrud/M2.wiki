@@ -88,7 +88,7 @@ changes. \[sonja\]
 day 5
 -----
 
--   Alex and I (Shaowei) have been working on mixed graphs and
+-   Alex and Shaowei: We have been working on mixed graphs and
     structural equation modeling (SEM). The main work is converting
     Luis' Singular "Gaussian.lib" code to M2 code. The code is stored in
     SEM.m2, and will be merged with GraphicalModels.m2 when everything
@@ -110,9 +110,10 @@ day 5
         -   "adjacencyHashTable" which creates a hash table instead of a
             matrix for the adjacency matrix, since the vertices may not
             be labeled by numbers.
--   LabeledGraph does not seem to be working in Graphs.m2 because it is
-    declared to be of type Graph, but it really is a hashTable with two
-    keys "graphData" and "labels" (Shaowei).
+-   Shaowei: Some issues with Graphs.m2 -
+    -   LabeledGraph does not seem to be working in Graphs.m2 because it
+        is declared to be of type Graph, but it really is a hashTable
+        with two keys "graphData" and "labels".
 
 <!-- -->
 

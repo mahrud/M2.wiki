@@ -32,7 +32,7 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 we were so busy working, i forgot to update all the documentation changes. [sonja]
 
 == day 5==
-*Alex and I (Shaowei) have been working on mixed graphs and structural equation modeling (SEM). The main work is converting Luis' Singular "Gaussian.lib" code to M2 code. The code is stored in SEM.m2, and will be merged with GraphicalModels.m2 when everything is ready.
+*Alex and Shaowei: We have been working on mixed graphs and structural equation modeling (SEM). The main work is converting Luis' Singular "Gaussian.lib" code to M2 code. The code is stored in SEM.m2, and will be merged with GraphicalModels.m2 when everything is ready.
 ** we added a type 'MixedGraph' and its constructor in Graphs.m2
 ** we added a type 'Bigraph' in SEM.m2, because it is specific to SEMs. It is really just a special type of Graph.
 ** we wrote a function "identify" which checks if an SEM is identifiable or d-identifiable.
@@ -41,6 +41,7 @@ we were so busy working, i forgot to update all the documentation changes. [sonj
 ** we added helper functions in Graphs.m2.
 *** "pathConnected(A,G)" which computes the vertices which can be reached from a vertex set A by directed paths within the directed graph G.
 *** "adjacencyHashTable" which creates a hash table instead of a matrix for the adjacency matrix, since the vertices may not be labeled by numbers.
-* LabeledGraph does not seem to be working in Graphs.m2 because it is declared to be of type Graph, but it really is a hashTable with two keys "graphData" and "labels" (Shaowei).
+* Shaowei: Some issues with Graphs.m2 -
+** LabeledGraph does not seem to be working in Graphs.m2 because it is declared to be of type Graph, but it really is a hashTable with two keys "graphData" and "labels".
 
 * Sonja: tired of documenting all these things. more then 1/2 of the methods are documented. Luis has been reorganizing the code. I added functionality and optional arguments for markovRing, etc.
