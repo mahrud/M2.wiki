@@ -32,4 +32,5 @@ package to both
 
 -   Finish incorporate changes into the FourierMotzkin package.
 -   Add documentation.
+-   Streamline code.
 -   Debug, debug, debug!
