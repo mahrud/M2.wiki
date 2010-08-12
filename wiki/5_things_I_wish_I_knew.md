@@ -238,3 +238,4 @@ Josephine Yu
 -   Getting pieces of a polynomial: terms, listForm, support, baseName,
     coefficient, coefficients, monomials
 -   peek
+-   Working with lists, sets, sequences: take, drop, member
