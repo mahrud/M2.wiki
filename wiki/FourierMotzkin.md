@@ -25,14 +25,11 @@ package to both
     with Macaulay2 (2010-08-11).
 -   Started incorporating changes into FourierMotzkin package
     (2010-08-11).
-
-**Questions for Dan:**
-
--   Lifting RR's to QQ's stalls on some examples; why?
--   How suppress the console output?
+-   Found a bug in the method (lift,RR,QQ); (2010-08-11).
 
 **Future:**
 
+-   Suppress the console output.
 -   Finish incorporate changes into the FourierMotzkin package.
 -   Add documentation.
 -   Debug, debug, debug!
