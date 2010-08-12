@@ -137,5 +137,5 @@ remove (Ideal ,{Standard, AfterPrint})
 * Method functions cannot take more than four parameters
 * Moving things around:  sub, promote, lift,  use of underscore _ to specify which ring an element lives in
 * Getting pieces of a polynomial: terms, listForm, support, baseName, coefficient, coefficients, monomials
-* peek
 * Working with lists, sets, sequences: take, drop, member
+* peek
