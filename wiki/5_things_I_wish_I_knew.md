@@ -155,10 +155,10 @@ Amelia Taylor
 
 -   If you would like to find some code in the engine to model (for
     example, net HashTable), then type (code, net HashTable) into
-    Macaulay2. While this shoes the code, if you then just click on the
-    line giving the path to that code on your computer it will open the
-    full file, at that code in your emacs window. This makes it easier
-    to cut and paste, etc.
+    Macaulay2. While this displays the code in the M2 session, if you
+    then just click on the line giving the path to that code on your
+    computer it will open the full file, at that code in your emacs
+    window. This makes it easier to cut and paste, etc.
 
 Doug Torrance
 -------------
