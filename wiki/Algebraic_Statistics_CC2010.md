@@ -101,9 +101,9 @@ day 5
     -   we wrote a function "trekIdeal" which converts the trek
         separation statements into polynomial equations.
     -   we added helper functions in Graphs.m2.
-        -   'pathConnected(A,G)' which computes the vertices which can
+        -   "pathConnected(A,G)" which computes the vertices which can
             be reached from a vertex set A by directed paths within the
             directed graph G.
-        -   'adjacencyHashTable' which creates a hash table instead of a
+        -   "adjacencyHashTable" which creates a hash table instead of a
             matrix for the adjacency matrix, since the vertices may not
             be labeled by numbers.
