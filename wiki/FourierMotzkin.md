@@ -23,15 +23,14 @@ package to both
     (2010-08-10).
 -   Requested that both lrs and cdd be added to the programs included
     with Macaulay2 (2010-08-11).
--   Started incorporating changes into FourierMotzkin package
-    (2010-08-11).
+-   Incorporated changes into FourierMotzkin package (2010-08-11,
+    08-12).
 -   Found a bug in the method (lift,RR,QQ); (2010-08-11).
 -   Suppressed the console output (2010-08-12).
 -   Added more tests (2010-08-12).
 
 **Future:**
 
--   Finish incorporate changes into the FourierMotzkin package.
 -   Add documentation.
 -   Streamline code.
 -   Debug, debug, debug!
