@@ -97,6 +97,15 @@ Jason McCullough
 Dennis Moore
 ------------
 
+When creating an ideal, if the arguments are passed as a string you can
+omit the \* and ^ characters. For example, ideal("x2,xy") instead of
+ideal(x^2,x\*y). When typing monomials with many variables, this becomes
+very useful.
+
+Also, going the other direction, if I is an ideal, I\_\* returns the
+generators of I as a list (as opposed to gens I which returns a
+matrix--although I do know how to get at the entries of a matrix now).
+
 Sonja Petrovic
 --------------
 
