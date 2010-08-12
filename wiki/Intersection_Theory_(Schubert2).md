@@ -13,8 +13,12 @@ Some specific goals:
     (done)
 -   Allow easier construction of morphisms between AbstractVarieties.
 -   Compute Schubert cycles on arbitrary flag varieties \[hard\].
--   Build incidence correspondences of various types.
+-   Build incidence correspondences of various types. (done for pairs of
+    Grassmannians)
+-   Build "forgetful maps" between comparable flag varieties (e.g. from
+    flagBundle({a,b,c},E) to flagBundle({a,b+c},E))
 
 Charley is also working on a package of examples to accompany David
 Eisenbud's upcoming intersection theory book, so another goal is to
-construct objects needed for various examples from that book.
+construct objects needed for various examples from that book. (Chapter 4
+is done.)
