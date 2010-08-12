@@ -16,6 +16,22 @@ Beth Arnold
 Brett Barwick
 -------------
 
+-   Using **coefficients** to find the leading coefficient of a
+    multivariate polynomial with respect to a particular variable.
+    (Instead of using sub to treat it as an element of
+    k\[x\_1,...,x\_{n-1}\]\[x\_n\] and using leadCoefficient.)
+
+<!-- -->
+
+-   Using **mutableIdentity** to create a mutable identity matrix of a
+    given size. This is nice if you want to directly input a specific
+    elementary matrix.
+
+<!-- -->
+
+-   (Also mentioned by Franziska) Using the **sub** command to consider
+    a polynomial as an element of a different ring.
+
 Charley Crissman
 ----------------
 
