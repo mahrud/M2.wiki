@@ -234,4 +234,5 @@ Josephine Yu
 
 -   Method functions cannot take more than four parameters
 -   Use of underscore \_ to specify which ring an element lives in
--   Use of sub, promote, lift
+-   sub, promote, lift
+-   terms, listForm, support, baseName
