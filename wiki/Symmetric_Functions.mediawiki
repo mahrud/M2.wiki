@@ -1,1 +1,14 @@
 Expand the [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.2/share/doc/Macaulay2/SchurRings/html/ SchurRings package] and optimize some of the existing functions. Implement in M2 (some of) the functions from John Stembridge's [http://www.math.lsa.umich.edu/~jrs/maple.html#SF SF package]
+
+== To Do List ==
+
+*<del>Add h-basis and improve conversion between e-, p- and h- bases.</del>
+*<del>Allow memoization for Jacobi-Trudi.</del>
+*<del>Implement two methods for conversion to s-basis</del>
+**<del>using Stembridge's idea</del>
+**<del>using the facilities of the schurRing type, already implemented in an earlier version of SchurRings.</del>
+*<del>Plethysm.</del>
+*<del>Characters of the symmetric group.</del>
+**<del>Conversion between characters and symmetric functions.</del>
+**<del>Inner tensor product of S_n-representations/symmetric functions.</del>
+*Allow schurRings over arbitrary base rings.
