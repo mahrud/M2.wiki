@@ -10,8 +10,8 @@
 * (Also mentioned by Franziska) Using the '''sub''' command to consider a polynomial as an element of a different ring.
 
 == Charley Crissman ==
-* '''sub''' is dangerous in that it performs unexpected coercions, e.g. <code>sub((1/2)*x,x=>2)</code> returns 2, not 1.  I wish I had known this before, because I use sub all the time and now I'm afraid that many of my computations may have been wrong.
-* Rings come with a special MutableHashTable called a CacheTable; if A is a ring, its CacheTable is stored at <code>A.cache</code>.  This is where you should store objects that you want to attach to a ring for later use.
+# '''sub''' is dangerous in that it performs unexpected coercions, e.g. <code>sub((1/2)*x,x=>2)</code> returns 2, not 1.  I wish I had known this before, because I use sub all the time and now I'm afraid that many of my computations may have been wrong.
+# Rings come with a special MutableHashTable called a CacheTable; if A is a ring, its CacheTable is stored at <code>A.cache</code>.  This is where you should store objects that you want to attach to a ring for later use.
 
 == Alex Diaz ==
 == Bill Gary Furnish ==
