@@ -133,6 +133,8 @@ remove (Ideal ,{Standard, AfterPrint})
 *Debugging: For example, in emacs, when an error occurs you can goto the error message and hit return to go to the error in your code.
 
 == David Swinarski ==
+*Say f is a polynomial, i.e. x^2 +3 in R=QQ[x].  To compute f(3), you can use substitute.
+
 == Amelia Taylor ==
 * If you would like to find some code in the engine to model (for example, net HashTable), then type (code, net HashTable) into Macaulay2.  While this displays the code in the M2 session, if you are using emacs and click on the line giving the path to that code on your computer and hit return, the full file with the code will open in your emacs at the line where that code lives. This makes it easier to cut and paste, etc.
 

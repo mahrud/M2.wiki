@@ -248,6 +248,9 @@ Branden Stone
 David Swinarski
 ---------------
 
+-   Say f is a polynomial, i.e. x^2 +3 in R=QQ\[x\]. To compute f(3),
+    you can use substitute.
+
 Amelia Taylor
 -------------
 
