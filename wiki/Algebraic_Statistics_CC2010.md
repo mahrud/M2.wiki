@@ -107,6 +107,6 @@ day 5
         -   "adjacencyHashTable" which creates a hash table instead of a
             matrix for the adjacency matrix, since the vertices may not
             be labeled by numbers.
--   LabeledGraph does not seem to be working in Graphs.m2 (Shaowei)
-    because it is declared to be of type Graph, but it really is a
-    hashTable with two keys "graphData" and "labels".
+-   LabeledGraph does not seem to be working in Graphs.m2 because it is
+    declared to be of type Graph, but it really is a hashTable with two
+    keys "graphData" and "labels" (Shaowei).
