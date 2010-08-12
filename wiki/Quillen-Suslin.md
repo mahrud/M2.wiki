@@ -86,8 +86,8 @@ Accomplished During Workshop
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that MU =
     (I \| 0).~~
 
-To Do List
-----------
+To Do List for after the Workshop
+---------------------------------
 
 -   **horrocksTheorem (Branden, Brett)** - Given a unimodular row f over
     R = (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and
