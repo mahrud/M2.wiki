@@ -119,6 +119,19 @@ To Do List
 -   **qsAlgorithmRow (Brett)** - Given a unimodular row f over
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that fU =
     (1 0 ... 0).
+-   **Input functions (all)** - Create functions to convert input to the
+    proper format; i.e. the map from F\_0 to P, where P is the
+    projective module. Place the functions in the input functions
+    portion of the main file.
+-   **Comments on Methods (all)**
+-   **Read Yengui (Brett)**
+-   **More examples (all)** - put the examples in the documentation and
+    also implement them as tests.
+-   **Find applications (all)**
+    -   Vector Bundles (Hiro)
+    -   Test if affine algebra is CM; if so compute a free basis over a
+        sop (Branden)
+    -   Signal processing (Brett)
 
 [Back to CC2010 main
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)

@@ -41,5 +41,13 @@ The Quillen-Suslin Theorem states that any projective module M over a polynomial
 *'''patchingStep (Brett)''' - Given a set of local solutions to the unimodular row problem, use the patching process described in the Logar-Sturmfels paper to patch them together for a solution over the original polynomial ring.
 *'''inductiveStep (Brett)''' - Reduce a unimodular row to a unimodular row involving one less variable.
 *'''qsAlgorithmRow (Brett)''' - Given a unimodular row f over k[x_1,...,x_n], find a square unimodular matrix U such that fU = (1 0 ... 0).
+*'''Input functions (all)''' - Create functions to convert input to the proper format; i.e. the map from F_0 to P, where P is the projective module.  Place the functions in the input functions portion of the main file.
+*'''Comments on Methods (all)'''
+*'''Read Yengui (Brett)'''
+*'''More examples (all)''' - put the examples in the documentation and also implement them as tests.
+*'''Find applications (all)'''
+**Vector Bundles (Hiro)
+**Test if affine algebra is CM; if so compute a free basis over a sop (Branden)
+**Signal processing (Brett)
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page Back to CC2010 main page]
