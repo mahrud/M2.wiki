@@ -48,6 +48,12 @@ Day 4
     conflict between adjacencyMatrix in Graphs and adjacencyMatrix in
     Posets.
 
+Day 5
+-----
+
+-   Added showTikZ function, which uses dot2tex to display TikZ (or pgf)
+    code for a graph.
+
 Questions
 ---------
 
