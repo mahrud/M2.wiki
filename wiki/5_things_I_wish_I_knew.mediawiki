@@ -49,6 +49,16 @@ sub( F, matrix \{\{0,1,1,0\}\}) -- evaluation
    x = for i from 0 to 10 list i;
 
 == Jason McCullough ==
+1. Use "any" and "all" to test if every (resp. at least one) condition in a list holds.
+
+2. comodule I is a quick way of defining (module ring I)/I
+
+3. set gbTrace = 1,2,3 to see how your Grobner basis calculation is going.
+
+4. When looking for a specific function, find a class of an input or output and look under the "Methods that use..." or "Methods that return..." sections of the documentation.
+
+5. Use "tex" and "texMath" to convert objects to tex format.
+
 == Dennis Moore ==
 
 When creating an ideal, if the arguments are passed as a string you can omit the * and ^ characters.  For example, ideal("x2,xy") instead of ideal(x^2,x*y).  When typing monomials with many variables, this becomes very useful.

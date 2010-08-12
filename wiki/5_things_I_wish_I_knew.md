@@ -116,6 +116,20 @@ Abraham Martin del Campo
 Jason McCullough
 ----------------
 
+1\. Use "any" and "all" to test if every (resp. at least one) condition
+in a list holds.
+
+2\. comodule I is a quick way of defining (module ring I)/I
+
+3\. set gbTrace = 1,2,3 to see how your Grobner basis calculation is
+going.
+
+4\. When looking for a specific function, find a class of an input or
+output and look under the "Methods that use..." or "Methods that
+return..." sections of the documentation.
+
+5\. Use "tex" and "texMath" to convert objects to tex format.
+
 Dennis Moore
 ------------
 
