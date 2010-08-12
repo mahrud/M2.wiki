@@ -53,6 +53,9 @@
 *Charley Crissman
 *Dave Swinarski
 
+==[[ConfBlocks]]==
+*Dave Swinarski
+
 ==[[Symmetric Functions]]==
 *Claudiu Raicu
 

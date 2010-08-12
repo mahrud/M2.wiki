@@ -85,6 +85,11 @@ layout: wiki
 -   Charley Crissman
 -   Dave Swinarski
 
+[ConfBlocks](/wiki/ConfBlocks "wikilink")
+-----------------------------------
+
+-   Dave Swinarski
+
 [Symmetric Functions](/wiki/Symmetric_Functions "wikilink")
 -----------------------------------------------------
 
