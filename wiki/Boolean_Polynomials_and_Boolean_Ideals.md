@@ -77,7 +77,7 @@ Run Time Results
 We have a 4\*4 sudoku which we use for benchmarking (with 0 clues). This
 system has 64 variables.
 
--   gbBoolean ~~10 seconds~~ 3.7 seconds!
+-   gbBoolean ~~10 seconds~~ ~~3.7 seconds!~~ 2.9 seconds
 -   same problem over QQ: 7 + 0 seconds for gRevLex, substituting into
     Lex, and gb Lex
 -   same problem over QQ: ran out of memory in Lex
