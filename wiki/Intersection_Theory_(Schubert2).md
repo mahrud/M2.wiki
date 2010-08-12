@@ -24,4 +24,4 @@ construct objects needed for various examples from that book. (**Chapter
 4 is done**)
 
 Note: changes have not yet been incorporated into the main Schubert2
-package
+package, but easily can be and will be ASAP.

@@ -9,4 +9,4 @@ Some specific goals:
 
 Charley is also working on a package of examples to accompany David Eisenbud's upcoming intersection theory book, so another goal is to construct objects needed for various examples from that book.  ('''Chapter 4 is done''')
 
-Note: changes have not yet been incorporated into the main Schubert2 package
+Note: changes have not yet been incorporated into the main Schubert2 package, but easily can be and will be ASAP.
