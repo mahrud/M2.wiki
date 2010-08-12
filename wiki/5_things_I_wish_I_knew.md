@@ -165,6 +165,11 @@ Sonja Petrovic
 Claudiu Raicu
 -------------
 
+-   To determine the index of an IndexedVariable, one can use the
+    command \`\`last":
+
+`    last s_{3,2} yields the list {3,2}`
+
 Eduardo Sáenz-de-Cabezón
 ------------------------
 
