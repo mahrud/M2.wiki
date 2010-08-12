@@ -153,6 +153,10 @@ Michael Stillman
 Branden Stone
 -------------
 
+-   How to comment out a block of code
+-   Debugging: For example, in emacs, when an error occurs you can goto
+    the error message and hit return to go to the error in your code.
+
 David Swinarski
 ---------------
 
