@@ -110,3 +110,9 @@ day 5
 -   LabeledGraph does not seem to be working in Graphs.m2 because it is
     declared to be of type Graph, but it really is a hashTable with two
     keys "graphData" and "labels" (Shaowei).
+
+<!-- -->
+
+-   Sonja: tired of documenting all these things. more then 1/2 of the
+    methods are documented. Luis has been reorganizing the code. I added
+    functionality and optional arguments for markovRing, etc.
