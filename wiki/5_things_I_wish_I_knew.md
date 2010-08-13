@@ -242,6 +242,10 @@ Claudiu Raicu
 
 `    last s_{3,2} yields the list {3,2}`
 
+-   A method defined for some class can be called on descendant classes.
+    So if one wants a single method to work for two classes A,B with a
+    common ancestor class C, it suffices to define that method for C.
+
 Eduardo Sáenz-de-Cabezón
 ------------------------
 
