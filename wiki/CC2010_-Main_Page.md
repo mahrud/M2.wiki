@@ -60,7 +60,7 @@ The participants
 -   [Lars Kastner](mailto:kastner@math.fu-berlin.de)
 -   [Anton Leykin](mailto:leykin@math.gatech.edu)
 -   [Shaowei Lin](mailto:shaowei@gmail.com)
--   [Samuel Lundqvist](mailto:samuel@math.su.se)
+-   [Samuel Lundqvist](http://www.math.su.se/~samuel)
 -   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
 -   [Jason McCullough](http://www.math.ucr.edu/~jmccullo)
 -   [Dennis Moore](mailto:dmoore@ms.uky.edu)
