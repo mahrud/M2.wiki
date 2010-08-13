@@ -44,13 +44,49 @@ Charley Crissman
 ----------------
 
 1.  **sub** is dangerous in that it performs unexpected coercions, e.g.
-    `sub((1/2)*x,x=>2)` returns 2, not 1. I wish I had known this
-    before, because I use sub all the time and now I'm afraid that many
-    of my computations may have been wrong.
+        sub((1/2)*x,x=>2)
+
+    returns 2, not 1. I wish I had known this before, because I use sub
+    all the time and now I'm afraid that many of my computations may
+    have been wrong.
+
 2.  Rings come with a special MutableHashTable called a CacheTable; if A
     is a ring, its CacheTable is stored at `A.cache`. This is where you
     should store objects that you want to attach to a ring for later
     use.
+3.  General beautification tips:
+    -   If you build a new class and want to hide its contents when you
+        print it, the following code will do the job:
+        :
+
+            hasAttribute = value Core#"private dictionary"#"hasAttribute"
+            :getAttribute = value Core#"private dictionary"#"getAttribute"
+            :ReverseDictionary = value Core#"private dictionary"#"ReverseDictionary"
+            :MyThing = new Type of MutableHashTable --your example class
+            :globalAssignment MyThing --this does the "contents hiding" for instances with names
+            :toString MyThing := net MyThing := X -> (--this part does "contents hiding" for instances without names
+            :     if hasAttribute(X,ReverseDictionary) then toString getAttribute(X,ReverseDictionary)
+            :     else "an example of one of my things")
+
+          
+        Now running the code:
+
+            A = new MyThing from {}
+
+        will yield:
+
+            o1: A
+
+            o1: MyThing
+
+    -   Suppose you also want to change the `o1: MyThing` to something
+        more descriptive. This will do the job:
+        :
+
+            MyThing#{Standard,AfterPrint} = X -> (
+            :     << endl;                             -- double space                                                                                                                                                 
+            :     << concatenate(interpreterDepth:"o") << lineNumber << " : "
+            :     << "one of my favorite things from " << MyThing.Source << " to " << MyThing.Target << endl;)
 
 Alex Diaz
 ---------
