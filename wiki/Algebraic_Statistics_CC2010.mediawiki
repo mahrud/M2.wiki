@@ -42,7 +42,7 @@ we were so busy working, i forgot to update all the documentation changes. [sonj
 *** "pathConnected(A,G)" which computes the vertices which can be reached from a vertex set A by directed paths within the directed graph G.
 *** "adjacencyHashTable" which creates a hash table instead of a matrix for the adjacency matrix, since the vertices may not be labeled by numbers.
 * Shaowei: Some issues with Graphs.m2 -
-** LabeledGraph does not seem to be working in Graphs.m2 because it is declared to be of type Graph, but it really is a hashTable with two keys "graphData" and "labels".
+** LabeledGraph does not seem to be working in Graphs.m2 because it is declared to be of type Graph, but it really is a hashTable with two keys "graphData" and "labels". Corrected this.
 ** SimpleGraph returns a Graph, but the edges do not repeat. I think it is better to return a Digraph. I took the liberty of correcting this, but I hope this does not conflict with any other packages.
 
 * Sonja: tired of documenting all these things. more then 1/2 of the methods are documented. Luis has been reorganizing the code. I added functionality and optional arguments for markovRing, etc.
