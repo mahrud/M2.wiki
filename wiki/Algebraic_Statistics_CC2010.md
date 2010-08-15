@@ -93,8 +93,22 @@ day 3
 day 4
 -----
 
-we were so busy working, i forgot to update all the documentation
-changes. \[sonja\]
+-   we were so busy working, i forgot to update all the documentation
+    changes. \[sonja\]
+-   Documentation for GraphicalModels.m2 continues. Also, we have
+    started to change the main
+
+functions so that the package can handle general input graphs with
+vertices labeled arbitrarily. \[Luis\]
+
+-   The main algebraic functions for Gaussian graphical models have been
+    implemented. That is, the creation of
+
+the ring and ideal corresponding to a SEM and also the main function to
+check parameter identification \[Shaowei and Alex\]
+
+-   The MixedGraph structure started being implemented in Graphs.m2 to
+    serve as the input structure for SEM.m2 \[Luis\]
 
 day 5
 -----

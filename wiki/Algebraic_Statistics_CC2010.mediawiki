@@ -32,7 +32,12 @@ For example, one subset of this group is likely to work on the GraphicalModels p
 
 == day 4==
 
-we were so busy working, i forgot to update all the documentation changes. [sonja]
+* we were so busy working, i forgot to update all the documentation changes. [sonja]
+* Documentation for GraphicalModels.m2 continues. Also, we have started to change the main 
+functions so that the package can handle general input graphs with vertices labeled arbitrarily. [Luis] 
+* The main algebraic functions for Gaussian graphical models have been implemented. That is, the creation of 
+the ring and ideal corresponding to a SEM and also the main function to check parameter identification [Shaowei and Alex]
+* The MixedGraph structure started being implemented in Graphs.m2 to serve as the input structure for SEM.m2 [Luis]
 
 == day 5==
 *Alex and Shaowei: We have been working on mixed graphs and structural equation modeling (SEM). The main work is converting Luis' Singular "Gaussian.lib" code to M2 code. The code is stored in SEM.m2, and will be merged with GraphicalModels.m2 when everything is ready.
