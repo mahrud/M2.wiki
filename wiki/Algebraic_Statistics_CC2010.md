@@ -221,7 +221,7 @@ After day 5
     -   All graph display functions
     -   Write functions to ease access to the parts of MixedGraph and
         then use this in other functions.
-    -   nondescendents
+    -   ---nondescendents
     -   parents
     -   neighbors
     -   nonneighbors
