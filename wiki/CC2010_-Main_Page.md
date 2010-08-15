@@ -61,7 +61,7 @@ The participants
 -   [Anton Leykin](mailto:leykin@math.gatech.edu)
 -   [Shaowei Lin](mailto:shaowei@gmail.com)
 -   [Samuel Lundqvist](http://www.math.su.se/~samuel)
--   [Abraham Martin del Campo](mailto:asanchez@math.tamu.edu)
+-   [Abraham Martin del Campo](http://www.math.tamu.edu/~asanchez)
 -   [Jason McCullough](http://www.math.ucr.edu/~jmccullo)
 -   [Dennis Moore](mailto:dmoore@ms.uky.edu)
 -   [Sonja Petrovic](http://www.math.uic.edu/~petrovic/)
