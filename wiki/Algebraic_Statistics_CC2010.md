@@ -188,3 +188,35 @@ After day 5
     the user is adviced to always use compatible labels, i.e., labels
     that M2 can compare and order. There were some alternative solutions
     but this seemed to be the better one.
+
+### Status of Graphs.m2 \[15.8.2010\]
+
+-   -   Completed:
+
+-   All types, Graph, Digraph, Bigraph, MixedGraph, LabeledGraph are
+    constructed to have a cache table. Functions making it easy to get
+    at the hashtable that is the actual graph are implemented. For
+    example, once G is constructed, use "graph G" to get at the hash
+    table that is the actual graph. I am hoping to change this to
+    "hashTable G" (for any number of reasons) but M2 won't let me do
+    this yet.
+
+<!-- -->
+
+-   edges, vertices, descendents, and children are all written to both
+    use the new type construction AND caches the information so that it
+    is only ever computed once. In fact, if you run descendents it will
+    fill out the children at the same time, so once this function is
+    run, children will have to be computed after that.
+
+<!-- -->
+
+-   "net" is written for all types and looks as desired (this dictates
+    what the graphs look like to the user). and toString is written for
+    all types, but I'm not entirely happy with it yet.
+
+<!-- -->
+
+-   -   Needs Work
+
+-   
