@@ -218,8 +218,10 @@ After day 5
     into the cache. The functions above serve as good examples. Working
     with MixedGraphs is a bit cumbersome and I'm going to talk with Mike
     and/or Dan about possible ways to do this more efficiently.
-    -   nondescendents
     -   All graph display functions
+    -   Write functions to ease access to the parts of MixedGraph and
+        then use this in other functions.
+    -   nondescendents
     -   parents
     -   neighbors
     -   nonneighbors
