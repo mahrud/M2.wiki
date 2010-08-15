@@ -54,7 +54,7 @@ day 1
     updated to be compatible with Graphs.m2.
 -   TO DO: go through GraphicalModels and figure out what works and what
     doesn't; if there are problems, most likely has to do with
-    compatibility with Grpahs.
+    compatibility with Graphs.
 -   Ultimately, have one GraphicalModels package, including a folder
     with different file for discrete, Gaussian ,etc.
 
