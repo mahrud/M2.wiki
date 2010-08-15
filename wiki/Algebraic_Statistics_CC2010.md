@@ -153,8 +153,6 @@ day 5
 After day 5
 -----------
 
-==
-
 -   Luis has been working alongside Amelia to define a proper type
     MixedGraph. This change and other changes done to Graphs.m2 will
     have an effect on the code written on SEM.m2. It will be the work of

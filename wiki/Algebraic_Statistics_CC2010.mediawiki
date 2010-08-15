@@ -55,7 +55,7 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 
 * Sonja: tired of documenting all these things. more then 1/2 of the methods are documented. Luis has been reorganizing the code. I added functionality and optional arguments for markovRing, etc.
 
-== After day 5 ====
+== After day 5 ==
 
 * Luis has been working alongside Amelia to define a proper type MixedGraph. This change and other changes done to Graphs.m2 will have an effect on the code written on SEM.m2. It will be the work of Shaowei and Alex to make their code compliant with these changes. 
 * Luis has finally finished the transition of Markov.m2 to GraphicalModels.m2 using the package Graphs.m2. This means that GraphicalModels.m2 has all the capabilities of Markov.M2 but it works in the general context of graphs with arbitrary labels. There is still some work to be done to complete the transition regarding the code for Gaussian Bayesian networks. But this will be done in a few stages since some of this code will be super seeded by the more general code contained in SEM.m2. Luis will be in charge of these changes until done. 
