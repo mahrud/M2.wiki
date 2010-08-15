@@ -219,12 +219,14 @@ After day 5
     with MixedGraphs is a bit cumbersome and I'm going to talk with Mike
     and/or Dan about possible ways to do this more efficiently.
     -   All graph display functions
-    -   Write functions to ease access to the parts of MixedGraph and
-        then use this in other functions.
-    -   ---nondescendents
-    -   parents
-    -   neighbors
-    -   nonneighbors
+    -   ~~Write functions to ease access to the parts of MixedGraph and
+        then use this in other functions.~~ Access to the Graph is
+        problematic due to choices made because hashTable does not work
+        as expected. See internal documentation.
+    -   ~~nondescendents~~ needs to be tested
+    -   ~~parents~~ needs to be tested
+    -   ~~neighbors~~ needs to be tested
+    -   ~~nonneighbors~~ needs to be tested
     -   foreFathers
     -   removeNodes,
     -   inducedSubgraph,

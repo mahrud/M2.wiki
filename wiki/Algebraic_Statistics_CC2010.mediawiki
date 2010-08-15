@@ -70,11 +70,11 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 
 *Needs Work: This is a list of functions that need to be updated to use the new construction of the graph types.  Note that for many functions this is simply a matter of adding in a line looking at "graph G", possibly also checking the cache and/or adding something into the cache.  The functions above serve as good examples. Working with MixedGraphs is a bit cumbersome and I'm going to talk with Mike and/or Dan about possible ways to do this more efficiently.  
 **All graph display functions 
-**Write functions to ease access to the parts of MixedGraph and then use this in other functions.
-**---nondescendents
-**parents
-**neighbors
-**nonneighbors
+**<del>Write functions to ease access to the parts of MixedGraph and then use this in other functions. </del>  Access to the Graph is problematic due to choices made because hashTable does not work as expected. See internal documentation.
+**<del>nondescendents</del> needs to be tested
+**<del>parents</del> needs to be tested
+**<del>neighbors</del> needs to be tested
+**<del>nonneighbors</del> needs to be tested
 **foreFathers
 **removeNodes, 
 **inducedSubgraph,
