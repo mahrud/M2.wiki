@@ -8,7 +8,7 @@ layout: wiki
 ---------------------------------------------------------------------
 
 -   Alex Diaz
--   Luis Garcia
+-   Luis Garcia-Puente
 -   Sonja Petrovic
 -   Amelia Taylor
 -   Shaowei Lin

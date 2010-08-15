@@ -1,6 +1,6 @@
 ==[[Algebraic Statistics CC2010]]==
 *Alex Diaz
-*Luis Garcia
+*Luis Garcia-Puente
 *Sonja Petrovic
 *Amelia Taylor
 *Shaowei Lin
