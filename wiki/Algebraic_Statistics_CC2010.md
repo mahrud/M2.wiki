@@ -191,32 +191,67 @@ After day 5
 
 ### Status of Graphs.m2 \[15.8.2010\]
 
--   -   Completed:
-
--   All types, Graph, Digraph, Bigraph, MixedGraph, LabeledGraph are
-    constructed to have a cache table. Functions making it easy to get
-    at the hashtable that is the actual graph are implemented. For
-    example, once G is constructed, use "graph G" to get at the hash
-    table that is the actual graph. I am hoping to change this to
-    "hashTable G" (for any number of reasons) but M2 won't let me do
-    this yet.
-
-<!-- -->
-
--   edges, vertices, descendents, and children are all written to both
-    use the new type construction AND caches the information so that it
-    is only ever computed once. In fact, if you run descendents it will
-    fill out the children at the same time, so once this function is
-    run, children will have to be computed after that.
-
-<!-- -->
-
--   "net" is written for all types and looks as desired (this dictates
-    what the graphs look like to the user). and toString is written for
-    all types, but I'm not entirely happy with it yet.
+-   Completed:
+    -   All types, Graph, Digraph, Bigraph, MixedGraph, LabeledGraph are
+        constructed to have a cache table. Functions making it easy to
+        get at the hashtable that is the actual graph are implemented.
+        For example, once G is constructed, use "graph G" to get at the
+        hash table that is the actual graph. I am hoping to change this
+        to "hashTable G" (for any number of reasons) but M2 won't let me
+        do this yet.
+    -   simpleGraph, edges, vertices, descendents, and children are all
+        written to both use the new type construction AND caches the
+        information so that it is only ever computed once. In fact, if
+        you run descendents it will fill out the children at the same
+        time, so once this function is run, children will have to be
+        computed after that.
+    -   "net" is written for all types and looks as desired (this
+        dictates what the graphs look like to the user). and toString is
+        written for all types, but I'm not entirely happy with it yet.
 
 <!-- -->
 
--   -   Needs Work
+-   Needs Work: This is a list of functions that need to be updated to
+    use the new construction of the graph types. Note that for many
+    functions this is simply a matter of adding in a line looking at
+    "graph G", possibly also checking the cache and/or adding something
+    into the cache. The functions above serve as good examples. Working
+    with MixedGraphs is a bit cumbersome and I'm going to talk with Mike
+    and/or Dan about possible ways to do this more efficiently.
+    -   nondescendents
+    -   All graph display functions
+    -   parents
+    -   neighbors
+    -   nonneighbors
+    -   foreFathers
+    -   removeNodes,
+    -   inducedSubgraph,
+    -   completeGraph,
+    -   cycleGraph,
+    -   SortedDigraph,
+    -   topSort,
+    -   DFS,
+    -   isCyclic,
+    -   adjacencyMatrix,
+    -   degreeMatrix,
+    -   laplacianMatrix,
+    -   incidenceMatrix,
+    -   pathConnected,
+    -   adjacencyHashTable
+    -   All of GraphicalModels.m2
+    -   All of SEM.m2
 
--   
+<!-- -->
+
+-   Tests and Documentation
+    -   Documentation: We still have A LOT to do with this. However,
+        since many functions are simply written for many different types
+        and this generates lots of nodes, there are good ways to do this
+        efficiently. When I looked at Graphs.m2 it was not using
+        SimpleDoc quite the way it was meant to be used, particularly in
+        this regard. I have fixed many of the existing nodes to be good
+        examples. In particular, mixedGraph is a good example of how to
+        efficiently write documentation nodes. Please follow this model
+        (we may or may not agree on what is said, I am only stating that
+        the M2 syntax is a good model).
+    -   I made a few tests, but have many many more to make still.
