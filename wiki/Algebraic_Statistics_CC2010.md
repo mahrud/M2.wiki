@@ -77,7 +77,22 @@ day 2
 day 3
 -----
 
--   Documentation issues started to be resolved for GraphicalModels.m2
+-   Documentation issues started to be resolved for GraphicalModels.m2.
+    Sonja in charge of this.
+-   A lot of work is being done on the Gaussian graphical models part.
+    Currently it sits in SEM.m2 (structural equation models), but it
+    will be moved to
+
+GraphicalModels.m2 at the end.
+
+-   GraphicalModels has code to work on Gaussian Bayesian networks, but
+    SEM.m2 extends this to work for general Gaussian graphical models
+    which are models based on graphs with directed and bidirected edges.
+    Bidirected edges in this context play a different role than
+    undirected edges. This is work of Shaowei, Alex and Luis.
+
+GraphicalModels.m2 continues its transition to be compliant with the new
+Graphs package. Luis in charge of this.
 
 day 4
 -----
