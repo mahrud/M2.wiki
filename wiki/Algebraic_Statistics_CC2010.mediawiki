@@ -69,7 +69,7 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 **"net" is written for all types and looks as desired (this dictates what the graphs look like to the user).  and toString is written for all types, but I'm not entirely happy with it yet.  
 
 *Needs Work: This is a list of functions that need to be updated to use the new construction of the graph types.  Note that for many functions this is simply a matter of adding in a line looking at "graph G", possibly also checking the cache and/or adding something into the cache.  The functions above serve as good examples. Working with MixedGraphs is a bit cumbersome and I'm going to talk with Mike and/or Dan about possible ways to do this more efficiently.  
-**All graph display functions 
+**<del>All graph display functions </del> someone besides me needs to test these!
 **<del>Write functions to ease access to the parts of MixedGraph and then use this in other functions. </del>  Access to the Graph is problematic due to choices made because hashTable does not work as expected. See internal documentation.
 **<del>nondescendents</del> 
 **<del>parents</del> 

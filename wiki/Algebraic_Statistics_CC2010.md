@@ -218,7 +218,8 @@ After day 5
     into the cache. The functions above serve as good examples. Working
     with MixedGraphs is a bit cumbersome and I'm going to talk with Mike
     and/or Dan about possible ways to do this more efficiently.
-    -   All graph display functions
+    -   ~~All graph display functions~~ someone besides me needs to test
+        these!
     -   ~~Write functions to ease access to the parts of MixedGraph and
         then use this in other functions.~~ Access to the Graph is
         problematic due to choices made because hashTable does not work
