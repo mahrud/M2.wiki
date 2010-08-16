@@ -190,6 +190,11 @@ Anton Leykin
 Shaowei Lin
 -----------
 
+-   If you load a package again, the types in the package get
+    "re-declared" and are technically different from the types declared
+    the first time the package was loaded! For example, if you run the
+    following code, you get
+
 Samuel Lundqvist
 ----------------
 
