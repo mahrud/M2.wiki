@@ -223,11 +223,11 @@ After day 5
         then use this in other functions.~~ Access to the Graph is
         problematic due to choices made because hashTable does not work
         as expected. See internal documentation.
-    -   ~~nondescendents~~ needs to be tested
-    -   ~~parents~~ needs to be tested
-    -   ~~neighbors~~ needs to be tested
-    -   ~~nonneighbors~~ needs to be tested
-    -   foreFathers
+    -   ~~nondescendents~~
+    -   ~~parents~~
+    -   ~~neighbors~~
+    -   ~~nonneighbors~~
+    -   ~~foreFathers~~
     -   removeNodes,
     -   inducedSubgraph,
     -   completeGraph,
