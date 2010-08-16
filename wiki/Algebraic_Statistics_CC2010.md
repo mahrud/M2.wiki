@@ -233,7 +233,9 @@ After day 5
     -   inducedSubgraph,
     -   completeGraph,
     -   cycleGraph,
-    -   SortedDigraph,
+    -   SortedDigraph --- should this be a new type or should this
+        information be in the cache? If it is a new type, still, what
+        should be in the cache and what not?
     -   topSort,
     -   DFS,
     -   isCyclic,
