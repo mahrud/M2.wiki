@@ -99,7 +99,39 @@ sub( F, matrix \{\{0,1,1,0\}\}) -- evaluation
 
 == Shaowei Lin ==
 
-* If you load a package again, the types in the package get "re-declared" and are technically different from the types declared the first time the package was loaded! For example, if you run the following code, you get
+* If you load a package again, the types in the package get "re-declared" and are technically different from the types declared the first time the package was loaded! The following code demonstrates this phenomenon. Bugs created by this technical detail can be hard to detect!
+
+ i1 :   loadPackage "Graphs";
+ i2 :   g := graph {{1,2},{3,4}};
+ i3 :   loadPackage "Graphs";
+ i4 :   class g
+ o4 = Graph
+ o4 : Type
+ i5 :   instance(g, Graph)
+ o5 = false
+ i6 :   g := graph {{1,2},{3,4}};
+ stdio:6:3:(3):[0]: warning: local declaration of g shields variable with same name
+ i7 :   class g
+ o7 = Graph
+ o7 : Type
+ i8 :   instance(g, Graph)
+ o8 = true
+
+* Creating a ring from a list of variables: the variables in the new ring are technically different from the variables in the list! In the example below, while "a" is recognized to be a variable of the ring R in i3, it is not recognized as a variable of R in i4. We need to re-declare the list of variables in i5 so that the right behavior is achieved in i6. Does anyone know a cleaner solution to this problem?
+
+ i1 : varList := {a,b,c};
+ i2 : R := QQ[varList];
+ i3 : I := ideal(a)
+ o3 = ideal(a)
+ o3 : Ideal of QQ[a, b, c]
+ i4 : J := ideal(varList#0)
+ stdio:4:6:(3):[0]: error: no method found for applying ideal to:
+      argument   :  a (of class Symbol)
+ i5 : varList = {a,b,c};
+ i6 : J := ideal(varList#0)
+ stdio:6:1:(3):[0]: warning: local declaration of J shields variable with same name
+ o6 = ideal(a)
+ o6 : Ideal of QQ[a, b, c]
 
 == Samuel Lundqvist ==
 == Abraham Martin del Campo ==
