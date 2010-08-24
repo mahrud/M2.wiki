@@ -167,6 +167,7 @@ Also, going the other direction, if I is an ideal, I_* returns the generators of
 * A method defined for some class can be called on descendant classes. So if one wants a single method to work for two classes A,B with a common ancestor class C, it suffices to define that method for C.
 
 == Eduardo Sáenz-de-Cabezón ==
+* The use of "code" to display the actual code of a function.
 == Jessica Sidman ==
 *To format output for cutting and pasting, use "toString".
 

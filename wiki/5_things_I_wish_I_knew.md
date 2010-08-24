@@ -293,6 +293,8 @@ Claudiu Raicu
 Eduardo Sáenz-de-Cabezón
 ------------------------
 
+-   The use of "code" to display the actual code of a function.
+
 Jessica Sidman
 --------------
 
