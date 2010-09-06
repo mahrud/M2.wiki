@@ -92,12 +92,12 @@ To Do List for after the Workshop
     (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and Suslin's
     Lemma to find a unimodular matrix U over R such that fU = (1 0 ...
     0).
-    -   Status: Done.
+    -   **Status: Done.**
 -   **suslinLemma (Branden, Brett)** - Given a commutative ring R and
     polynomials f,g in B\[y\] with f(y) monic, deg(f) = s, deg(g) \<=
     s-1, and one of the coefficients of g a unit in B, find a polynomial
     in the ideal (f,g) whose leading coefficient is 1.
-    -   Status: Done.
+    -   **Status: Done.**
 -   **maximalIdealContaining (Hiro, Branden)** - Given an ideal I of A =
     R\[x\_1,...,x\_n\] with R a PID, find a maximal ideal of A
     containing I.
@@ -115,7 +115,7 @@ To Do List for after the Workshop
     row problem, use the patching process described in the
     Logar-Sturmfels paper to patch them together for a solution over the
     original polynomial ring.
-    -   Status: Done.
+    -   **Status: Done.**
 -   **inductiveStep (Brett)** - Reduce a unimodular row to a unimodular
     row involving one less variable.
 -   **qsAlgorithmRow (Brett)** - Given a unimodular row f over
