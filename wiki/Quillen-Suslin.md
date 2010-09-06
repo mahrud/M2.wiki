@@ -88,10 +88,10 @@ Accomplished During Workshop
 To Do List for after the Workshop
 ---------------------------------
 
--   **horrocksTheorem (Branden, Brett)** - Given a unimodular row f over
-    R = (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and
-    Suslin's Lemma to find a unimodular matrix U over R such that fU =
-    (1 0 ... 0).
+-   **horrocks (Branden, Brett)** - Given a unimodular row f over R =
+    (k\[x\_1,...x\_n\]\_m)\[t\], use an inductive process and Suslin's
+    Lemma to find a unimodular matrix U over R such that fU = (1 0 ...
+    0).
 -   **suslinLemma (Branden, Brett)** - Given a commutative ring R and
     polynomials f,g in B\[y\] with f(y) monic, deg(f) = s, deg(g) \<=
     s-1, and one of the coefficients of g a unit in B, find a polynomial
@@ -109,8 +109,8 @@ To Do List for after the Workshop
         complicated over fields that are not algebraically closed, and
         even more complicated over Z. See the first section of A.
         Fabianska's dissertation.
--   **patchingStep (Brett)** - Given a set of local solutions to the
-    unimodular row problem, use the patching process described in the
+-   **patch (Brett)** - Given a set of local solutions to the unimodular
+    row problem, use the patching process described in the
     Logar-Sturmfels paper to patch them together for a solution over the
     original polynomial ring.
 -   **inductiveStep (Brett)** - Reduce a unimodular row to a unimodular
