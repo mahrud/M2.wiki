@@ -290,7 +290,8 @@ After day 5
         -   i think there is a bug in "nonneighbors" (compare with
             "neighbors")
         -   we need to correct the errors Dan sent us about local
-            variables in Graphs.m2
+            variables in Graphs.m2. i corrected the one on "G1" but i
+            don't know what's wrong with the rest.
         -   what does the following code in Graphs.m2 do?
 
 `  expression Graph := (I) -> new FunctionApplication from { graph,`  
