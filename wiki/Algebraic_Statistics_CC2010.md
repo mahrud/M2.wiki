@@ -287,8 +287,8 @@ After day 5
     -   Comments
         -   i think "edges(Graph)" should return list of sets {A,B}, not
             list of lists {A,B}, because we want {A,B}=={B,A}
-        -   i think there is a bug in nonneighbors (compare with
-            neighbors)
+        -   i think there is a bug in "nonneighbors" (compare with
+            "neighbors")
         -   we need to correct the errors Dan sent us about local
             variables in Graphs.m2
         -   what does the following code in Graphs.m2 do?
