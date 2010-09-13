@@ -111,6 +111,7 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 ***added comments to code in the constructors
 ***changed all "class g === Graph" to "instance(g,Graph)", because in future, we want the same code to work with subclasses of Graph!
 **Comments
+***it seems to me that rather than let Graph and Bigraph be subclasses of Digraph, we should have a generic GraphType, and Digraph, Graph and Bigraph should be subclasses of GraphType. This is because in applications, it is hard to check if the input graph is really a directed graph, or just a Graph or Bigraph that happens to be a Digraph. We could just add a check that the graph is not a Graph or Bigraph, but this becomes bad later when other users start creating subclasses of Digraph in their applications.
 ***i think "edges(Graph)" should return list of sets {A,B}, not list of lists {A,B}, because we want {A,B}=={B,A}
 ***i think there is a bug in "nonneighbors" (compare with "neighbors")
 ***we need to correct the errors Dan sent us about local variables in Graphs.m2. i corrected the one on "G1" but i don't know what's wrong with the rest.
