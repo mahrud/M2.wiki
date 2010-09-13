@@ -243,8 +243,9 @@ After day 5
     -   degreeMatrix,
     -   laplacianMatrix,
     -   incidenceMatrix,
-    -   pathConnected,
-    -   adjacencyHashTable
+    -   floydWarshall
+    -   ~~reachable~~
+    -   ~~adjacencyHashTable~~
     -   All of GraphicalModels.m2
     -   All of SEM.m2
 
@@ -262,3 +263,38 @@ After day 5
         (we may or may not agree on what is said, I am only stating that
         the M2 syntax is a good model).
     -   I made a few tests, but have many many more to make still.
+
+<!-- -->
+
+-   Update on Graph.m2 (Shaowei, 13 Sep 2010)
+    -   Changes
+        -   removed "adjacencyHashTable"
+        -   renamed "pathConnected" as "reachable", corrected it to work
+            with new cache structure
+        -   documentation for "reachable"
+        -   made Bigraph a new type of Digraph (just like Graph)
+        -   "graph(HashTable)" constructor: it now accounts for
+            Singletons
+        -   "labeledGraph" constructor: corrected it to work with new
+            cache structure
+        -   "adjacencyMatrix": corrected it to work with new cache
+            structure
+        -   cosmetic changes to "completeGraph" and "cycleGraph"
+        -   added comments to code in the constructors
+        -   changed all "class g === Graph" to "instance(g,Graph)",
+            because in future, we want the same code to work with
+            subclasses of Graph!
+    -   Comments
+        -   i think "edges(Graph)" should return list of sets {A,B}, not
+            list of lists {A,B}, because we want {A,B}=={B,A}
+        -   i think there is a bug in nonneighbors (compare with
+            neighbors)
+        -   we need to correct the errors Dan sent us about local
+            variables in Graphs.m2
+        -   what does the following code in Graphs.m2 do?
+
+`  expression Graph := (I) -> new FunctionApplication from { graph,`  
+`  unsequence apply(toSequence edges I, expression) }`
+
+`  net Ideal := (I) -> net expression I`  
+`  toString Ideal := toExternalString Ideal := (I) -> toString expression I`

@@ -88,11 +88,36 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 **degreeMatrix,
 **laplacianMatrix,
 **incidenceMatrix,
-**pathConnected,
-**adjacencyHashTable
+**floydWarshall
+**<del>reachable</del>
+**<del>adjacencyHashTable</del>
 **All of GraphicalModels.m2
 **All of SEM.m2
 
 * Tests and Documentation
 **Documentation: We still have A LOT to do with this.  However, since many functions are simply written for many different types and this generates lots of nodes, there are good ways to do this efficiently.  When I looked at Graphs.m2 it was not using SimpleDoc quite the way it was meant to be used, particularly in this regard.  I have fixed many of the existing nodes to be good examples.  In particular, mixedGraph is a good example of how to efficiently write documentation nodes. Please follow this model (we may or may not agree on what is said, I am only stating that the M2 syntax is a good model). 
 **I made a few tests, but have many many more to make still.
+
+* Update on Graph.m2 (Shaowei, 13 Sep 2010)
+**Changes
+***removed "adjacencyHashTable"
+***renamed "pathConnected" as "reachable", corrected it to work with new cache structure
+***documentation for "reachable"
+***made Bigraph a new type of Digraph (just like Graph)
+***"graph(HashTable)" constructor: it now accounts for Singletons
+***"labeledGraph" constructor: corrected it to work with new cache structure
+***"adjacencyMatrix": corrected it to work with new cache structure
+***cosmetic changes to "completeGraph" and "cycleGraph"
+***added comments to code in the constructors
+***changed all "class g === Graph" to "instance(g,Graph)", because in future, we want the same code to work with subclasses of Graph!
+**Comments
+***i think "edges(Graph)" should return list of sets {A,B}, not list of lists {A,B}, because we want {A,B}=={B,A}
+***i think there is a bug in nonneighbors (compare with neighbors)
+***we need to correct the errors Dan sent us about local variables in Graphs.m2
+***what does the following code in Graphs.m2 do?
+
+   expression Graph := (I) -> new FunctionApplication from { graph,
+   unsequence apply(toSequence edges I, expression) }
+
+   net Ideal := (I) -> net expression I
+   toString Ideal := toExternalString Ideal := (I) -> toString expression I
