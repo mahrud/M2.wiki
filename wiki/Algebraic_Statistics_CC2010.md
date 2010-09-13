@@ -308,3 +308,10 @@ After day 5
 
 `  net Ideal := (I) -> net expression I`  
 `  toString Ideal := toExternalString Ideal := (I) -> toString expression I`
+
+-   -   \[dan\] These two lines should be removed, because they affect
+        only how ideals are printed, which is the responsibility of the
+        core of Macaulay2:
+
+`  net Ideal := (I) -> net expression I`  
+`  toString Ideal := toExternalString Ideal := (I) -> toString expression I`
