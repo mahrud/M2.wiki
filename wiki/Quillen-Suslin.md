@@ -116,8 +116,6 @@ To Do List for after the Workshop
     Logar-Sturmfels paper to patch them together for a solution over the
     original polynomial ring.
     -   **Status: Done.**
--   **inductiveStep (Brett)** - Reduce a unimodular row to a unimodular
-    row involving one less variable.
 -   **qsAlgorithmRow (Brett)** - Given a unimodular row f over
     k\[x\_1,...,x\_n\], find a square unimodular matrix U such that fU =
     (1 0 ... 0).
