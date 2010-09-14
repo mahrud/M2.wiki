@@ -20,4 +20,5 @@ Please be as detailed as you wish, including sample input and expected output fo
 
 == People ==
 
-[http://www.math.vt.edu/people/fhinkel/ Franziska Hinkelmann]
+[http://www.math.vt.edu/people/fhinkel/ Franziska Hinkelmann],
+[http://www.math.uic.edu/~petrovic/ Sonja Petrovic]

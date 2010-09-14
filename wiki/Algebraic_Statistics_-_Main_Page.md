@@ -42,4 +42,5 @@ output format
 People
 ------
 
-[Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
+[Franziska Hinkelmann](http://www.math.vt.edu/people/fhinkel/), [Sonja
+Petrovic](http://www.math.uic.edu/~petrovic/)
