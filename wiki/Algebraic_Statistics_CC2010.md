@@ -318,3 +318,10 @@ After day 5
 
 `  net Ideal := (I) -> net expression I`  
 `  toString Ideal := toExternalString Ideal := (I) -> toString expression I`
+
+### Status of GraphicalModels.m2
+
+-   \[Shaowei, 9/14\] I was getting some weird behavior from the
+    "getPositionOfKeys" function. It does not return the position in
+    lexicographic order (i.e. 4 could come before 1), so I added "sort"
+    to the keys. hope this does not affect anything else much.
