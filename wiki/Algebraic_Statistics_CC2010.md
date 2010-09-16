@@ -363,3 +363,11 @@ After day 5
     take out the "sort" from the "getPositionOfKeys" function -- I do
     not understand why, Shaowei, but we can fix this over the next few
     days. If I kept "sort" there, I got errors that I do not understand.
+-   \[Sonja 9/17\] Status of documentation nodes for GraphicalModels.m2:
+    -   revision needed for "GraphicalModels" - the main documentation
+        node!
+    -   unfinished (needs description only and a meaningful example; doc
+        node already exists): marginMap, hideMap.
+    -   nonexistent (in addition to the above list): gaussIdeal,
+        gaussMatrices, markovIdeal, markovMatrices. (Currently working
+        on this.)
