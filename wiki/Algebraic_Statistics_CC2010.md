@@ -357,4 +357,11 @@ After day 5
     -   trekIdeal
 -   \[Sonja 9/16\] Fixed pairMarkovStmts and localMarkovStmts to make
     them compatible with Graphs.m2. bayesBall is not working, thus
-    globalMarkovStmts isn't either.
+    globalMarkovStmts isn't either. In order to be able to succesfully
+    install the package, I commented out the examples in the
+    documentation that call for globalMarkovStmts.
+
+In addition, I had to take out the "sort" from the "getPositionOfKeys"
+function -- I do not understand why, Shaowei, but we can fix this over
+the next few days. If I kept "sort" there, I got errors that I do not
+understand.
