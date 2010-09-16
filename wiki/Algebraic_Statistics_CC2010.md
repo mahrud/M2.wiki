@@ -347,3 +347,5 @@ After day 5
     -   identify
     -   trekSeparation
     -   trekIdeal
+-   \[Sonja 9/16\] Fixed pairMarkovStmts and localMarkovStmts to make
+    them compatible with Graphs.m2.

@@ -141,3 +141,4 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 ** identify
 ** trekSeparation
 ** trekIdeal
+*[Sonja 9/16] Fixed pairMarkovStmts and localMarkovStmts to make them compatible with Graphs.m2.
