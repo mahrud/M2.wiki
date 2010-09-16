@@ -338,7 +338,7 @@ After day 5
     referring to the variables, and when referring to the covariance
     matrix.
 -   \[Shaowei 9/15\] I have added SEM to GraphicalModels, so I will
-    delete the SEM file. We still need documentation for:
+    delete the SEM file. We still need documentation and tests for:
     -   paramRing
     -   covMatrix
     -   diMatrix
