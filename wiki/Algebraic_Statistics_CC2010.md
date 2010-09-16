@@ -329,6 +329,14 @@ After day 5
     "getPositionOfKeys" function. It does not return the position in
     lexicographic order (i.e. 4 could come before 1), so I added "sort"
     to the keys. hope this does not affect anything else much.
+    -   -   \[Sonja\] This should be tested on the functions that call
+            getPositionOfKeys. I think they we added the function and
+            did \*not\* sort the keys because we let Macaulay2 keep
+            whatever ordering it had assigned to the keys the first time
+            the hashtable was created. Have you tried to run gaussMinors
+            to see if the output changes compared to the old version of
+            the function?
+
 -   \[Shaowei 9/15\] I changed "gaussRing" to work with the new cache
     structure for graphs, Also, it now only returns variables in the
     SYMMETRIC matrix, i.e. s\_(i,j) for i\<j where "\<" is the
