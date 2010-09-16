@@ -319,6 +319,9 @@ After day 5
 `  net Ideal := (I) -> net expression I`  
 `  toString Ideal := toExternalString Ideal := (I) -> toString expression I`
 
+-   \[Shaowei 9/15\] "edges(Bigraph)" now returns a list of sets, not a
+    list of lists.
+
 ### Status of GraphicalModels.m2
 
 -   \[Shaowei, 9/14\] I was getting some weird behavior from the
