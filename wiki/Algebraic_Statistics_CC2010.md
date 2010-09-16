@@ -339,8 +339,9 @@ After day 5
         -   \[Sonja 9/17\] One of the uses of getPositionOfKeys is
             inside gaussIdeal; there the code had to be modified to call
             getPositionOfKeys for "graph G", not "G". This is also the
-            case for gaussMatrices. It could be the case for some other
-            functions as well, but I have not discovered this yet.
+            case for gaussMatrices; markovIdeal; markovMatrices. It
+            could be the case for some other functions as well, but I
+            have not discovered this yet.
 
 -   \[Shaowei 9/15\] I changed "gaussRing" to work with the new cache
     structure for graphs, Also, it now only returns variables in the
@@ -371,16 +372,21 @@ After day 5
 -   \[Sonja 9/17\] Status of documentation nodes for GraphicalModels.m2:
     -   revision needed for "GraphicalModels" - the main documentation
         node!
-    -   unfinished (needs description only and a meaningful example; doc
-        node already exists):
-        -   marginMap
-        -   hideMap.
-    -   nonexistent (in addition to the above list):
+    -   nonexistent prior to 9/17 (in addition to the above list posted
+        by Shaowei):
         -   ~~gaussIdeal~~
         -   ~~gaussMatrices~~
-        -   markovIdeal
-        -   markovMatrices.
+        -   ~~markovIdeal~~
+        -   ~~markovMatrices~~
     -   nodes with example code lines that are waiting to be uncommented
         until globalMarkovStmts is fixed:
         -   GraphicalModels
         -   gaussIdeal
+    -   unfinished (needs description only and a meaningful example; doc
+        node already exists):
+        -   marginMap
+        -   hideMap.
+        -   markovIdeal --TO DO: need to insert definition of this ideal
+            inside description
+        -   markovMatrices --TO DO: need to insert precise definition of
+            these matrices inside description
