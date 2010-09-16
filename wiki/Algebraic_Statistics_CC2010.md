@@ -338,9 +338,9 @@ After day 5
             the function? (see my note below for 9/16).
         -   \[Sonja 9/17\] One of the uses of getPositionOfKeys is
             inside gaussIdeal; there the code had to be modified to call
-            getPositionOfKeys for "graph G", not "G". This could be the
-            case for some other functions, but I have not discovered
-            this yet.
+            getPositionOfKeys for "graph G", not "G". This is also the
+            case for gaussMatrices. It could be the case for some other
+            functions as well, but I have not discovered this yet.
 
 -   \[Shaowei 9/15\] I changed "gaussRing" to work with the new cache
     structure for graphs, Also, it now only returns variables in the
@@ -377,7 +377,7 @@ After day 5
         -   hideMap.
     -   nonexistent (in addition to the above list):
         -   ~~gaussIdeal~~
-        -   gaussMatrices
+        -   ~~gaussMatrices~~
         -   markovIdeal
         -   markovMatrices.
     -   nodes with example code lines that are waiting to be uncommented
