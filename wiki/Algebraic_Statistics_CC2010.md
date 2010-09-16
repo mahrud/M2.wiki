@@ -325,3 +325,12 @@ After day 5
     "getPositionOfKeys" function. It does not return the position in
     lexicographic order (i.e. 4 could come before 1), so I added "sort"
     to the keys. hope this does not affect anything else much.
+-   \[Shaowei, 9/15\] I have added SEM to GraphicalModels, so I will
+    delete the SEM file. We still need documentation for:
+    -   paramRing
+    -   covMatrix
+    -   diMatrix
+    -   biMatrix
+    -   identify
+    -   trekSeparation
+    -   trekIdeal
