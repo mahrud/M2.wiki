@@ -371,3 +371,5 @@ After day 5
     -   nonexistent (in addition to the above list): gaussIdeal,
         gaussMatrices, markovIdeal, markovMatrices. (Currently working
         on this.)
+    -   nodes with example code lines that are waiting to be uncommented
+        until globalMarkovStmts is fixed: GraphicalModels, gaussIdeal,

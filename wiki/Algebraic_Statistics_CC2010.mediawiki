@@ -147,3 +147,4 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 ** revision needed for "GraphicalModels" - the main documentation node!
 ** unfinished (needs description only and a meaningful example; doc node already exists): marginMap, hideMap.
 ** nonexistent (in addition to the above list): gaussIdeal, gaussMatrices, markovIdeal, markovMatrices. (Currently working on this.)
+** nodes with example code lines that are waiting to be uncommented until globalMarkovStmts is fixed: GraphicalModels, gaussIdeal,
