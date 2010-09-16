@@ -268,7 +268,7 @@ After day 5
 
 -   Update on Graph.m2 (Shaowei, 13 Sep 2010)
     -   Changes
-        -   used "Graphs","Digraphs","Bigraphs" as keys in MixedGraph
+        -   used "Graph","Digraph","Bigraph" as keys in MixedGraph
             instead of "class g","class d","class b"
         -   removed "adjacencyHashTable", because i rewrote my code for
             another function so that it is not used
