@@ -359,8 +359,10 @@ After day 5
     -   diMatrix
     -   biMatrix
     -   identify
-    -   trekSeparation
-    -   trekIdeal
+    -   ~~trekSeparation~~ \[node created by Sonja 9/17\]
+    -   ~~trekIdeal~~ \[node created by Sonja 9/17\]
+        -   Note that none of these functions had a typical output value
+            specified!! I updated this for each of them. \[Sonja, 9/17\]
 -   \[Sonja 9/16\] Fixed pairMarkovStmts and localMarkovStmts to make
     them compatible with Graphs.m2. bayesBall is not working, thus
     globalMarkovStmts isn't either. In order to be able to succesfully
@@ -374,19 +376,26 @@ After day 5
         node!
     -   nonexistent prior to 9/17 (in addition to the above list posted
         by Shaowei):
-        -   ~~gaussIdeal~~
-        -   ~~gaussMatrices~~
-        -   ~~markovIdeal~~
-        -   ~~markovMatrices~~
+        -   ~~gaussIdeal~~\[node created by Sonja 9/17\]
+        -   ~~gaussMatrices~~\[node created by Sonja 9/17\]
+        -   ~~markovIdeal~~ \[node created by Sonja 9/17\]
+        -   ~~markovMatrices~~ \[node created by Sonja 9/17\]
+        -   ~~VariableNameBigraph~~ \[node created by Sonja 9/17\]
+        -   ~~VariableNameDigraph~~ \[node created by Sonja 9/17\]
+        -   ~~VariableNameCovariance~~ \[node created by Sonja 9/17\]
     -   nodes with example code lines that are waiting to be uncommented
         until globalMarkovStmts is fixed:
         -   GraphicalModels
         -   gaussIdeal
     -   unfinished (needs description only and a meaningful example; doc
         node already exists):
-        -   marginMap
-        -   hideMap.
+        -   marginMap --TO DO: definition missing.
+        -   hideMap --TO DO: definition missing.
         -   markovIdeal --TO DO: need to insert definition of this ideal
             inside description
         -   markovMatrices --TO DO: need to insert precise definition of
             these matrices inside description
+        -   trekIdeal --doc node exists. TO DO: insert the definition
+            and an example
+        -   trekSeparation --doc node exists. TO DO: insert the
+            definition and an example
