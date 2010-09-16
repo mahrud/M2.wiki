@@ -131,8 +131,9 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 *[Shaowei 9/15] "edges(Bigraph)" now returns a list of sets, not a list of lists.
 
 === Status of GraphicalModels.m2 ===
-*[Shaowei, 9/14] I was getting some weird behavior from the "getPositionOfKeys" function. It does not return the position in lexicographic order (i.e. 4 could come before 1), so I added "sort" to the keys. hope this does not affect anything else much.
-*[Shaowei, 9/15] I have added SEM to GraphicalModels, so I will delete the SEM file. We still need documentation for:
+*[Shaowei 9/14] I was getting some weird behavior from the "getPositionOfKeys" function. It does not return the position in lexicographic order (i.e. 4 could come before 1), so I added "sort" to the keys. hope this does not affect anything else much.
+*[Shaowei 9/15] I changed "gaussRing" to work with the new cache structure for graphs, Also, it now only returns variables in the SYMMETRIC matrix, i.e. s_(i,j) for i<j where "<" is the lexicographic ordering on the graph nodes. I hope this change does not break anything in GraphicalModels. In general, we need to be careful that we are using the lexicographic ordering on the graph nodes in the other functions in GraphicalModels, especially when referring to the variables, and when referring to the covariance matrix.
+*[Shaowei 9/15] I have added SEM to GraphicalModels, so I will delete the SEM file. We still need documentation for:
 ** paramRing
 ** covMatrix
 ** diMatrix
