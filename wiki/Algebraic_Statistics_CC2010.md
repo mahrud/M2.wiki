@@ -368,8 +368,7 @@ After day 5
         node!
     -   unfinished (needs description only and a meaningful example; doc
         node already exists): marginMap, hideMap.
-    -   nonexistent (in addition to the above list): gaussIdeal,
-        gaussMatrices, markovIdeal, markovMatrices. (Currently working
-        on this.)
+    -   nonexistent (in addition to the above list): ~~gaussIdeal~~,
+        gaussMatrices, markovIdeal, markovMatrices.
     -   nodes with example code lines that are waiting to be uncommented
         until globalMarkovStmts is fixed: GraphicalModels, gaussIdeal,
