@@ -335,7 +335,7 @@ After day 5
             whatever ordering it had assigned to the keys the first time
             the hashtable was created. Have you tried to run gaussMinors
             to see if the output changes compared to the old version of
-            the function?
+            the function? (see my note below for 9/16).
 
 -   \[Shaowei 9/15\] I changed "gaussRing" to work with the new cache
     structure for graphs, Also, it now only returns variables in the
@@ -359,9 +359,7 @@ After day 5
     them compatible with Graphs.m2. bayesBall is not working, thus
     globalMarkovStmts isn't either. In order to be able to succesfully
     install the package, I commented out the examples in the
-    documentation that call for globalMarkovStmts.
-
-In addition, I had to take out the "sort" from the "getPositionOfKeys"
-function -- I do not understand why, Shaowei, but we can fix this over
-the next few days. If I kept "sort" there, I got errors that I do not
-understand.
+    documentation that call for globalMarkovStmts. In addition, I had to
+    take out the "sort" from the "getPositionOfKeys" function -- I do
+    not understand why, Shaowei, but we can fix this over the next few
+    days. If I kept "sort" there, I got errors that I do not understand.
