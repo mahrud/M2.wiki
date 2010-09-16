@@ -320,7 +320,8 @@ After day 5
 `  toString Ideal := toExternalString Ideal := (I) -> toString expression I`
 
 -   \[Shaowei 9/15\] "edges(Bigraph)" now returns a list of sets, not a
-    list of lists.
+    list of lists. And the stuff on "expression Graph" and "net Ideal"
+    has been commented out.
 
 ### Status of GraphicalModels.m2
 
