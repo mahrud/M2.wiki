@@ -158,6 +158,7 @@ the ring and ideal corresponding to a SEM and also the main function to check pa
 ** nodes with example code lines that are waiting to be uncommented until globalMarkovStmts is fixed: 
 *** GraphicalModels
 *** gaussIdeal
+*** globalMarkovStmts
 ** unfinished (needs description only and a meaningful example; doc node already exists): 
 *** marginMap --TO DO: definition missing.
 *** hideMap --TO DO: definition missing.

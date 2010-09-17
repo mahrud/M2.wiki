@@ -387,6 +387,7 @@ After day 5
         until globalMarkovStmts is fixed:
         -   GraphicalModels
         -   gaussIdeal
+        -   globalMarkovStmts
     -   unfinished (needs description only and a meaningful example; doc
         node already exists):
         -   marginMap --TO DO: definition missing.
