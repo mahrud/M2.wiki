@@ -6,6 +6,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [[AIM2009 - Main Page]], AIM workshop on Implementing Algorithms in Algebraic Geometry, October 26-30, 2009.
 * [[MSRI2010 - Main Page]], MSRI workshop, January 8-12, 2010.
 * [[CC2010 -Main Page]], Colorado College workshop, August 8-12, 2010.
+* [[Germany2011 -Main Page]], G\"ottingen workshop, February 28 - March 4, 2011.
 
 == [[Projects]] ==
 
