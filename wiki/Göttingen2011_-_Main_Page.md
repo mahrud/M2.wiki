@@ -24,8 +24,8 @@ first).
 [Future of M2 / Infrastructure Germany2011](/wiki/Future_of_M2_/_Infrastructure_Germany2011 "wikilink")
 -------------------------------------------------------------------------------------------------
 
-[5 things I wish I knew Germany 2011](5_things_I_wish_I_knew_Germany_2011 "wikilink")
--------------------------------------------------------------------------------------
+[5 things I wish I knew Germany2011](5_things_I_wish_I_knew_Germany2011 "wikilink")
+-----------------------------------------------------------------------------------
 
 Please add to this page, under your name, 5 things you can't believe you
 did not already know about M2 and wish you had. If someone else "takes
