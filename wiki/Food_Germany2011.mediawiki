@@ -1,1 +1,7 @@
+Chinese
+* Dynastie [http://maps.google.de/maps?q=Reinhäuser+Landstr.+173,+Göttingen Reinhäuser Landstr. 173] 44323
+* Peking Pavillon [http://maps.google.de/maps?q=Friedrichstr.+1,+Göttingen Friedrichstr. 1] 705069
+* Taiwan [http://maps.google.de/maps?q=Geismar+Landstr.+68,+Göttingen Geismar Landstr. 68] 
+
+
 [http://www.google.com/fusiontables/embedviz?viz=MAP&q=select+col0%2C+col1%2C+col2%2C+col3+from+390649+&h=false&lat=51.53352287954976&lng=9.930438995361328&z=14&t=1&l=col2 Restaurant Map]
