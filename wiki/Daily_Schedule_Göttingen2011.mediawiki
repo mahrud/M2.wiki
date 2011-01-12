@@ -1,6 +1,6 @@
 <table border="1">
 <tr>
-<td>Day</td>
+<td></td>
 <td>Sunday</td>
 <td>Monday</td>
 <td>Tuesday</td>

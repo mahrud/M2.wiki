@@ -7,9 +7,6 @@ layout: wiki
 <table border="1">
 <tr>
 <td>
-
-Day
-
 </td>
 <td>
 
