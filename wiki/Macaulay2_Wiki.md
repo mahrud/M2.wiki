@@ -20,9 +20,9 @@ Workshops
     26-30, 2009.
 -   [MSRI2010 - Main Page](/wiki/MSRI2010_-_Main_Page "wikilink"), MSRI
     workshop, January 8-12, 2010.
--   [CC2010 -Main Page](/wiki/CC2010_-Main_Page "wikilink"), Colorado College
-    workshop, August 8-12, 2010.
--   [Germany2011 -Main Page](/wiki/Germany2011_-Main_Page "wikilink"),
+-   [CC2010 - Main Page](/wiki/CC2010_-_Main_Page "wikilink"), Colorado
+    College workshop, August 8-12, 2010.
+-   [Germany2011 - Main Page](/wiki/Germany2011_-_Main_Page "wikilink"),
     Göttingen workshop, February 28 - March 4, 2011.
 
 [Projects](/wiki/Projects "wikilink")
