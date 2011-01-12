@@ -75,8 +75,7 @@ The participants
 -   [David Berlekamp](mailto:daffyd@math.berkeley.edu)
 -   [Adam Boocher](mailto:aboocher@gmail.com)
 -   [René Birkner](mailto:rbirkner@mi.fu-berlin.de)
--   [Hans-Christian Graf v.
-    Bothmer](mailto:bothmer@math.uni-hannover.de)
+-   [Hans-Christian Graf v. Bothmer](http://www.crcg.de/wiki/Bothmer)
 -   [David Cook](mailto:dcook@ms.uky.edu)
 -   [Chris Cunningham](mailto:cjc258@cornell.edu)
 -   [Kristine Fisher](mailto:kej27@cornell.edu)

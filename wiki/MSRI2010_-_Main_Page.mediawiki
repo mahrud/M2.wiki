@@ -40,7 +40,7 @@ Please go to the [http://www.surveymonkey.com/s/Q5F7Y7J survey] and let us know 
 * [mailto:daffyd@math.berkeley.edu David Berlekamp]
 * [mailto:aboocher@gmail.com Adam Boocher]
 * [mailto:rbirkner@mi.fu-berlin.de René Birkner]
-* [mailto:bothmer@math.uni-hannover.de Hans-Christian Graf v. Bothmer]
+* [http://www.crcg.de/wiki/Bothmer Hans-Christian Graf v. Bothmer]
 * [mailto:dcook@ms.uky.edu David Cook]
 * [mailto:cjc258@cornell.edu Chris Cunningham]
 * [mailto:kej27@cornell.edu Kristine Fisher]
