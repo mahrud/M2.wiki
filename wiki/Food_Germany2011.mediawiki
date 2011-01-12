@@ -1,38 +1,38 @@
-[http://www.google.com/fusiontables/embedviz?viz=MAP&q=select+col0%2C+col1%2C+col2%2C+col3+from+390649+&h=false&lat=51.53352287954976&lng=9.930438995361328&z=14&t=1&l=col2 Map] conaining all restaurants on this page
+[http://www.google.com/fusiontables/embedviz?viz=MAP&q=select+col0%2C+col1%2C+col2%2C+col3+from+390649+&h=false&lat=51.53352287954976&lng=9.930438995361328&z=14&t=1&l=col2 Map] conaining all restaurants on this page. 
 
 == Chinese ==
-* Dynastie, [http://maps.google.de/maps?q=Reinhäuser+Landstr.+173,+Göttingen Reinhäuser Landstr. 173], 0551-705802
-* Peking Pavillon, [http://maps.google.de/maps?q=Friedrichstr.+1,+Göttingen Friedrichstr. 1], 0551-44323
-* Taiwan, [http://maps.google.de/maps?q=Geismar+Landstr.+68,+Göttingen Geismar Landstr. 68], 0551-705069
+* Dynastie, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Reinhäuser+Landstr.+173,+Göttingen Reinhäuser Landstr. 173], 0551-705802
+* Peking Pavillon, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Friedrichstr.+1,+Göttingen Friedrichstr. 1], 0551-44323
+* Taiwan, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Geismar+Landstr.+68,+Göttingen Geismar Landstr. 68], 0551-705069
 
 
 == French ==
-* Le Bistro, [http://maps.google.de/maps?q=Reinhäuser+Landstr.+28,+Göttingen Reinhäuser Landstr. 28], 0551-72328
-* Melange, [http://maps.google.de/maps?q=Reinhäuser+Landstr.+18,+Göttingen Reinhäuser Landstr. 18], 0551-5173869
+* Le Bistro, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Reinhäuser+Landstr.+28,+Göttingen Reinhäuser Landstr. 28], 0551-72328
+* Melange, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Reinhäuser+Landstr.+18,+Göttingen Reinhäuser Landstr. 18], 0551-5173869
 
 
 == German ==
-* Gaudi (mediterranean), [http://maps.google.de/maps?q=Rote+Str.+16+(+im+"Börner-Viertel"),+Göttingen Rote Str. 16 ( im "Börner-Viertel")], 0551-5313001
-* Gauß Restaurant am Theater, [http://maps.google.de/maps?q=Obere+Karspüle+22,+Göttingen Obere Karspüle 22], 0551-56616
-* Junkernschänke, [http://maps.google.de/maps?q=Barfüßerstr.+5,+Göttingen Barfüßerstr. 5], 0551-3848380
-* Kartoffelhaus, [http://maps.google.de/maps?q=Goetheallee+8,+Göttingen Goetheallee 8], 0551-5315577
-* Myer's, [http://maps.google.de/maps?q=Lange+Geismarstr.+47,+Göttingen Lange Geismarstr. 47], 0551-4997888
-* Nudelhaus (mediterranean), [http://maps.google.de/maps?q=Rote+Str.+13,+Göttingen Rote Str. 13], 0551-44263
-* Paulaner (Bavarian), [http://maps.google.de/maps?q=Düstere+Str.+20,+Göttingen Düstere Str. 20], 0551-484862
-* See-Zauber am Kiessee, [http://maps.google.de/maps?q=Sandweg+9,+Göttingen Sandweg 9], 0551-7703925
-* Z.A.K., [http://maps.google.de/maps?q=Am+Wochenmarkt+22,+Göttingen Am Wochenmarkt 22], 0551-487770
+* Gaudi (mediterranean), [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Rote+Str.+16,+Göttingen Rote Str. 16], 0551-5313001
+* Gauß Restaurant am Theater, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Obere+Karspüle+22,+Göttingen Obere Karspüle 22], 0551-56616
+* Junkernschänke, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Barfüßerstr.+5,+Göttingen Barfüßerstr. 5], 0551-3848380
+* Kartoffelhaus, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Goetheallee+8,+Göttingen Goetheallee 8], 0551-5315577
+* Myer's, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Lange+Geismarstr.+47,+Göttingen Lange Geismarstr. 47], 0551-4997888
+* Nudelhaus (mediterranean), [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Rote+Str.+13,+Göttingen Rote Str. 13], 0551-44263
+* Paulaner (Bavarian), [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Düstere+Str.+20,+Göttingen Düstere Str. 20], 0551-484862
+* See-Zauber am Kiessee, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Sandweg+9,+Göttingen Sandweg 9], 0551-7703925
+* Z.A.K., [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Am+Wochenmarkt+22,+Göttingen Am Wochenmarkt 22], 0551-487770
 
 
 == Greek ==
-* Ambrosia, [http://maps.google.de/maps?q=Stegemühlenweg+71,+Göttingen Stegemühlenweg 71], 0551-5073500
-* Hellas, [http://maps.google.de/maps?q=Kurze+Geismarstr.+29,+Göttingen Kurze Geismarstr. 29], 0551-56692
-* Monastiraki, [http://maps.google.de/maps?q=Rote+Str.+8,+Göttingen Rote Str. 8], 0551-46345
-* Mykonos, [http://maps.google.de/maps?q=Wiesenstr.+7,+Göttingen Wiesenstr. 7], 0551-7700712
-* Neo Greco, [http://maps.google.de/maps?q=Sternstr.+13,+Göttingen Sternstr. 13], 0551-3098183
+* Ambrosia, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Stegemühlenweg+71,+Göttingen Stegemühlenweg 71], 0551-5073500
+* Hellas, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Kurze+Geismarstr.+29,+Göttingen Kurze Geismarstr. 29], 0551-56692
+* Monastiraki, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Rote+Str.+8,+Göttingen Rote Str. 8], 0551-46345
+* Mykonos, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Wiesenstr.+7,+Göttingen Wiesenstr. 7], 0551-7700712
+* Neo Greco, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Sternstr.+13,+Göttingen Sternstr. 13], 0551-3098183
 
 
 == Italian ==
-* Fellini, [http://maps.google.de/maps?q=Groner-Tor-Str.+28,+Göttingen Groner-Tor-Str. 28], 0551-4995936
-* La Grotta, [http://maps.google.de/maps?q=Bunsenstr.+17,+Göttingen Bunsenstr. 17], 0551-5030808
-* La Locanda, [http://maps.google.de/maps?q=Reinhäuser+Landstr.+22,+Göttingen Reinhäuser Landstr. 22], 0551-3708484
-* La Romantica, [http://maps.google.de/maps?q=Bahnhofsallee+1c,+Göttingen Bahnhofsallee 1c], 0551-4995736
+* Fellini, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Groner-Tor-Str.+28,+Göttingen Groner-Tor-Str. 28], 0551-4995936
+* La Grotta, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Bunsenstr.+17,+Göttingen Bunsenstr. 17], 0551-5030808
+* La Locanda, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Reinhäuser+Landstr.+22,+Göttingen Reinhäuser Landstr. 22], 0551-3708484
+* La Romantica, [http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Bahnhofsallee+1c,+Göttingen Bahnhofsallee 1c], 0551-4995736
