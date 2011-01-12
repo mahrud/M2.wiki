@@ -1,0 +1,7 @@
+---
+title: Germany2011 -Main Page
+permalink: wiki/Germany2011_-Main_Page/
+redirect_to: /wiki/Germany2011_-_Main_Page/
+---
+
+You should automatically be redirected to [Germany2011 - Main Page](/wiki/Germany2011_-_Main_Page/)
