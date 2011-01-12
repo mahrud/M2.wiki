@@ -13,21 +13,6 @@ Day
 </td>
 <td>
 
-Thursday
-
-</td>
-<td>
-
-Friday
-
-</td>
-<td>
-
-Saturday
-
-</td>
-<td>
-
 Sunday
 
 </td>
@@ -41,45 +26,60 @@ Monday
 Tuesday
 
 </td>
-</tr>
-<tr>
 <td>
 
-7:30-8:50
-
-</td>
-<td>
-</td>
-<td>
-
-Breakfast at Hotel
+Wednesday
 
 </td>
 <td>
 
-Breakfast at Hotel
+Thursday
 
 </td>
 <td>
 
-Breakfast at Hotel
-
-</td>
-<td>
-
-Breakfast at Hotel
-
-</td>
-<td>
-
-Breakfast at Hotel
+Friday
 
 </td>
 </tr>
 <tr>
 <td>
 
-9:00-10:00
+7:30
+
+</td>
+<td>
+</td>
+<td>
+
+Breakfast at Hotel
+
+</td>
+<td>
+
+Breakfast at Hotel
+
+</td>
+<td>
+
+Breakfast at Hotel
+
+</td>
+<td>
+
+Breakfast at Hotel
+
+</td>
+<td>
+
+Breakfast at Hotel
+
+</td>
+</tr>
+<tr>
+<td>
+
+9:00
 
 </td>
 <td>
@@ -113,7 +113,7 @@ Presentations
 <tr>
 <td>
 
-10:00-10:15
+10:00
 
 </td>
 <td>
@@ -147,7 +147,7 @@ Break
 <tr>
 <td>
 
-10:15-12:15
+10:15
 
 </td>
 <td>
@@ -181,6 +181,211 @@ Projects
 <tr>
 <td>
 
-12:15-2:30
+12:15
 
 </td>
+<td>
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch/Hike
+
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch
+
+</td>
+<td>
+
+Lunch
+
+</td>
+</tr>
+<tr>
+<td>
+
+14:30
+
+</td>
+<td>
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Hike
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Presentations
+
+</td>
+<td>
+
+Presentations and Future of M2
+
+</td>
+</tr>
+<tr>
+<td>
+
+15:30
+
+</td>
+<td>
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Hike
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+</tr>
+<tr>
+<td>
+
+16:15
+
+</td>
+<td>
+
+Arriving
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+<td>
+
+Break
+
+</td>
+</tr>
+<tr>
+<td>
+
+16:45
+
+</td>
+<td>
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+<td>
+
+Projects
+
+</td>
+</tr>
+<tr>
+<td>
+
+18:00
+
+</td>
+<td>
+
+Reception (19:00!)
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+<td>
+
+Dinner Party -- Place TBA
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+<td>
+
+Dinner on your own
+
+</td>
+</tr>
+</table>
