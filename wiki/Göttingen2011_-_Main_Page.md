@@ -53,7 +53,7 @@ The participants
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Oscar Fernandez-Ramos](mailto:caribefresno@gmail.com)
 -   [Florian Geiß](mailto:floriangeiss@t-online.de)
--   [keine Daten James Gray](mailto:bislang)
+-   James Gray
 -   [Dan Grayson](mailto:dan@math.uiuc.edu)
 -   [Elizabeth Gross](mailto:liz_gross@yahoo.com)
 -   [Franziska Hinkelmann](mailto:fhinkel@vt.edu)
@@ -70,7 +70,6 @@ The participants
 -   [Joel Rosenberg](mailto:joelr@ccrwest.org)
 -   [Eduardo Saenz De Cabezon
     Irigaray](mailto:eduardo.saenz-de-cabezon@unirioja.es)
--   [keine Daten Frank Schreyer](mailto:bislang)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Amelia Taylor](mailto:amelia.taylor@ColoradoCollege.edu)
 -   [Hans-Christian von Bothmer](mailto:bothmer@uni-math.gwdg.de)
