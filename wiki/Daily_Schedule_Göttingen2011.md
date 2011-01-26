@@ -83,7 +83,7 @@ Breakfast at Hotel
 </td>
 <td>
 
-Intro to the workshop
+Registration (bring your tickets)
 
 </td>
 <td>
@@ -151,7 +151,7 @@ Break
 </td>
 <td>
 
-Projects
+Intro to the workshop
 
 </td>
 <td>
@@ -219,7 +219,7 @@ Lunch
 </td>
 <td>
 
-Presentations
+Projects
 
 </td>
 <td>

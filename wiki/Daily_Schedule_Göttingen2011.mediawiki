@@ -20,7 +20,7 @@
 <tr>
 <td>9:00</td>
 <td></td>
-<td>Intro to the workshop</td>
+<td> Registration (bring your tickets)</td>
 <td> Presentations</td>
 <td> Presentations</td>
 <td> Presentations</td>
@@ -38,7 +38,7 @@
 <tr>
 <td>10:15</td>
 <td> </td>
-<td> Projects </td>
+<td> Intro to the workshop </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
@@ -57,7 +57,7 @@
 <tr>
 <td>14:30</td>
 <td></td>
-<td> Presentations</td>
+<td> Projects</td>
 <td> Hike </td>
 <td> Presentations</td>
 <td> Presentations</td>
