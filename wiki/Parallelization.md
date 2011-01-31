@@ -74,3 +74,56 @@ To retrieve the result:
 
 `   i13 : taskResult(o8)`  
 `   o13 = 44`
+
+It is possible to make a task without automatically executing it.
+
+`   i14 : createTask(f1)`  
+`   o14 = <<task, created>>`  
+`   o14 : Thread`  
+`   i16 : schedule o14`  
+`   o16 = <<task, created>>`  
+`   o16 : Thread`  
+`   i17 : o16`  
+`   o17 = <<task, result available, task done>>`  
+`   o17 : Thread`
+
+As a simple example of starting one task when another finishes:
+
+`   i1 : f=()->print "A"`  
+`   o1 = f`  
+`   o1 : FunctionClosure`  
+`   i3 : g:=()->print "B"`  
+`   o3 = {*Function[stdio:3:6-3:8]*}`  
+`   o3 : FunctionClosure`  
+`   i7 : F=createTask(f)`  
+`   o7 = <<task, created>>`  
+`   o7 : Thread`  
+`   i8 : G=createTask(g)`  
+`   o8 = <<task, created>>`  
+`   o8 : Thread`  
+`   i9 : addStartTask(F,G)`  
+`   i10 : schedule(F)`  
+`   A`  
+`   B`  
+`   o10 = <<task, result available, task done>>`  
+`   o10 : Thread`
+
+There is also functionality to allow F to cancel G (if it is already
+running) when F finishes. This works by triggering an interrupt
+exception.
+
+`   cancelTask(onFinishTask,taskToCancel)`
+
+There is also functionality to allow you to schedule a function such
+that it will not run until all dependencies are executed. You may do
+this using
+
+`   addDependencyTask(taskToRun,dependency)`
+
+Using these functions essentially any parallel functionality needed can
+be created. Low level C api functionality using the same scheduler also
+exists in the Macaulay2/system directory. It works essentially the same
+way as the Macaulay2 interface.
+
+Warning: Access to external libraries such as singular, etc, may not
+currently be thread safe.
