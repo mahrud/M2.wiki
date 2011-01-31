@@ -12,3 +12,50 @@ The task system schedules functions and inputs to run on a preset number of thre
     i2 : setAllowableThreads(8)
     i3 : getAllowableThreads()
     o3 = 8
+
+To run a function in another thread the keyword schedule is used as in the following example:
+
+    i1 : kk = ZZ/32003
+    o1 = kk
+    o1 : QuotientRing
+    i2 : R1 = kk[vars(0..39),MonomialSize=>8];
+    i3 : J1 = ideal"b2de+bd2f+a2dg+abdh+ad2i+b2cj+bc2k+bcdl+a2cm+abcn+ac2o+acdp,
+               b2dq+bd2r+a2ds+abdt+ad2u+b2cv+bc2w+bcdx+a2cy+abcz+ac2A+acdB,
+               b2dC+bd2D+a2dE+abdF+ad2G+b2cH+bc2I+bcdJ+a2cK+abcL+ac2M+acdN";
+    o3 : Ideal of R1
+    i4 : J1
+                 2         2     2                   2     2         2             
+    o4 = ideal (b d*e + b*d f + a d*g + a*b*d*h + a*d i + b c*j + b*c k + b*c*d*l +
+         ---------------------------------------------------------------------------
+          2                   2              2         2     2                   2 
+         a c*m + a*b*c*n + a*c o + a*c*d*p, b d*q + b*d r + a d*s + a*b*d*t + a*d u
+         ---------------------------------------------------------------------------
+            2         2               2                   2              2     
+         + b c*v + b*c w + b*c*d*x + a c*y + a*b*c*z + a*c A + a*c*d*B, b d*C +
+         ---------------------------------------------------------------------------
+            2     2                   2     2         2               2             
+         b*d D + a d*E + a*b*d*F + a*d G + b c*H + b*c I + b*c*d*J + a c*K + a*b*c*L
+         ---------------------------------------------------------------------------
+              2
+         + a*c M + a*c*d*N)
+    o4 : Ideal of R1
+    i6 : dogb = (I) -> () -> (numColumns gens gb I)
+    o6 = dogb
+    o6 : FunctionClosure
+    i7 : f1 = dogb I1
+    o7 = f1
+    o7 : FunctionClosure
+    i8 : schedule f1
+    o8 = <<task, running>>
+    o8 : Thread
+
+Note that it returns a task, not the result itself.  As long as the task is running, the result is inaccessible.
+    i10 : o8
+    o10 = <<task, running>>
+    o10 : Thread
+    i12 : o8
+    o12 = <<task, result available, task done>>
+    o12 : Thread
+To retrieve the result:
+    i13 : taskResult(o8)
+    o13 = 44
