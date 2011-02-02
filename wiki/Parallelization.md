@@ -108,7 +108,7 @@ There is also functionality to allow F to cancel G (if it is already
 running) when F finishes. This works by triggering an interrupt
 exception.
 
-`   cancelTask(onFinishTask,taskToCancel)`
+`   addCancelTask(onFinishTask,taskToCancel)`
 
 There is also functionality to allow you to schedule a function such
 that it will not run until all dependencies are executed. You may do
