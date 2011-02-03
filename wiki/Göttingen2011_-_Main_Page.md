@@ -68,9 +68,10 @@ The participants
 -   [Claudiu Raicu](mailto:claudiu@math.berkeley.edu)
 -   [Eduardo Saenz De Cabezon
     Irigaray](mailto:eduardo.saenz-de-cabezon@unirioja.es)
+-   [Christof Söger](mailto:csoeger@uos.de)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Amelia Taylor](mailto:amelia.taylor@ColoradoCollege.edu)
 -   [Hans-Christian von Bothmer](mailto:bothmer@uni-math.gwdg.de)
+-   [Stefan Wiedmann](mailto:wiedmann@uni-math.gwdg.de)
 -   [Anna-Lena Winz](mailto:annalena.winz@googlemail.com)
 -   [Josephine Yu](mailto:josephine.yu@math.gatech.edu)
--   [Christof Söger](mailto:csoeger@uos.de)
