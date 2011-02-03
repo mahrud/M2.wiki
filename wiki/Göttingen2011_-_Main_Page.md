@@ -55,7 +55,6 @@ The participants
 -   [Florian Geiß](mailto:floriangeiss@t-online.de)
 -   James Gray
 -   [Dan Grayson](mailto:dan@math.uiuc.edu)
--   [Elizabeth Gross](mailto:liz_gross@yahoo.com)
 -   [Franziska Hinkelmann](mailto:fhinkel@vt.edu)
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Ertval Karameta](mailto:ertvalkarameta@gmail.com)
@@ -67,7 +66,6 @@ The participants
 -   [Stavros Papadakis](mailto:papadak@math.ist.utl.pt)
 -   [Ayesha Qureshi](mailto:ayesqi@gmail.com)
 -   [Claudiu Raicu](mailto:claudiu@math.berkeley.edu)
--   [Joel Rosenberg](mailto:joelr@ccrwest.org)
 -   [Eduardo Saenz De Cabezon
     Irigaray](mailto:eduardo.saenz-de-cabezon@unirioja.es)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
@@ -75,3 +73,4 @@ The participants
 -   [Hans-Christian von Bothmer](mailto:bothmer@uni-math.gwdg.de)
 -   [Anna-Lena Winz](mailto:annalena.winz@googlemail.com)
 -   [Josephine Yu](mailto:josephine.yu@math.gatech.edu)
+-   [Christof Söger](mailto:csoeger@uos.de)
