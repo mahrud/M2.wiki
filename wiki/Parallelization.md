@@ -18,8 +18,8 @@ follows.
 `   i2 : allowableThreads = 8`  
 `   o2 = 8`
 
-To run a function in another thread the keyword schedule is used as in
-the following example:
+To run a function in another thread the keyword **schedule** is used as
+in the following example:
 
 `   i1 : kk = ZZ/32003`  
 `   o1 = kk`  
