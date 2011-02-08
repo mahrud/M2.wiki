@@ -13,11 +13,10 @@ The task system schedules functions and inputs to run on a preset number
 of threads. The number of threads to be me used may be changed as
 follows.
 
-`   i1 : getAllowableThreads()`  
+`   i1 : allowableThreads`  
 `   o1 = 2`  
-`   i2 : setAllowableThreads(8)`  
-`   i3 : getAllowableThreads()`  
-`   o3 = 8`
+`   i2 : allowableThreads = 8`  
+`   o2 = 8`
 
 To run a function in another thread the keyword schedule is used as in
 the following example:
