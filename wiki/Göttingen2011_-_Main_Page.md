@@ -70,7 +70,7 @@ The participants
     Irigaray](mailto:eduardo.saenz-de-cabezon@unirioja.es)
 -   [Christof Söger](mailto:csoeger@uos.de)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
--   [Amelia Taylor](mailto:amelia.taylor@ColoradoCollege.edu)
+-   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Hans-Christian von Bothmer](mailto:bothmer@uni-math.gwdg.de)
 -   [Stefan Wiedmann](mailto:wiedmann@uni-math.gwdg.de)
 -   [Anna-Lena Winz](mailto:annalena.winz@googlemail.com)
