@@ -67,7 +67,7 @@ The participants
 -   [Ayesha Qureshi](mailto:ayesqi@gmail.com)
 -   [Claudiu Raicu](mailto:claudiu@math.berkeley.edu)
 -   [Eduardo Saenz De Cabezon
-    Irigaray](mailto:eduardo.saenz-de-cabezon@unirioja.es)
+    Irigaray](http://belenus.unirioja.es/~esaenz-d/)
 -   [Christof Söger](mailto:csoeger@uos.de)
 -   [Michael Stillman](mailto:mike@math.cornell.edu)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
