@@ -34,6 +34,10 @@ yours" mention this as it will let us know that one is extra useful.
 [Area Hikes/Runs Etc. Göttingen2011](/wiki/Area_Hikes/Runs_Etc._Göttingen2011 "wikilink")
 -----------------------------------------------------------------------------------
 
+Here is a 19 mile run that looks like fun: [X13 Student
+path](http://www.gpsies.com/map.do?fileId=bwdegxwijysnixuk). We could do
+the whole thing and take the train back. -- Dan Grayson
+
 [Food Göttingen2011](/wiki/Food_Göttingen2011 "wikilink")
 ---------------------------------------------------
 
