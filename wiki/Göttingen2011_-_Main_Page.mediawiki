@@ -14,7 +14,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 == [[5 things I wish I knew Göttingen2011]] ==
 Please add to this page, under your name, 5 things you can't believe you did not already know about M2 and wish you had.  If someone else "takes yours" mention this as it will let us know that one is extra useful.
 
-== [[Area Hikes/Runs Etc. Göttingen2011]] ==
+== Area Hikes/Runs Etc. Göttingen2011 ==
 
 Here is a 19 mile run that looks like fun: [http://www.gpsies.com/map.do?fileId=bwdegxwijysnixuk X13 Student path].  We could do the whole thing and take the train back.  -- Dan Grayson
 
