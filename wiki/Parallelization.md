@@ -10,8 +10,7 @@ Important: parallel functionality with the task system is available only
 with version number at least 1.4.0.1.
 
 The task system schedules functions and inputs to run on a preset number
-of threads. The number of threads to be me used may be changed as
-follows.
+of threads. The number of threads to be used may be changed as follows.
 
 `   i1 : allowableThreads`  
 `   o1 = 2`  
