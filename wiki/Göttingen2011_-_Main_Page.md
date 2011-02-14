@@ -38,6 +38,9 @@ Here is a 19 mile run that looks like fun: [X13 Student
 path](http://www.gpsies.com/map.do?fileId=bwdegxwijysnixuk). We could do
 the whole thing and take the train back. -- Dan Grayson
 
+And here is a link to more running courses:
+[runmap.net](http://www.runmap.net/regional/Germany/Lower+Saxony/G%C3%B6ttingen#lat=51.53257&lng=9.92844&zoom=11&type=2).
+
 [Food Göttingen2011](/wiki/Food_Göttingen2011 "wikilink")
 ---------------------------------------------------
 
