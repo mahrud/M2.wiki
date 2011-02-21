@@ -44,12 +44,11 @@ And here is a link to more running courses:
 Here is an exercise club: [Fitness
 First](http://www.fitnessfirst.de/index.php?option=com_clubs&Itemid=109&club=17).
 
-Our suggestion is to walk to the ruin of the castle Plesse. One can have
-drinks and cake there & take the bus back. (or walk again). On the map
-below (click to enlarge) one would go to the castle on the east (right)
-trail and come back in the west (left). -- Hans-Christian v. Bothmer
-
-[150px\|x](image:plesse.png "wikilink")
+[right\|150px\|xOur](image:plesse.png "wikilink") suggestion is to walk
+to the ruin of the castle Plesse. One can have drinks and cake there &
+take the bus back. (or walk again). On the map to the right (click to
+enlarge) one would go to the castle on the east (right) trail and come
+back in the west (left). -- Hans-Christian v. Bothmer
 
 [Food Göttingen2011](/wiki/Food_Göttingen2011 "wikilink")
 ---------------------------------------------------
