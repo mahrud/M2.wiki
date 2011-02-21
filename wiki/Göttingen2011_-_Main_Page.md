@@ -46,8 +46,8 @@ First](http://www.fitnessfirst.de/index.php?option=com_clubs&Itemid=109&club=17)
 
 Our suggestion is to walk to the ruin of the castle Plesse. One can have
 drinks and cake there & take the bus back. (or walk again). On the map
-below one would go to the castle on the east (right) trail and come back
-in the west (left). -- Hans-Christian v. Bothmer
+below (click to enlarge) one would go to the castle on the east (right)
+trail and come back in the west (left). -- Hans-Christian v. Bothmer
 
 [150px\|x](image:plesse.png "wikilink")
 
