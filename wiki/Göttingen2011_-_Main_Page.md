@@ -41,6 +41,13 @@ the whole thing and take the train back. -- Dan Grayson
 And here is a link to more running courses:
 [runmap.net](http://www.runmap.net/regional/Germany/Lower+Saxony/G%C3%B6ttingen#lat=51.53257&lng=9.92844&zoom=11&type=2).
 
+Our suggestion is to walk to the ruin of the castle Plesse. One can have
+drinks and cake there & take the bus back. (or walk again). On the map
+below one would go to the casle on the east (right) trail and come back
+in the west (left). -- Hans-Christian v. Bothmer
+
+<file:plesse.png>
+
 [Food Göttingen2011](/wiki/Food_Göttingen2011 "wikilink")
 ---------------------------------------------------
 
