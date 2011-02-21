@@ -56,7 +56,6 @@ The participants
 -   [Janko Boehm](mailto:j.boehm@mx.uni-saarland.de)
 -   [Andrew Chan](mailto:a.j.chan@warwick.ac.uk)
 -   [Charley Crissman](mailto:charleyc@gmail.com)
--   [Francesca Di Giovannantonio](mailto:fradigiovannantonio@gmail.com)
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Oscar Fernandez-Ramos](mailto:caribefresno@gmail.com)
 -   [Florian Geiß](mailto:floriangeiss@t-online.de)

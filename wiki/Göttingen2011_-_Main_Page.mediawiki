@@ -30,7 +30,6 @@ And here is a link to more running courses: [http://www.runmap.net/regional/Germ
 * [mailto:j.boehm@mx.uni-saarland.de Janko Boehm]
 * [mailto:a.j.chan@warwick.ac.uk Andrew Chan]
 * [mailto:charleyc@gmail.com Charley Crissman]
-* [mailto:fradigiovannantonio@gmail.com Francesca Di Giovannantonio]
 * [mailto:de@msri.org David Eisenbud]
 * [mailto:caribefresno@gmail.com Oscar Fernandez-Ramos]
 * [mailto:floriangeiss@t-online.de Florian Geiß]
