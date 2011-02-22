@@ -68,7 +68,6 @@ The participants
 -   [David Eisenbud](mailto:de@msri.org)
 -   [Oscar Fernandez-Ramos](mailto:caribefresno@gmail.com)
 -   [Florian Geiß](mailto:floriangeiss@t-online.de)
--   James Gray
 -   [Dan Grayson](http://dangrayson.com/)
 -   [Franziska Hinkelmann](mailto:fhinkel@vt.edu)
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)

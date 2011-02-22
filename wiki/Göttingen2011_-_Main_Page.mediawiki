@@ -37,7 +37,6 @@ Here is an exercise club: [http://www.fitnessfirst.de/index.php?option=com_clubs
 * [mailto:de@msri.org David Eisenbud]
 * [mailto:caribefresno@gmail.com Oscar Fernandez-Ramos]
 * [mailto:floriangeiss@t-online.de Florian Geiß]
-*  James Gray 
 * [http://dangrayson.com/ Dan Grayson]
 * [mailto:fhinkel@vt.edu Franziska Hinkelmann]
 * [mailto:kahle@mis.mpg.de Thomas Kahle]
