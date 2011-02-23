@@ -50,6 +50,10 @@ take the bus back. (or walk again). On the map to the right (click to
 enlarge) one would go to the castle on the east (right) trail and come
 back in the west (left). -- Hans-Christian v. Bothmer
 
+The mathematics soccer team practices Tuesdays at 7:30 pm and Thursdays
+8 pm. Everybody who is interested is welcome to join. Please ask Stefan
+Wiedmann.
+
 [Food Göttingen2011](/wiki/Food_Göttingen2011 "wikilink")
 ---------------------------------------------------
 
