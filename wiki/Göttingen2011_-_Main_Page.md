@@ -38,6 +38,11 @@ Here is a 19 mile run that looks like fun: [X13 Student
 path](http://www.gpsies.com/map.do?fileId=bwdegxwijysnixuk). We could do
 the whole thing and take the train back. -- Dan Grayson
 
+A popular (much shorter) trail is on the old city wall (only a pile of
+dirt now) around the city center. [city
+wall-trail](http://www.runmap.net/route/19501) -- Hans-Christian v.
+Bothmer
+
 And here is a link to more running courses:
 [runmap.net](http://www.runmap.net/regional/Germany/Lower+Saxony/G%C3%B6ttingen#lat=51.53257&lng=9.92844&zoom=11&type=2).
 
