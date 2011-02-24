@@ -82,6 +82,7 @@ The participants
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Ertval Karameta](mailto:ertvalkarameta@gmail.com)
 -   [Lars Kastner](mailto:kastner@math.fu-berlin.de)
+-   [Stefan Keil](mailto:keil@mathematik.hu-berlin.de)
 -   [Jakob Kröker](mailto:kroeker@uni-math.gwd.de)
 -   [Robert Krone](mailto:krone@math.gatech.edu)
 -   [Paul Larsen](mailto:larsen@mathematik.hu-berlin.de)
