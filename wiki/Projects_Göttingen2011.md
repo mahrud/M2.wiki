@@ -6,6 +6,13 @@ layout: wiki
 
 ### This Page is Still Tentative
 
+-   If you start a new project, please add it and its participants to
+    this page.
+-   Check past workshops before making a title. If you want to use the
+    same project name (this is a good idea for things like Posets, for
+    example), add Goettingen2011 to the name --- see Numerical Algebraic
+    Geometry below, for example.
+
 [Curves: Construction, parametrization, moduli spaces](/wiki/Curves:_Construction,_parametrization,_moduli_spaces "wikilink")
 -----------------------------------------------------------------------------------------------------------------------
 
@@ -51,7 +58,7 @@ layout: wiki
 -   Winz
 -   Hinkleman
 
-[Numerical Algebraic Geometry Goettingen2010](/wiki/Numerical_Algebraic_Geometry_Goettingen2010 "wikilink")
+[Numerical Algebraic Geometry Goettingen2011](/wiki/Numerical_Algebraic_Geometry_Goettingen2011 "wikilink")
 -----------------------------------------------------------------------------------------------------
 
 -   Krone
