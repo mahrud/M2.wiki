@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td>9:00-10:00</td>
-<td>Intro to the workshop</td>
+<td rowspan = 2>Intro to the workshop & Registration</td>
 <td> Presentations</td>
 <td> Presentations </td>
 <td> Presentations</td>
@@ -31,11 +31,10 @@
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>
-<td> Break </td>
 </tr>
 <tr>
 <td>10:15-12:15</td>
-<td> Projects </td>
+<td> Break (10:30-10:45) & Projects (10:45-12:15) </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>

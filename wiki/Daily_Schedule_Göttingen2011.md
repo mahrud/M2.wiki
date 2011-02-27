@@ -79,9 +79,9 @@ Breakfast at Hotel
 9:00-10:00
 
 </td>
-<td>
+<td rowspan = 2>
 
-Intro to the workshop
+Intro to the workshop & Registration
 
 </td>
 <td>
@@ -131,11 +131,6 @@ Break
 Break
 
 </td>
-<td>
-
-Break
-
-</td>
 </tr>
 <tr>
 <td>
@@ -145,7 +140,7 @@ Break
 </td>
 <td>
 
-Projects
+Break (10:30-10:45) & Projects (10:45-12:15)
 
 </td>
 <td>
