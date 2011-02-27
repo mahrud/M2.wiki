@@ -81,7 +81,7 @@ Breakfast at Hotel
 </td>
 <td rowspan = 2>
 
-Intro to the workshop & Registration
+Intro to the workshop & Registration (until 10:30)
 
 </td>
 <td>
