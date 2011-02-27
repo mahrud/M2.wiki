@@ -204,7 +204,7 @@ Lunch
 </td>
 <td>
 
-Presentations
+Projects
 
 </td>
 <td rowspan = 4>
