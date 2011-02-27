@@ -20,13 +20,14 @@
 <tr>
 <td>9:00-10:00</td>
 <td>Intro to the workshop</td>
-<td> Projects</td>
-<td> Projects </td>
+<td> Presentations</td>
+<td> Presentations </td>
 <td> Presentations</td>
 <td> Presentations</td>
 </tr>
 <tr>
 <td>10:00-10:15</td>
+<td> Break </td>
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>
@@ -38,10 +39,12 @@
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects </td>
+<td> Projects </td>
 </tr>
 <tr>
 <td>12:15-14:30</td>
 <td> Lunch </td>
+<td> Lunch/Hike </td>
 <td> Lunch </td>
 <td> Lunch </td>
 <td> Lunch </td>
@@ -49,6 +52,7 @@
 <tr>
 <td>14:30-15:30</td>
 <td> Presentations</td>
+<td rowspan = 5> Hike </td>
 <td> Presentations </td>
 <td> Presentations</td>
 <td> Projects </td>
@@ -57,7 +61,6 @@
 <td>15:30-16:15</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Projects  --- 1 presentation </td>
 <td> Projects </td>
 <td> Projects </td>
 </tr>
@@ -66,7 +69,7 @@
 <td rowspan=2> Arriving </td>
 <td> Break </td>
 <td> Break </td>
-<td> Projects </td>
+<td> Break </td>
 <td> Break </td>
 <td> Future of M2 </td>
 </tr>
@@ -74,7 +77,6 @@
 <td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Projects --- "Ask Dan and Mike" at 17:30 and Infrastructure #1 at 18:15 Finish at 19:15)</td>
 <td> Projects </td>
 <td> Future of M2 & Closing (Finish between 17 and 17:30) </td>
 </tr>

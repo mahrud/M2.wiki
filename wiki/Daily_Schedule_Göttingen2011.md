@@ -86,12 +86,12 @@ Intro to the workshop
 </td>
 <td>
 
-Projects
+Presentations
 
 </td>
 <td>
 
-Projects
+Presentations
 
 </td>
 <td>
@@ -109,6 +109,11 @@ Presentations
 <td>
 
 10:00-10:15
+
+</td>
+<td>
+
+Break
 
 </td>
 <td>
@@ -158,6 +163,11 @@ Projects
 Projects
 
 </td>
+<td>
+
+Projects
+
+</td>
 </tr>
 <tr>
 <td>
@@ -168,6 +178,11 @@ Projects
 <td>
 
 Lunch
+
+</td>
+<td>
+
+Lunch/Hike
 
 </td>
 <td>
@@ -195,6 +210,11 @@ Lunch
 <td>
 
 Presentations
+
+</td>
+<td rowspan = 5>
+
+Hike
 
 </td>
 <td>
@@ -231,11 +251,6 @@ Projects
 </td>
 <td>
 
-Projects --- 1 presentation
-
-</td>
-<td>
-
 Projects
 
 </td>
@@ -268,7 +283,7 @@ Break
 </td>
 <td>
 
-Projects
+Break
 
 </td>
 <td>
@@ -296,12 +311,6 @@ Projects
 <td>
 
 Projects
-
-</td>
-<td>
-
-Projects --- "Ask Dan and Mike" at 17:30 and Infrastructure \#1 at 18:15
-Finish at 19:15)
 
 </td>
 <td>
