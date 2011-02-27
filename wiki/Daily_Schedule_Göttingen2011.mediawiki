@@ -52,7 +52,7 @@
 <tr>
 <td>14:30-15:30</td>
 <td> Presentations</td>
-<td rowspan = 5> Hike </td>
+<td rowspan = 4> Hike </td>
 <td> Presentations </td>
 <td> Presentations</td>
 <td> Projects </td>
@@ -67,7 +67,6 @@
 <tr>
 <td>16:15-16:45</td>
 <td rowspan=2> Arriving </td>
-<td> Break </td>
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>

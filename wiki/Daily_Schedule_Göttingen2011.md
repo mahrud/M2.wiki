@@ -212,7 +212,7 @@ Lunch
 Presentations
 
 </td>
-<td rowspan = 5>
+<td rowspan = 4>
 
 Hike
 
@@ -269,11 +269,6 @@ Projects
 <td rowspan=2>
 
 Arriving
-
-</td>
-<td>
-
-Break
 
 </td>
 <td>
