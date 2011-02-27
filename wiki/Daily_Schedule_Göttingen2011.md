@@ -202,7 +202,7 @@ Lunch
 14:30-15:30
 
 </td>
-<td>
+<td rowspan = 2>
 
 Projects
 
@@ -222,7 +222,7 @@ Presentations
 Presentations
 
 </td>
-<td>
+<td rowspan = 2>
 
 Projects
 
@@ -236,17 +236,7 @@ Projects
 </td>
 <td>
 
-Projects
-
-</td>
-<td>
-
 Ask Dan & Mike
-
-</td>
-<td>
-
-Projects
 
 </td>
 <td>
