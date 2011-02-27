@@ -337,12 +337,12 @@ Dinner on your own
 </td>
 <td>
 
-Dinner Party -- Place TBA
+Dinner on your own
 
 </td>
 <td>
 
-Dinner on your own
+Dinner Party -- Place TBA
 
 </td>
 <td>
