@@ -214,7 +214,7 @@ Hike
 </td>
 <td>
 
-Presentations
+Ask Dan & Mike
 
 </td>
 <td>
@@ -236,7 +236,7 @@ Projects
 </td>
 <td>
 
-Ask Dan & Mike
+Projects
 
 </td>
 <td>
