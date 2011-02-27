@@ -10,7 +10,7 @@ layout: wiki
     this page.
 -   Check past workshops before making a title. If you want to use the
     same project name (this is a good idea for things like Posets, for
-    example), add Goettingen2011 to the name --- see Numerical Algebraic
+    example), add Göttingen2011 to the name --- see Numerical Algebraic
     Geometry below, for example.
 
 [Curves: Construction, parametrization, moduli spaces](/wiki/Curves:_Construction,_parametrization,_moduli_spaces "wikilink")
@@ -19,7 +19,7 @@ layout: wiki
 -   Geiss
 -   Larsen
 -   Boehm
--   Hans-Christian Graf v. Bothmer
+-   Bothmer
 
 [Monomial Ideal Computations](/wiki/Monomial_Ideal_Computations "wikilink")
 ---------------------------------------------------------------------
@@ -56,10 +56,10 @@ layout: wiki
 
 -   Kastner
 -   Winz
--   Hinkleman
+-   Hinklemann
 
-[Numerical Algebraic Geometry Goettingen2011](/wiki/Numerical_Algebraic_Geometry_Goettingen2011 "wikilink")
------------------------------------------------------------------------------------------------------
+[Numerical Algebraic Geometry Göttingen2011](/wiki/Numerical_Algebraic_Geometry_Göttingen2011 "wikilink")
+---------------------------------------------------------------------------------------------------
 
 -   Krone
 -   Leykin
@@ -67,7 +67,7 @@ layout: wiki
 [Finite Fields, Applications](/wiki/Finite_Fields,_Applications "wikilink")
 ---------------------------------------------------------------------
 
--   Hinkleman
+-   Hinklemann
 -   Karameta
 -   Kroeker
 -   Wiedmann?
