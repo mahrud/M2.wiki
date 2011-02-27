@@ -7,6 +7,8 @@ layout: wiki
 <table border="1">
 <tr>
 <td>
+</td>
+<td>
 
 Sunday
 
@@ -160,7 +162,7 @@ Projects
 <tr>
 <td>
 
-12:15-2:30
+12:15-14:30
 
 </td>
 <td>
@@ -187,7 +189,7 @@ Lunch
 <tr>
 <td>
 
-2:30-3:30
+14:30-15:30
 
 </td>
 <td>
@@ -214,7 +216,7 @@ Projects
 <tr>
 <td>
 
-3:30-4:15
+15:30-16:15
 
 </td>
 <td>
@@ -246,7 +248,7 @@ Projects
 <tr>
 <td>
 
-4:15-4:45
+16:15-16:45
 
 </td>
 <td rowspan=2>
@@ -283,7 +285,7 @@ Future of M2
 <tr>
 <td>
 
-4:45-6:00
+16:45-18:00
 
 </td>
 <td>
@@ -298,8 +300,8 @@ Projects
 </td>
 <td>
 
-Projects --- "Ask Dan and Mike" at 5:30 and Infrastructure \#1 at 6:15
-Finish at 7:15)
+Projects --- "Ask Dan and Mike" at 17:30 and Infrastructure \#1 at 18:15
+Finish at 19:15)
 
 </td>
 <td>
@@ -309,7 +311,7 @@ Projects
 </td>
 <td>
 
-Future of M2 & Closing (Finish between 5 and 5:30)
+Future of M2 & Closing (Finish between 17 and 17:30)
 
 </td>
 </tr>
@@ -321,7 +323,7 @@ Future of M2 & Closing (Finish between 5 and 5:30)
 </td>
 <td>
 
-Reception (7:00 pm!)
+Reception (19:00 pm!)
 
 </td>
 <td>
@@ -331,7 +333,7 @@ Dinner on your own
 </td>
 <td>
 
-Dinner Party -- at Amelia Taylor's House
+Dinner Party -- Place TBA
 
 </td>
 <td>

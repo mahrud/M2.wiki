@@ -1,5 +1,6 @@
 <table border="1">
 <tr>
+<td></td>
 <td>Sunday</td>
 <td>Monday</td>
 <td>Tuesday</td>
@@ -39,21 +40,21 @@
 <td> Projects </td>
 </tr>
 <tr>
-<td>12:15-2:30</td>
+<td>12:15-14:30</td>
 <td> Lunch </td>
 <td> Lunch </td>
 <td> Lunch </td>
 <td> Lunch </td>
 </tr>
 <tr>
-<td>2:30-3:30</td>
+<td>14:30-15:30</td>
 <td> Presentations</td>
 <td> Presentations </td>
 <td> Presentations</td>
 <td> Projects </td>
 </tr>
 <tr>
-<td>3:30-4:15</td>
+<td>15:30-16:15</td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Projects  --- 1 presentation </td>
@@ -61,7 +62,7 @@
 <td> Projects </td>
 </tr>
 <tr>
-<td>4:15-4:45</td>
+<td>16:15-16:45</td>
 <td rowspan=2> Arriving </td>
 <td> Break </td>
 <td> Break </td>
@@ -70,18 +71,18 @@
 <td> Future of M2 </td>
 </tr>
 <tr>
-<td>4:45-6:00</td>
+<td>16:45-18:00</td>
 <td> Projects </td>
 <td> Projects </td>
-<td> Projects --- "Ask Dan and Mike" at 5:30 and Infrastructure #1 at 6:15 Finish at 7:15)</td>
+<td> Projects --- "Ask Dan and Mike" at 17:30 and Infrastructure #1 at 18:15 Finish at 19:15)</td>
 <td> Projects </td>
-<td> Future of M2 & Closing (Finish between 5 and 5:30) </td>
+<td> Future of M2 & Closing (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
 <td>6:00 - ?</td>
-<td>Reception (7:00 pm!)</td>
+<td>Reception (19:00 pm!)</td>
 <td> Dinner on your own </td>
-<td> Dinner Party -- at Amelia Taylor's House </td>
+<td> Dinner Party -- Place TBA </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
