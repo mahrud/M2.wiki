@@ -49,27 +49,27 @@ Friday
 </td>
 <td>
 
-Breakfast
+Breakfast at Hotel
 
 </td>
 <td>
 
-Breakfast
+Breakfast at Hotel
 
 </td>
 <td>
 
-Breakfast/Hike
+Breakfast at Hotel
 
 </td>
 <td>
 
-Breakfast
+Breakfast at Hotel
 
 </td>
 <td>
 
-Breakfast
+Breakfast at Hotel
 
 </td>
 </tr>
@@ -89,9 +89,9 @@ Intro to the workshop
 Projects
 
 </td>
-<td rowspan=5>
+<td>
 
-Hike
+Projects
 
 </td>
 <td>
