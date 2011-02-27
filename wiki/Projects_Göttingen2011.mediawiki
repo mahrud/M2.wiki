@@ -4,6 +4,7 @@
 *Geiss
 *Larsen
 *Boehm
+*Hans-Christian Graf v. Bothmer
 
 ==[[Monomial Ideal Computations]]==
 *Saenz de Caeyon Irigar

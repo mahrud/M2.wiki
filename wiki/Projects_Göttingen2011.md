@@ -12,6 +12,7 @@ layout: wiki
 -   Geiss
 -   Larsen
 -   Boehm
+-   Hans-Christian Graf v. Bothmer
 
 [Monomial Ideal Computations](/wiki/Monomial_Ideal_Computations "wikilink")
 ---------------------------------------------------------------------
