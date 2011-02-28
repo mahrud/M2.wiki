@@ -6,7 +6,6 @@
 ==[[Curves: Construction, parametrization, moduli spaces]]==
 *Geiss
 *Larsen
-*Boehm
 *Bothmer
 
 ==[[Monomial Ideal Computations]]==

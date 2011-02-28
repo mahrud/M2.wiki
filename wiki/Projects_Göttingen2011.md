@@ -18,7 +18,6 @@ layout: wiki
 
 -   Geiss
 -   Larsen
--   Boehm
 -   Bothmer
 
 [Monomial Ideal Computations](/wiki/Monomial_Ideal_Computations "wikilink")
