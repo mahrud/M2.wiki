@@ -12,20 +12,40 @@ Bugs with ker
 
 ### Bug 1
 
-    B = QQ[] --B = QQ also gets an error, though less spectacular
-    A = QQ[x]
-    f = map(B,A,matrix({{0_B}}))
-    g = map(B^1,A^1,f,matrix({{1_B}}))
-    ker g
+    Macaulay2, version 1.4.0.1
+    with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+                   PrimaryDecomposition, ReesAlgebra, TangentCone
 
-<b>Output:</b> Crashes:
+    i1 : B = QQ[] --B = QQ also gets an error, though less spectacular
 
+    o1 = B
+
+    o1 : PolynomialRing
+
+    i2 : A = QQ[x]
+
+    o2 = A
+
+    o2 : PolynomialRing
+
+    i3 : f = map(B,A,matrix({{0_B}}))
+
+    o3 = map(B,A,{0})
+
+    o3 : RingMap B <--- A
+
+    i4 : g = map(B^1,A^1,f,matrix({{1_B}}))
+
+    o4 = | 1 |
+
+                 1       1
+    o4 : Matrix B  <--- A
+
+    i5 : ker g
     -- SIGSEGV
-    -- stack trace, pid 4596:
+    -- stack trace, pid 4785:
     level 0 -- return addr: 0x08065e95 -- frame: 0xb61a4df8
     level 1 -- return addr: 0xb7fe1400 -- frame: 0xb61a4e18
-    level 2 -- return addr: 0x081bd6fd -- frame: 0xb61a53a8
-    level 3 -- return addr: 0x081bd8f8 -- frame: 0xb61a5408
     ... (continues to level 39)
 
 ### Bug 2
