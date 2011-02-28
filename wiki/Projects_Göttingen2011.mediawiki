@@ -17,26 +17,6 @@
 *Thomas (Kahle)
 *Andrew (Chan)
 
-===Work===
-* Code Cleanup
-** Update documentation to the latest standards
-** make partialCharacter a new class with methods
-
-* Implement Tests 
-** Migrate existing tests from benchmark.m2
-** Tests with Random ideals? 
-
-* Performance Ideas
-** Axis saturation should be implemented in C?
-** Mapping precomputed Gröbner bases around
-** Gröbner Walks?
-** Handling of many std-monomials
-
-* Long Term
-** Type BinomialIdeal in the M2 core
-** Finite Fields support
-** Parallelism
-
 ==[[Polymake, tropical geometry and combinatorics]]==
 *Yu
 *Qureshi
