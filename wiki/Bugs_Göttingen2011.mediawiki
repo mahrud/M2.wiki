@@ -1,23 +1,54 @@
 If L = {2,4,8} then L/2 returns a list of rationals {1,2,4} but L//2 doesn't work -- it should be the same as apply(L, i-> i//2)
 
 ==Bugs with ker==
-<code>
+<tt>
+<nowiki>
 B = QQ[] --B = QQ also gets an error, though less spectacular
+</nowiki>
+
+<nowiki>
 A = QQ[x]
+</nowiki>
+
+<nowiki>
 f = map(B,A,matrix({{0_B}}))
+</nowiki>
+
+<nowiki>
 g = map(B^1,A^1,f,matrix({{1_B}}))
+</nowiki>
+
+<nowiki>
 ker g
-</code>
+</nowiki>
+</tt>
 
-Output: Crashes.
+<b>Output:</b> Crashes.
 
-<code>
+<tt>
+<nowiki>
 B = QQ[]
-S = B[]
-A = B[y]/ideal(y^3)
-f = map(S,A,matrix({{0_S}}))
-g = map(S^1,A^1,f,matrix({{1_S}}))
-ker g
-</code>
+</nowiki>
 
-Output: 0, which is not the kernel of this map!
+<nowiki>
+S = B[]
+</nowiki>
+
+<nowiki>
+A = B[y]/ideal(y^3)
+</nowiki>
+
+<nowiki>
+f = map(S,A,matrix({{0_S}}))
+</nowiki>
+
+<nowiki>
+g = map(S^1,A^1,f,matrix({{1_S}}))
+</nowiki>
+
+<nowiki>
+ker g
+</nowiki>
+<tt>
+
+<b>Output</b>: 0, which is not the kernel of this map!
