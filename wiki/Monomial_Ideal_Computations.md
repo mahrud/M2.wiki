@@ -15,5 +15,6 @@ Goals:
 
 <!-- -->
 
--   Other
+-   Using external programs
+    -   ~~how to read from / write to files and execute commands~~
     -   using normaliz as a library
