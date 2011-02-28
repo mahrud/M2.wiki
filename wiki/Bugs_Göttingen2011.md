@@ -69,7 +69,11 @@ Bugs with ker
 Clean on MutableMatrix
 ----------------------
 
-    A = new MutableMatrix from matrix{{1_RR}}
-    clean(0.1,A)
+    i12 : A = new MutableMatrix from matrix{{1_RR}}
 
-<b>Output</b>: stdio:13:1:(3): error: unknown engine error
+    o12 = | 1 |
+
+    o12 : MutableMatrix
+
+    i13 : clean(0.1,A)
+    stdio:13:1:(3): error: unknown engine error
