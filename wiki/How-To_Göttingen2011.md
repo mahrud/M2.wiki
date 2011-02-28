@@ -64,21 +64,15 @@ In this mode you can also:
 
 -   type names of local variables and see what is going on.
 -   if you are using emacs, place your cursor on one of the lines and
-    then hit
-
-enter and it will carry you to the location in the file where the error
-occurred. It tries to put you as close as it can in the file to where
-the error occurred.
-
--   use end or ctrl-d (the eof character) to take you up one
-
-level to the function that called the most recent previous function that
-lead to the error --- it terminated the call to f, and took you --- to
-the function calling f and lets you see those local variables.
-
+    then hit enter and it will carry you to the location in the file
+    where the error occurred. It tries to put you as close as it can in
+    the file to where the error occurred.
+-   use end or ctrl-d (the eof character) to take you up one level to
+    the function that called the most recent previous function that lead
+    to the error --- it terminated the call to f, and took you --- to
+    the function calling f and lets you see those local variables.
 -   listLocalSymbols shows you the local symbols at the level where you
-
-are.
+    are.
 
 Note:  
 If you are inside f, you can see symbols local to f and f only. Then
