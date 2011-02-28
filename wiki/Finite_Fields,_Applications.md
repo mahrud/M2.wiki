@@ -34,5 +34,5 @@ a package.
 -   Interpolation of time course data
 -   Algorithm
 -   Input/Output format
--   interpolation formula
+-   interpolation formula (3.1)
 -   generating coefficient ideals for NCF
