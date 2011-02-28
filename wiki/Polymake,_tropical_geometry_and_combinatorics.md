@@ -4,7 +4,9 @@ permalink: wiki/Polymake,_tropical_geometry_and_combinatorics/
 layout: wiki
 ---
 
-Monomial Algebras package
+Monomial Algebras package for decomposing a monomial algebra as a direct
+sum of ideals of a smaller monomial algebra.
 
--   Decomposing a monomial algebra as a direct sum of ideals of a
-    smaller monomial algebra.
+-   Make existing code (for monomial curves) into a package
+-   Write documentation
+-   Generalize for higher dimension, starting with the "simplicial" case
