@@ -7,7 +7,7 @@ layout: wiki
 ### Work
 
 -   Code Cleanup
-    -   Update documentation to the latest standards
+    -   Update documentation -- Currently everything is documented.
     -   make partialCharacter a new class
         -   Data
             -   J - variable names of the lattice
