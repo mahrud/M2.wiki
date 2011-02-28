@@ -10,6 +10,9 @@ layout: wiki
     Mourrain](http://hal.inria.fr/docs/00/12/52/78/PDF/invsyst.pdf)
 -   ["ApaTools: A software toolbox for approximate polynomial algebra"
     by Zhonggang Zeng](http://www.neiu.edu/~zzeng/apatools.pdf)
+-   ["Groebner Duality and Multiplicities in Polynomial System Solving"
+    by M.G. Marinari, H.M. Moeller, T.
+    Mora](ftp://ftp.disi.unige.it/person/MoraF/PUBLICATIONS/Mult_ISSAC.ps.gz)
 -   ["The algebraic theory of modular systems" by Francis Sowerby
     Macaulay](http://books.google.com/books?id=UxpBGSHUqfYC&lpg=PP1&dq=macaulay%20modular%20systems&pg=PP1#v=onepage&q&f=false)
 
