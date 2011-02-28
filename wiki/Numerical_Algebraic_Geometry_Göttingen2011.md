@@ -8,6 +8,8 @@ layout: wiki
 
 -   ["Isolated points, duality and residues" by Bernard
     Mourrain](http://hal.inria.fr/docs/00/12/52/78/PDF/invsyst.pdf)
+-   ["ApaTools: A software toolbox for approximate polynomial algebra"
+    by Zhonggang Zeng](http://www.neiu.edu/~zzeng/apatools.pdf)
 -   ["The algebraic theory of modular systems" by Francis Sowerby
     Macaulay](http://books.google.com/books?id=UxpBGSHUqfYC&lpg=PP1&dq=macaulay%20modular%20systems&pg=PP1#v=onepage&q&f=false)
 
