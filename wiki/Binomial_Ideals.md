@@ -9,6 +9,16 @@ layout: wiki
 -   Code Cleanup
     -   Update documentation to the latest standards
     -   make partialCharacter a new class
+        -   Data
+            -   J - variable names of the lattice
+            -   L - lattice
+            -   c - vector of coefficients
+            -   saturated - true/false
+        -   write the constructor based on the "partialCharacter"
+            function
+        -   change the saturation function to return a list of saturated
+            characters
+        -   write documentation
     -   ~~Internal documentation~~ (Is in good shape)
 
 <!-- -->
