@@ -32,6 +32,6 @@ f = map(S,A,matrix({{0\_S}}))
 
 g = map(S^1,A^1,f,matrix({{1\_S}}))
 
-ker g <tt>
+ker g </tt>
 
 <b>Output</b>: 0, which is not the kernel of this map!

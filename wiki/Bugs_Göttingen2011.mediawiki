@@ -49,6 +49,6 @@ g = map(S^1,A^1,f,matrix({{1_S}}))
 <nowiki>
 ker g
 </nowiki>
-<tt>
+</tt>
 
 <b>Output</b>: 0, which is not the kernel of this map!
