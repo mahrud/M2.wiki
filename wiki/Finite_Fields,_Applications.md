@@ -4,5 +4,24 @@ permalink: wiki/Finite_Fields,_Applications/
 layout: wiki
 ---
 
-[Inferring Biologically Relevant Models: Nested Canalyzing
-Functions](http://arxiv.org/abs/1011.6064)
+Reverse Engineering Nested Canalzying Functions
+-----------------------------------------------
+
+Inferring dynamic biochemical networks is one of the main challenges in
+systems biology. Given experimental data, the objective is to identify
+the rules of interaction among the different entities of the network.
+However, the number of possible models fitting the available data is
+huge and identifying a biologically relevant model is of great interest.
+Nested canalyzing functions, where variables in a given order dominate
+the function, have recently been proposed as a framework for modeling
+gene regulatory networks. Previously we described this class of
+functions as an algebraic toric variety.
+
+We implement the algorithm described in [Inferring Biologically Relevant
+Models: Nested Canalyzing Functions](http://arxiv.org/abs/1011.6064) as
+a package.
+
+-   Polynomial Dynamical Systems
+-   Interpolation of time course data
+-   Algorithm
+-   Input/Output format
