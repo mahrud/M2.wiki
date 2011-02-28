@@ -39,7 +39,9 @@ Using the Debugger
 ------------------
 
 This discussion looks at what happens when we load a file with these two
-files and then use these functions. f:= x-\> (
+files and then use these functions.
+
+f:= x-\> (
 
 `    y:= x+1;`  
 `    z :=1/y;`  
