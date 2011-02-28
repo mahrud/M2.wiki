@@ -62,3 +62,11 @@ Bugs with ker
     i6 : ker g
     o6 = image 0
     o6 : A-module, submodule of A^1
+
+Clean on MutableMatrix
+----------------------
+
+    A = new MutableMatrix from matrix{{1_RR}}
+    clean(0.1,A)
+
+<b>Output</b>: stdio:13:1:(3): error: unknown engine error
