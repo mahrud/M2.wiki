@@ -15,4 +15,44 @@ on a command line.  It will ask you to login and you should use the information 
 
 * add, delete, cp, mv, all require a checkin (ci) for the action to happen on the system. 
 
-== Using the Debuger ==
+== Using the Debugger ==
+This discussion looks at what happens when we load a file with these two files and then use these functions. 
+f:= x-> (
+     y:= x+1;
+     z :=1/y;
+     z)
+g = t ->(
+     print f(t-10)
+     )
+
+Get Dan's session
+
+ii7: help
+Gives a bunch of debugger commands.
+
+You can type names of local variables and see what is going on.
+
+You can place your cursor on one of the lines if in emacs and then hit
+enter and it will carry you to the location in the file where the
+error occured.  It tries to put you as close as it can in the file to
+where the error occured. 
+
+if you use end or ctrl-d (the eof character) it will take you up one
+level to the function that called the most recent previous function
+that lead to the error --- it terminated the call to f, and took you
+--- to the function calling f and lets you see those local variables. 
+
+listLocalSymbols shows you the local symbols at the level where you
+are. 
+
+If you are inside f, you can see symbols local to f and f only.  Then
+when you do ctrl-d you can see g and local to g.  
+
+setting break points in the function f
+
+error "debug me" you can then use 
+return to get to next line and continue to keep going.  Can you
+rewrite the value of y?  Yes, do y = 4 and then continue, but use
+caution. 
+
+It would be nice to have an "honest" break point.
