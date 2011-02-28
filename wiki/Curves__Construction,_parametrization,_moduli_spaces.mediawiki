@@ -1,0 +1,1 @@
+- Package "RandomCurves.m2": The package bundles various constructions for plane curves and space curves.
