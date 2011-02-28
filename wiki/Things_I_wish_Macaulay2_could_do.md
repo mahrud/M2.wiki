@@ -4,8 +4,13 @@ permalink: wiki/Things_I_wish_Macaulay2_could_do/
 layout: wiki
 ---
 
+Florian Geiß
+------------
+
 -   It would be nice to have a sections/subsections structure available
     in simple doc.
+-   special characters (e.g. german Umlaute ä,ö,ü or the letter ß) in
+    authors name in the documentation
 
 Hans-Christian v. Bothmer
 -------------------------
