@@ -1,54 +1,42 @@
 If L = {2,4,8} then L/2 returns a list of rationals {1,2,4} but L//2 doesn't work -- it should be the same as apply(L, i-> i//2)
 
 ==Bugs with ker==
-<tt>
-<nowiki>
+===Bug 1===
+<pre>
 B = QQ[] --B = QQ also gets an error, though less spectacular
-</nowiki>
-
-<nowiki>
 A = QQ[x]
-</nowiki>
-
-<nowiki>
 f = map(B,A,matrix({{0_B}}))
-</nowiki>
-
-<nowiki>
 g = map(B^1,A^1,f,matrix({{1_B}}))
-</nowiki>
-
-<nowiki>
 ker g
-</nowiki>
-</tt>
+</pre>
 
-<b>Output:</b> Crashes.
+<b>Output:</b> Crashes:
 
-<tt>
-<nowiki>
+<pre>
+-- SIGSEGV
+-- stack trace, pid 4596:
+level 0 -- return addr: 0x08065e95 -- frame: 0xb61a4df8
+level 1 -- return addr: 0xb7fe1400 -- frame: 0xb61a4e18
+level 2 -- return addr: 0x081bd6fd -- frame: 0xb61a53a8
+level 3 -- return addr: 0x081bd8f8 -- frame: 0xb61a5408
+... (continues to level 39)
+</pre>
+
+===Bug 2===
+
+<pre>
 B = QQ[]
-</nowiki>
-
-<nowiki>
 S = B[]
-</nowiki>
-
-<nowiki>
 A = B[y]/ideal(y^3)
-</nowiki>
-
-<nowiki>
 f = map(S,A,matrix({{0_S}}))
-</nowiki>
-
-<nowiki>
 g = map(S^1,A^1,f,matrix({{1_S}}))
-</nowiki>
-
-<nowiki>
 ker g
-</nowiki>
-</tt>
+</pre>
 
-<b>Output</b>: 0, which is not the kernel of this map!
+<b>Output</b>: 0, which is not the kernel of this map!:
+
+<pre>
+i6 : ker g
+o6 = image 0
+o6 : A-module, submodule of A^1
+</pre>
