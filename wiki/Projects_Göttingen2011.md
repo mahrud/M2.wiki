@@ -31,7 +31,7 @@ layout: wiki
 [Binomial Ideals](/wiki/Binomial_Ideals "wikilink")
 ---------------------------------------------
 
--   Kahle
+-   Thomas (Kahle)
 -   Fernandez-ramos
 -   Chan
 
