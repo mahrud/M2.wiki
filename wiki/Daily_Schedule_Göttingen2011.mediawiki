@@ -81,7 +81,7 @@
 <td>Reception (19:00 pm!)</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
-<td> Dinner Party -- Place TBA </td>
+<td> Dinner Party -- Place TBA (19:00!) </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
 </tr>

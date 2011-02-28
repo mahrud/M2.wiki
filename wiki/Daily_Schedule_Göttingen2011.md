@@ -327,7 +327,7 @@ Dinner on your own
 </td>
 <td>
 
-Dinner Party -- Place TBA
+Dinner Party -- Place TBA (19:00!)
 
 </td>
 <td>
