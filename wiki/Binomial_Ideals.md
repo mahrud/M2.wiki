@@ -26,6 +26,8 @@ layout: wiki
 -   Implement Tests
     -   ~~Migrate existing tests from benchmark.m2~~
     -   Tests with Random ideals?
+        -   How to generate a random binomial (actually pure-difference)
+            ideal ?
 
 <!-- -->
 

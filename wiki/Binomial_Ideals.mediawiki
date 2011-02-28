@@ -15,6 +15,7 @@
 * Implement Tests 
 ** <del>Migrate existing tests from benchmark.m2</del>
 ** Tests with Random ideals?
+*** How to generate a random binomial (actually pure-difference) ideal ?
 
 * Performance Ideas
 ** Axis saturation should be implemented in C?
