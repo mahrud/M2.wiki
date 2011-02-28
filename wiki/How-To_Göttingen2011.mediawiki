@@ -28,7 +28,7 @@ This discussion looks at what happens when we load a file with these two files a
      )
 
 
-With these functions if we execute g(10), Macaulay2 returns an error.  At this point, here are some useful things one can do. 
+# With these functions if we execute g(10), Macaulay2 returns an error.  At this point, here are some useful things one can do. 
 
 First, the prompt changes to ii to indicate that you are in the debugger. 
   ii7: help
