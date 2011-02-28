@@ -4,11 +4,15 @@ Inferring dynamic biochemical networks is one of the main challenges in systems 
 
 We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferring Biologically Relevant Models: Nested Canalyzing Functions] as a package. 
 
-=Relevant papers=: 
+===Relevant papers===
 * [http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2330334/ Definition of NCF]
 * [http://arxiv.org/abs/1011.6064 Inferring Biologically Relevant Models: Nested Canalyzing Functions]
 
+
+===To Do List===
 * Polynomial Dynamical Systems
 * Interpolation of time course data
 * Algorithm
 * Input/Output format
+* interpolation formula
+* generating coefficient ideals for NCF

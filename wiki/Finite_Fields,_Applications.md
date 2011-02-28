@@ -21,19 +21,18 @@ We implement the algorithm described in [Inferring Biologically Relevant
 Models: Nested Canalyzing Functions](http://arxiv.org/abs/1011.6064) as
 a package.
 
-Relevant papers
-===============
-
-:
+### Relevant papers
 
 -   [Definition of
     NCF](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2330334/)
 -   [Inferring Biologically Relevant Models: Nested Canalyzing
     Functions](http://arxiv.org/abs/1011.6064)
 
-<!-- -->
+### To Do List
 
 -   Polynomial Dynamical Systems
 -   Interpolation of time course data
 -   Algorithm
 -   Input/Output format
+-   interpolation formula
+-   generating coefficient ideals for NCF
