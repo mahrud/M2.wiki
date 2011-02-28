@@ -47,4 +47,6 @@ To set a break point in the function f put
   error "debug me" 
 in the program where you want the breakpoint. <br>
 
-You can then use return to get to next line and continue to keep going.  "Can you rewrite the value of y?"  Yes, do y = 4 and then continue, but use caution.
+You can then use return to get to next line and continue to keep going.  
+
+*"Can you rewrite the value of y?"  Yes, do y = 4 and then continue, but use caution.
