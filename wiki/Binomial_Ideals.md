@@ -8,8 +8,8 @@ layout: wiki
 
 -   Code Cleanup
     -   Update documentation to the latest standards
-    -   make partialCharacter a new class with methods
-    -   Internal documentation
+    -   make partialCharacter a new class
+    -   ~~Internal documentation~~ Is in good shape
 
 <!-- -->
 
