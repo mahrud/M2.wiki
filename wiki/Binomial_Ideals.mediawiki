@@ -2,11 +2,11 @@
 * Code Cleanup
 ** Update documentation to the latest standards
 ** make partialCharacter a new class
-** <del>Internal documentation</del> Is in good shape
+** <del>Internal documentation</del> (Is in good shape)
 
 * Implement Tests 
-** Migrate existing tests from benchmark.m2
-** Tests with Random ideals? 
+** <del>Migrate existing tests from benchmark.m2</del>
+** Tests with Random ideals?
 
 * Performance Ideas
 ** Axis saturation should be implemented in C?

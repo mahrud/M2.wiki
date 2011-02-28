@@ -9,12 +9,12 @@ layout: wiki
 -   Code Cleanup
     -   Update documentation to the latest standards
     -   make partialCharacter a new class
-    -   ~~Internal documentation~~ Is in good shape
+    -   ~~Internal documentation~~ (Is in good shape)
 
 <!-- -->
 
 -   Implement Tests
-    -   Migrate existing tests from benchmark.m2
+    -   ~~Migrate existing tests from benchmark.m2~~
     -   Tests with Random ideals?
 
 <!-- -->
