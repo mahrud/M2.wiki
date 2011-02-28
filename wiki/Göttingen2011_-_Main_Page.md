@@ -21,6 +21,9 @@ first).
 [Bugs Göttingen2011](/wiki/Bugs_Göttingen2011 "wikilink")
 ---------------------------------------------------
 
+[Things I wish Macaulay2 could do](/wiki/Things_I_wish_Macaulay2_could_do "wikilink")
+-------------------------------------------------------------------------------
+
 [Future of M2 / Infrastructure Göttingen2011](/wiki/Future_of_M2_/_Infrastructure_Göttingen2011 "wikilink")
 -----------------------------------------------------------------------------------------------------
 

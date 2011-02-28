@@ -9,6 +9,8 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Bugs Göttingen2011]] ==
 
+== [[Things I wish Macaulay2 could do]] ==
+
 == [[Future of M2 / Infrastructure Göttingen2011]] ==
 
 == [[5 things I wish I knew Göttingen2011]] ==
