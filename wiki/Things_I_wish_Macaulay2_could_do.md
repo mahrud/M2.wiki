@@ -11,6 +11,7 @@ Florian Geiß
     in simple doc.
 -   special characters (e.g. german Umlaute ä,ö,ü or the letter ß) in
     authors name in the documentation
+-   documentation of options of objects
 
 Hans-Christian v. Bothmer
 -------------------------
