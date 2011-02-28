@@ -4,7 +4,7 @@ permalink: wiki/Bugs_Göttingen2011/
 layout: wiki
 ---
 
-// applied to list
+// applied to List
 ------------------
 
 If L = {2,4,8} then L/2 returns a list of rationals {1,2,4} but L//2
@@ -66,7 +66,7 @@ Bugs with ker
     o6 = image 0
     o6 : A-module, submodule of A^1
 
-Clean on MutableMatrix
+clean on MutableMatrix
 ----------------------
 
     i12 : A = new MutableMatrix from matrix{{1_RR}}
