@@ -30,9 +30,12 @@ a package.
 
 ### To Do List
 
--   Polynomial Dynamical Systems
--   Interpolation of time course data
+-   ~~Polynomial Dynamical Systems, explained~~
+-   ~~Interpolation of time course data, we implemented this function,
+    g~~
+-   ideal I of all functions vanishing on time course data T
+-   generate ideal with relation of coefficients for nested canalyzing
+    functions
+-   define a type for time course data
 -   Algorithm
 -   Input/Output format
--   interpolation formula (3.1)
--   generating coefficient ideals for NCF

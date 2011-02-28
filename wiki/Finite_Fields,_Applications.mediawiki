@@ -10,9 +10,10 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 
 
 ===To Do List===
-* Polynomial Dynamical Systems
-* Interpolation of time course data
+* <del>Polynomial Dynamical Systems, explained</del>
+* <del>Interpolation of time course data, we implemented this function, g</del>
+* ideal I of all functions vanishing on time course data T
+* generate ideal with relation of coefficients for nested canalyzing functions
+* define a type for time course data
 * Algorithm
 * Input/Output format
-* interpolation formula (3.1)
-* generating coefficient ideals for NCF
