@@ -4,5 +4,14 @@ permalink: wiki/Curves:_Construction,_parametrization,_moduli_spaces/
 layout: wiki
 ---
 
-\- Package "RandomCurves.m2": The package bundles various constructions
-for plane curves and space curves.
+Package RandomCurves
+--------------------
+
+-   Guidlines and naming conventions for packages RandomObjects that
+    implement unirational constructions of objects in a moduli space
+-   Make randomCurves follow these guidlines
+-   streamline code of randomCurves
+-   internal documentation of randomCurves
+-   implement tests
+-   polish documentation
+-   write paper
