@@ -352,6 +352,8 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday AM
+    -   David Eisenbud -- Decompositions of Monomial Algebras (after
+        Hoa+Stueckrad)
 
 <!-- -->
 

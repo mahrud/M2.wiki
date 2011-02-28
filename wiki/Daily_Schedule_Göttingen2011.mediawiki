@@ -92,6 +92,7 @@
 ** Amelia Taylor & Dan Grayson --- Introduction to SVN and Packages. 
 
 * Tuesday AM
+** David Eisenbud -- Decompositions of Monomial Algebras (after Hoa+Stueckrad)
 
 * Wednesday AM
 
