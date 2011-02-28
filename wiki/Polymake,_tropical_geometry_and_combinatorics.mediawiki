@@ -2,3 +2,11 @@ Monomial Algebras package for decomposing a monomial algebra as a direct sum of 
 * Make existing code (for monomial curves) into a package
 * Write documentation
 * Generalize for higher dimension, starting with the "simplicial" case
+
+Debugging Polyhedra package
+
+Polymake interface
+
+Gfan interface
+
+Tropical package
