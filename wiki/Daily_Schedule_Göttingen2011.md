@@ -177,12 +177,12 @@ Lunch
 </td>
 <td>
 
-Lunch/Hike
+Lunch
 
 </td>
 <td>
 
-Lunch
+Lunch/Hike
 
 </td>
 <td>
@@ -207,14 +207,14 @@ Lunch
 Projects
 
 </td>
+<td>
+
+Presentations
+
+</td>
 <td rowspan = 4>
 
 Hike
-
-</td>
-<td>
-
-Ask Dan & Mike
 
 </td>
 <td>

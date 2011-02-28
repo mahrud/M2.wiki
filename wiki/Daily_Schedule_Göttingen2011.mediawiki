@@ -43,16 +43,16 @@
 <tr>
 <td>12:15-14:30</td>
 <td> Lunch </td>
-<td> Lunch/Hike </td>
 <td> Lunch </td>
+<td> Lunch/Hike </td>
 <td> Lunch </td>
 <td> Lunch </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
+<td> Presentations </td>
 <td rowspan = 4> Hike </td>
-<td> Ask Dan & Mike </td>
 <td> Presentations</td>
 <td rowspan = 2> Projects </td>
 </tr>
