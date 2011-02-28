@@ -50,8 +50,8 @@ files and then use these functions.
 `    print f(t-10)`  
 `    )`
 
-1.  With these functions if we execute g(10), Macaulay2 returns an
-    error. At this point, here are some useful things one can do.
+With these functions if we execute g(10), Macaulay2 returns an error. At
+this point, here are some useful things one can do.
 
 First, the prompt changes to ii to indicate that you are in the
 debugger.
