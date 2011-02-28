@@ -50,31 +50,45 @@ files and then use these functions.
 `    print f(t-10)`  
 `    )`
 
-Get Dan's session
+With these functions if we execute g(10), Macaulay2 returns an error. At
+this point, here are some useful things one can do.
 
-ii7: help Gives a bunch of debugger commands.
+First, the prompt changes to ii to indicate that you are in the
+debugger.
 
-You can type names of local variables and see what is going on.
+` ii7: help`
 
-You can place your cursor on one of the lines if in emacs and then hit
+This returns the debugger commands.
+
+In this mode you can also:
+
+-   type names of local variables and see what is going on.
+-   if you are using emacs, place your cursor on one of the lines and
+    then hit
+
 enter and it will carry you to the location in the file where the error
-occured. It tries to put you as close as it can in the file to where the
-error occured.
+occurred. It tries to put you as close as it can in the file to where
+the error occurred.
 
-if you use end or ctrl-d (the eof character) it will take you up one
+-   use end or ctrl-d (the eof character) to take you up one
+
 level to the function that called the most recent previous function that
 lead to the error --- it terminated the call to f, and took you --- to
 the function calling f and lets you see those local variables.
 
-listLocalSymbols shows you the local symbols at the level where you are.
+-   listLocalSymbols shows you the local symbols at the level where you
 
+are.
+
+Note:  
 If you are inside f, you can see symbols local to f and f only. Then
 when you do ctrl-d you can see g and local to g.
 
-setting break points in the function f
+To set a break point in the function f put
 
-error "debug me" you can then use return to get to next line and
-continue to keep going. Can you rewrite the value of y? Yes, do y = 4
-and then continue, but use caution.
+` error "debug me" `
 
-It would be nice to have an "honest" break point.
+in the program where you want the breakpoint.  
+You can then use return to get to next line and continue to keep going.
+"Can you rewrite the value of y?" Yes, do y = 4 and then continue, but
+use caution.
