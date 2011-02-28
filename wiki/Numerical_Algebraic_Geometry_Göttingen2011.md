@@ -4,7 +4,16 @@ permalink: wiki/Numerical_Algebraic_Geometry_Göttingen2011/
 layout: wiki
 ---
 
-We shall work on the NumericalHilbert package, which implements
+### Relevant papers
+
+-   ["Isolated points, duality and residues" by Bernard
+    Mourrain](http://hal.inria.fr/docs/00/12/52/78/PDF/invsyst.pdf)
+-   ["The algebraic theory of modular systems" by Francis Sowerby
+    Macaulay](http://books.google.com/books?id=UxpBGSHUqfYC&lpg=PP1&dq=macaulay%20modular%20systems&pg=PP1#v=onepage&q&f=false)
+
+### To Do List
+
+We shall work on the **NumericalHilbert** package, which implements
 
 -   computation of a dual basis (Macaulay inverse system) for
     -   a 0-dimensional ideal
