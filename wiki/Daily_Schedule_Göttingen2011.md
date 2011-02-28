@@ -172,27 +172,27 @@ Projects
 </td>
 <td>
 
-Lunch
+Lunch -- Thai at Institute
 
 </td>
 <td>
 
-Lunch
+Lunch -- DLR Mensa (Pay on own)
 
 </td>
 <td>
 
-Lunch/Hike
+Lunch/Hike -- DLR Mensa (Pay on own)
 
 </td>
 <td>
 
-Lunch
+Lunch -- Italian at Institute
 
 </td>
 <td>
 
-Lunch
+Lunch -- Indian at Institute
 
 </td>
 </tr>

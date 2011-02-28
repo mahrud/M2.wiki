@@ -42,11 +42,11 @@
 </tr>
 <tr>
 <td>12:15-14:30</td>
-<td> Lunch </td>
-<td> Lunch </td>
-<td> Lunch/Hike </td>
-<td> Lunch </td>
-<td> Lunch </td>
+<td> Lunch -- Thai at Institute </td>
+<td> Lunch -- DLR Mensa (Pay on own) </td>
+<td> Lunch/Hike -- DLR Mensa (Pay on own) </td>
+<td> Lunch -- Italian at Institute </td>
+<td> Lunch -- Indian at Institute </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
