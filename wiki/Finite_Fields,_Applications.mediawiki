@@ -15,10 +15,11 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * <del>ideal I of all functions vanishing on time course data T</del>
 * <del>generate ideal with relation of coefficients for nested canalyzing functions</del>
 * define a type for time course data
-* Algorithm
+* <del>Algorithm</del>
 * Input/Output format
-* Groebner Basis, eliminate all b's
+* <del>Groebner Basis, eliminate all b's</del>
 * tests (run with ''check "NCF"'')
 * documenation (install NCF, viewHelp ...)
 * decide what functions to export
-* fix the coefficients, they should be only c's, no x's. Might need to make R[x] the outermost ring
+* <del>fix the coefficients, they should be only c's, no x's. Might need to make R[x] the outermost ring</del>
+* convert solutions (points in C) to polynomials

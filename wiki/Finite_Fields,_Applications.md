@@ -37,11 +37,12 @@ a package.
 -   ~~generate ideal with relation of coefficients for nested canalyzing
     functions~~
 -   define a type for time course data
--   Algorithm
+-   ~~Algorithm~~
 -   Input/Output format
--   Groebner Basis, eliminate all b's
+-   ~~Groebner Basis, eliminate all b's~~
 -   tests (run with *check "NCF"*)
 -   documenation (install NCF, viewHelp ...)
 -   decide what functions to export
--   fix the coefficients, they should be only c's, no x's. Might need to
-    make R\[x\] the outermost ring
+-   ~~fix the coefficients, they should be only c's, no x's. Might need
+    to make R\[x\] the outermost ring~~
+-   convert solutions (points in C) to polynomials
