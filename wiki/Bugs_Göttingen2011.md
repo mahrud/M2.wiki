@@ -146,3 +146,70 @@ GB computation is not thread-safe
 If two threads try to compute a GB of the same ideal at the same time,
 then M2 crashes. A demo is to be found in bugs.m2 in the parallel
 directory.
+
+Bugs in Polyhedra
+-----------------
+
+    i1 : loadPackage "Polyhedra"
+
+    o1 = Polyhedra
+
+    o1 : Package
+
+    i2 : p = convexHull transpose matrix {{1,0,0,0,0}};
+
+    i3 : p1 = convexHull transpose matrix {{0,0,0,0,0},{0,-1,0,0,0}};
+
+    i4 : p2 = convexHull transpose matrix {{0,0,0,0,0},{0,0,-1,0,0}};
+
+    i5 : p3 = convexHull transpose matrix {{0,0,0,0,0},{0,0,0,-1,0}};
+
+    i6 : p4 = convexHull transpose matrix {{0,0,0,0,0},{0,0,0,0,-1}};
+
+    i7 : p = minkowskiSum(p,p1);
+
+    i8 : numColumns vertices p
+
+    o8 = 2
+
+    i9 : p = minkowskiSum(p,p2);
+
+    i10 : numColumns vertices p
+
+    o10 = 4
+
+    i11 : p = minkowskiSum(p,p3);
+
+    i12 : numColumns vertices p
+
+    o12 = 2
+
+    i13 : p = minkowskiSum(p,p4);
+
+    i14 : numColumns vertices p
+
+    o14 = 0
+
+Since all the involved polytopes are bounded, the number of vertices of
+the appearing minkowski sums can never decrease. This is a bug. At the
+end of newMinkSum() the method fMReplacement() is called. One can check
+that when the decreasing of the number of vertices starts fMReplacement
+gets called with wrong input. It seems like the part of newMinkSum()
+determining the halfspaces bounding the minkowski sum is giving wrong
+results.
+
+Additionally some other fixes have to be done, the uniqueColumns defined
+at the beginning of newMinkSum() has to be replaced by the following
+code:
+
+    uniqueColumns := M -> (
+          if M!=0 then matrix{(unique apply(numColumns M, i -> M_{i}))} else map(ZZ^(numRows M),ZZ^0,0)
+          );
+
+and in the lines after determining HS one has to replace the two lines
+starting with R:= with the following lines:
+
+    R := promote(rays P | rays Q,QQ) | map(target promote(V,QQ),QQ^1,0);
+    V = (map(QQ^1,source promote(V,QQ),(i,j)->1) || promote(V,QQ)) | (map(QQ^1,source R,0) || R);
+
+since V is a ZZ-matrix.
