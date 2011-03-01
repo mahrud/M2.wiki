@@ -18,6 +18,6 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * Algorithm
 * Input/Output format
 * Groebner Basis, eliminate all b's
-* tests
+* tests (run with ''check "NCF"'')
 * documenation (install NCF, viewHelp ...)
 * decide what functions to export
