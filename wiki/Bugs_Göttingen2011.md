@@ -198,9 +198,9 @@ gets called with wrong input. It seems like the part of newMinkSum()
 determining the halfspaces bounding the minkowski sum is giving wrong
 results.
 
-Additionally some other fixes have to be done, the uniqueColumns defined
-at the beginning of newMinkSum() has to be replaced by the following
-code:
+Additionally some other fixes have to be done, the uniqueColumns()
+method defined at the beginning of newMinkSum() has to be replaced by
+the following code:
 
     uniqueColumns := M -> (
           if M!=0 then matrix{(unique apply(numColumns M, i -> M_{i}))} else map(ZZ^(numRows M),ZZ^0,0)
