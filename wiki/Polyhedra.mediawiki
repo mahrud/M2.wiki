@@ -5,4 +5,7 @@
 ===Action List===
 * <del>vertices</del>
 * <del>supporting cone of vertices</del>
-* triangulate supporting cones
+* triangulate supporting cones: trivial in QQ^2
+* decomposition
+* signed decomposition
+* unimodular

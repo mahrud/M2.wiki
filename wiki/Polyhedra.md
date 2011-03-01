@@ -15,4 +15,7 @@ Ehrhart polynomials
 
 -   ~~vertices~~
 -   ~~supporting cone of vertices~~
--   triangulate supporting cones
+-   triangulate supporting cones: trivial in QQ^2
+-   decomposition
+-   signed decomposition
+-   unimodular
