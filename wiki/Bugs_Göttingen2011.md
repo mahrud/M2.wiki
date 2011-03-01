@@ -192,14 +192,14 @@ Bugs in Polyhedra
 
 Since all the involved polytopes are bounded, the number of vertices of
 the appearing minkowski sums can never decrease. This is a bug. At the
-end of newMinkSum() the method fMReplacement() is called. One can check
-that when the decreasing of the number of vertices starts fMReplacement
-gets called with wrong input. It seems like the part of newMinkSum()
-determining the halfspaces bounding the minkowski sum is giving wrong
-results.
+end of newMinkSum(...) the method fMReplacement(...) is called. One can
+check that when the decreasing of the number of vertices starts
+fMReplacement(...) gets called with wrong input. It seems like the part
+of newMinkSum(...) determining the halfspaces bounding the minkowski sum
+is giving wrong results.
 
-Additionally some other fixes have to be done, the uniqueColumns()
-method defined at the beginning of newMinkSum() has to be replaced by
+Additionally some other fixes have to be done, the uniqueColumns(...)
+method defined at the beginning of newMinkSum(...) has to be replaced by
 the following code:
 
     uniqueColumns := M -> (
