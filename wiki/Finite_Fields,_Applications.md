@@ -33,9 +33,10 @@ a package.
 -   ~~Polynomial Dynamical Systems, explained~~
 -   ~~Interpolation of time course data, we implemented this function,
     g~~
--   ideal I of all functions vanishing on time course data T
--   generate ideal with relation of coefficients for nested canalyzing
-    functions
+-   ~~ideal I of all functions vanishing on time course data T~~
+-   ~~generate ideal with relation of coefficients for nested canalyzing
+    functions~~
 -   define a type for time course data
 -   Algorithm
 -   Input/Output format
+-   Groebner Basis, eliminate all b's

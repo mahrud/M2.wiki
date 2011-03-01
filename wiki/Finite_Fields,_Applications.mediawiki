@@ -12,8 +12,9 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 ===To Do List===
 * <del>Polynomial Dynamical Systems, explained</del>
 * <del>Interpolation of time course data, we implemented this function, g</del>
-* ideal I of all functions vanishing on time course data T
-* generate ideal with relation of coefficients for nested canalyzing functions
+* <del>ideal I of all functions vanishing on time course data T</del>
+* <del>generate ideal with relation of coefficients for nested canalyzing functions</del>
 * define a type for time course data
 * Algorithm
 * Input/Output format
+* Groebner Basis, eliminate all b's
