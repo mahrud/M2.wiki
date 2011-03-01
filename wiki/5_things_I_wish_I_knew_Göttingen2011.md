@@ -8,3 +8,8 @@ Hans-Christian v. Bothmer
 -------------------------
 
 -   use and document options
+
+Eduardo Saenz-de-Cabezon
+------------------------
+
+-   How to execute shell commands from a Macaulay2 session or file
