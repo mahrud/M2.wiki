@@ -115,9 +115,11 @@ this using
 `   addDependencyTask(taskToRun,dependency)`
 
 Using these functions essentially any parallel functionality needed can
-be created. Low level C api functionality using the same scheduler also
-exists in the Macaulay2/system directory. It works essentially the same
-way as the Macaulay2 interface.
+be created. \[See [Parallel\_Toolbox](/wiki/Parallel_Toolbox "wikilink") for a
+start --[Tomka](/wiki/User%3ATomka "wikilink") 09:18, 1 March 2011 (UTC)\] Low
+level C api functionality using the same scheduler also exists in the
+Macaulay2/system directory. It works essentially the same way as the
+Macaulay2 interface.
 
 Warning: Access to external libraries such as singular, etc, may not
 currently be thread safe.
