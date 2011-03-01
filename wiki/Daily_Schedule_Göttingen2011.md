@@ -357,6 +357,12 @@ Dinner on your own
 
 <!-- -->
 
+-   Tuesday PM
+    -   Thomas Kahle -- Decopositions of comm. monoid congruences and
+        binomial ideals (with E.Miller)
+
+<!-- -->
+
 -   Wednesday AM
 
 <!-- -->

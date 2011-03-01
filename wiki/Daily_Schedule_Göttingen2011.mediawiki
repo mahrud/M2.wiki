@@ -94,6 +94,10 @@
 * Tuesday AM
 ** David Eisenbud -- Decompositions of Monomial Algebras (after Hoa+Stueckrad)
 
+* Tuesday PM
+** Thomas Kahle -- Decopositions of comm. monoid congruences and binomial ideals (with E.Miller)
+
+
 * Wednesday AM
 
 * Wednesday PM
