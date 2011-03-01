@@ -18,3 +18,7 @@ Goals:
 -   Using external programs
     -   ~~how to read from / write to files and execute commands~~
     -   using normaliz as a library
+
+Progress:
+
+-   Eliahou-Kervaire resolution implemented.
