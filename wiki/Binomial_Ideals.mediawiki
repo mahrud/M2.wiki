@@ -5,8 +5,7 @@
 **** <del>J - variable names of the lattice</del>
 **** <del>L - lattice</del>
 **** <del>c - vector of coefficients</del>
-**** saturated - true/false
-*** write the constructor based on the "partialCharacter" function
+*** <del>write the constructor based on the "partialCharacter" function</del>
 *** <del>change the saturation function to return a list of saturated characters</del>
 *** <del>write documentation</del>
 ** <del>Internal documentation</del> (Is in good shape)
@@ -17,12 +16,12 @@
 *** How to generate a random binomial (actually pure-difference) ideal ?
 
 * Performance Ideas
-** Axis saturation should be implemented in C?
-** Mapping precomputed Gröbner bases around
-** Gröbner Walks?
-** Handling of many std-monomials
+** <del> Axis saturation should be implemented in C? </del> (better Gröbner walks)
+** <del> Mapping precomputed Gröbner bases around </del> (better Gröbner walks)
+** Gröbner Walks  (Wednesday)
+** Handling of many std-monomials (Tuesday)
 
 * Long Term
-** Type BinomialIdeal in the M2 core
+** Type BinomialIdeal
 ** Finite Fields support
-** Parallelism
+** <del>Parallelism</del>  (tried - needs work in the core)

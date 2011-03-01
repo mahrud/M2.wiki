@@ -12,10 +12,9 @@ layout: wiki
         -   -   ~~J - variable names of the lattice~~
             -   ~~L - lattice~~
             -   ~~c - vector of coefficients~~
-            -   saturated - true/false
 
-        -   write the constructor based on the "partialCharacter"
-            function
+        -   ~~write the constructor based on the "partialCharacter"
+            function~~
         -   ~~change the saturation function to return a list of
             saturated characters~~
         -   ~~write documentation~~
@@ -33,14 +32,16 @@ layout: wiki
 <!-- -->
 
 -   Performance Ideas
-    -   Axis saturation should be implemented in C?
-    -   Mapping precomputed Gröbner bases around
-    -   Gröbner Walks?
-    -   Handling of many std-monomials
+    -   ~~Axis saturation should be implemented in C?~~ (better Gröbner
+        walks)
+    -   ~~Mapping precomputed Gröbner bases around~~ (better Gröbner
+        walks)
+    -   Gröbner Walks (Wednesday)
+    -   Handling of many std-monomials (Tuesday)
 
 <!-- -->
 
 -   Long Term
-    -   Type BinomialIdeal in the M2 core
+    -   Type BinomialIdeal
     -   Finite Fields support
-    -   Parallelism
+    -   ~~Parallelism~~ (tried - needs work in the core)
