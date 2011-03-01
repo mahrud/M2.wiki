@@ -50,3 +50,8 @@
 ==[[Kustin-Miller complex]]==
 *Boehm
 *Papadakis
+
+==[[Polyhedra]]==
+*Kastner
+*Winz
+*Hinklemann

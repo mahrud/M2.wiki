@@ -80,3 +80,10 @@ layout: wiki
 
 -   Boehm
 -   Papadakis
+
+[Polyhedra](/wiki/Polyhedra "wikilink")
+---------------------------------
+
+-   Kastner
+-   Winz
+-   Hinklemann
