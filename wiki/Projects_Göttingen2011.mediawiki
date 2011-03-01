@@ -17,6 +17,9 @@
 *Thomas (Kahle)
 *Andrew (Chan)
 
+==[[Parallel Toolbox]]==
+*Thomas Kahle
+
 ==[[Polymake, tropical geometry and combinatorics]]==
 *Yu
 *Qureshi

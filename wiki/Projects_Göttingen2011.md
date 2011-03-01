@@ -33,6 +33,11 @@ layout: wiki
 -   Thomas (Kahle)
 -   Andrew (Chan)
 
+[Parallel Toolbox](/wiki/Parallel_Toolbox "wikilink")
+-----------------------------------------------
+
+-   Thomas Kahle
+
 [Polymake, tropical geometry and combinatorics](/wiki/Polymake,_tropical_geometry_and_combinatorics "wikilink")
 ---------------------------------------------------------------------------------------------------------
 
