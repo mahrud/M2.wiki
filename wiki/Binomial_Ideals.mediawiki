@@ -1,11 +1,11 @@
 ===Work===
 * Code Cleanup
 ** Update documentation  -- Currently everything is documented.
-** make partialCharacter a new class
+** <del>make PartialCharacter a new class</del> I'm changing all occurrences of this
 *** Data
-**** J - variable names of the lattice
-**** L - lattice
-**** c - vector of coefficients
+**** <del>J - variable names of the lattice</del>
+**** <del>L - lattice</del>
+**** <del>c - vector of coefficients</del>
 **** saturated - true/false
 *** write the constructor based on the "partialCharacter" function
 *** change the saturation function to return a list of saturated characters

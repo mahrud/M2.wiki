@@ -8,11 +8,12 @@ layout: wiki
 
 -   Code Cleanup
     -   Update documentation -- Currently everything is documented.
-    -   make partialCharacter a new class
+    -   ~~make PartialCharacter a new class~~ I'm changing all
+        occurrences of this
         -   Data
-            -   J - variable names of the lattice
-            -   L - lattice
-            -   c - vector of coefficients
+            -   ~~J - variable names of the lattice~~
+            -   ~~L - lattice~~
+            -   ~~c - vector of coefficients~~
             -   saturated - true/false
         -   write the constructor based on the "partialCharacter"
             function
