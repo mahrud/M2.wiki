@@ -1,0 +1,3 @@
+Based on what is here [[Parallelization]], I started to write some functions like a parallel apply and scan.
+
+Code will be in svn/parallel
