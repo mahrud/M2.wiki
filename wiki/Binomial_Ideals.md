@@ -43,8 +43,5 @@ layout: wiki
 <!-- -->
 
 -   Long Term
-
-<!-- -->
-
--   -   Finite Fields support
+    -   Finite Fields support
     -   ~~Parallelism~~ (tried - needs work in the core)

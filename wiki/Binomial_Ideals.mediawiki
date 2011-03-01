@@ -23,6 +23,5 @@
 ** Handling of many std-monomials (Tuesday)
 
 * Long Term
-
 ** Finite Fields support
 ** <del>Parallelism</del>  (tried - needs work in the core)
