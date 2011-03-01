@@ -44,6 +44,43 @@ level 1 -- return addr: 0xb7fe1400 -- frame: 0xb61a4e18
 ... (continues to level 39)
 </pre>
 
+Fixed, new behavior:
+
+<pre>
+
+ii16 : B = QQ[]
+
+oo16 = B
+
+oo16 : PolynomialRing
+
+ii17 : A = QQ[x]
+
+oo17 = A
+
+oo17 : PolynomialRing
+
+ii18 : f = map(B,A,matrix({{0_B}}))
+
+oo18 = map(B,A,{0})
+
+oo18 : RingMap B <--- A
+
+ii19 : g = map(B^1,A^1,f,matrix({{1_B}}))
+
+oo19 = | 1 |
+
+               1       1
+oo19 : Matrix B  <--- A
+
+ii20 : ker g
+
+oo20 = image | x |
+
+                               1
+oo20 : A-module, submodule of A
+</pre>
+
 ===Bug 2===
 
 <pre>
