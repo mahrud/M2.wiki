@@ -69,6 +69,15 @@ Bugs with ker
     o6 = image 0
     o6 : A-module, submodule of A^1
 
+Fixed, new answer:
+
+    ii14 : ker g
+
+    oo14 = image | y |
+
+                                   1
+    oo14 : A-module, submodule of A
+
 clean on MutableMatrix
 ----------------------
 

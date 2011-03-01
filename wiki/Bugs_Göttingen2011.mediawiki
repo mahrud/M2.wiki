@@ -63,6 +63,17 @@ o6 = image 0
 o6 : A-module, submodule of A^1
 </pre>
 
+Fixed, new answer:
+
+<pre>
+ii14 : ker g
+
+oo14 = image | y |
+
+                               1
+oo14 : A-module, submodule of A
+</pre>
+
 ==clean on MutableMatrix==
 
 <pre>
