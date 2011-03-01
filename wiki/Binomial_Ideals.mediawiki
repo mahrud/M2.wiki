@@ -1,6 +1,6 @@
 ===Work===
 * Code Cleanup
-** Update documentation  -- Currently everything is documented.
+** <del>Update documentation</del> Looks good
 ** <del>make PartialCharacter a new class</del>
 **** <del>J - variable names of the lattice</del>
 **** <del>L - lattice</del>
