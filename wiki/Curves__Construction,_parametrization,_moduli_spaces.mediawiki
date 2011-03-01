@@ -1,6 +1,7 @@
 == Package RandomCurves ==
 
 * Guidlines and naming conventions for packages RandomObjects that implement unirational constructions of objects in a moduli space
+* document guidelines for nested constructions
 * Make randomCurves follow these guidlines
 * streamline code of randomCurves
 * internal documentation of randomCurves
