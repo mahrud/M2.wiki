@@ -9,6 +9,13 @@ started to write some functions like a parallel apply and scan.
 
 Code will be in svn/parallel
 
+-   TODOLIST
+    -   ~~Check performance for enginge code~~ (gb.m2)
+    -   Check performance for toplevel code (toplevel.m2)
+    -   Check a more complicated example of dependencies (deptest.m2)
+
+<!-- -->
+
 -   Observations / Bugs
     -   There seems to be some significant internal overhead. Having a
         second CPU allows 10-30% speed-up for me.

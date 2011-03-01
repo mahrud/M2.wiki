@@ -2,6 +2,11 @@ Based on what is here [[Parallelization]], I started to write some functions lik
 
 Code will be in svn/parallel
 
+* TODOLIST
+** <del>Check performance for enginge code</del>  (gb.m2)
+** Check performance for toplevel code            (toplevel.m2)
+** Check a more complicated example of dependencies (deptest.m2)
+
 * Observations / Bugs
 ** There seems to be some significant internal overhead.  Having a second CPU allows 10-30% speed-up for me.
 ** Trying to compute the GB for a single ideal in two separate threads makes M2 crash
