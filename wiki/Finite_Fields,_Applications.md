@@ -43,3 +43,5 @@ a package.
 -   tests (run with *check "NCF"*)
 -   documenation (install NCF, viewHelp ...)
 -   decide what functions to export
+-   fix the coefficients, they should be only c's, no x's. Might need to
+    make R\[x\] the outermost ring

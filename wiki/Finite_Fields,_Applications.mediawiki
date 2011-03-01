@@ -21,3 +21,4 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * tests (run with ''check "NCF"'')
 * documenation (install NCF, viewHelp ...)
 * decide what functions to export
+* fix the coefficients, they should be only c's, no x's. Might need to make R[x] the outermost ring
