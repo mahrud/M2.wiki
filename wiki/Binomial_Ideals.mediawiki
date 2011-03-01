@@ -9,6 +9,7 @@
 *** <del>change the saturation function to return a list of saturated characters</del>
 *** <del>write documentation</del>
 ** <del>Internal documentation</del> (Is in good shape)
+** Type BinomialIdeal
 
 * Implement Tests 
 ** <del>Migrate existing tests from benchmark.m2</del>
@@ -22,6 +23,6 @@
 ** Handling of many std-monomials (Tuesday)
 
 * Long Term
-** Type BinomialIdeal
+
 ** Finite Fields support
 ** <del>Parallelism</del>  (tried - needs work in the core)

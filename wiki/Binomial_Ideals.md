@@ -20,6 +20,7 @@ layout: wiki
         -   ~~write documentation~~
 
     -   ~~Internal documentation~~ (Is in good shape)
+    -   Type BinomialIdeal
 
 <!-- -->
 
@@ -42,6 +43,8 @@ layout: wiki
 <!-- -->
 
 -   Long Term
-    -   Type BinomialIdeal
-    -   Finite Fields support
+
+<!-- -->
+
+-   -   Finite Fields support
     -   ~~Parallelism~~ (tried - needs work in the core)
