@@ -95,3 +95,10 @@ Inverting complex matrices (sometimes freezes!)
                   53         53
 
     i3 : R = CC; inverse map(R^2,R^2,(i,j)->random R) -- freezes! 
+
+GB computation is not thread-safe
+---------------------------------
+
+If two threads try to compute a GB of the same ideal at the same time,
+then M2 crashes. A demo is to be found in bugs.m2 in the parallel
+directory.
