@@ -1,15 +1,14 @@
 ===Work===
 * Code Cleanup
 ** Update documentation  -- Currently everything is documented.
-** <del>make PartialCharacter a new class</del> I'm changing all occurrences of this
-*** Data
+** <del>make PartialCharacter a new class</del>
 **** <del>J - variable names of the lattice</del>
 **** <del>L - lattice</del>
 **** <del>c - vector of coefficients</del>
 **** saturated - true/false
 *** write the constructor based on the "partialCharacter" function
-*** change the saturation function to return a list of saturated characters
-*** write documentation
+*** <del>change the saturation function to return a list of saturated characters</del>
+*** <del>write documentation</del>
 ** <del>Internal documentation</del> (Is in good shape)
 
 * Implement Tests 
