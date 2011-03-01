@@ -21,4 +21,7 @@ Goals:
 
 Progress:
 
--   Eliahou-Kervaire resolution implemented.
+-   Eliahou-Kervaire resolution implemented (it is a minimal resolution
+    for stable ideals).
+-   Aramova-Herzog-Hibi resolution implemented (it is a minimal
+    resolution for squarefree stable ideals).
