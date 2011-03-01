@@ -7,14 +7,14 @@ Code will be in svn/parallel
 ** Trying to compute the GB for a single ideal in two separate threads makes M2 crash
 ** Trying to use pscan as a drop-in replacement for scan in Binomials.m2 was not successful.
 
-/usr/share/Macaulay2/Core/ofcm.m2:279:25:(1):[14]: error: unknown engine error
-/usr/share/Macaulay2/Core/methods.m2:98:83:(1):[13]: --back trace--
-/usr/share/Macaulay2/Core/orderedmonoidrings.m2:308:56:(1):[11]: --back trace--
-Binomials.m2:249:11:(3):[10]: --back trace--
-/usr/share/Macaulay2/Core/methods.m2:112:80:(1):[9]: --back trace--
-/usr/share/Macaulay2/Core/option.m2:8:8:(1):[8]: --back trace--
-Binomials.m2:814:16:(3):[7]: --back trace--
-Binomials.m2:790:17:(3):[7]: --back trace--
-/usr/share/Macaulay2/Core/methods.m2:112:80:(1):[6]: --back trace--
-/usr/share/Macaulay2/Core/option.m2:8:8:(1):[5]: --back trace--
-Binomials.m2:1309:11:(3):[4]: --back trace--
+  /usr/share/Macaulay2/Core/ofcm.m2:279:25:(1):[14]: error: unknown engine error
+  /usr/share/Macaulay2/Core/methods.m2:98:83:(1):[13]: --back trace--
+  /usr/share/Macaulay2/Core/orderedmonoidrings.m2:308:56:(1):[11]: --back trace--
+  Binomials.m2:249:11:(3):[10]: --back trace--
+  /usr/share/Macaulay2/Core/methods.m2:112:80:(1):[9]: --back trace--
+  /usr/share/Macaulay2/Core/option.m2:8:8:(1):[8]: --back trace--
+  Binomials.m2:814:16:(3):[7]: --back trace--
+  Binomials.m2:790:17:(3):[7]: --back trace--
+  /usr/share/Macaulay2/Core/methods.m2:112:80:(1):[6]: --back trace--
+  /usr/share/Macaulay2/Core/option.m2:8:8:(1):[5]: --back trace--
+  Binomials.m2:1309:11:(3):[4]: --back trace--
