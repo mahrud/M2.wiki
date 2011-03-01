@@ -48,3 +48,4 @@ a package.
 -   convert solutions (points in C) to polynomials
 -   nested canalyzing in any variable order, maybe such that the user
     can specify which order(s) to use?
+-   one main function
