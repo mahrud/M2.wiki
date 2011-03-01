@@ -13,6 +13,6 @@ Ehrhart polynomials
 
 ### Action List
 
--   vertices
--   supporting cone of vertices
--   
+-   ~~vertices~~
+-   ~~supporting cone of vertices~~
+-   triangulate supporting cones

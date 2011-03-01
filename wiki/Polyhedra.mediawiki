@@ -3,6 +3,6 @@
 [http://arxiv.org/abs/math/0603308 Koeppe's paper]
 
 ===Action List===
-* vertices
-* supporting cone of vertices
-*
+* <del>vertices</del>
+* <del>supporting cone of vertices</del>
+* triangulate supporting cones
