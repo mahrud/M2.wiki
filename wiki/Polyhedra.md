@@ -1,0 +1,18 @@
+---
+title: Polyhedra
+permalink: wiki/Polyhedra/
+layout: wiki
+---
+
+Ehrhart polynomials
+-------------------
+
+### Implement Barvinok’s original (primal) algorithm
+
+[Koeppe's paper](http://arxiv.org/abs/math/0603308)
+
+### Action List
+
+-   vertices
+-   supporting cone of vertices
+-   
