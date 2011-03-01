@@ -49,5 +49,3 @@ a package.
 -   nested canalyzing in any variable order, maybe such that the user
     can specify which order(s) to use?
 -   one main function, tests, tests, tests...
--   function to calculate the proper modulo polynomial given the
-    characteristic (generalization of F2)
