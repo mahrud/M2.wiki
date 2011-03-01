@@ -40,3 +40,6 @@ a package.
 -   Algorithm
 -   Input/Output format
 -   Groebner Basis, eliminate all b's
+-   tests
+-   documenation (install NCF, viewHelp ...)
+-   decide what functions to export
