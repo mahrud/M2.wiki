@@ -24,4 +24,5 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * <del>fix the coefficients, they should be only c's, no x's. Might need to make R[x] the outermost ring</del>
 * convert solutions (points in C) to polynomials
 * nested canalyzing in any variable order, maybe such that the user can specify which order(s) to use?
-* one main function
+* one main function, tests, tests, tests...
+* function to calculate the proper modulo polynomial given the characteristic (generalization of F2)
