@@ -8,3 +8,7 @@ Based on what is here [Parallelization](/wiki/Parallelization "wikilink"), I
 started to write some functions like a parallel apply and scan.
 
 Code will be in svn/parallel
+
+-   Observations / Bugs
+    -   There seems to be some significant internal overhead. Having a
+        second CPU allows 10-30% speed-up for me.
