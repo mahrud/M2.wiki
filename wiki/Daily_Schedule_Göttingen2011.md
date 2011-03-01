@@ -366,6 +366,7 @@ Dinner on your own
 <!-- -->
 
 -   Wednesday AM
+    -   Paul Larsen -- Fulton's conjecture for \\M\_{0,n}
 
 <!-- -->
 
