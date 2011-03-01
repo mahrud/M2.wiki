@@ -358,16 +358,14 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   Thomas Kahle -- Decopositions of comm. monoid congruences and
+    -   Thomas Kahle -- Decompositions of comm. monoid congruences and
         binomial ideals (with E.Miller)
+    -   Stavros Papadakis -- Kustin-Miller complex construction and
+        Gorenstein rings. (with J. Boehm)
 
 <!-- -->
 
 -   Wednesday AM
-
-<!-- -->
-
--   Wednesday PM
 
 <!-- -->
 

@@ -95,12 +95,10 @@
 ** David Eisenbud -- Decompositions of Monomial Algebras (after Hoa+Stueckrad)
 
 * Tuesday PM
-** Thomas Kahle -- Decopositions of comm. monoid congruences and binomial ideals (with E.Miller)
-
+** Thomas Kahle -- Decompositions of comm. monoid congruences and binomial ideals (with E.Miller)
+** Stavros Papadakis -- Kustin-Miller complex construction and Gorenstein rings. (with J. Boehm)
 
 * Wednesday AM
-
-* Wednesday PM
 
 * Thursday AM
 
