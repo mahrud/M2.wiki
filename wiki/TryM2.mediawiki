@@ -4,4 +4,5 @@ Server side:
 * Make interrupt command available.
 * Filter commands given for unwanted commands (e.g. 'run') to enhance security.
 * Limit number of users.
-* Restrict memory for each user.
+* Restrict memory for each user. There is a resource limit option that can be set for each M2 that is opened. See the manual for Ruby spawn.
+* Solve buffered pipes problem, the output of M2 is not passed on to Ruby immediately. This can be solved using PTY.spawn(...) instead of Open3.popen3.
