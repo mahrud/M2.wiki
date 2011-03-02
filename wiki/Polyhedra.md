@@ -17,6 +17,8 @@ paper](http://www.jstor.org/stable/pdfplus/3690312.pdf)
 -   ~~vertices~~
 -   ~~supporting cone of vertices~~
 -   triangulate supporting cones: trivial in QQ^2
+-   ~~not all w result in cones where the new indeces are bounded~~
 -   decomposition
 -   signed decomposition
 -   unimodular
+-   write tests for polyhedra with k\>3, find, and fix bugs

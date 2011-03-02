@@ -7,6 +7,8 @@
 * <del>vertices</del>
 * <del>supporting cone of vertices</del>
 * triangulate supporting cones: trivial in QQ^2
+* <del>not all w result in cones where the new indeces are bounded</del>
 * decomposition
 * signed decomposition
 * unimodular
+* write tests for polyhedra with k>3, find, and fix bugs
