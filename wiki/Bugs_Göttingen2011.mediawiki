@@ -206,5 +206,3 @@ The documentation could accentuate that the ring is just considered to be a fiel
 
 == "==" does not work for Set ==
  error: no method for binary operator == applied to objects:
---            set {} (of class Set)
---     ==     set {} (of class Set)
