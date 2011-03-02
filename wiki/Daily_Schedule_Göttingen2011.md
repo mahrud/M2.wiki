@@ -214,7 +214,7 @@ Presentations
 </td>
 <td rowspan = 4>
 
-Hike
+Hike, Meet at 1 pm at the institute
 
 </td>
 <td>
