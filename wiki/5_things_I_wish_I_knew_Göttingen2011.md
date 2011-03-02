@@ -19,3 +19,9 @@ Thomas Kahle
 
 -   I\_\* is a shorthand for "flatten entries gens I" (from Anton
     Leykin)
+
+Lars Kastner
+------------
+
+-   (a,b,...) = function(...) with function returning a sequence of
+    corresponding lenth works. With lists it does not.
