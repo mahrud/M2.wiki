@@ -25,3 +25,5 @@ Lars Kastner
 
 -   (a,b,...) = function(...) with function returning a sequence of
     corresponding length works. With lists it does not.
+-   alt+p will bring back older commands in emacs.
+-   alt+/ will complete commands in emacs under certain circumstances.
