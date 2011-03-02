@@ -226,3 +226,7 @@ misleading.
 -
 
 " does not work for Set ==
+
+`error: no method for binary operator == applied to objects:`
+
+-- set {} (of class Set) -- == set {} (of class Set)
