@@ -13,3 +13,9 @@ Eduardo Saenz-de-Cabezon
 ------------------------
 
 -   How to execute shell commands from a Macaulay2 session or file
+
+Thomas Kahle
+------------
+
+-   I\_\* is a shorthand for "flatten entries gens I" (from Anton
+    Leykin)
