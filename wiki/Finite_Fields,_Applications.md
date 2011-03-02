@@ -36,16 +36,18 @@ a package.
 -   ~~ideal I of all functions vanishing on time course data T~~
 -   ~~generate ideal with relation of coefficients for nested canalyzing
     functions~~
--   define a type for time course data
+-   ~~define a type for time course data~~ The type is a
+    MutableHashTable
 -   ~~Algorithm~~
 -   Input/Output format
 -   ~~Groebner Basis, eliminate all b's~~
 -   tests (run with *check "NCF"*)
 -   documenation (install NCF, viewHelp ...)
--   decide what functions to export
+-   ~~decide what functions to export~~ Only the ncfMain function?
 -   ~~fix the coefficients, they should be only c's, no x's. Might need
     to make R\[x\] the outermost ring~~
 -   convert solutions (points in C) to polynomials
--   nested canalyzing in any variable order, maybe such that the user
-    can specify which order(s) to use?
--   one main function, tests, tests, tests...
+-   ~~nested canalyzing in any variable order, maybe such that the user
+    can specify which order(s) to use?~~ We need a test for a different
+    variable order
+-   ~~one main function~~, tests, tests, tests...
