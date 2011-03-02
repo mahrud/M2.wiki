@@ -6,7 +6,9 @@ layout: wiki
 
 Server side:
 
--   Use threading to allow access by multiple users at the same time.
+-   ~~Use threading to allow access by multiple users at the same
+    time.~~ \_DONE\_
+-   ~~Make Ruby able to kill a M2 that gets stuck.~~ \_DONE\_
 -   Make interrupt command available.
 -   Filter commands given for unwanted commands (e.g. 'run') to enhance
     security.

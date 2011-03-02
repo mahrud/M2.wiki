@@ -1,6 +1,7 @@
 Server side:
 
-* Use threading to allow access by multiple users at the same time.
+* <del>Use threading to allow access by multiple users at the same time.</del> _DONE_
+* <del>Make Ruby able to kill a M2 that gets stuck.</del> _DONE_
 * Make interrupt command available.
 * Filter commands given for unwanted commands (e.g. 'run') to enhance security.
 * Limit number of users.
