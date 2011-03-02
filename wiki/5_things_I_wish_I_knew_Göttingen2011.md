@@ -24,4 +24,4 @@ Lars Kastner
 ------------
 
 -   (a,b,...) = function(...) with function returning a sequence of
-    corresponding lenth works. With lists it does not.
+    corresponding length works. With lists it does not.
