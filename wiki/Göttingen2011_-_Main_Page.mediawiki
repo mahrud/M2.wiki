@@ -42,10 +42,10 @@ Thursdays 8 pm. Everybody who is interested is welcome to join. Please ask Stefa
 * [mailto:j.boehm@mx.uni-saarland.de Janko Boehm]
 * [mailto:a.j.chan@warwick.ac.uk Andrew Chan]
 * [mailto:charleyc@gmail.com Charley Crissman]
-* [mailto:de@msri.org David Eisenbud]
+* [mailto:de@msri.org David Eisenbud] (Organizer)
 * [mailto:caribefresno@gmail.com Oscar Fernandez-Ramos]
 * [mailto:floriangeiss@t-online.de Florian Geiß]
-* [http://dangrayson.com/ Dan Grayson]
+* [http://dangrayson.com/ Dan Grayson] (Organizer)
 * [mailto:fhinkel@vt.edu Franziska Hinkelmann]
 * [mailto:kahle@mis.mpg.de Thomas Kahle]
 * [mailto:ertvalkarameta@gmail.com Ertval Karameta]
@@ -60,9 +60,9 @@ Thursdays 8 pm. Everybody who is interested is welcome to join. Please ask Stefa
 * [mailto:claudiu@math.berkeley.edu Claudiu Raicu]
 * [http://belenus.unirioja.es/~esaenz-d/ Eduardo Saenz De Cabezon Irigaray]
 * [mailto:csoeger@uos.de Christof Söger]
-* [mailto:mike@math.cornell.edu Michael Stillman]
-* [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
-* [mailto:bothmer@uni-math.gwdg.de Hans-Christian von Bothmer]
+* [mailto:mike@math.cornell.edu Michael Stillman] (Organizer)
+* [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor] (Organizer)
+* [mailto:bothmer@uni-math.gwdg.de Hans-Christian von Bothmer] (Organizer)
 * [mailto:wiedmann@uni-math.gwdg.de Stefan Wiedmann]
 * [mailto:annalena.winz@googlemail.com Anna-Lena Winz]
 * [mailto:josephine.yu@math.gatech.edu Josephine Yu]
