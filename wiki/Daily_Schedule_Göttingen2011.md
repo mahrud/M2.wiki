@@ -372,10 +372,6 @@ Dinner on your own
 
 <!-- -->
 
--   Thursday AM
-
-<!-- -->
-
 -   Thursday PM
     -   Franziska Hinkelmann -- Parameter Estimation for “biologically
         relevant” Polynomial Dynamical Systems (with Karameta ,Jakob
