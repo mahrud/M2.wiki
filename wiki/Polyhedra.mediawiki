@@ -1,6 +1,7 @@
 == Ehrhart polynomials ==
 ===Implement Barvinok’s original (primal) algorithm===
 [http://arxiv.org/abs/math/0603308 Koeppe's paper]
+[http://www.jstor.org/stable/pdfplus/3690312.pdf Barvinok's paper]
 
 ===Action List===
 * <del>vertices</del>
