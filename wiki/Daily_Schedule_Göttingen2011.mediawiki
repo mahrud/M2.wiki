@@ -81,7 +81,7 @@
 <td>Reception (19:00 pm!)</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
-<td> Dinner Party -- Kartoffelhaus, [http://maps.google.de/maps?f=d&source=s_d&saddr=Bunsenstr+5+G%C3%B6ttingen&daddr=Goetheallee+8,+G%C3%B6ttingen&hl=de&geocode=FRI9EgMdcoeXACkZlljNvNSkRzGS11puWzKlgg%3BFWtbEgMdU4uXACnvGPHXvtSkRzF3_ya9GkqJvQ&mra=ltm&dirflg=w&sll=51.530735,9.93044&sspn=0.014737,0.029054&ie=UTF8&ll=51.530827,9.930954&spn=0.014737,0.029054&z=15 Address], 0551-5315577
+<td> Dinner Party -- Kartoffelhaus, [http://maps.google.de/maps?f=d&source=s_d&saddr=Bunsenstr+5+G%C3%B6ttingen&daddr=Goetheallee+8,+G%C3%B6ttingen&hl=de&geocode=FRI9EgMdcoeXACkZlljNvNSkRzGS11puWzKlgg%3BFWtbEgMdU4uXACnvGPHXvtSkRzF3_ya9GkqJvQ&mra=ltm&dirflg=w&sll=51.530735,9.93044&sspn=0.014737,0.029054&ie=UTF8&ll=51.530827,9.930954&spn=0.014737,0.029054&z=15 Goetheallee 8], 0551-5315577
  </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
