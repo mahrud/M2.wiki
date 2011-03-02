@@ -22,6 +22,6 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * documenation (install NCF, viewHelp ...)
 * <del>decide what functions to export</del> Only the ncfMain function?
 * <del>fix the coefficients, they should be only c's, no x's. Might need to make R[x] the outermost ring</del>
-* convert solutions (points in C) to polynomials
+* <del>convert solutions (points in C) to polynomials</del>
 * <del>nested canalyzing in any variable order, maybe such that the user can specify which order(s) to use?</del> We need a test for a different variable order
 * <del>one main function</del>, tests, tests, tests...
