@@ -221,3 +221,8 @@ The documentation could accentuate that the ring is just considered to
 be a field, even when its not. And that afterwards the command isField
 gives true even when the ring is not a field. Names are a bit
 misleading.
+
+"
+-
+
+" does not work for Set ==
