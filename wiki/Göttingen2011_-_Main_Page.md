@@ -9,8 +9,8 @@ This page is dedicated to the Macaulay2 workshop at Gottingen, February
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
-[Daily Schedule \[Göttingen2011\_-\_Main\_Page](/wiki/Daily_Schedule_[Göttingen2011_-_Main_Page "wikilink")\]
--------------------------------------------------------------------------------------------------------
+[Daily Schedule \[http://wiki.macaulay2.com/Macaulay2/index.php?title=Göttingen2011\_-\_Main\_Page](/wiki/Daily_Schedule_[http://wiki.macaulay2.com/Macaulay2/index.php?title=Göttingen2011_-_Main_Page "wikilink")\]
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 [Projects Göttingen2011](/wiki/Projects_Göttingen2011 "wikilink")
 -----------------------------------------------------------
