@@ -377,6 +377,8 @@ Dinner on your own
     -   Franziska Hinkelmann -- Parameter Estimation for “biologically
         relevant” Polynomial Dynamical Systems (with Ertval Karameta,
         Jakob Kröker, Stefan Wiedmann)
+    -   Andrew Chan -- Computing Groebner Bases over Fields with a
+        Valuation
 
 <!-- -->
 
