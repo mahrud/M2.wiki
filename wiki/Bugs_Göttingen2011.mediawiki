@@ -207,5 +207,28 @@ The documentation could accentuate that the ring is just considered to be a fiel
 == "==" does not work for Set ==
  error: no method for binary operator == applied to objects:
 
+== cancelTask ==
 
+<pre>
+i1 : t1=createTask(()->(sleep 2; 1))
+
+o1 = <<task, created>>
+
+o1 : Thread
+
+i2 : schedule t1; cancelTask t1
+
+i4 : sleep 3
+
+o4 = 0
+
+i5 : isReady t1
+
+o5 = false
+
+i6 : taskResult t1     
+stdio:5:1:(3): error: thread not done yet
+
+i7 : 
+</pre>
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]
