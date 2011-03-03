@@ -9,6 +9,13 @@ Hans-Christian v. Bothmer
 
 -   use and document options
 
+Charley Crissman
+----------------
+
+-   If f is a ring map from R to S, then f(1\_R) works but f \* 1\_R
+    does not. If f is a module map from M to N, f \* 0\_M works, but
+    f(0\_M) does not.
+
 Eduardo Saenz-de-Cabezon
 ------------------------
 
@@ -25,5 +32,6 @@ Lars Kastner
 
 -   (a,b,...) = function(...) with function returning a sequence of
     corresponding length works. With lists it does not.
--   alt+p will bring back older commands in emacs.
+-   alt+p will bring back older commands in emacs. (<i>ctrl + up will do
+    the same thing, at least on my system</i> - Charley)
 -   alt+/ will complete commands in emacs under certain circumstances.
