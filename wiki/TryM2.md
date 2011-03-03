@@ -16,6 +16,6 @@ Server side:
 -   Restrict memory for each user. There is a resource limit option that
     can be set for each M2 that is opened. See the manual for Ruby
     spawn.
--   Solve buffered pipes problem, the output of M2 is not passed on to
+-   ~~Solve buffered pipes problem, the output of M2 is not passed on to
     Ruby immediately. This can be solved using PTY.spawn(...) instead of
-    Open3.popen3.
+    Open3.popen3.~~ There is still linebuffering turned on.
