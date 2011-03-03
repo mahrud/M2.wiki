@@ -36,3 +36,8 @@ Code will be in svn/parallel
 ` /usr/share/Macaulay2/Core/methods.m2:112:80:(1):[6]: --back trace--`  
 ` /usr/share/Macaulay2/Core/option.m2:8:8:(1):[5]: --back trace--`  
 ` Binomials.m2:1309:11:(3):[4]: --back trace--`
+
+[Return to the Göttingen2011 Projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
+[Return to the Main Göttingen2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
