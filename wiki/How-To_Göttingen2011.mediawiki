@@ -70,9 +70,9 @@ when making rings in functions in packages. So here we make the monoid first and
 * NOTE: If you assign a ring to a global variable it automatically assigns all the other variables to be global. So to be sure to not globally assign so as to not affect the symbols.
 
 Summary: 
-##:  Make the monoid first. 
-##:  Be sure the ring is not globally defined.
-##:  Use R_(x_2)
+#  Make the monoid first. 
+#  Be sure the ring is not globally defined.
+#  Use R_(x_2)
 
 Depending on the needs of the package you can (should) make the variable(s) needed an optional argument for the user to set what variable is used.    
 
