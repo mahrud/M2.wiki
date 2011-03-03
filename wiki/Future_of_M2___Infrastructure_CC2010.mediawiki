@@ -65,3 +65,6 @@ One idea is to get a web based version of M2.  Maybe easiest is to use Sage note
 === State of interface with Sage? === 
 
 See January, 2010 wiki.  Some are interested and progress is based on interest.
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page Return to the main CC2010 page]
