@@ -72,3 +72,6 @@ group). The ratings are based on length and strenuousness of the hike.
 -   [accuweather](http://www.accuweather.com/us/co/colorado-springs/80901/city-weather-forecast.asp)
 -   [wunderground](http://www.wunderground.com/US/CO/Colorado_Springs.html)
 -   [weather channel](http://www.weather.com/weather/today/USCO0078)
+
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)

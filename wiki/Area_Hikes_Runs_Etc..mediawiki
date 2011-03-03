@@ -17,3 +17,6 @@ On Tuesday we have time scheduled for a hike.  There are many trails in the Colo
 * [http://www.accuweather.com/us/co/colorado-springs/80901/city-weather-forecast.asp accuweather]
 * [http://www.wunderground.com/US/CO/Colorado_Springs.html wunderground]
 * [http://www.weather.com/weather/today/USCO0078 weather channel]
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page Return to the main CC2010 page]
