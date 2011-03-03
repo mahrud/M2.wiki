@@ -95,3 +95,8 @@ Italian
 -   La Romantica, [Bahnhofsallee
     1c](http://maps.google.de/maps?saddr=Bunsenstr+5+Göttingen&daddr=Bahnhofsallee+1c,+Göttingen),
     0551-4995736
+
+[Return to the Göttingen2011 Projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
+[Return to the Main Göttingen2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
