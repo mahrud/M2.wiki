@@ -1,11 +1,11 @@
 Goals:
 * Resolutions of monomial ideals
 ** Given a resolution an algorithm to minimize it / do one minimizing step
-** compute other known resolutions (e.g. Taylor, Eliahou-Kervaire(need stable) and others), see what is already in M2 and what not
+** compute other known resolutions (e.g. Taylor, Eliahou-Kervaire(need stable ideal) and others), see what is already in M2 and what not
 
 * Using external programs
 ** <del>how to read from / write to files and execute commands</del>
-** using normaliz as a library
+** <del>discuss using normaliz as a library</del>
 
 Progress:
 * Eliahou-Kervaire resolution implemented (it is a minimal resolution for stable ideals).
