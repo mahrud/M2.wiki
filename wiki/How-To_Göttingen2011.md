@@ -131,11 +131,11 @@ elements occur in the ring.
 
 Summary:
 
-\#: Make the monoid first.
+\#\#: Make the monoid first.
 
-\#: Be sure the ring is not globally defined.
+\#\#: Be sure the ring is not globally defined.
 
-\#: Use R\_(x\_2)
+\#\#: Use R\_(x\_2)
 
 Depending on the needs of the package you can (should) make the
 variable(s) needed an optional argument for the user to set what
