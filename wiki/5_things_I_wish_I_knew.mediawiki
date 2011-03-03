@@ -212,3 +212,5 @@ remove (Ideal ,{Standard, AfterPrint})
 * Getting pieces of a polynomial: terms, listForm, support, baseName, coefficient, coefficients, monomials
 * Working with lists, sets, sequences: take, drop, member
 * peek
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page Return to the main CC2010 page]
