@@ -258,5 +258,62 @@ Join option for tensor and multigraded rings
 Currently the Join =\> false option for tensoring two multigraded rings
 does not work, even if the rings have the same degreeLength.
 
+addStartTask
+------------
+
+Probably this is not supposed to be as a bug, but I thought that
+addStartTask should be some kind of "or" dependency. If two tasks t1,t2
+are linked to a third one t3 by addStartTask then t3 is scheduled as
+soon as one of the tasks, t1 say, finishes. However, when t2 finishes
+there is an error message:
+
+    i1 : allowableThreads=3
+
+    o1 = 3
+
+    i2 : -- some simple tasks
+         t0=createTask( ()->(sleep 1))
+
+    o2 = <<task, created>>
+
+    o2 : Thread
+
+    i3 : t1=createTask( ()->(sleep 1))
+
+    o3 = <<task, created>>
+
+    o3 : Thread
+
+    i4 : t2=createTask( ()->(sleep 5))
+
+    o4 = <<task, created>>
+
+    o4 : Thread
+
+    i5 : t3=createTask( ()->(sleep 2))
+
+    o5 = <<task, created>>
+
+    o5 : Thread
+
+    i6 : addStartTask(t0,t1); -- schedule t1 as soon as t0 has finished
+
+    i7 : addStartTask(t0,t2); -- schedule t2 as soon as t0 has finished
+
+    i8 : addStartTask(t1,t3); -- schedule t3 as soon as t1 has finished
+
+    i9 : addStartTask(t2,t3); -- schedule t3 as soon as t2 has finished
+
+    i10 : -- schedule the first task and check all other tasks:
+          schedule t0; scan(7,i->(print (i,apply({t0,t1,t2,t3}, t-> isReady(t))); sleep 1));
+    (0, {false, false, false, false})
+    (1, {false, false, false, false})
+    (2, {true, true, false, false})
+    (3, {true, true, false, false})
+    (4, {true, true, false, true})
+    (5, {true, true, false, true})
+    {*dummy position*} error: expected a function
+    (6, {true, true, true, true})
+
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
