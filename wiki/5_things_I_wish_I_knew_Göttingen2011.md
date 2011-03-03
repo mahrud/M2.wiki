@@ -42,3 +42,10 @@ Franziska Hinkelmann
 -   Ideal \_\* -- get the list of generators of an ideal
 -   loadPackage can take the path as optional argument:
     loadPackage("package", FileName=\>"path/package.m2")
+
+Josephine Yu
+------------
+
+-   Ideal\_\*, Ideal\_0, Ideal\_1, etc.
+-   Use the "monoid" function to either create a polynomial ring from a
+    monoid or to take the monoid out of an existing polynomial ring
