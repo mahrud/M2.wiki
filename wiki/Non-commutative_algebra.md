@@ -30,3 +30,8 @@ ab(aba^2 - b^4) = -b^5a + ab^5.
 -   Can we reuse code from commutative algebra?
 -   Should we allow inhomogeneous input?
 -   Which orderings should be allowed?
+
+[Return to the CC2010 projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_CC2010)
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
