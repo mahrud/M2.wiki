@@ -20,7 +20,8 @@ Hans-Christian v. Bothmer
 Charley Crissman
 ----------------
 
--   implement (SPACE, matrix, vector) to mirror (\*, matrix, vector)
+-   implement (SPACE, matrix, vector) to mirror (\*, matrix, vector).
+    Done \[Dan\].
 
 Florian Geiß
 ------------
