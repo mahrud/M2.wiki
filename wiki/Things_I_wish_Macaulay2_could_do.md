@@ -31,8 +31,15 @@ Florian Geiß
     authors name in the documentation.
 -   documentation of options without Macaulay checking that the function
     actually has these options.
--   there should be a command to silently cancel a task (without getting
-    an error message from the canceled task)
+
+Parallel: It would be nice to have
+
+-   a command to silently cancel a task (without getting an error
+    message from the canceled task)
+-   a command that cancels only tasks that are on the schedule but have
+    not yet started
+-   an option corresponding to "nice" in Unix that gives a certain
+    priority to tasks (compatible with the graph of dependencies)
 
 Lars Kastner
 ------------
