@@ -34,5 +34,12 @@ Florian Geiß
 -   there should be a command to silently cancel a task (without getting
     an error message from the canceled task)
 
+Lars Kastner
+------------
+
+-   It would be nice to know, how much of the code is actually run when
+    a package is checked. One should also be able to see on the homepage
+    if a package is well-checked.
+
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
