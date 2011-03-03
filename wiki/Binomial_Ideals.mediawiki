@@ -9,7 +9,9 @@
 *** <del>change the saturation function to return a list of saturated characters</del>
 *** <del>write documentation</del>
 ** <del>Internal documentation</del> (Is in good shape)
-** Type BinomialIdeal
+** <del>Replace all wrong usage of "use" and other global assignment problems</del>
+** <del>Replace 'sub' by ring maps when applied to lists (for performance)</del>
+** Implement the new type BinomialIdeal
 
 * Implement Tests 
 ** <del>Migrate existing tests from benchmark.m2</del>
@@ -19,8 +21,15 @@
 * Performance Ideas
 ** <del> Axis saturation should be implemented in C? </del> (better Gröbner walks)
 ** <del> Mapping precomputed Gröbner bases around </del> (better Gröbner walks)
-** Gröbner Walks  (Wednesday)
-** Handling of many std-monomials (Tuesday)
+** Gröbner Walks
+*** Need to look at Mike's experimental code
+*** Anders' gfan is probably not useful here
+** Handling of many std-monomials
+*** Idea: do an irreducible decomposition and then use 'box-search'
+
+* Decomposing the Meyr-Meyer(2,2) Ideal
+** 88 of 89 cellular components are done.
+** The last one needs a lot of memory until "Handling of many std-monomials" item is done.
 
 * Long Term
 ** Finite Fields support

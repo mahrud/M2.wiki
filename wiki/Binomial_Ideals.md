@@ -20,7 +20,11 @@ layout: wiki
         -   ~~write documentation~~
 
     -   ~~Internal documentation~~ (Is in good shape)
-    -   Type BinomialIdeal
+    -   ~~Replace all wrong usage of "use" and other global assignment
+        problems~~
+    -   ~~Replace 'sub' by ring maps when applied to lists (for
+        performance)~~
+    -   Implement the new type BinomialIdeal
 
 <!-- -->
 
@@ -37,8 +41,19 @@ layout: wiki
         walks)
     -   ~~Mapping precomputed Gröbner bases around~~ (better Gröbner
         walks)
-    -   Gröbner Walks (Wednesday)
-    -   Handling of many std-monomials (Tuesday)
+    -   Gröbner Walks
+        -   Need to look at Mike's experimental code
+        -   Anders' gfan is probably not useful here
+    -   Handling of many std-monomials
+        -   Idea: do an irreducible decomposition and then use
+            'box-search'
+
+<!-- -->
+
+-   Decomposing the Meyr-Meyer(2,2) Ideal
+    -   88 of 89 cellular components are done.
+    -   The last one needs a lot of memory until "Handling of many
+        std-monomials" item is done.
 
 <!-- -->
 
