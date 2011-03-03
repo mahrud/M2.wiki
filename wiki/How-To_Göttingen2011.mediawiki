@@ -139,3 +139,6 @@ Module map
 R^1 -> S^1  F 1_R but get an error at this point because "space" is not implemented and since a matrix is a function space should apply. 
 
 == Parallel Questions ==
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]
