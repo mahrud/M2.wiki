@@ -8,7 +8,8 @@
 *Bothmer
 
 ==[[Monomial Ideal Computations]]==
-*Saenz de Caeyon Irigar
+*Fernández-Ramos
+*Saenz de Cabezón
 *Soger
 
 ==[[Binomial Ideals]]==

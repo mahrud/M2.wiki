@@ -21,7 +21,8 @@ layout: wiki
 [Monomial Ideal Computations](/wiki/Monomial_Ideal_Computations "wikilink")
 ---------------------------------------------------------------------
 
--   Saenz de Caeyon Irigar
+-   Fernández-Ramos
+-   Saenz de Cabezón
 -   Soger
 
 [Binomial Ideals](/wiki/Binomial_Ideals "wikilink")
