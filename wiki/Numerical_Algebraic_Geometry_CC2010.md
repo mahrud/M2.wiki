@@ -53,3 +53,8 @@ TO DO
     -   Combine bits written by various people into a separate package;
     -   Integrate selected functions of the above package into
         NumericalAlgebraicGeometry.
+
+[Return to the CC2010 projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_CC2010)
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
