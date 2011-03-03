@@ -4,16 +4,6 @@ permalink: wiki/Things_I_wish_Macaulay2_could_do/
 layout: wiki
 ---
 
-Florian Geiß
-------------
-
--   It would be nice to have a sections/subsections structure available
-    in simple doc.
--   special characters (e.g. german Umlaute ä,ö,ü or the letter ß) in
-    authors name in the documentation.
--   documentation of options without Macaulay checking that the function
-    actually has these options.
-
 Hans-Christian v. Bothmer
 -------------------------
 
@@ -26,3 +16,18 @@ Hans-Christian v. Bothmer
     ring, and iterated ring QQ\[a\]\[b\]\[c\])
 -   have ZZ\[x\]\*\*(ZZ/101) return (ZZ/101)\[x\] (for all rings over ZZ
     including quotien rings and iterated rings)
+
+Charley Crissman
+----------------
+
+-   implement (SPACE, matrix, vector) to mirror (\*, matrix, vector)
+
+Florian Geiß
+------------
+
+-   It would be nice to have a sections/subsections structure available
+    in simple doc.
+-   special characters (e.g. german Umlaute ä,ö,ü or the letter ß) in
+    authors name in the documentation.
+-   documentation of options without Macaulay checking that the function
+    actually has these options.
