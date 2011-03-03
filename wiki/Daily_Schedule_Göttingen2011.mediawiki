@@ -107,5 +107,6 @@
 ** Andrew Chan -- Computing Groebner Bases over Fields with a Valuation
 
 * Friday AM
+** Eduardo Sáenz-de-Cabezón -- Monomial Resolutions
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]
