@@ -34,6 +34,9 @@ surfaces with ZZ/6 torsion, Trans. Amer. Math. Soc. 361 (2009),
 Kustin-Miller unprojection with an application to Calabi-Yau geometry,
 preprint, 2009, 23 pp\]
 
+\[<http://arxiv.org/abs/1009.4313>, G. Brown, M. Kerber, M. Reid, Fano
+3-folds in codimension 4, Tom and Jerry, Part I\]
+
 #### Stellar subdivision case
 
 \[<http://arxiv.org/abs/0912.2151>, J. Boehm, S. Papadakis: Stellar
