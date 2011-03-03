@@ -59,3 +59,8 @@ Projective points, perhaps in the points package
 
 **Minimal degree of a non-vanishing form wrt a set of points i P(k)^n, k
 finite field**
+
+[Return to the CC2010 projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_CC2010)
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
