@@ -171,13 +171,15 @@ ring, the user should use type
 The function use has some subtle properties explained in the next
 section.
 
-### Explain use
+#### Explain use
 
 This is for the user more than function.
 
 use of R where R is from a user, this will overwrite the users
 variables. So if you are sure to use the monoid construction when
 building rings, then the user will already have the ideal in the ring.
+
+#### More on new rings, changing coefficient fields/rings
 
 But what about tower rings, and want to change the coefficient ring.
 Example QQ\[a\]\[b\]\[c\] Write a little function.
