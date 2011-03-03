@@ -91,6 +91,9 @@ You can then use return to get to next line and continue to keep going.
 Ask Dan & Mike 03/03/11
 -----------------------
 
+[transcript of
+session](/wiki/Media:Goettingen-questions-and-answers.m2 "wikilink")
+
 ### Defining Rings inside of functions
 
 -   Typing dictionaryPath shows you that the private dictionary of the

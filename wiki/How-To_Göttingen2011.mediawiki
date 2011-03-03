@@ -52,6 +52,9 @@ You can then use return to get to next line and continue to keep going.
 *"Can you rewrite the value of y?"  Yes, do y = 4 and then continue, but use caution.
 
 == Ask Dan & Mike 03/03/11 == 
+
+[[Media:Goettingen-questions-and-answers.m2|transcript of session]]
+
 === Defining Rings inside of functions ===
 
 * Typing dictionaryPath shows you that the private dictionary of the user is not visible and what dictionaries are. 
