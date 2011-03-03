@@ -49,3 +49,6 @@ Josephine Yu
 -   Ideal\_\*, Ideal\_0, Ideal\_1, etc.
 -   Use the "monoid" function to either create a polynomial ring from a
     monoid or to take the monoid out of an existing polynomial ring
+-   Use "applyValues" and "applyKeys" to apply a function to the values
+    or keys of a hash table
+-   Use "partition" to partition a list according to a function
