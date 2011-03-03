@@ -78,7 +78,7 @@ Summary:
 
 *<b>Try to minimize the number of times you create rings as even the same arguments make different rings.  </b>
 
-*<b> symbols that are global to the file will not be garbage collected, so this should not be done. <b>
+*<b> symbols that are global to the file will not be garbage collected, so this should not be done. </b>
 
 difference between symbol and getSymbol  ??
 

@@ -147,7 +147,7 @@ Summary:
 <!-- -->
 
 -   <b> symbols that are global to the file will not be garbage
-    collected, so this should not be done. <b>
+    collected, so this should not be done. </b>
 
 difference between symbol and getSymbol ??
 
