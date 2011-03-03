@@ -10,7 +10,6 @@
 ==[[Monomial Ideal Computations]]==
 *Saenz de Caeyon Irigar
 *Soger
-*Wiedmann?
 
 ==[[Binomial Ideals]]==
 *Thomas (Kahle)
@@ -28,13 +27,11 @@
 ==[[Representation Theory]]==
 *Raicu
 *Crissman
-*Larsen
 *Keil
 
 ==[[TryM2]]==
 *Kastner
 *Winz
-*Hinklemann
 
 ==[[Numerical Algebraic Geometry Göttingen2011]]==
 *Krone
@@ -44,7 +41,7 @@
 *Hinklemann
 *Karameta
 *Kroeker
-*Wiedmann?
+*Wiedmann
 
 ==[[Kustin-Miller complex]]==
 *Boehm

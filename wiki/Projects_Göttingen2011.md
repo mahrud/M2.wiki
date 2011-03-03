@@ -23,7 +23,6 @@ layout: wiki
 
 -   Saenz de Caeyon Irigar
 -   Soger
--   Wiedmann?
 
 [Binomial Ideals](/wiki/Binomial_Ideals "wikilink")
 ---------------------------------------------
@@ -49,7 +48,6 @@ layout: wiki
 
 -   Raicu
 -   Crissman
--   Larsen
 -   Keil
 
 [TryM2](/wiki/TryM2 "wikilink")
@@ -57,7 +55,6 @@ layout: wiki
 
 -   Kastner
 -   Winz
--   Hinklemann
 
 [Numerical Algebraic Geometry Göttingen2011](/wiki/Numerical_Algebraic_Geometry_Göttingen2011 "wikilink")
 ---------------------------------------------------------------------------------------------------
@@ -71,7 +68,7 @@ layout: wiki
 -   Hinklemann
 -   Karameta
 -   Kroeker
--   Wiedmann?
+-   Wiedmann
 
 [Kustin-Miller complex](/wiki/Kustin-Miller_complex "wikilink")
 ---------------------------------------------------------
