@@ -1,4 +1,3 @@
-===This Page is Still Tentative===
 * If you start a new project, please add it and its participants to this page.
 * Check past workshops before making a title.  If you want to use the same project name (this is a good idea for things like Posets, for example), add Göttingen2011 to the name --- see Numerical Algebraic Geometry below, for example.  
 
@@ -55,3 +54,6 @@
 *Kastner
 *Winz
 *Hinklemann
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]

@@ -4,8 +4,6 @@ permalink: wiki/Projects_Göttingen2011/
 layout: wiki
 ---
 
-### This Page is Still Tentative
-
 -   If you start a new project, please add it and its participants to
     this page.
 -   Check past workshops before making a title. If you want to use the
@@ -87,3 +85,6 @@ layout: wiki
 -   Kastner
 -   Winz
 -   Hinklemann
+
+[Return to the Main Göttingen2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
