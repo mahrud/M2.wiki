@@ -20,9 +20,10 @@ implementation in the Macaulay2 package
 To Do List
 ----------
 
--   ~~Implement the differtials of the Kustin-Miller complex~~
--   ~~Make the correct grading~~
+-   ~~Implement the differentials of the Kustin-Miller complex~~
+-   ~~Implement the correct grading~~
 -   ~~Add Tom example~~
+-   Add Jerry example
 -   ~~Add Stellar subdivision example~~
 -   ~~Add cyclic polytope example~~
 -   Use to SimplicialComplexes package for the examples

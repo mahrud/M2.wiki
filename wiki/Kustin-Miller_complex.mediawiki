@@ -9,9 +9,10 @@ Kustin-Miller complex and its implementation in the Macaulay2 package
 
 == To Do List ==
 
-* <del>Implement the differtials of the Kustin-Miller complex</del>
-* <del>Make the correct grading</del>
+* <del>Implement the differentials of the Kustin-Miller complex</del>
+* <del>Implement the correct grading</del>
 * <del>Add Tom example</del>
+* Add Jerry example
 * <del>Add Stellar subdivision example</del>
 * <del>Add cyclic polytope example</del>
 * Use to SimplicialComplexes package for the examples
