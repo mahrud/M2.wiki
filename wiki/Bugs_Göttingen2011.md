@@ -252,5 +252,11 @@ cancelTask
     i6 : taskResult t1     
     stdio:5:1:(3): error: thread not done yet
 
+Join option for tensor and multigraded rings
+--------------------------------------------
+
+Currently the Join =\> false option for tensoring two multigraded rings
+does not work, even if the rings have the same degreeLength.
+
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
