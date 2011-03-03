@@ -36,9 +36,10 @@ To Do List
 -   Use to SimplicialComplexes package for the examples
 -   Minimalize the Kustin-Miller complex
 
-### References
+References
+----------
 
-#### General
+### General
 
 A. Kustin and M. Miller, Constructing big Gorenstein ideals from small
 ones, J. Algebra 85 (1983)}, 303-322.
@@ -46,7 +47,7 @@ ones, J. Algebra 85 (1983)}, 303-322.
 \[<http://arxiv.org/abs/math/0111195>, Papadakis, Kustin-Miller
 unprojection with complexes, J. Algebraic Geometry 13 (2004) 249-268}\]
 
-#### Constructing new varieties
+### Constructing new varieties
 
 J. Neves and S. Papadakis, A construction of numerical Campedelli
 surfaces with ZZ/6 torsion, Trans. Amer. Math. Soc. 361 (2009),
@@ -59,12 +60,12 @@ preprint, 2009, 23 pp\]
 \[<http://arxiv.org/abs/1009.4313>, G. Brown, M. Kerber, M. Reid, Fano
 3-folds in codimension 4, Tom and Jerry, Part I\]
 
-#### Stellar subdivision case
+### Stellar subdivision case
 
 \[<http://arxiv.org/abs/0912.2151>, J. Boehm, S. Papadakis: Stellar
 subdivisions and Stanley-Reisner rings of Gorenstein complexes\]
 
-#### Cyclic polytopes case
+### Cyclic polytopes case
 
 \[<http://arxiv.org/abs/0912.2152>, J. Boehm, S. Papadakis: On the
 structure of Stanley-Reisner rings associated to cyclic polytopes\]
