@@ -187,7 +187,8 @@ Lunch/Hike -- DLR Mensa (Pay on own)
 </td>
 <td>
 
-Lunch -- Italian at Institute
+Lunch -- Italian at Institute / tour of institute, [mathematical
+models](http://www.uni-math.gwdg.de/modellsammlung/)
 
 </td>
 <td>

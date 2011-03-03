@@ -45,7 +45,7 @@
 <td> Lunch -- Thai at Institute </td>
 <td> Lunch -- DLR Mensa (Pay on own) </td>
 <td> Lunch/Hike -- DLR Mensa (Pay on own) </td>
-<td> Lunch -- Italian at Institute </td>
+<td> Lunch -- Italian at Institute / tour of institute, [http://www.uni-math.gwdg.de/modellsammlung/ mathematical models]</td>
 <td> Lunch -- Indian at Institute </td>
 </tr>
 <tr>
