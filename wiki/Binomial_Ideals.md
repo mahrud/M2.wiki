@@ -45,3 +45,8 @@ layout: wiki
 -   Long Term
     -   Finite Fields support
     -   ~~Parallelism~~ (tried - needs work in the core)
+
+[Return to the Göttingen2011 Projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
+[Return to the Main Göttingen2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
