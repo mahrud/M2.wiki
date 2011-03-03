@@ -100,7 +100,7 @@
 ** Stavros Papadakis -- Kustin-Miller complex construction and Gorenstein rings. (with J. Boehm)
 
 * Wednesday AM
-** Paul Larsen -- [http://www.math.hu-berlin.de/~larsen/talkM2Goettingen.pdf, Fulton's conjecture for \M_{0,n}]
+** Paul Larsen -- [http://www.math.hu-berlin.de/~larsen/talkM2Goettingen.pdf Fulton's conjecture for \M_{0,n}]
 
 * Thursday PM
 ** Franziska Hinkelmann -- Parameter Estimation for “biologically relevant” Polynomial Dynamical Systems (with Ertval Karameta, Jakob Kröker, Stefan Wiedmann)
