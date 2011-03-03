@@ -107,3 +107,5 @@
 ** Andrew Chan -- Computing Groebner Bases over Fields with a Valuation
 
 * Friday AM
+
+[http://]
