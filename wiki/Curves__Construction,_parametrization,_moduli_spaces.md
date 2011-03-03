@@ -17,8 +17,8 @@ Package RandomCurves
 -   polish documentation
 -   write paper
 
-Package NefM0n.m2
------------------
+Package NefM0n
+--------------
 
 -   Write functions to implement proof of Fulton's conjecture from
     [Fulton's Conjecture for \\M\_{0,7}](http://arxiv.org/pdf/0912.3104)

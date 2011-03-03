@@ -9,7 +9,7 @@
 * polish documentation
 * write paper
 
-== Package NefM0n.m2 ==
+== Package NefM0n ==
 * Write functions to implement proof of Fulton's conjecture from [http://arxiv.org/pdf/0912.3104 Fulton's Conjecture for \M_{0,7}] for general n.
 * Document package
 * Interface with linear programming solvers in Polymake and Maple
