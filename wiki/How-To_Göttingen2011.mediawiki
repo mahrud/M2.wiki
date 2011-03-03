@@ -50,3 +50,64 @@ in the program where you want the breakpoint. <br>
 You can then use return to get to next line and continue to keep going.  
 
 *"Can you rewrite the value of y?"  Yes, do y = 4 and then continue, but use caution.
+
+== Defining Rings inside of functions ==
+
+dictionaryPath shows you that the private dictionary of the user is not visible.
+
+To get x as the symbol of the user, getSymbol x works.  
+
+So do x := getSymbol "x"
+R := QQ[x_1..x_10]
+We might have assigned a value to x without intending to --- this sets x. Note x_3 is only an indexed variable.
+value (x_3) shows it was assigned to a value of the ring. 
+
+Regardless of any assignment to call a variable from the ring, do R_(x_2) for example.  This also allows easier use of 
+
+R := QQ(monoid[x_1..x_10]) so you are making the monoid first and then the ring, and this does not assign value to x as we want.  We can still get at elements of the ring using R_(x_2). 
+
+If you assign a ring to a global variable it automatically assigns all the other variables to be global. So to be sure to not globally assign so as to not affect the symbols.
+
+Hint 1:  Make the monoid first. 
+Hint 2:  Be sure the ring is not globally defined.
+Hint 3:  Use R_(x_2)
+
+Depending on the needs of the package you can (should) make the variable(s) needed an optional argument for the user to set what variable is used.    
+
+Try to minimize the number of times you create rings as even the same arguments make different rings.  
+
+symbols that are global to the file will not be garbage collected, so this should not be done. 
+
+difference between symbol and getSymbol  ??
+
+== same variables over a new field?? == 
+R = QQ[a..d]
+Then do (ZZ/101)(monoid R)  This gives the same degree information, monomialOrder, etc. After this you need to do use to see the new ring. 
+
+== Explain use ==
+
+This is for the user more than function. 
+
+use of R where R is from a user, this will overwrite the users variables. So if you are sure to use the monoid construction when building rings, then the user will already have the ideal in the ring. 
+
+But what about tower rings, and want to change the coefficient ring. 
+Example QQ[a][b][c]
+Write a little function.
+
+change = (R,k) -> ( 
+if isField R then k else (change (coefficientRing R,k))(monoid R))
+but still need to deal with ZZ and quotient rings. 
+
+If have a bunch of variables and want to add new variables. 
+
+One option is R(monoid [t])
+
+QQ[gens R, t], but this is bad if R happens to be a quotient ring.
+
+S = QQ[keys(monoid R).index, t] fixes that problem. It seems there should be something better. 
+ 
+Another is to tensor two rings
+
+Of course changing these variables can change the grading.  The default is to bi-grade it.  If you do join => False will leave everything singly graded.  
+
+How do we get the maps associated with tensor product.
