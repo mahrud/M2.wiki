@@ -17,6 +17,15 @@ Package RandomCurves
 -   polish documentation
 -   write paper
 
+Package NefM0n.m2
+-----------------
+
+-   Write functions to implement proof of Fulton's conjecture from
+    [Fulton's Conjecture for \\M\_{0,7}](http://arxiv.org/pdf/0912.3104)
+    for general n.
+-   Document package
+-   Interface with linear programming solvers in Polymake and Maple
+
 [Return to the Göttingen2011 Projects
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
 [Return to the Main Göttingen2011

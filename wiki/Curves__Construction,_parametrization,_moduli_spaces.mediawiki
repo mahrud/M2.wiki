@@ -9,6 +9,10 @@
 * polish documentation
 * write paper
 
+== Package NefM0n.m2 ==
+* Write functions to implement proof of Fulton's conjecture from [http://arxiv.org/pdf/0912.3104 Fulton's Conjecture for \M_{0,7}] for general n.
+* Document package
+* Interface with linear programming solvers in Polymake and Maple
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011 Return to the Göttingen2011 Projects page]
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]
