@@ -88,32 +88,54 @@ You can then use return to get to next line and continue to keep going.
 -   "Can you rewrite the value of y?" Yes, do y = 4 and then continue,
     but use caution.
 
-Defining Rings inside of functions
-----------------------------------
+Ask Dan & Mike 03/03/11
+-----------------------
 
-dictionaryPath shows you that the private dictionary of the user is not
-visible.
+### Defining Rings inside of functions
 
-To get x as the symbol of the user, getSymbol x works.
+-   Typing dictionaryPath shows you that the private dictionary of the
+    user is not visible and what dictionaries are.
 
-So do x := getSymbol "x" R := QQ\[x\_1..x\_10\] We might have assigned a
-value to x without intending to --- this sets x. Note x\_3 is only an
-indexed variable. value (x\_3) shows it was assigned to a value of the
-ring.
+<!-- -->
 
-Regardless of any assignment to call a variable from the ring, do
-R\_(x\_2) for example. This also allows easier use of
+-   To get x as the symbol of the user, getSymbol x works. For example:
 
-R := QQ(monoid\[x\_1..x\_10\]) so you are making the monoid first and
-then the ring, and this does not assign value to x as we want. We can
-still get at elements of the ring using R\_(x\_2).
+` x := getSymbol "x"`
 
-If you assign a ring to a global variable it automatically assigns all
-the other variables to be global. So to be sure to not globally assign
-so as to not affect the symbols.
+-   If we now do
 
-Hint 1: Make the monoid first. Hint 2: Be sure the ring is not globally
-defined. Hint 3: Use R\_(x\_2)
+` R := QQ[x_1..x_10]`
+
+We have assigned a value to x without intending to --- this sets x. Note
+if we type x\_3 we are told it is an indexed variable but if we type
+value(x\_3) we see it is assigned to a value of the ring.
+
+-   When writing a package we should, as a general standard, avoid the
+    possibility of assigning any letters/variables the user might want.
+    So to avoid the problem shown above type
+
+`  R := QQ(monoid[x_1..x_10]) `
+
+when making rings in functions in packages. So here we make the monoid
+first and then the ring, and this is set up in a way that it does not
+assign a value to x --- which is what we want. In this and really any
+case, the best way to get at x\_2 as an element of the ring is to type
+R\_(x\_2). This notation also helps when using non-numerical indices. It
+is also possible to get this element by typing R\_1 (M2 counts from 0 in
+this case), but the former is better when you don't know what order the
+elements occur in the ring.
+
+-   NOTE: If you assign a ring to a global variable it automatically
+    assigns all the other variables to be global. So to be sure to not
+    globally assign so as to not affect the symbols.
+
+Summary:
+
+\#: Make the monoid first.
+
+\#: Be sure the ring is not globally defined.
+
+\#: Use R\_(x\_2)
 
 Depending on the needs of the package you can (should) make the
 variable(s) needed an optional argument for the user to set what
