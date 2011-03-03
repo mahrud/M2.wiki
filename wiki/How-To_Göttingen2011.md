@@ -214,13 +214,23 @@ good for a single usage, but maps are better for multiple usage.
 Ring variables is a hard thing to get right. You want things to be easy
 on the user with variable names, but don't want to trash user variables.
 
-Tensor Product of Modules
--------------------------
+### Tensor Product of Modules
 
-There are two ways of getting elements from the tensor product.
+The best way to get an element from the tensor product of two modules is
+as follows
 
-M = ZZ^3 N = ZZ^5 M\_0 N\_1 M\_0 \*\* N\_1 is the easiest way to get the
-appropriate element. To get the map do (for example) first M\_0
+`M = ZZ^3 `  
+`N = ZZ^5`  
+`M_0`  
+`N_1`  
+`M_0 ** N_1 `
+
+To get the map that corresponds to an element of M, or N or M\*\*N is to
+type (for example)
+
+` first M_0`
+
+### Types for GF 101 vs. ZZ/101
 
 GF 101 and GF(101,2) are different types --- this way ZZ/101 is of the
 same type whether you build ZZ/101 by typing it or GF 101. One issue is
@@ -239,8 +249,9 @@ Module map
 R^1 -\> S^1 F 1\_R but get an error at this point because "space" is not
 implemented and since a matrix is a function space should apply.
 
-Parallel Questions
-------------------
+### Parallel Questions
+
+We decided to schedule a separate session for this discussion.
 
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
