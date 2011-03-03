@@ -164,4 +164,16 @@ Of course changing these variables can change the grading. The default
 is to bi-grade it. If you do join =\> False will leave everything singly
 graded.
 
-How do we get the maps associated with tensor product.
+Another is to use the function newRing. This allows you to optionally
+change different features of the monoid, for example if you want to
+change the monomial order.
+
+How do we get the maps associated with tensor product? I need to ask Dan
+this again. Making ring maps is usually better than substitute --- in
+fact substitute makes a ring map itself, so every time you use
+substitute you make a new ring map. If you make the ring map then you
+can use it repeatedly without creating a new map. So substitute can be
+good for a single usage, but maps are better for multiple usage.
+
+Ring variables is a hard thing to get right. You want things to be easy
+on the user with variable names, but don't want to trash user variables.
