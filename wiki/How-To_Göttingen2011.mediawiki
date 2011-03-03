@@ -71,7 +71,9 @@ when making rings in functions in packages. So here we make the monoid first and
 
 Summary: 
 #:  Make the monoid first. 
+
 #:  Be sure the ring is not globally defined.
+
 #:  Use R_(x_2)
 
 Depending on the needs of the package you can (should) make the variable(s) needed an optional argument for the user to set what variable is used.    
