@@ -19,3 +19,8 @@ Server side:
 -   ~~Solve buffered pipes problem, the output of M2 is not passed on to
     Ruby immediately. This can be solved using PTY.spawn(...) instead of
     Open3.popen3.~~ There is still linebuffering turned on.
+
+[Return to the Göttingen2011 Projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
+[Return to the Main Göttingen2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)

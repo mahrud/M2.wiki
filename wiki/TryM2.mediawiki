@@ -7,3 +7,8 @@ Server side:
 * Limit number of users.
 * Restrict memory for each user. There is a resource limit option that can be set for each M2 that is opened. See the manual for Ruby spawn.
 * <del>Solve buffered pipes problem, the output of M2 is not passed on to Ruby immediately. This can be solved using PTY.spawn(...) instead of Open3.popen3.</del> There is still linebuffering turned on.
+
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011 Return to the Göttingen2011 Projects page]
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]
