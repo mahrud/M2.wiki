@@ -21,8 +21,9 @@
 ==Jakob Kröker==
 * How to interface to an external library (e.g. linbox)
 ==Ertval Karameta==
-*loadPackage ("PackageNameF", FileName => "./PathName" ) 
-*installPackage (""PackageName", FileName => "./PathName" )
+* loadPackage ("PackageName", FileName => "./PathName" ) 
+* installPackage ("PackageName", FileName => "./PathName" )
+* How "apply" works
  
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]

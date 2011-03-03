@@ -61,8 +61,9 @@ Jakob Kröker
 Ertval Karameta
 ---------------
 
--   loadPackage ("PackageNameF", FileName =\> "./PathName" )
--   installPackage (""PackageName", FileName =\> "./PathName" )
+-   loadPackage ("PackageName", FileName =\> "./PathName" )
+-   installPackage ("PackageName", FileName =\> "./PathName" )
+-   How "apply" works
 
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
