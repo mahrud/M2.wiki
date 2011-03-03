@@ -31,6 +31,8 @@ Florian Geiß
     authors name in the documentation.
 -   documentation of options without Macaulay checking that the function
     actually has these options.
+-   there should be a command to silently cancel a task (without getting
+    an error message from the canceled task)
 
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
