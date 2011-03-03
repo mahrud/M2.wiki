@@ -135,27 +135,40 @@ Summary:
 2.  Be sure the ring is not globally defined.
 3.  Use R\_(x\_2)
 
-Depending on the needs of the package you can (should) make the
-variable(s) needed an optional argument for the user to set what
-variable is used.
+-   Depending on the needs of the package you can (should) make the
+    variable(s) needed an optional argument for the user to set what
+    variable is used.
 
-Try to minimize the number of times you create rings as even the same
-arguments make different rings.
+<!-- -->
 
-symbols that are global to the file will not be garbage collected, so
-this should not be done.
+-   <b>Try to minimize the number of times you create rings as even the
+    same arguments make different rings. </b>
+
+<!-- -->
+
+-   <b> symbols that are global to the file will not be garbage
+    collected, so this should not be done. <b>
 
 difference between symbol and getSymbol ??
 
-same variables over a new field??
----------------------------------
+### Making rings with the same variables over a new field
 
-R = QQ\[a..d\] Then do (ZZ/101)(monoid R) This gives the same degree
-information, monomialOrder, etc. After this you need to do use to see
-the new ring.
+For example,
 
-Explain use
------------
+` R = QQ[a..d]`  
+` S = (ZZ/101)(monoid R)  `
+
+In this example S is a new ring with coefficient field ZZ/101, but
+everything else about the two rings is the same (e.g. same degree
+information, monomialOrder, etc.). To see a as an element of the new
+ring, the user should use type
+
+` use S`
+
+The function use has some subtle properties explained in the next
+section.
+
+### Explain use
 
 This is for the user more than function.
 
