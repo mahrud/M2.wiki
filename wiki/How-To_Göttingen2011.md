@@ -177,3 +177,31 @@ good for a single usage, but maps are better for multiple usage.
 
 Ring variables is a hard thing to get right. You want things to be easy
 on the user with variable names, but don't want to trash user variables.
+
+Tensor Product of Modules
+-------------------------
+
+There are two ways of getting elements from the tensor product.
+
+M = ZZ^3 N = ZZ^5 M\_0 N\_1 M\_0 \*\* N\_1 is the easiest way to get the
+appropriate element. To get the map do (for example) first M\_0
+
+GF 101 and GF(101,2) are different types --- this way ZZ/101 is of the
+same type whether you build ZZ/101 by typing it or GF 101. One issue is
+a future implementation of ZZ/10, for example. This is possible now as
+ZZ\[\]/10 and this is a quotient ring and the feeling is also that ZZ/10
+and ZZ/11 should be of the same type. So how to resolve.
+
+GF of p should be different! as it has a primitive generator associated
+to it and that is a way to identify it!
+
+R -\> S ring map. F 1\_R works great and gives you an element of the
+ring.
+
+Module map
+
+R^1 -\> S^1 F 1\_R but get an error at this point because "space" is not
+implemented and since a matrix is a function space should apply.
+
+Parallel Questions
+------------------
