@@ -22,3 +22,7 @@ Hans-Christian v. Bothmer
 -   interface to a SQL database (to store interesting examples found by
     random search).
 -   I'd also like secions/subsections in simple doc.
+-   A way to change the coefficientfield of any ring (including quotient
+    ring, and iterated ring QQ\[a\]\[b\]\[c\])
+-   have ZZ\[x\]\*\*(ZZ/101) return (ZZ/101)\[x\] (for all rings over ZZ
+    including quotien rings and iterated rings)
