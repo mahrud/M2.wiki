@@ -200,7 +200,8 @@ is giving wrong results.
 
 Additionally some other fixes have to be done, the uniqueColumns(...)
 method defined at the beginning of newMinkSum(...) has to be replaced by
-the following code:
+the following code to make the dimensions agree even if all the columns
+are zero:
 
     uniqueColumns := M -> (
           if M!=0 then matrix{(unique apply(numColumns M, i -> M_{i}))} else map(ZZ^(numRows M),ZZ^0,0)
