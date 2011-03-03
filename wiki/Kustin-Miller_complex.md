@@ -7,12 +7,25 @@ layout: wiki
 Implementing the Kustin-Miller complex construction
 ---------------------------------------------------
 
+Overview
+--------
+
 The Kustin-Miller complex construction, due to A. Kustin and M. Miller,
 can be applied to a tuple of resolutions of Gorenstein rings with
 certain properties to obtain a new Gorenstein ring and a resolution of
 it. It gives a tool to construct and analyze Gorenstein rings of high
 codimension. We describe the Kustin-Miller complex and its
 implementation in the Macaulay2 package
+
+To Do List
+----------
+
+-   ~~Implement the differtials of the Kustin-Miller complex~~
+-   ~~Make the correct grading~~
+-   ~~Add Tom example~~
+-   ~~Add Stellar subdivision example~~
+-   ~~Add cyclic polytope example~~
+-   Use to SimplicialComplexes package for the examples
 
 ### References
 
