@@ -53,5 +53,10 @@ Josephine Yu
     or keys of a hash table
 -   Use "partition" to partition a list according to a function
 
+Jakob Kröker
+------------
+
+`* How to interface to an external library (e.g. linbox)`  
+
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
