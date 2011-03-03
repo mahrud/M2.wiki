@@ -261,11 +261,10 @@ does not work, even if the rings have the same degreeLength.
 addStartTask
 ------------
 
-Probably this is not supposed to be as a bug, but I thought that
-addStartTask should be some kind of "or" dependency. If two tasks t1,t2
-are linked to a third one t3 by addStartTask then t3 is scheduled as
-soon as one of the tasks, t1 say, finishes. However, when t2 finishes
-there is an error message:
+Probably this is not a bug, but I thought that addStartTask should be
+some kind of "or" dependency. If two tasks t1,t2 are linked to a third
+one t3 by addStartTask then t3 is scheduled as soon as one of the tasks,
+t1 say, finishes. However, when t2 finishes there is an error message:
 
     i1 : allowableThreads=3
 
