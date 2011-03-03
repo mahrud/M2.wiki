@@ -35,3 +35,10 @@ Lars Kastner
 -   alt+p will bring back older commands in emacs. (<i>ctrl + up will do
     the same thing, at least on my system</i> - Charley)
 -   alt+/ will complete commands in emacs under certain circumstances.
+
+Franziska Hinkelmann
+--------------------
+
+-   Ideal \_\* -- get the list of generators of an ideal
+-   loadPackage can take the path as optional argument:
+    loadPackage("package", FileName=\>"path/package.m2")
