@@ -24,7 +24,7 @@ ones, J. Algebra 85 (1983)}, 303-322.
 \[<http://arxiv.org/abs/math/0111195>, Papadakis, Kustin-Miller
 unprojection with complexes, J. Algebraic Geometry 13 (2004) 249-268}\]
 
-#### For constructing new varieties see for example
+#### Constructing new varieties
 
 J. Neves and S. Papadakis, A construction of numerical Campedelli
 surfaces with ZZ/6 torsion, Trans. Amer. Math. Soc. 361 (2009),
@@ -34,12 +34,12 @@ surfaces with ZZ/6 torsion, Trans. Amer. Math. Soc. 361 (2009),
 Kustin-Miller unprojection with an application to Calabi-Yau geometry,
 preprint, 2009, 23 pp\]
 
-#### For the stellar subdivision case see
+#### Stellar subdivision case
 
 \[<http://arxiv.org/abs/0912.2151>, J. Boehm, S. Papadakis: Stellar
 subdivisions and Stanley-Reisner rings of Gorenstein complexes\]
 
-#### For the case of cyclic polytopes see
+#### Cyclic polytopes case
 
 \[<http://arxiv.org/abs/0912.2152>, J. Boehm, S. Papadakis: On the
 structure of Stanley-Reisner rings associated to cyclic polytopes\]
