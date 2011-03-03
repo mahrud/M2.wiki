@@ -114,3 +114,6 @@ dinner also.
     are $20-$30. Great beer and wine selection. Plenty of seating, but
     can't accommodate a big group on the "bar" side and would need a
     reservation for the "dining" side.
+
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
