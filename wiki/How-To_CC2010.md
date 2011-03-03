@@ -181,3 +181,6 @@ svn co <svn://svn.macaulay2.com/Macaulay2/trunk> M2
 -- Then look inside
 
 Macaulay2/packages/development/
+
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)

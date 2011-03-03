@@ -1,4 +1,3 @@
-
 == Ask Mike-Dan 8/10/10 ==
 
 === Passing a sequence as input to a method. ===
@@ -150,3 +149,6 @@ svn co svn://svn.macaulay2.com/Macaulay2/trunk M2
 -- Then look inside
 
 Macaulay2/packages/development/
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page Return to the main CC2010 page]
