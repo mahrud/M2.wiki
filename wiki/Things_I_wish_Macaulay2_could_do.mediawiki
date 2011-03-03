@@ -16,3 +16,6 @@
 * It would be nice to have a sections/subsections structure available in simple doc.
 * special characters (e.g. german Umlaute ä,ö,ü or the letter ß) in authors name in the documentation.
 * documentation of options without Macaulay checking that the function actually has these options.
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page Return to the Main Göttingen2011 page]
