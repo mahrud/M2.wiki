@@ -17,6 +17,13 @@ it. It gives a tool to construct and analyze Gorenstein rings of high
 codimension. We describe the Kustin-Miller complex and its
 implementation in the Macaulay2 package
 
+Goal
+----
+
+Implementation of the Kustin-Miller complex associated to two
+resolutions of Gorenstein ring R/I and R/J (R a polynomial ring, I,J
+homogeneous ideals) with I contained in J and dim(R/J) = dim(R/I)-1.
+
 To Do List
 ----------
 
@@ -27,6 +34,7 @@ To Do List
 -   ~~Add Stellar subdivision example~~
 -   ~~Add cyclic polytope example~~
 -   Use to SimplicialComplexes package for the examples
+-   Minimalize the Kustin-Miller complex
 
 ### References
 
