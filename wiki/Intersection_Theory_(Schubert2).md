@@ -25,3 +25,8 @@ construct objects needed for various examples from that book. (**Chapter
 
 Note: changes have not yet been incorporated into the main Schubert2
 package, but easily can be and will be ASAP.
+
+[Return to the CC2010 projects
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_CC2010)
+[Return to the main CC2010
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=CC2010_-Main_Page)
