@@ -69,7 +69,7 @@ Evaluations
 -----------
 
 [Click here to fill out the
-evaluation](http://www.surveymonkey.com/s/FZYNJPK)
+evaluation](http://www.surveymonkey.com/s/TLC27V8)
 
 The participants
 ----------------
