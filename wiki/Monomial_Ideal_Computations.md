@@ -26,6 +26,11 @@ Progress:
 -   Aramova-Herzog-Hibi resolution implemented (it is a minimal
     resolution for squarefree stable ideals).
 
+<!-- -->
+
+-   Improve the Normaliz package: several correction including hints of
+    the "Ask Dan & Mike" Session
+
 [Return to the Göttingen2011 Projects
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
 [Return to the Main Göttingen2011
