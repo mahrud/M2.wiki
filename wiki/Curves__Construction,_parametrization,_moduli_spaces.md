@@ -26,7 +26,7 @@ Package RandomCurves
     -   possibly add random HR-Module to this format --HC
 -   streamline code -- done
     -   streamline knownUnirationalComponents -- HC
-    -   streamline expected Betti Table -- HC
+    -   streamline expected Betti Table -- HC -- done
 -   internal documentation -- done
 -   exertenal documentation -- done
 -   tests -- almost done revision HC
