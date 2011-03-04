@@ -16,7 +16,7 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * <del>generate ideal with relation of coefficients for nested canalyzing functions</del>
 * <del>define a type for time course data</del> The type is a MutableHashTable
 * <del>Algorithm</del>
-* Input/Output format
+* <del>Input/Output format, accept matrix, hashtables, and .dot wiring diagrams</del>
 * <del>Groebner Basis, eliminate all b's</del>
 * tests (run with ''check "NCF"'')
 * documenation (install NCF, viewHelp ...)
@@ -25,3 +25,4 @@ We implement the algorithm described in [http://arxiv.org/abs/1011.6064 Inferrin
 * <del>convert solutions (points in C) to polynomials</del>
 * <del>nested canalyzing in any variable order, maybe such that the user can specify which order(s) to use?</del> We need a test for a different variable order
 * <del>one main function</del>, tests, tests, tests...
+* Permutations on the variable orders

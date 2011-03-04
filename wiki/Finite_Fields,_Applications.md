@@ -39,7 +39,8 @@ a package.
 -   ~~define a type for time course data~~ The type is a
     MutableHashTable
 -   ~~Algorithm~~
--   Input/Output format
+-   ~~Input/Output format, accept matrix, hashtables, and .dot wiring
+    diagrams~~
 -   ~~Groebner Basis, eliminate all b's~~
 -   tests (run with *check "NCF"*)
 -   documenation (install NCF, viewHelp ...)
@@ -51,3 +52,4 @@ a package.
     can specify which order(s) to use?~~ We need a test for a different
     variable order
 -   ~~one main function~~, tests, tests, tests...
+-   Permutations on the variable orders
