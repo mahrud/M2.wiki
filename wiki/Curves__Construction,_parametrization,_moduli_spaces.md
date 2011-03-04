@@ -8,14 +8,57 @@ Package RandomCurves
 --------------------
 
 -   Guidlines and naming conventions for packages RandomObjects that
-    implement unirational constructions of objects in a moduli space
--   document guidelines for nested constructions
--   Make randomCurves follow these guidlines
--   streamline code of randomCurves
--   internal documentation of randomCurves
--   implement tests
--   polish documentation
--   write paper
+    implement unirational constructions of objects in a moduli space --
+    done
+-   guidelines for nested constructions -- done
+
+### planeCurves
+
+-   interface to randomObjects -- done
+-   streamline code -- done
+-   internal documentation -- done
+-   exertenal documentation -- done
+-   tests -- almost done
+
+### spaceCurves
+
+-   interface to randomObjects -- done
+-   streamline code -- done
+-   internal documentation -- done
+-   exertenal documentation -- done
+-   tests -- almost done
+-   implement some special cases (e.g. trivial exceptions Diameter 2 and
+    cases of Diameter 4)
+
+### genus14Curves
+
+-   interface to randomObjects -- done
+-   streamline code
+-   internal documentation
+-   exertenal documentation
+-   tests
+
+### canonicalCurves
+
+-   interface to randomObjects -- done
+-   streamline code
+-   internal documentation
+-   exertenal documentation
+-   tests -- done
+
+### randomCurves
+
+-   package that bundles various RandomCurve packages
+-   (random Curve)(g,r,d)
+
+searchObjects
+-------------
+
+-   Guidlines and naming conventions for packages SearchObjects that
+    implement search for of objects in moduli spaces -- partial
+-   make search parallel -- partial
+-   searchCurves
+-   searchPointsOnVariety
 
 Package NefM0n
 --------------
