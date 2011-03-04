@@ -24,7 +24,7 @@ Package RandomCurves
 
 -   interface to randomObjects -- done
     -   possibly add random HR-Module to this format --HC
--   streamline code -- done
+-   streamline code -- almost done
     -   streamline knownUnirationalComponents -- HC
     -   streamline expected Betti Table -- HC -- done
 -   internal documentation -- done
