@@ -150,6 +150,8 @@ directory.
 Bugs in Polyhedra
 -----------------
 
+### minkowskiSum
+
     i1 : loadPackage "Polyhedra"
 
     o1 = Polyhedra
@@ -215,7 +217,7 @@ starting with R:= with the following lines:
 
 since V is a ZZ-matrix.
 
-There is a bug in the mixedVolume() method:
+### mixedVolume
 
     i1 : loadPackage "Polyhedra";
 
