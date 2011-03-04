@@ -55,6 +55,13 @@ Package RandomCurves
 -   package that bundles various RandomCurve packages -- FG
 -   (random Curve)(g,r,d)
 
+### randomObjects
+
+-   internal documentation -- done
+-   exertenal documentation -- done
+-   tests -- done
+-   randomObjectTemplate: add "nodocumentation" for create and certify
+
 searchObjects
 -------------
 
