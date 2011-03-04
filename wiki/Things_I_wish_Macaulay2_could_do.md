@@ -48,11 +48,14 @@ Lars Kastner
 -   It would be nice to know, how much of the code is actually run when
     a package is checked. One should also be able to see on the homepage
     if a package is well-checked.
-
-[Return to the Main Göttingen2011
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
+-   It would nice to have the possibility to make M2 flush its output
+    immediately even if not run in a terminal, i.e. such that "for i
+    from 1 to 5 do (sleep 1; \<\< i)" prints out a number every second.
 
 Jakob Kroeker
 -------------
 
 [`https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program`](https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program)
+
+[Return to the Main Göttingen2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
