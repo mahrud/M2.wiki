@@ -25,11 +25,25 @@
 *** Need to look at Mike's experimental code
 *** Anders' gfan is probably not useful here
 ** Handling of many std-monomials
-*** Idea: do an irreducible decomposition and then use 'box-search'
+*** <del>Idea: do an irreducible decomposition and then use 'box-search'</del> (probably not useful)
+*** Randomized search for associated lattices (implemented, leads to good speed-ups in some examples)
+Here are timings of my 4 favorite examples:
+  Old:
+   179.673 seconds
+   4.18678 seconds
+   139.758 seconds
+   2.57416 seconds
 
-* Decomposing the Meyr-Meyer(2,2) Ideal
-** 88 of 89 cellular components are done.
-** The last one needs a lot of memory until "Handling of many std-monomials" item is done.
+  New:
+  73.0106 seconds
+  2.84043 seconds
+  136.272 seconds
+  2.12938 seconds
+
+* Decomposing Meyr-Meyer Ideals
+** <del>(2,1)</del> can be done now.
+** (2,2) needs time and a machine with > 20GB RAM.
+*** 88 of 89 cellular components are done, last one is out of reach for now.
 
 * Long Term
 ** Finite Fields support
