@@ -25,6 +25,7 @@ Package NefM0n
     for general n.
 -   Document package
 -   Interface with linear programming solvers in Polymake and Maple
+-   Check that basis orderings are consistent
 
 [Return to the Göttingen2011 Projects
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_G%C3%B6ttingen2011)
