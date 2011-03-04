@@ -84,5 +84,11 @@ layout: wiki
 -   Winz
 -   Hinkelmann
 
+[ffpack interface](ffpack_interface "wikilink")
+-----------------------------------------------
+
+-   Stillman
+-   Kroeker
+
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
