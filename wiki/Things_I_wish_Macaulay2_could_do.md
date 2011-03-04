@@ -59,12 +59,12 @@ Jakob Kroeker
 
 -   provide an interface to LinBox or to FFPACK(LinBox kernel)
 
-one of the latest LinBox kernels is avaiable here:
-
+one of the latest LinBox kernels is avaiable here:  
 svn co
 <https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/external/fflas-ffpack-devel/>
 
-get a simple rank computation example: svn co
+get a simple rank computation example:  
+svn co
 <https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/LinuxSrc/sandbox/fflas-test/>
 
 ------------------------------------------------------------------------
