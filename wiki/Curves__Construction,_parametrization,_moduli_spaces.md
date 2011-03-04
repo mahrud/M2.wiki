@@ -18,7 +18,7 @@ Package RandomCurves
 -   streamline code -- done
 -   internal documentation -- done
 -   exertenal documentation -- done
--   tests -- almost done
+-   tests -- almost done revision FG
 
 ### spaceCurves
 
@@ -26,29 +26,29 @@ Package RandomCurves
 -   streamline code -- done
 -   internal documentation -- done
 -   exertenal documentation -- done
--   tests -- almost done
+-   tests -- almost done revision HC
 -   implement some special cases (e.g. trivial exceptions Diameter 2 and
-    cases of Diameter 4)
+    cases of Diameter 4) -- FG and HC
 
 ### genus14Curves
 
 -   interface to randomObjects -- done
--   streamline code
--   internal documentation
--   exertenal documentation
--   tests
+-   streamline code -- HC
+-   internal documentation -- HC
+-   exertenal documentation -- FG
+-   tests-- FG
 
 ### canonicalCurves
 
 -   interface to randomObjects -- done
--   streamline code
--   internal documentation
--   exertenal documentation
+-   streamline code -- HC
+-   internal documentation -- HC
+-   exertenal documentation -- FG
 -   tests -- done
 
 ### randomCurves
 
--   package that bundles various RandomCurve packages
+-   package that bundles various RandomCurve packages -- FG
 -   (random Curve)(g,r,d)
 
 searchObjects
@@ -59,6 +59,11 @@ searchObjects
 -   make search parallel -- partial
 -   searchCurves
 -   searchPointsOnVariety
+
+paper on Random Curves
+----------------------
+
+-   first version -- FG
 
 Package NefM0n
 --------------
