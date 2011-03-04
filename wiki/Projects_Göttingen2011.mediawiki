@@ -6,6 +6,7 @@
 *Geiss
 *Larsen
 *Bothmer
+*Kastner
 
 ==[[Monomial Ideal Computations]]==
 *Fernández-Ramos

@@ -17,6 +17,7 @@ layout: wiki
 -   Geiss
 -   Larsen
 -   Bothmer
+-   Kastner
 
 [Monomial Ideal Computations](/wiki/Monomial_Ideal_Computations "wikilink")
 ---------------------------------------------------------------------
