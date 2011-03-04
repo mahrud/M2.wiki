@@ -384,7 +384,9 @@ Dinner on your own
 <!-- -->
 
 -   Friday AM
-    -   Eduardo Sáenz-de-Cabezón -- Monomial Resolutions
+    -   Eduardo Sáenz-de-Cabezón -- Monomial Resolutions, see the Monica
+        conference
+        [webpage](http://monica.unirioja.es/conference/monica_index)
     -   Charley Crissman -- Intersection Theory
 
 [Return to the Main Göttingen2011
