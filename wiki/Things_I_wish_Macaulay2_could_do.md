@@ -67,5 +67,7 @@ svn co
 simple rank computation example: svn co
 <https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/LinuxSrc/sandbox/fflas-test/>
 
+------------------------------------------------------------------------
+
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
