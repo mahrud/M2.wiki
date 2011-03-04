@@ -215,6 +215,15 @@ starting with R:= with the following lines:
 
 since V is a ZZ-matrix.
 
+There is a bug in the mixedVolume() method:
+
+    i1 : loadPackage "Polyhedra";
+
+    i2 : P = hypercube 3;
+
+    i3 : mixedVolume {P,P,P}
+    stdio:3:1:(3): error: matrix concat: row sizes are not equal
+
 toField, isField
 ----------------
 
