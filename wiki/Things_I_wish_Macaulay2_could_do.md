@@ -57,7 +57,7 @@ Lars Kastner
 Jakob Kroeker
 -------------
 
-interface to LinBox or to FFPACK(LinBox kernel)
+-provide an interface to LinBox or to FFPACK(LinBox kernel)
 
 one of the latest LinBox kernels is avaiable here:
 
