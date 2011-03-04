@@ -67,6 +67,14 @@ get a simple rank computation example:
 svn co
 <https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/LinuxSrc/sandbox/fflas-test/>
 
+Anton Leykin
+------------
+
+Develop a fast implementation of StraightLineProgram that works with
+polynomial expressions (not expanded in the basis of monomials) over an
+arbitrary field complete with methods for arithmetic operations,
+automatic differentiation, etc.
+
 ------------------------------------------------------------------------
 
 [Return to the Main Göttingen2011
