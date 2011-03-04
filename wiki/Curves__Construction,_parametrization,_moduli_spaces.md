@@ -28,7 +28,8 @@ Package RandomCurves
     -   streamline knownUnirationalComponents -- HC
     -   streamline expected Betti Table -- HC -- done
 -   internal documentation -- done
--   exertenal documentation -- done
+-   exertenal documentation -- almost done
+    -   document Ring ^ BettiTally
 -   tests -- almost done revision HC
 -   implement some special cases (e.g. trivial exceptions Diameter 2 and
     cases of Diameter 4) -- FG and HC
