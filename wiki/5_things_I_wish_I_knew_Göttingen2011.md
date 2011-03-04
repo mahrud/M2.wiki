@@ -64,6 +64,7 @@ Ertval Karameta
 -   loadPackage ("PackageName", FileName =\> "./Path" )
 -   installPackage ("PackageName", FileName =\> "./Path" )
 -   How "apply" works and what it can do...
+-   Functions can be overloaded in Macaulay2
 
 [Return to the Main Göttingen2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=G%C3%B6ttingen2011_-_Main_Page)
