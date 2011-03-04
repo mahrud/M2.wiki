@@ -16,6 +16,8 @@ Hans-Christian v. Bothmer
     ring, and iterated ring QQ\[a\]\[b\]\[c\])
 -   have ZZ\[x\]\*\*(ZZ/101) return (ZZ/101)\[x\] (for all rings over ZZ
     including quotien rings and iterated rings)
+-   calculate a basis of degree d polynomials in an ideal directly.
+    super basis (d,I) seems to do a lot of uneccessary work.
 
 Charley Crissman
 ----------------
