@@ -36,8 +36,8 @@
 * package that bundles various RandomCurve packages -- FG
 * (random Curve)(g,r,d)
 
-== searchObjects ==
-* Guidlines and naming conventions for packages SearchObjects that implement search for of objects in moduli spaces -- partial
+== searchObjects == 
+* Guidlines and naming conventions for packages SearchObjects that implement search for of objects in moduli spaces -- partial FG
 * make search parallel -- partial
 * searchCurves
 * searchPointsOnVariety

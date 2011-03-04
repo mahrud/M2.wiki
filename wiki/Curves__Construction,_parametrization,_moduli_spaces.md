@@ -55,7 +55,7 @@ searchObjects
 -------------
 
 -   Guidlines and naming conventions for packages SearchObjects that
-    implement search for of objects in moduli spaces -- partial
+    implement search for of objects in moduli spaces -- partial FG
 -   make search parallel -- partial
 -   searchCurves
 -   searchPointsOnVariety
