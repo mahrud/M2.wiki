@@ -13,6 +13,6 @@ Types to potentially include in M2, or at least at the engine level:
 Functions to interface to:
 --------------------------
 
-` FFPack::Rank(Field, rowdim, coldim, matrix A, leading dim of A)`
+FFPack::Rank(Field, rowdim, coldim, matrix A, leading dim of A)
 
-` matrix is just an array of Field::Element's`
+matrix is just an array of Field::Element's

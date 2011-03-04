@@ -6,6 +6,6 @@
 
 ==Functions to interface to:==
 
-  FFPack::Rank(Field, rowdim, coldim, matrix A, leading dim of A)
+FFPack::Rank(Field, rowdim, coldim, matrix A, leading dim of A)
 
-  matrix is just an array of Field::Element's
+matrix is just an array of Field::Element's
