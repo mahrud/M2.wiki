@@ -59,12 +59,12 @@ Jakob Kroeker
 
 interface to LinBox or to FFPACK(LinBox kernel)
 
-Separate LinBox kernel:
+one of the latest LinBox kernels is avaiable here:
 
 svn co
 <https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/external/fflas-ffpack-devel/>
 
-simple rank computation example: svn co
+get a simple rank computation example: svn co
 <https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/LinuxSrc/sandbox/fflas-test/>
 
 ------------------------------------------------------------------------
