@@ -25,6 +25,15 @@ Progress:
     for stable ideals).
 -   Aramova-Herzog-Hibi resolution implemented (it is a minimal
     resolution for squarefree stable ideals).
+-   Implemented simplicial resolutions: Given an ideal I and a
+    simplicial complex C, compute a resolution of I supported on (the
+    chain complex associated to) C.
+-   Scarf complex implemented.
+-   Several "control methods" implemented, to check: whether a chain
+    complex is a resolution of the given ideal, whether it has nonzero
+    scalars in the matrices, if an ideal is stable or squarefree stable,
+    or generic. Some methods use the packages SimplicialComplexes or
+    Chain Complex Extras.
 
 <!-- -->
 
