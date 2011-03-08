@@ -25,6 +25,11 @@ To Do List
 -   ~~Simplicial homogeneous case~~
 -   ~~General case~~
 
+Remarks
+-------
+
+The package has moved to the Macaulay2 trunk.
+
 References
 ----------
 

@@ -12,6 +12,10 @@ In Hoa and Stueckrad it is shown that this decomposition exists in the case that
 * <del>Simplicial homogeneous case</del>
 * <del>General case</del>
 
+== Remarks ==
+
+The package has moved to the Macaulay2 trunk.
+
 == References ==
 
 Le Tuan Hoa, Juergen Stueckrad: Castelnuovo-Mumford regularity of simplicial toric rings, Journal of Algebra, Volume 259, Issue 1, 1 January 2003, Pages 127-146.
