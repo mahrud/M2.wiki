@@ -31,7 +31,8 @@ To Do List
 -   Add Jerry example
 -   ~~Add Stellar subdivision example~~
 -   ~~Add cyclic polytope example~~
--   Use to SimplicialComplexes package for the examples
+-   ~~Use to SimplicialComplexes package for the examples~~
+-   ~~Add to the simplicial complexes package a class Face~~
 -   Minimalize the Kustin-Miller complex
 
 References

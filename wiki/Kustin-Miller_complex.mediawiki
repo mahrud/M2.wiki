@@ -22,7 +22,8 @@ with I contained in J and dim(R/J) = dim(R/I)-1.
 * Add Jerry example
 * <del>Add Stellar subdivision example</del>
 * <del>Add cyclic polytope example</del>
-* Use to SimplicialComplexes package for the examples
+* <del>Use to SimplicialComplexes package for the examples</del>
+* <del>Add to the simplicial complexes package a class Face</del>
 * Minimalize the Kustin-Miller complex
 
 == References ==
