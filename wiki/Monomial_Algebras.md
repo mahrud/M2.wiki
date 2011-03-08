@@ -10,13 +10,16 @@ Overview
 Consider a semigroup A in NN^m and a subsemigroup B in A such that
 K\[A\] is finite over K\[B\].
 
-The goal is to decompose the corresponding monomial algebra K\[A\] as a
-direct sum of ideals in K\[B\].
+We decompose the corresponding monomial algebra K\[A\] as a direct sum
+of ideals in K\[B\].
 
 In Hoa and Stueckrad it is shown that this decomposition exists in the
 case that K\[B\] is isomorphic to a polynomial ring and is the Noether
 normalization of K\[A\] (the simplicial case). It is easy to see that
 the same is true in the general case.
+
+The goal is to provide a Macaulay2 package for computing the
+decomposition.
 
 To Do List
 ----------
