@@ -7,8 +7,7 @@ layout: wiki
 Implementing the Kustin-Miller complex construction
 ---------------------------------------------------
 
-Overview
---------
+### Overview
 
 The Kustin-Miller complex construction, due to A. Kustin and M. Miller,
 can be applied to a tuple of resolutions of Gorenstein rings with
@@ -17,8 +16,7 @@ it. It gives a tool to construct and analyze Gorenstein rings of high
 codimension. We describe the Kustin-Miller complex and its
 implementation in the Macaulay2 package
 
-Goal
-----
+### Goal
 
 Implementation of the Kustin-Miller complex associated to two
 resolutions of Gorenstein ring R/I and R/J (R a polynomial ring, I,J
