@@ -150,6 +150,9 @@ directory.
 Bugs in Polyhedra
 -----------------
 
+Note: If one uses the certified version 1.0.5 these bugs won't appear,
+since they are produced by method added in version 1.1.
+
 ### minkowskiSum
 
     i1 : loadPackage "Polyhedra"

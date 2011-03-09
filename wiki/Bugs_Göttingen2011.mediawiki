@@ -144,6 +144,7 @@ i3 : R = CC; inverse map(R^2,R^2,(i,j)->random R) -- freezes!
 If two threads try to compute a GB of the same ideal at the same time, then M2 crashes.  A demo is to be found in bugs.m2 in the parallel directory.
 
 ==Bugs in Polyhedra==
+Note: If one uses the certified version 1.0.5 these bugs won't appear, since they are produced by method added in version 1.1.
 ===minkowskiSum===
 <pre>
 i1 : loadPackage "Polyhedra"
