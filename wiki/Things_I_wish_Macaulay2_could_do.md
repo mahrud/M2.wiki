@@ -75,6 +75,14 @@ polynomial expressions (not expanded in the basis of monomials) over an
 arbitrary field complete with methods for arithmetic operations,
 automatic differentiation, etc.
 
+Stefan Keil
+-----------
+
+-   better controle of finite fields (GF 3 is of type quotient ring and
+    not of type galois field and does not remember a generator)
+-   legendre symbol
+-   elliptic curves over finite fields and over number fields...
+
 ------------------------------------------------------------------------
 
 [Return to the Main Göttingen2011
