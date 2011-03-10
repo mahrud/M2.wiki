@@ -5,7 +5,10 @@ layout: wiki
 ---
 
 This page is dedicated to the Macaulay2 workshop at Colorado College,
-August 8-12, 2010. Add useful information here ([create your
+August 8-12, 2010. All of the material in these pages is based upon work
+supported by the National Science Foundation under Grant No. 0964128 and
+the National Security Agency under Grant No. H98230-10-1-0218. Please
+add useful information here ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
