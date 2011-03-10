@@ -23,7 +23,7 @@ Charley Crissman
 ----------------
 
 -   implement (SPACE, matrix, vector) to mirror (\*, matrix, vector).
-    Done \[Dan\].
+    -   Done, on the trunk. \[Dan\].
 
 Florian Geiß
 ------------
