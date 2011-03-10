@@ -80,6 +80,8 @@ Stefan Keil
 
 -   better controle of finite fields (GF 3 is of type quotient ring and
     not of type galois field and does not remember a generator)
+    -   this has been changed on the trunk for future versions. Compile
+        from source to get the benefit now. \[Dan\]
 -   legendre symbol
 -   elliptic curves over finite fields and over number fields...
 
