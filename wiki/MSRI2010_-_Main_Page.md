@@ -5,7 +5,10 @@ layout: wiki
 ---
 
 This page is dedicated to the Macaulay2 workshop at MSRI, January 8-12,
-2010. Add useful information here ([create your
+2010. This material is based upon work supported by the National Science
+Foundation under Grant No. 0964128 and the National Security Agency
+under Grant No. H98230-09-1-0111. Please add useful information to these
+pages, but ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
