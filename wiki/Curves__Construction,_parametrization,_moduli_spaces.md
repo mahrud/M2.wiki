@@ -45,8 +45,8 @@ Package RandomCurves
 ### canonicalCurves
 
 -   interface to randomObjects -- done
--   streamline code -- HC
--   internal documentation -- HC
+-   streamline code -- HC -- done
+-   internal documentation -- HC -- done
 -   exertenal documentation -- FG
 -   tests -- done
 
