@@ -74,6 +74,8 @@ In this mode you can also:
 -   listLocalSymbols shows you the local symbols at the level where you
     are.
 
+`listLocalSymbols`
+
 Note:  
 If you are inside f, you can see symbols local to f and f only. Then
 when you do ctrl-d you can see g and local to g.

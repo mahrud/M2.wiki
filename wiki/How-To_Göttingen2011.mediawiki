@@ -40,6 +40,8 @@ In this mode you can also:
 * use end or ctrl-d (the eof character) to take you up one level to the function that called the most recent previous function that lead to the error --- it terminated the call to f, and took you --- to the function calling f and lets you see those local variables. 
 *listLocalSymbols shows you the local symbols at the level where you are. 
 
+ listLocalSymbols
+
 Note:<br>
 If you are inside f, you can see symbols local to f and f only.  Then when you do ctrl-d you can see g and local to g.  
 
