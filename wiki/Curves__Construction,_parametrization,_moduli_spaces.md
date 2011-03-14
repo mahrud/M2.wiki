@@ -37,10 +37,10 @@ Package RandomCurves
 ### genus14Curves
 
 -   interface to randomObjects -- done
--   streamline code -- HC
--   internal documentation -- HC
+-   streamline code -- HC - done
+-   internal documentation -- HC - done
 -   exertenal documentation -- FG
--   tests-- FG
+-   tests-- FG -- done (HC)
 
 ### canonicalCurves
 
