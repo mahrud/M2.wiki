@@ -23,7 +23,7 @@ Package RandomCurves
 ### spaceCurves
 
 -   interface to randomObjects -- done
-    -   possibly add random HR-Module to this format --HC
+    -   possibly add random HR-Module to this format --HC -- done
 -   streamline code -- almost done
     -   streamline knownUnirationalComponents -- HC
     -   streamline expected Betti Table -- HC -- done
