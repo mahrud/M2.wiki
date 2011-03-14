@@ -18,7 +18,7 @@
 ** streamline expected Betti Table -- HC -- done
 * internal documentation -- done
 * exertenal documentation -- almost done
-** document Ring ^ BettiTally
+** document Ring ^ BettiTally -- I do not know how to document binary operators -- HC
 * tests -- HC -- done
 * implement some special cases (e.g. trivial exceptions Diameter 2 and cases of Diameter 4) -- FG and HC
 
