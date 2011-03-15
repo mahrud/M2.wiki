@@ -29,10 +29,8 @@ inverse , ..., nullspacedim\_returnval)
 Solves Ax=b FFPACK::Solve (Field, 2, matrix A, leading dimension of A ,
 preallocated pointer for the solution X , incx, pointer to the right
 hand sind matrix B, incb); the preallocated memory for the solution x
-must be initialized with zeroes.
-
-fgesv: solve AX=B (side==FFPACK::FflasLeft) or XA=B
-(side=FFPACK::FflasRight)  
+must be initialized with zeroes.  
+solve AX=B (side==FFPACK::FflasLeft) or XA=B (side=FFPACK::FflasRight)  
 systemRank(?) = fgesv ( \[in\] reference to Field, \[in\] side, \[in\]
 \#rows(A),\[in\] \#cols(A),\[in\] NRHS: if side==FFPACK::FflasLeft
 \#cols(X)(=cols(B)); if side==FFPACK::FflasRight
@@ -40,7 +38,7 @@ systemRank(?) = fgesv ( \[in\] reference to Field, \[in\] side, \[in\]
 solution X matrix ,\[in\] ldX, \[in\] matrix B , \[in\] ldB, \[inout\]
 &info )  
 info: is a reference to a locally defined int. in case of success info
-is =0 and \>0 if the system is inconsistent.
+is =0 and \>0 if the system is inconsistent.  
 
 also include: LU decomposition, row reduction, solving, det,
 multiplication
