@@ -20,20 +20,19 @@ if nothing is said about the input matrix: assume that the input matrix is modif
 === BLAS Functions ===
 TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
 
-for example level 3 BLAS _<br>
-'''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)
-	 * op(A) = A, A<sup>T</sup>
-'''fgemm''' (const Field& F,
-const FFLAS_TRANSPOSE ta,
-const FFLAS_TRANSPOSE tb,
-const size_t m,
-const size_t n,
-const size_t k,
-const typename Field::Element alpha,
-const typename Field::Element* A, const size_t lda,
-const typename Field::Element* B, const size_t ldb, 
-const typename Field::Element beta,
-typename Field::Element* C, const size_t ldc
+for example level 3 BLAS :<br>
+'''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>
+'''fgemm''' (const Field& F,<br>
+const FFLAS_TRANSPOSE ta,<br>
+const FFLAS_TRANSPOSE tb,<br>
+const size_t m,<br>
+const size_t n,<br>
+const size_t k,<br>
+const typename Field::Element alpha,<br>
+const typename Field::Element* A, const size_t lda,<br>
+const typename Field::Element* B, const size_t ldb, <br>
+const typename Field::Element beta,<br>
+typename Field::Element* C, const size_t ldc<br>
 ''')'''
 
 ===linear algebra===
