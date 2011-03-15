@@ -36,16 +36,18 @@ Functions to interface to:
 TODO; see
 [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
 
-for example level 3 BLAS :  
+for example:  
+level 2 BLAS :  
 static void **FFLAS::fadd** (const Field F,  
 \#rows,  
 \#cols,  
 const matrix A, const size\_t lda,  
-const matrix B, const size\_t ldb,
+const matrix B, const size\_t ldb,  
+\[inout\] matrix C, const size\_t ldc  
+)  
+TODO: is it mandatory to initialize matrix C?
 
-`       [inout] matrix  C, const size_t     ldc  `  
-`   )   `
-
+level 3 BLAS :  
 **FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A
 or op(A)=transpose(A)  
 **fgemm** (const Field& F,  

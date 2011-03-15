@@ -20,15 +20,18 @@ if nothing is said about the input matrix: assume that the input matrix is modif
 === BLAS Functions ===
 TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
 
-for example level 3 BLAS :<br>
+for example:<br>
+level 2 BLAS :<br>
 static void '''FFLAS::fadd''' 	(const Field   	F,<br>
 		#rows,<br>
 		#cols,<br>
 		const matrix 	A, const size_t  	lda,<br>
-		const matrix 	B, const size_t  	ldb,
-		[inout] matrix 	C, const size_t  	ldc	 
-	) 	
+		const matrix 	B, const size_t  	ldb,<br>
+		[inout] matrix 	C, const size_t  	ldc <br>
+	) <br>
+TODO: is it mandatory to initialize matrix C?
 
+level 3 BLAS :<br>
 '''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>
 '''fgemm''' (const Field& F,<br>
 const FFLAS_TRANSPOSE ta,<br>
