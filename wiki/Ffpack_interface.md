@@ -26,10 +26,11 @@ FFPACK::Invert2(Field, \#rows, pointer to the first element of matrix to
 invert, leading dim, pointer to the pre-allocated storage for the
 inverse , ..., nullspacedim\_returnval)
 
-Solves Ax=b FFPACK::Solve (Field, 2, matrix A, leading dimension of A ,
-preallocated pointer for the solution X , incx, pointer to the right
-hand sind matrix B, incb); the preallocated memory for the solution x
-must be initialized with zeroes.  
+Solves Ax=b  
+FFPACK::Solve (Field, 2, matrix A, leading dimension of A , preallocated
+pointer for the solution X , incx, pointer to the right hand sind matrix
+B, incb); the preallocated memory for the solution x must be initialized
+with zeroes.  
 solve AX=B (side==FFPACK::FflasLeft) or XA=B (side=FFPACK::FflasRight)  
 systemRank(?) = fgesv ( \[in\] reference to Field, \[in\] side, \[in\]
 \#rows(A),\[in\] \#cols(A),\[in\] NRHS: if side==FFPACK::FflasLeft

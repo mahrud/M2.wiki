@@ -13,7 +13,7 @@ FFPACK::NullSpaceBasis(Field, FFLAS::FflasRight (maybe left too), #rows, #cols, 
 
 FFPACK::Invert2(Field, #rows,  pointer to the first element of matrix to invert, leading dim, pointer to the pre-allocated storage for the inverse , ..., nullspacedim_returnval)
 
-Solves Ax=b
+Solves Ax=b<br>
 FFPACK::Solve (Field, 2, matrix A, leading dimension of A ,  preallocated pointer for the solution X ,  incx,  pointer to the right hand sind matrix B,   incb);
 the preallocated memory  for the solution x must be initialized with zeroes. <br>
 
