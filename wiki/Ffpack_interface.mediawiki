@@ -35,11 +35,11 @@ the preallocated memory  for the solution x must be initialized with zeroes. <br
 systemRank(?) = '''fgesv ('''  [in] reference to Field,<br>
 [in] side, [in] #rows(A),[in] #cols(A),[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),<br>
 [in] matrix A,<br>
- [in] ldA , <br>
+[in] ldA , <br>
 [inout] preallocated solution X matrix ,<br>
 [in] ldX, [in] matrix B ,
 <br> [in] ldB,<br>
-  [inout] &info ''')''' <br>
+[inout] &info ''')''' <br>
 
 info: is a reference to a locally defined int.  in case of success info is =0 and >0 if the system is inconsistent.<br>
 
