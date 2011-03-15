@@ -37,7 +37,7 @@ TODO; see
 [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
 
 for example level 3 BLAS :  
-static void FFLAS::fadd (const Field F,  
+static void **FFLAS::fadd** (const Field F,  
 \#rows,  
 \#cols,  
 const matrix A, const size\_t lda,  

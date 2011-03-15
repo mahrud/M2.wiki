@@ -21,7 +21,7 @@ if nothing is said about the input matrix: assume that the input matrix is modif
 TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
 
 for example level 3 BLAS :<br>
-static void FFLAS::fadd 	(const Field   	F,<br>
+static void '''FFLAS::fadd''' 	(const Field   	F,<br>
 		#rows,<br>
 		#cols,<br>
 		const matrix 	A, const size_t  	lda,<br>
