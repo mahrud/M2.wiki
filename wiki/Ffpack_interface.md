@@ -16,6 +16,12 @@ Types to potentially include in M2, or at least at the engine level:
 ` `  
 ` matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)`
 
+General Function properties
+---------------------------
+
+if nothing is said about the input matrix: the input matrix is modified
+by the routine.
+
 Functions to interface to:
 --------------------------
 
@@ -28,12 +34,14 @@ element of matrix A ,leading dim of A)
 FFPACK::NullSpaceBasis(Field, side: FFLAS::FflasRight or
 FFLAS::FflasLeft, \#rows(A), \#cols(A), matrix A, leading dim of A ,
 \[out\] NullSpace, \[out\] leadingDimension(NullSpace), \[out\] dim of
-nullspace ) type (NullSpace): pointer to Field::Element, input value
-(NullSpace): not preallocated.
+nullspace )  
+type (NullSpace): pointer to Field::Element, input value (NullSpace):
+not preallocated.
 
-FFPACK::Invert2(Field, \#rows, pointer to the first element of matrix to
-invert, leading dim, pointer to the pre-allocated storage for the
-inverse , ..., nullspacedim\_returnval)
+FFPACK::Invert2(Field, \#rows, pointer to the first element of square
+matrix A to invert, leading dim (A) , pointer to the pre-allocated
+storage for the inverse AInv, leading dimension (AInv) \[out\]
+nullspacedim ) remark: 'Invert2' is faster than the 'Invert' function.
 
 Solves Ax=b  
 FFPACK::Solve (Field, rows (A), matrix A, leading dimension of A ,
