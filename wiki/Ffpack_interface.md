@@ -9,6 +9,12 @@ FFPACK source
 
 <svn://linalg.org/fflas-ffpack/>
 
+FFPACK documentation
+--------------------
+
+[ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html) \[
+fflas.h \]
+
 Types to potentially include in M2, or at least at the engine level:
 --------------------------------------------------------------------
 
