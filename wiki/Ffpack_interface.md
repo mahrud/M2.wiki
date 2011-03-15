@@ -40,8 +40,8 @@ element of matrix A ,leading dim of A)
 FFLAS::FflasLeft, \#rows(A), \#cols(A), matrix A, leading dim of A ,
 \[out\] NullSpace, \[out\] leadingDimension(NullSpace), \[out\] dim of
 nullspace )  
-type (NullSpace): pointer to Field::Element, input value (NullSpace):
-not preallocated.
+type (NullSpace): pointer to Field::Element, NullSpace is allocated
+inside of NullSpaceBasis().
 
 **FFPACK::Invert2**(Field, \#rows, matrix A to invert, leading dim (A) ,
 pointer to the pre-allocated storage for the inverse AInv, leading
