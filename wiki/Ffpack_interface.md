@@ -25,7 +25,7 @@ is modified by the routine.
 Functions to interface to:
 --------------------------
 
-*' FFPACK::Rank*'(Field, rowdim, coldim, matrix A, leading dim of A)
+**FFPACK::Rank**(Field, rowdim, coldim, matrix A, leading dim of A)
 
 **FFPACK::Det** (Field &F, \#rows(A), \#rcolsA), pointer to the first
 element of matrix A ,leading dim of A)
