@@ -25,8 +25,7 @@ is modified by the routine.
 Functions to interface to:
 --------------------------
 
-FFPACK::Rank(Field, rowdim, coldim, pointer to the first element of
-matrix A, leading dim of A)
+FFPACK::Rank(Field, rowdim, coldim, matrix A, leading dim of A)
 
 FFPACK::Det (Field &F, \#rows(A), \#rcolsA), pointer to the first
 element of matrix A ,leading dim of A)
@@ -38,10 +37,9 @@ nullspace )
 type (NullSpace): pointer to Field::Element, input value (NullSpace):
 not preallocated.
 
-FFPACK::Invert2(Field, \#rows, pointer to the first element of square
-matrix A to invert, leading dim (A) , pointer to the pre-allocated
-storage for the inverse AInv, leading dimension (AInv) \[out\]
-nullspacedim )  
+FFPACK::Invert2(Field, \#rows, matrix A to invert, leading dim (A) ,
+pointer to the pre-allocated storage for the inverse AInv, leading
+dimension (AInv) \[out\] nullspacedim )  
 remark: 'Invert2' is faster than the 'Invert' function.
 
 Solves Ax=b  
