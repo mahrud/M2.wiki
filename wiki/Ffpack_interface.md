@@ -25,29 +25,30 @@ is modified by the routine.
 Functions to interface to:
 --------------------------
 
-FFPACK::Rank(Field, rowdim, coldim, matrix A, leading dim of A)
+*' FFPACK::Rank*'(Field, rowdim, coldim, matrix A, leading dim of A)
 
-FFPACK::Det (Field &F, \#rows(A), \#rcolsA), pointer to the first
+**FFPACK::Det** (Field &F, \#rows(A), \#rcolsA), pointer to the first
 element of matrix A ,leading dim of A)
 
-FFPACK::NullSpaceBasis(Field, side: FFLAS::FflasRight or
+**FFPACK::NullSpaceBasisBold text**(Field, side: FFLAS::FflasRight or
 FFLAS::FflasLeft, \#rows(A), \#cols(A), matrix A, leading dim of A ,
 \[out\] NullSpace, \[out\] leadingDimension(NullSpace), \[out\] dim of
 nullspace )  
 type (NullSpace): pointer to Field::Element, input value (NullSpace):
 not preallocated.
 
-FFPACK::Invert2(Field, \#rows, matrix A to invert, leading dim (A) ,
-pointer to the pre-allocated storage for the inverse AInv, leading
+*' FFPACK::Invert2*'(Field, \#rows, matrix A to invert, leading dim (A)
+, pointer to the pre-allocated storage for the inverse AInv, leading
 dimension (AInv) \[out\] nullspacedim )  
 remark: 'Invert2' is faster than the 'Invert' function.
 
 Solves Ax=b  
-FFPACK::Solve (Field, rows (A), matrix A, leading dimension of A ,
+**FFPACK::Solve** (Field, rows (A), matrix A, leading dimension of A ,
 preallocated pointer for the solution X , incx, pointer to the right
 hand sind matrix B, incb); the preallocated memory for the solution x
 must be initialized with zeroes.  
-solve AX=B (side==FFPACK::FflasLeft) or XA=B (side=FFPACK::FflasRight)  
+**FFPACK::fgesv** solves AX=B (side==FFPACK::FflasLeft) or XA=B
+(side=FFPACK::FflasRight)  
 systemRank(?) = fgesv ( \[in\] reference to Field, \[in\] side, \[in\]
 \#rows(A),\[in\] \#cols(A),\[in\] NRHS: if side==FFPACK::FflasLeft
 \#cols(X)(=cols(B)); if side==FFPACK::FflasRight
