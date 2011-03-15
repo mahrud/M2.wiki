@@ -57,10 +57,10 @@ const size\_t m,
 const size\_t n,  
 const size\_t k,  
 const typename Field::Element alpha,  
-const typename Field::Element\* A, const size\_t lda,  
-const typename Field::Element\* B, const size\_t ldb,  
+const typename Field::Element\* A, const size\_t leadingDimension(A),  
+const typename Field::Element\* B, const size\_t leadingDimension(B),  
 const typename Field::Element beta,  
-typename Field::Element\* C, const size\_t ldc  
+typename Field::Element\* C, const size\_t leadingDimension(C)  
 **)**
 
 ------------------------------------------------------------------------
