@@ -33,12 +33,13 @@ the preallocated memory  for the solution x must be initialized with zeroes. <br
 
 '''FFPACK::fgesv''' solves AX=B (side=FFPACK::FflasLeft) or XA=B (side=FFPACK::FflasRight)<br>
 systemRank(?) = '''fgesv ('''  [in] reference to Field,<br>
-[in] side, [in] #rows(A),[in] #cols(A),[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),<br>
-[in] matrix A,<br>
-[in] ldA , <br>
+[in] side, <br>
+[in] #rows(A),[in] #cols(A), <br>
+[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),<br>
+[in] matrix A, [in] ldA , <br>
 [inout] preallocated solution X matrix ,<br>
-[in] ldX, [in] matrix B ,
-<br> [in] ldB,<br>
+[in] ldX, <br>
+[in] matrix B, [in] ldB,<br>
 [inout] &info ''')''' <br>
 
 info: is a reference to a locally defined int.  in case of success info is =0 and >0 if the system is inconsistent.<br>
