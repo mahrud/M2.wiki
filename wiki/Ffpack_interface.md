@@ -16,7 +16,7 @@ Types to potentially include in M2, or at least at the engine level:
 ` `  
 ` matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)`
 
-General Function properties
+General function properties
 ---------------------------
 
 if nothing is said about the input matrix: the input matrix is modified
@@ -41,7 +41,8 @@ not preallocated.
 FFPACK::Invert2(Field, \#rows, pointer to the first element of square
 matrix A to invert, leading dim (A) , pointer to the pre-allocated
 storage for the inverse AInv, leading dimension (AInv) \[out\]
-nullspacedim ) remark: 'Invert2' is faster than the 'Invert' function.
+nullspacedim )  
+remark: 'Invert2' is faster than the 'Invert' function.
 
 Solves Ax=b  
 FFPACK::Solve (Field, rows (A), matrix A, leading dimension of A ,
