@@ -15,7 +15,7 @@ FFPACK::Invert2(Field, #rows, matrix, leading dim, pre-allocated storage, ..., n
 
 Solves Ax=b
 FFPACK::Solve (Field, 2, matrix A, leading dimension of A ,  preallocated pointer for the solution X ,  incx,  pointer to the right hand sind matrix B,   incb);
- the preallocated memory  for the solution x must be initialized with zeroes. 
+the preallocated memory  for the solution x must be initialized with zeroes. 
 
 
 also include: LU decomposition, row reduction, solving, det, multiplication

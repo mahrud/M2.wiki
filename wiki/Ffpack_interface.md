@@ -26,9 +26,8 @@ storage, ..., nullspacedim\_returnval)
 
 Solves Ax=b FFPACK::Solve (Field, 2, matrix A, leading dimension of A ,
 preallocated pointer for the solution X , incx, pointer to the right
-hand sind matrix B, incb);
-
-`the preallocated memory  for the solution x must be initialized with zeroes. `
+hand sind matrix B, incb); the preallocated memory for the solution x
+must be initialized with zeroes.
 
 also include: LU decomposition, row reduction, solving, det,
 multiplication
