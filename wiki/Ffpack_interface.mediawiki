@@ -82,6 +82,6 @@ info: is a reference to a locally defined int.  in case of success info is =0 an
 also include: LU decomposition, row reduction, multiplication
 
 ==Terms/abbreviations:==
-'''lda''' ''leading dimension'' of a matrix: <br>
+'''ld''' ''leading dimension'' of a matrix: <br>
 in case of a row-major matrix format (as in FFPACK) it is the number of elements in one row of the entire matrix (=#cols!)<br>
 in case of a column-major matrix format  it is the number of elements in one column of the entire matrix (=#rows!)
