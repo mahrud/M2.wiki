@@ -31,6 +31,26 @@ is modified by the routine.
 Functions to interface to:
 --------------------------
 
+### BLAS Functions
+
+TODO; see
+[fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
+
+for example level 3 BLAS \_  
+**FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A
+or op(A)=transpose(A)
+
+`    * op(A) = A, A`<sup>`T`</sup>
+
+**fgemm** (const Field& F, const FFLAS\_TRANSPOSE ta, const
+FFLAS\_TRANSPOSE tb, const size\_t m, const size\_t n, const size\_t k,
+const typename Field::Element alpha, const typename Field::Element\* A,
+const size\_t lda, const typename Field::Element\* B, const size\_t ldb,
+const typename Field::Element beta, typename Field::Element\* C, const
+size\_t ldc **)**
+
+### linear algebra
+
 **FFPACK::Rank**(Field, rowdim, coldim, matrix A, leading dim of A)
 
 **FFPACK::Det** (Field &F, \#rows(A), \#rcolsA), pointer to the first

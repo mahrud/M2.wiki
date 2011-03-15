@@ -17,6 +17,26 @@ svn://linalg.org/fflas-ffpack/
 if nothing is said about the input matrix: assume that the input matrix is modified by the routine. 
 
 ==Functions to interface to:==
+=== BLAS Functions ===
+TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
+
+for example level 3 BLAS _<br>
+'''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)
+	 * op(A) = A, A<sup>T</sup>
+'''fgemm''' (const Field& F,
+const FFLAS_TRANSPOSE ta,
+const FFLAS_TRANSPOSE tb,
+const size_t m,
+const size_t n,
+const size_t k,
+const typename Field::Element alpha,
+const typename Field::Element* A, const size_t lda,
+const typename Field::Element* B, const size_t ldb, 
+const typename Field::Element beta,
+typename Field::Element* C, const size_t ldc
+''')'''
+
+===linear algebra===
 '''FFPACK::Rank'''(Field, rowdim, coldim, matrix A, leading dim of A)
 
 '''FFPACK::Det''' (Field &F, #rows(A),  #rcolsA),  pointer to the first element of matrix A ,leading dim of A)
