@@ -52,7 +52,7 @@ const typename Field::Element beta,
 typename Field::Element\* C, const size\_t ldc  
 **)**
 
-### linear algebra
+### Linear Algebra Functions
 
 **FFPACK::Rank**(Field, rowdim, coldim, matrix A, leading dim of A)
 
