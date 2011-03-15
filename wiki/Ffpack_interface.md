@@ -55,12 +55,16 @@ hand sind matrix B, incb); the preallocated memory for the solution x
 must be initialized with zeroes.  
 **FFPACK::fgesv** solves AX=B (side=FFPACK::FflasLeft) or XA=B
 (side=FFPACK::FflasRight)  
-systemRank(?) = fgesv ( \[in\] reference to Field, \[in\] side, \[in\]
-\#rows(A),\[in\] \#cols(A),\[in\] NRHS: if side==FFPACK::FflasLeft
-NRHS=\#cols(X)(=cols(B)); if side==FFPACK::FflasRight
-NRHS=\#rows(X)(=rows(B)),\[in\] matrix A, \[in\] ldA , \[inout\]
-preallocated solution X matrix ,\[in\] ldX, \[in\] matrix B , \[in\]
-ldB, \[inout\] &info )  
+systemRank(?) = fgesv ( \[in\] reference to Field,  
+\[in\] side, \[in\] \#rows(A),\[in\] \#cols(A),\[in\] NRHS: if
+side==FFPACK::FflasLeft NRHS=\#cols(X)(=cols(B)); if
+side==FFPACK::FflasRight NRHS=\#rows(X)(=rows(B)),  
+\[in\] matrix A,  
+\[in\] ldA ,  
+\[inout\] preallocated solution X matrix ,  
+\[in\] ldX, \[in\] matrix B ,  
+\[in\] ldB,  
+\[inout\] &info )  
 info: is a reference to a locally defined int. in case of success info
 is =0 and \>0 if the system is inconsistent.  
 
