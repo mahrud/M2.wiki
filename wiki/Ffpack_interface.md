@@ -35,7 +35,8 @@ multiplication
 Terms:
 ------
 
-leading dimension of a matrix: in case of a row-major matrix format (as
-in FFPACK) it is the number of elements in one row of the entire matrix
-(=\#cols!) in case of a column-major matrix format it is the number of
-elements in one column of the entire matrix (=\#rows!)
+leading dimension of a matrix:  
+in case of a row-major matrix format (as in FFPACK) it is the number of
+elements in one row of the entire matrix (=\#cols!)  
+in case of a column-major matrix format it is the number of elements in
+one column of the entire matrix (=\#rows!)
