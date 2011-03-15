@@ -4,6 +4,11 @@ permalink: wiki/Ffpack_interface/
 layout: wiki
 ---
 
+FFPACK source
+-------------
+
+<svn://linalg.org/fflas-ffpack/>
+
 Types to potentially include in M2, or at least at the engine level:
 --------------------------------------------------------------------
 
@@ -20,10 +25,11 @@ matrix A, leading dim of A)
 FFPACK::Det (Field &F, \#rows(A), \#rcolsA), pointer to the first
 element of matrix A ,leading dim of A)
 
-FFPACK::NullSpaceBasis(Field, FFLAS::FflasRight (maybe left too),
-\#rows, \#cols, matrix A, leading dim of A , return value(pointer to
-Field::Element's), return:(leading dim of nullspace?), return val: dim
-of nullspace)
+FFPACK::NullSpaceBasis(Field, side: FFLAS::FflasRight or
+FFLAS::FflasLeft, \#rows(A), \#cols(A), matrix A, leading dim of A ,
+\[out\] NullSpace, \[out\] leadingDimension(NullSpace), \[out\] dim of
+nullspace ) type (NullSpace): pointer to Field::Element, input value
+(NullSpace): not preallocated.
 
 FFPACK::Invert2(Field, \#rows, pointer to the first element of matrix to
 invert, leading dim, pointer to the pre-allocated storage for the
