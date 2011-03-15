@@ -10,7 +10,7 @@ svn://linalg.org/fflas-ffpack/
 
 
 ==General function properties==
-if nothing is said about the input matrix: the input matrix is modified by the routine. 
+if nothing is said about the input matrix: assume that the input matrix is modified by the routine. 
 
 ==Functions to interface to:==
 

@@ -19,8 +19,8 @@ Types to potentially include in M2, or at least at the engine level:
 General function properties
 ---------------------------
 
-if nothing is said about the input matrix: the input matrix is modified
-by the routine.
+if nothing is said about the input matrix: assume that the input matrix
+is modified by the routine.
 
 Functions to interface to:
 --------------------------
