@@ -35,6 +35,9 @@ const typename Field::Element beta,<br>
 typename Field::Element* C, const size_t ldc<br>
 ''')'''
 
+
+----
+
 ===Linear Algebra Functions===
 '''FFPACK::Rank'''(Field, rowdim, coldim, matrix A, leading dim of A)
 
