@@ -17,6 +17,9 @@ Functions to interface to:
 FFPACK::Rank(Field, rowdim, coldim, pointer to the first element of
 matrix A, leading dim of A)
 
+FFPACK::Det (Field &F, \#rows(A), \#rcolsA), pointer to the first
+element of matrix A ,leading dim of A)
+
 FFPACK::NullSpaceBasis(Field, FFLAS::FflasRight (maybe left too),
 \#rows, \#cols, matrix A, leading dim of A , return value(pointer to
 Field::Element's), return:(leading dim of nullspace?), return val: dim
@@ -27,10 +30,10 @@ invert, leading dim, pointer to the pre-allocated storage for the
 inverse , ..., nullspacedim\_returnval)
 
 Solves Ax=b  
-FFPACK::Solve (Field, 2, matrix A, leading dimension of A , preallocated
-pointer for the solution X , incx, pointer to the right hand sind matrix
-B, incb); the preallocated memory for the solution x must be initialized
-with zeroes.  
+FFPACK::Solve (Field, rows (A), matrix A, leading dimension of A ,
+preallocated pointer for the solution X , incx, pointer to the right
+hand sind matrix B, incb); the preallocated memory for the solution x
+must be initialized with zeroes.  
 solve AX=B (side==FFPACK::FflasLeft) or XA=B (side=FFPACK::FflasRight)  
 systemRank(?) = fgesv ( \[in\] reference to Field, \[in\] side, \[in\]
 \#rows(A),\[in\] \#cols(A),\[in\] NRHS: if side==FFPACK::FflasLeft
@@ -41,8 +44,7 @@ solution X matrix ,\[in\] ldX, \[in\] matrix B , \[in\] ldB, \[inout\]
 info: is a reference to a locally defined int. in case of success info
 is =0 and \>0 if the system is inconsistent.  
 
-also include: LU decomposition, row reduction, solving, det,
-multiplication
+also include: LU decomposition, row reduction, multiplication
 
 Terms:
 ------
