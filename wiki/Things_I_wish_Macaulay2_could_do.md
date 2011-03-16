@@ -28,6 +28,7 @@ Charley Crissman
 Florian Geiß
 ------------
 
+-   Tutorials inside of package documentation
 -   It would be nice to have a sections/subsections structure available
     in simple doc.
 -   special characters (e.g. german Umlaute ä,ö,ü or the letter ß) in
