@@ -31,7 +31,7 @@ by the called routine!
 Functions to interface to:
 --------------------------
 
-### BLAS Functions
+### FFLAS Functions (wrappers for BLAS functions)
 
 TODO; see
 [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),

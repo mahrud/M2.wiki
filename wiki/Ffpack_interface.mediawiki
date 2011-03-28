@@ -17,7 +17,7 @@ svn://linalg.org/fflas-ffpack/
 if nothing is said about the input matrix: the input matrix is modified by the called routine!
 
 ==Functions to interface to:==
-=== BLAS Functions ===
+=== FFLAS Functions (wrappers for BLAS functions)===
 TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
 
 for example:<br>
