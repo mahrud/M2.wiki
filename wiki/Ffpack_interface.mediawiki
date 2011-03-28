@@ -42,7 +42,7 @@ level 1 BLAS :<br>
  		 const typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
  		 const typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y), <br>
  ) 
-
+optional: '''fswap''', '''fcopy'''
 level 2 BLAS :<br>
 '''FFLAS::fadd''' * Computes  C = A +  B.<br>
  static void '''FFLAS::fadd''' (const Field   	F,<br>
