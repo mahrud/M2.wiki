@@ -56,7 +56,7 @@ const matrix B, const size\_t ldb,
 \[inout\] matrix C, const size\_t ldc  
 )
 
-**FFLAS::fsubin** \* Computes C = B - C;  
+**FFLAS::fsubin** \* Computes C = B - C; same signature as *faddin*  
 
 level 3 BLAS :  
 **FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A

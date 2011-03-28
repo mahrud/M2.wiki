@@ -42,24 +42,24 @@ TODO: is it mandatory to initialize matrix C?
  		[inout] matrix 	C, const size_t  	ldc <br>
  	)
 
-'''FFLAS::fsubin''' * Computes  C = B - C; <br>
+'''FFLAS::fsubin''' * Computes  C = B - C; same signature as ''faddin''<br>
 
 
 
 level 3 BLAS :<br>
 '''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>
-'''fgemm''' (const Field& F,<br>
-const FFLAS_TRANSPOSE ta,<br>
-const FFLAS_TRANSPOSE tb,<br>
-const size_t m,<br>
-const size_t n,<br>
-const size_t k,<br>
-const typename Field::Element alpha,<br>
-const typename Field::Element* A, const size_t leadingDimension(A),<br>
-const typename Field::Element* B, const size_t leadingDimension(B), <br>
-const typename Field::Element beta,<br>
-typename Field::Element* C, const size_t leadingDimension(C)<br>
-''')'''
+ '''fgemm''' (const Field& F,<br>
+ const FFLAS_TRANSPOSE ta,<br>
+ const FFLAS_TRANSPOSE tb,<br>
+ const size_t m,<br>
+ const size_t n,<br>
+ const size_t k,<br>
+ const typename Field::Element alpha,<br>
+ const typename Field::Element* A, const size_t leadingDimension(A),<br>
+ const typename Field::Element* B, const size_t leadingDimension(B), <br>
+ const typename Field::Element beta,<br>
+ typename Field::Element* C, const size_t leadingDimension(C)<br>
+ ''')'''
 
 
 ----
