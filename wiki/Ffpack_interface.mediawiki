@@ -68,7 +68,7 @@ TODO: is it mandatory to initialize matrix C?
  ''')'''
 
 
-'''FFLAS::ftrsv''' triangular solve; computes X = (op(A)^-1) * X <br>
+optional interface: '''FFLAS::ftrsv''' triangular solve; computes X = (op(A)^-1) * X <br>
  '''fger''' (const Field& F,<br>
  const FFLAS_FFLAS_UPLO Uplo(  is A upper (FflasUpper) or lower (FflasLower) triangular?),<br>
  const FFLAS_TRANSPOSE opA (FflasNoTrans or FflasTrans),<br>
@@ -91,8 +91,10 @@ level 3 BLAS :<br>
  const typename Field::Element* B, const size_t leadingDimension(B), <br>
  const typename Field::Element beta,<br>
  typename Field::Element* C, const size_t leadingDimension(C)<br>
+ (optional) const size_t w ( recursive levels of Winograd's algorithm are used),<br>
  ''')'''
-
+optional interface to '''ftrmm''': Triangular Matrix Multiply
+optional interface to '''ftrsm''': Triangular System Solve
 
 ----
 

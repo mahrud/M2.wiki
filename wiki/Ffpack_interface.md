@@ -86,7 +86,8 @@ leadingDimension(A),
 
 **`)`**
 
-**FFLAS::ftrsv** triangular solve; computes X = (op(A)^-1) \* X  
+optional interface: **FFLAS::ftrsv** triangular solve; computes X =
+(op(A)^-1) \* X  
 **fger** (const Field& F,  
 const FFLAS\_FFLAS\_UPLO Uplo( is A upper (FflasUpper) or lower
 (FflasLower) triangular?),  
@@ -114,7 +115,10 @@ const typename Field::Element\* A, const size\_t leadingDimension(A),
 const typename Field::Element\* B, const size\_t leadingDimension(B),  
 const typename Field::Element beta,  
 typename Field::Element\* C, const size\_t leadingDimension(C)  
-**)**
+(optional) const size\_t w ( recursive levels of Winograd's algorithm
+are used),  
+**)** optional interface to **ftrmm**: Triangular Matrix Multiply
+optional interface to **ftrsm**: Triangular System Solve
 
 ------------------------------------------------------------------------
 
