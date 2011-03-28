@@ -37,6 +37,32 @@ TODO; see
 [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
 
 for example:  
+level 1 BLAS :  
+**FFLAS::fscal** \* Computes x = alpha\* x.  
+static void **FFLAS::fscal** (const Field F,  
+size of vector X,  
+const typename Field::Element alpha,  
+typename Field::Element\* X (dense vector of size N), const size\_t incX
+(stride of X),  
+)
+
+**FFLAS::faxpy** \* Computes y = alpha\* x+y.  
+static void **FFLAS::fscal** (const Field F,  
+size of vector X and Y,  
+const typename Field::Element alpha,  
+const typename Field::Element\* X (dense vector of size N), const
+size\_t incX (stride of X),  
+typename Field::Element\* Y (dense vector of size N), const size\_t incY
+(stride of Y),  
+) **FFLAS::fdot** \* Computes x^T \* y.  
+static typename Field::Element **FFLAS::fdot** (const Field F,  
+size of vector X and Y,  
+const typename Field::Element\* X (dense vector of size N), const
+size\_t incX (stride of X),  
+const typename Field::Element\* Y (dense vector of size N), const
+size\_t incY (stride of Y),  
+)
+
 level 2 BLAS :  
 **FFLAS::fadd** \* Computes C = A + B.  
 static void **FFLAS::fadd** (const Field F,  
@@ -83,8 +109,7 @@ const typename Field::Element\* Y (dense vector of size N), const
 size\_t incY (stride of Y)  
 \[in\]\[out\] typename Field::Element\* A (size MxN), const size\_t
 leadingDimension(A),  
-
-**`)`**
+**)**
 
 optional interface: **FFLAS::ftrsv** triangular solve; computes X =
 (op(A)^-1) \* X  

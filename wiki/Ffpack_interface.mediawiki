@@ -21,6 +21,28 @@ if nothing is said about the input matrix: the input matrix is modified by the c
 TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
 
 for example:<br>
+level 1 BLAS :<br>
+'''FFLAS::fscal''' * Computes  x =  alpha* x.<br>
+ static void '''FFLAS::fscal''' (const Field   	F,<br>
+ 		size of vector X,<br>
+ 		 const typename Field::Element alpha,<br>
+ 		 typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
+ ) 
+
+'''FFLAS::faxpy''' * Computes  y =  alpha* x+y.<br>
+ static void '''FFLAS::fscal''' (const Field   	F,<br>
+ 		size of vector X and Y,<br>
+ 		 const typename Field::Element alpha,<br>
+ 		 const typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
+ 		 typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y), <br>
+ ) 
+'''FFLAS::fdot''' * Computes    x^T * y.<br>
+ static typename Field::Element '''FFLAS::fdot''' (const Field   	F,<br>
+ 		size of vector X and Y,<br>
+ 		 const typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
+ 		 const typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y), <br>
+ ) 
+
 level 2 BLAS :<br>
 '''FFLAS::fadd''' * Computes  C = A +  B.<br>
  static void '''FFLAS::fadd''' (const Field   	F,<br>
@@ -64,7 +86,6 @@ TODO: is it mandatory to initialize matrix C?
  const typename Field::Element* X (dense vector of size M), const size_t incX (stride of X), <br>
  const typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y)<br>
  [in][out] typename Field::Element* A (size MxN), const size_t leadingDimension(A),<br>
-
  ''')'''
 
 
