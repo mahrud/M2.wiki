@@ -36,7 +36,6 @@ Functions to interface to:
 TODO; see
 [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
 
-for example:  
 level 1 BLAS :  
 **FFLAS::fscal** \* Computes x = alpha\* x.  
 static void **FFLAS::fscal** (const Field F,  
@@ -132,9 +131,9 @@ or op(A)=transpose(A)
 **fgemm** (const Field& F,  
 const FFLAS\_TRANSPOSE ta (FflasNoTrans or FflasTrans),  
 const FFLAS\_TRANSPOSE tb (FflasNoTrans or FflasTrans),  
-const size\_t m,  
-const size\_t n,  
-const size\_t k,  
+const size\_t m (size op(A) is m x k ),  
+const size\_t n (size op(B) is k x n ),  
+const size\_t k (size op(A) is m x k ),  
 const typename Field::Element alpha,  
 const typename Field::Element\* A, const size\_t leadingDimension(A),  
 const typename Field::Element\* B, const size\_t leadingDimension(B),  
@@ -142,8 +141,21 @@ const typename Field::Element beta,
 typename Field::Element\* C, const size\_t leadingDimension(C)  
 (optional) const size\_t w ( recursive levels of Winograd's algorithm
 are used),  
-**)** optional interface to **ftrmm**: Triangular Matrix Multiply
-optional interface to **ftrsm**: Triangular System Solve
+**)**
+
+**FFLAS::fsquare** computes C = alpha.op(A)\*op(A) + beta.C where
+op(A)=A or op(A)=transpose(A)  
+**fsquare** (const Field& F,  
+const FFLAS\_TRANSPOSE ta (FflasNoTrans or FflasTrans),  
+const size\_t n,  
+const typename Field::Element alpha,  
+const typename Field::Element\* A, const size\_t leadingDimension(A),  
+const typename Field::Element beta,  
+typename Field::Element\* C, const size\_t leadingDimension(C)  
+**)**
+
+optional interface to **ftrmm**: Triangular Matrix Multiply optional
+interface to **ftrsm**: Triangular System Solve
 
 ------------------------------------------------------------------------
 
