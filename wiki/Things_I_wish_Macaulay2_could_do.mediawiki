@@ -36,10 +36,10 @@ Parallel: It would be nice to have
 
 one of the latest  LinBox kernels is avaiable here:<br>
 
-svn co https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/external/fflas-ffpack-devel/
+svn co svn://linalg.org/fflas-ffpack/
 
 get a simple rank computation example:<br>
-svn co https://centerfocus.svn.sourceforge.net/svnroot/centerfocus/strudel/trunk/c-program/LinuxSrc/sandbox/fflas-test/
+svn co svn://linalg.org/fflas-ffpack/
 
 ==Anton Leykin==
 
