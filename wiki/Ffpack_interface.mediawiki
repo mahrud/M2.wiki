@@ -24,12 +24,12 @@ for example:<br>
 level 2 BLAS :<br>
 '''FFLAS::fadd''' * Computes  C = A +  B.<br>
  static void '''FFLAS::fadd''' 	(const Field   	F,<br>
-		#rows,<br>
-		#cols,<br>
-		const matrix 	A, const size_t  	lda,<br>
-		const matrix 	B, const size_t  	ldb,<br>
-		[inout] matrix 	C, const size_t  	ldc <br>
-	) <br>
+ 		#rows,<br>
+ 		#cols,<br>
+ 		const matrix 	A, const size_t  	lda,<br>
+ 		const matrix 	B, const size_t  	ldb,<br>
+ 		[inout] matrix 	C, const size_t  	ldc <br>
+ 	) <br>
 TODO: is it mandatory to initialize matrix C?
 
 '''FFLAS::fsub''' * Computes  C = A - B; same Signature as fadd<br>
