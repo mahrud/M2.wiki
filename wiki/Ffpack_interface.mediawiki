@@ -125,7 +125,7 @@ level 3 BLAS :<br>
  typename Field::Element* C, const size_t leadingDimension(C)<br>
  ''')'''
 
-optional interface to '''ftrmm''': Triangular Matrix Multiply
+optional interface to '''ftrmm''': Triangular Matrix Multiply<br>
 optional interface to '''ftrsm''': Triangular System Solve
 
 ----

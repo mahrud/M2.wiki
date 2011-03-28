@@ -154,8 +154,8 @@ const typename Field::Element beta,
 typename Field::Element\* C, const size\_t leadingDimension(C)  
 **)**
 
-optional interface to **ftrmm**: Triangular Matrix Multiply optional
-interface to **ftrsm**: Triangular System Solve
+optional interface to **ftrmm**: Triangular Matrix Multiply  
+optional interface to **ftrsm**: Triangular System Solve
 
 ------------------------------------------------------------------------
 
