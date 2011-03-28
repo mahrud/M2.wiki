@@ -25,8 +25,8 @@ Types to potentially include in M2, or at least at the engine level:
 General function properties
 ---------------------------
 
-if nothing is said about the input matrix: assume that the input matrix
-is modified by the routine.
+if nothing is said about the input matrix: the input matrix is modified
+by the called routine!
 
 Functions to interface to:
 --------------------------
@@ -38,7 +38,8 @@ TODO; see
 
 for example:  
 level 2 BLAS :  
-static void **FFLAS::fadd** (const Field F,  
+**FFLAS::fadd** \* Computes C = A + B. static void **FFLAS::fadd**
+(const Field F,  
 \#rows,  
 \#cols,  
 const matrix A, const size\_t lda,  
