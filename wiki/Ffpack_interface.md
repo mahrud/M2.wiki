@@ -135,10 +135,10 @@ systemRank(?) = **fgesv (** \[in\] reference to Field,
 \[in\] NRHS: if side==FFPACK::FflasLeft NRHS=\#cols(X)(=cols(B)); if
 side==FFPACK::FflasRight NRHS=\#rows(X)(=rows(B)),  
 \[in\] matrix A, \[in\] ldA ,  
-\[inout\] preallocated solution X matrix ,  
+\[in\]\[out\] preallocated solution X matrix ,  
 \[in\] ldX,  
 \[in\] matrix B, \[in\] ldB,  
-\[inout\] &info **)**  
+\[in\]\[out\] &info **)**  
 info: is a reference to a locally defined int. in case of success info
 is =0 and \>0 if the system is inconsistent.  
 
