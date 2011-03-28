@@ -60,7 +60,7 @@ Jakob Kroeker
 
 -   provide an interface to LinBox or to FFPACK(LinBox kernel)
 
-one of the latest LinBox kernels is avaiable here:  
+FFPAS-FFPACK is avaiable here:  
 svn co <svn://linalg.org/fflas-ffpack/>
 
 get a simple rank computation example:  
