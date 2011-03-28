@@ -22,7 +22,7 @@ TODO; see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ],
 
 for example:<br>
 level 2 BLAS :<br>
-'''FFLAS::fadd''' * Computes  C = A +  B.
+'''FFLAS::fadd''' * Computes  C = A +  B.<br>
 static void '''FFLAS::fadd''' 	(const Field   	F,<br>
 		#rows,<br>
 		#cols,<br>

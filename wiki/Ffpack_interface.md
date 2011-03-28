@@ -38,8 +38,8 @@ TODO; see
 
 for example:  
 level 2 BLAS :  
-**FFLAS::fadd** \* Computes C = A + B. static void **FFLAS::fadd**
-(const Field F,  
+**FFLAS::fadd** \* Computes C = A + B.  
+static void **FFLAS::fadd** (const Field F,  
 \#rows,  
 \#cols,  
 const matrix A, const size\_t lda,  
