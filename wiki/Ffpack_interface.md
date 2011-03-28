@@ -207,4 +207,6 @@ Terms/abbreviations:
 in case of a row-major matrix format (as in FFPACK) it is the number of
 elements in one row of the entire matrix (=\#cols!)  
 in case of a column-major matrix format it is the number of elements in
-one column of the entire matrix (=\#rows!)
+one column of the entire matrix (=\#rows!)  
+Information about the leading dimension is mandatory due to the fact
+that given matrix parameters could be submatrices of a bigger matrix !

@@ -165,4 +165,5 @@ also include: LU decomposition, row reduction, multiplication
 ==Terms/abbreviations:==
 '''ld''' ''leading dimension'' of a matrix: <br>
 in case of a row-major matrix format (as in FFPACK) it is the number of elements in one row of the entire matrix (=#cols!)<br>
-in case of a column-major matrix format  it is the number of elements in one column of the entire matrix (=#rows!)
+in case of a column-major matrix format  it is the number of elements in one column of the entire matrix (=#rows!)<br>
+Information about the leading dimension is mandatory due to the fact that given matrix parameters could be submatrices of a bigger matrix !
