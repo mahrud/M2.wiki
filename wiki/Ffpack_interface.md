@@ -57,8 +57,8 @@ const matrix B, const size\_t ldb,
 )
 
 **FFLAS::fsubin** \* Computes C = B - C; same signature as *faddin*  
-**FFLAS::fgemv** computes C = alpha.op(A)\*X + beta.Y where op(A)=A or
-op(A)=transpose(A)  
+**FFLAS::fgemv** computes Y = alpha \* op(A)\*X + beta \* Y where
+op(A)=A or op(A)=transpose(A)  
 **fgemm** (const Field& F,  
 const FFLAS\_TRANSPOSE opA,  
 const size\_t M,  
@@ -69,7 +69,20 @@ const typename Field::Element\* X (dense vector of size N), const
 size\_t incX (stride of X),  
 const typename Field::Element beta,  
 \[in\]\[out\] typename Field::Element\* Y (dense vector of size M),
-const size\_t incY (stride of X)  
+const size\_t incY (stride of Y)  
+**)**
+
+**FFLAS::fger** computes A = alpha\*X . Y^T + A  
+**fger** (const Field& F,  
+const size\_t M,  
+const size\_t N,  
+const typename Field::Element alpha,  
+\[in\]\[out\] const typename Field::Element\* A (size MxN), const
+size\_t leadingDimension(A),  
+const typename Field::Element\* X (dense vector of size M), const
+size\_t incX (stride of X),  
+typename Field::Element\* Y (dense vector of size N), const size\_t incY
+(stride of Y)  
 **)**
 
 level 3 BLAS :  

@@ -44,7 +44,7 @@ TODO: is it mandatory to initialize matrix C?
 
 '''FFLAS::fsubin''' * Computes  C = B - C; same signature as ''faddin''<br>
 
-'''FFLAS::fgemv''' computes C = alpha.op(A)*X + beta.Y where op(A)=A or  op(A)=transpose(A)<br>
+'''FFLAS::fgemv''' computes Y = alpha * op(A)*X + beta * Y where op(A)=A or  op(A)=transpose(A)<br>
  '''fgemm''' (const Field& F,<br>
  const FFLAS_TRANSPOSE opA,<br>
  const size_t M,<br>
@@ -53,7 +53,17 @@ TODO: is it mandatory to initialize matrix C?
  const typename Field::Element* A, const size_t leadingDimension(A),<br>
  const typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
  const typename Field::Element beta,<br>
- [in][out] typename Field::Element* Y (dense vector of size M), const size_t incY (stride of X)<br>
+ [in][out] typename Field::Element* Y (dense vector of size M), const size_t incY (stride of Y)<br>
+ ''')'''
+
+'''FFLAS::fger''' computes A = alpha*X . Y^T + A <br>
+ '''fger''' (const Field& F,<br>
+ const size_t M,<br>
+ const size_t N,<br>
+ const typename Field::Element alpha,<br>
+ [in][out] const typename Field::Element* A (size MxN), const size_t leadingDimension(A),<br>
+ const typename Field::Element* X (dense vector of size M), const size_t incX (stride of X), <br>
+ typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y)<br>
  ''')'''
 
 level 3 BLAS :<br>
