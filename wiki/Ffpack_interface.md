@@ -112,7 +112,7 @@ leadingDimension(A),
 
 optional interface: **FFLAS::ftrsv** triangular solve; computes X =
 (op(A)^-1) \* X  
-**fger** (const Field& F,  
+**ftrsv** (const Field& F,  
 const FFLAS\_FFLAS\_UPLO Uplo( is A upper (FflasUpper) or lower
 (FflasLower) triangular?),  
 const FFLAS\_TRANSPOSE opA (FflasNoTrans or FflasTrans),  

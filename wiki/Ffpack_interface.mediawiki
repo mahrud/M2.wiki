@@ -90,7 +90,7 @@ TODO: is it mandatory to initialize matrix C?
 
 
 optional interface: '''FFLAS::ftrsv''' triangular solve; computes X = (op(A)^-1) * X <br>
- '''fger''' (const Field& F,<br>
+ '''ftrsv''' (const Field& F,<br>
  const FFLAS_FFLAS_UPLO Uplo(  is A upper (FflasUpper) or lower (FflasLower) triangular?),<br>
  const FFLAS_TRANSPOSE opA (FflasNoTrans or FflasTrans),<br>
  const FFLAS_FFLAS_DIAG Diag ( A has explicit general diagonal (FflasNonUnit) or implicit unitary diagonal ( FflasUnit ),<br>
