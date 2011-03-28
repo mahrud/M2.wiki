@@ -59,8 +59,8 @@ const matrix *B*, const size\_t *ldb*,
 **FFLAS::fsubin** \* Computes C = B - C; same signature as *faddin*  
 **FFLAS::fgemv** computes Y = alpha \* op(A)\*X + beta \* Y where
 op(A)=A or op(A)=transpose(A)  
-**fgemm** (const Field& F,  
-const FFLAS\_TRANSPOSE opA,  
+**fgemv** (const Field& F,  
+const FFLAS\_TRANSPOSE opA (FflasNoTrans or FflasTrans),  
 const size\_t M,  
 const size\_t N,  
 const typename Field::Element alpha,  
@@ -77,34 +77,35 @@ const size\_t incY (stride of Y)
 const size\_t M,  
 const size\_t N,  
 const typename Field::Element alpha,  
-\[in\]\[out\] const typename Field::Element\* A (size MxN), const
-size\_t leadingDimension(A),  
 const typename Field::Element\* X (dense vector of size M), const
 size\_t incX (stride of X),  
-typename Field::Element\* Y (dense vector of size N), const size\_t incY
-(stride of Y)  
-**)**
+const typename Field::Element\* Y (dense vector of size N), const
+size\_t incY (stride of Y)  
+\[in\]\[out\] typename Field::Element\* A (size MxN), const size\_t
+leadingDimension(A),  
+
+**`)`**
 
 **FFLAS::ftrsv** triangular solve; computes X = (op(A)^-1) \* X  
 **fger** (const Field& F,  
 const FFLAS\_FFLAS\_UPLO Uplo( is A upper (FflasUpper) or lower
 (FflasLower) triangular?),  
-const FFLAS\_TRANSPOSE opA,  
+const FFLAS\_TRANSPOSE opA (FflasNoTrans or FflasTrans),  
 const FFLAS\_FFLAS\_DIAG Diag ( A has explicit general diagonal
 (FflasNonUnit) or implicit unitary diagonal ( FflasUnit ),  
-const size\_t N (rows (op(A)),  
-const typename Field::Element\* A (size MxN), const size\_t
+const size\_t N ( rows (op(A)),  
+const typename Field::Element\* A (size NxN), const size\_t
 leadingDimension(A),  
-\[in\]\[out\] const typename Field::Element\* X (dense vector of size
-N), const size\_t incX (stride of X),  
+\[in\]\[out\] typename Field::Element\* X (dense vector of size N),
+const size\_t incX (stride of X),  
 **)**
 
 level 3 BLAS :  
 **FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A
 or op(A)=transpose(A)  
 **fgemm** (const Field& F,  
-const FFLAS\_TRANSPOSE ta,  
-const FFLAS\_TRANSPOSE tb,  
+const FFLAS\_TRANSPOSE ta (FflasNoTrans or FflasTrans),  
+const FFLAS\_TRANSPOSE tb (FflasNoTrans or FflasTrans),  
 const size\_t m,  
 const size\_t n,  
 const size\_t k,  

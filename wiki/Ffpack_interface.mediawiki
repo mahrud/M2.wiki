@@ -45,8 +45,8 @@ TODO: is it mandatory to initialize matrix C?
 '''FFLAS::fsubin''' * Computes  C = B - C; same signature as ''faddin''<br>
 
 '''FFLAS::fgemv''' computes Y = alpha * op(A)*X + beta * Y where op(A)=A or  op(A)=transpose(A)<br>
- '''fgemm''' (const Field& F,<br>
- const FFLAS_TRANSPOSE opA,<br>
+ '''fgemv''' (const Field& F,<br>
+ const FFLAS_TRANSPOSE opA (FflasNoTrans or FflasTrans),<br>
  const size_t M,<br>
  const size_t N,<br>
  const typename Field::Element alpha,<br>
@@ -61,27 +61,28 @@ TODO: is it mandatory to initialize matrix C?
  const size_t M,<br>
  const size_t N,<br>
  const typename Field::Element alpha,<br>
- [in][out] const typename Field::Element* A (size MxN), const size_t leadingDimension(A),<br>
  const typename Field::Element* X (dense vector of size M), const size_t incX (stride of X), <br>
- typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y)<br>
+ const typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y)<br>
+ [in][out] typename Field::Element* A (size MxN), const size_t leadingDimension(A),<br>
+
  ''')'''
 
 
 '''FFLAS::ftrsv''' triangular solve; computes X = (op(A)^-1) * X <br>
  '''fger''' (const Field& F,<br>
  const FFLAS_FFLAS_UPLO Uplo(  is A upper (FflasUpper) or lower (FflasLower) triangular?),<br>
- const FFLAS_TRANSPOSE opA,<br>
+ const FFLAS_TRANSPOSE opA (FflasNoTrans or FflasTrans),<br>
  const FFLAS_FFLAS_DIAG Diag ( A has explicit general diagonal (FflasNonUnit) or implicit unitary diagonal ( FflasUnit ),<br>
- const size_t N (rows (op(A)),<br>
-  const typename Field::Element* A (size MxN), const size_t leadingDimension(A),<br>
- [in][out] const typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
+ const size_t N ( rows (op(A)),<br>
+  const typename Field::Element* A (size NxN), const size_t leadingDimension(A),<br>
+ [in][out] typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
  ''')'''
 
 level 3 BLAS :<br>
 '''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>
  '''fgemm''' (const Field& F,<br>
- const FFLAS_TRANSPOSE ta,<br>
- const FFLAS_TRANSPOSE tb,<br>
+ const FFLAS_TRANSPOSE ta (FflasNoTrans or FflasTrans),<br>
+ const FFLAS_TRANSPOSE tb (FflasNoTrans or FflasTrans),<br>
  const size_t m,<br>
  const size_t n,<br>
  const size_t k,<br>
