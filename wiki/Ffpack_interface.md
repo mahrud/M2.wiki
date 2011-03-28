@@ -49,11 +49,11 @@ const matrix *B*, const size\_t *ldb*,
 
 **FFLAS::fsub** \* Computes C = A - B; same signature as *fadd*  
 **FFLAS::faddin** \* Computes C = B + C;  
-static void **FFLAS::fadd** (const Field F,  
-\#rows,  
-\#cols,  
-const matrix B, const size\_t ldb,  
-\[inout\] matrix C, const size\_t ldc  
+static void **FFLAS::fadd** (const Field *F*,  
+\#*rows*,  
+\#*cols*,  
+const matrix *B*, const size\_t *ldb*,  
+\[inout\] matrix *C*, const size\_t *ldc*  
 )
 
 **FFLAS::fsubin** \* Computes C = B - C; same signature as *faddin*  
