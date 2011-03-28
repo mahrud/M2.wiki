@@ -66,6 +66,17 @@ TODO: is it mandatory to initialize matrix C?
  typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y)<br>
  ''')'''
 
+
+'''FFLAS::ftrsv''' triangular solve; computes X = (op(A)^-1) * X <br>
+ '''fger''' (const Field& F,<br>
+ const FFLAS_FFLAS_UPLO Uplo(  is A upper (FflasUpper) or lower (FflasLower) triangular?),<br>
+ const FFLAS_TRANSPOSE opA,<br>
+ const FFLAS_FFLAS_DIAG Diag ( A has explicit general diagonal (FflasNonUnit) or implicit unitary diagonal ( FflasUnit ),<br>
+ const size_t N (rows (op(A)),<br>
+  const typename Field::Element* A (size MxN), const size_t leadingDimension(A),<br>
+ [in][out] const typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
+ ''')'''
+
 level 3 BLAS :<br>
 '''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>
  '''fgemm''' (const Field& F,<br>

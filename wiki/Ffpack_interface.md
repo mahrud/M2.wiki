@@ -85,6 +85,20 @@ typename Field::Element\* Y (dense vector of size N), const size\_t incY
 (stride of Y)  
 **)**
 
+**FFLAS::ftrsv** triangular solve; computes X = (op(A)^-1) \* X  
+**fger** (const Field& F,  
+const FFLAS\_FFLAS\_UPLO Uplo( is A upper (FflasUpper) or lower
+(FflasLower) triangular?),  
+const FFLAS\_TRANSPOSE opA,  
+const FFLAS\_FFLAS\_DIAG Diag ( A has explicit general diagonal
+(FflasNonUnit) or implicit unitary diagonal ( FflasUnit ),  
+const size\_t N (rows (op(A)),  
+const typename Field::Element\* A (size MxN), const size\_t
+leadingDimension(A),  
+\[in\]\[out\] const typename Field::Element\* X (dense vector of size
+N), const size\_t incX (stride of X),  
+**)**
+
 level 3 BLAS :  
 **FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A
 or op(A)=transpose(A)  
