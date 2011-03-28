@@ -32,6 +32,20 @@ static void '''FFLAS::fadd''' 	(const Field   	F,<br>
 	) <br>
 TODO: is it mandatory to initialize matrix C?
 
+'''FFLAS::fsub''' * Computes  C = A - B; same Signature as fadd<br>
+
+'''FFLAS::faddin''' * Computes  C = B + C; <br>
+static void '''FFLAS::fadd''' 	(const Field   	F,<br>
+		#rows,<br>
+		#cols,<br>
+		const matrix 	B, const size_t  	ldb,<br>
+		[inout] matrix 	C, const size_t  	ldc <br>
+	) <br>
+
+'''FFLAS::fsubin''' * Computes  C = B - C; <br>
+
+
+
 level 3 BLAS :<br>
 '''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>
 '''fgemm''' (const Field& F,<br>

@@ -48,6 +48,16 @@ const matrix B, const size\_t ldb,
 )  
 TODO: is it mandatory to initialize matrix C?
 
+**FFLAS::fsub** \* Computes C = A - B; same Signature as fadd  
+**FFLAS::faddin** \* Computes C = B + C;  
+static void **FFLAS::fadd** (const Field F,  
+\#rows,  
+\#cols,  
+const matrix B, const size\_t ldb,  
+\[inout\] matrix C, const size\_t ldc  
+)  
+**FFLAS::fsubin** \* Computes C = B - C;  
+
 level 3 BLAS :  
 **FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A
 or op(A)=transpose(A)  
