@@ -40,11 +40,11 @@ for example:
 level 2 BLAS :  
 **FFLAS::fadd** \* Computes C = A + B.  
 static void **FFLAS::fadd** (const Field F,  
-\#rows,  
-\#cols,  
-const matrix A, const size\_t lda,  
-const matrix B, const size\_t ldb,  
-\[inout\] matrix C, const size\_t ldc  
+\#*rows*,  
+\#*cols*,  
+const matrix *A*, const size\_t *lda*,  
+const matrix *B*, const size\_t *ldb*,  
+\[inout\] matrix *C*, const size\_t *ldc*  
 ) TODO: is it mandatory to initialize matrix C?
 
 **FFLAS::fsub** \* Computes C = A - B; same signature as *fadd*  
