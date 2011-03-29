@@ -33,7 +33,11 @@ General function properties
 ---------------------------
 
 if nothing is said about the input matrix: the input matrix is modified
-by the called routine!
+by the called routine!  
+The most FFLAS routines don't utilize BLAS, but Field (Modular\<\>)
+operations.  
+The FFLAS routine ftrsm (triangular solve) is build on BLAS, so only
+routines relying on ftrsm will reach the maximal possible performance.  
 
 Functions to interface to:
 --------------------------
