@@ -18,8 +18,14 @@ FFPACK documentation
 Types to potentially include in M2, or at least at the engine level:
 --------------------------------------------------------------------
 
-` typedef Modular`<double>` Field -- field type, but need to give characteristic to object`  
-` `  
+FFPACK Field types: "modular-positive.h":  
+Modular<double>  
+Modular<float>  
+"modular-int.h":  
+Modular<int> "modular-balanced.h":  
+ModularBalanced <double>  
+ModularBalanced <float>  
+
 ` matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)`
 
 General function properties

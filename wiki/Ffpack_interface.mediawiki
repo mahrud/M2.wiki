@@ -8,10 +8,17 @@ svn://linalg.org/fflas-ffpack/
 
 == Types to potentially include in M2, or at least at the engine level:==
 
-  typedef Modular<double> Field -- field type, but need to give characteristic to object
+FFPACK Field types:
+"modular-positive.h":<br>
+Modular<double> <br>
+Modular<float> <br>
+"modular-int.h":<br>
+Modular<int> 
+"modular-balanced.h":<br>
+ModularBalanced <double><br>
+ModularBalanced <float><br>
   
   matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)
-
 
 ==General function properties==
 if nothing is said about the input matrix: the input matrix is modified by the called routine!
