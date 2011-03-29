@@ -23,7 +23,8 @@ FFPACK Field types:
 Modular<double>  
 Modular<float>  
 "modular-int.h":  
-Modular<int> "modular-balanced.h":  
+Modular<int>  
+"modular-balanced.h":  
 ModularBalanced <double>  
 ModularBalanced <float>  
 
