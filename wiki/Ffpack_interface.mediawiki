@@ -11,12 +11,12 @@ svn://linalg.org/fflas-ffpack/
 FFPACK Field types:<br>
 "modular-positive.h":<br>
  Modular<double> <br>
- Modular<float> <br>
+ Modular<float> 
 "modular-int.h":<br>
- Modular<int> <br>
+ Modular<int> 
 "modular-balanced.h":<br>
  ModularBalanced <double><br>
- ModularBalanced <float><br>
+ ModularBalanced <float>
   
   matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)
 
