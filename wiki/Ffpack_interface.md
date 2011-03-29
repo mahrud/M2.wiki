@@ -172,6 +172,8 @@ optional interface to **ftrsm**: Triangular System Solve
 
 ### Linear Algebra Functions
 
+see
+[ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
 **FFPACK::Rank**(Field, rowdim, coldim, matrix A, leading dim of A)
 
 **FFPACK::Det** (Field &F, \#rows(A), \#rcolsA), pointer to the first

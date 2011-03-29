@@ -140,6 +140,8 @@ optional interface to '''ftrsm''': Triangular System Solve
 ----
 
 ===Linear Algebra Functions===
+see [http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html ffpack.h]<br> 
+
 '''FFPACK::Rank'''(Field, rowdim, coldim, matrix A, leading dim of A)
 
 '''FFPACK::Det''' (Field &F, #rows(A),  #rcolsA),  pointer to the first element of matrix A ,leading dim of A)
