@@ -18,7 +18,7 @@ FFPACK Field types:<br>
  ModularBalanced <double><br>
  ModularBalanced <float>
   
-  matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)
+A matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)
 
 ==General function properties==
 if nothing is said about the input matrix: the input matrix is modified by the called routine!

@@ -26,7 +26,8 @@ Modular<int> "modular-balanced.h":
 ModularBalanced <double>  
 ModularBalanced <float>
 
-` matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)`
+A matrix is just an array of Field::Element's (i.e. Field::Element\*),
+stored row-wise (row-major matrix format)
 
 General function properties
 ---------------------------
