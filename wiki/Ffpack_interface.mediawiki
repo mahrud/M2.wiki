@@ -8,7 +8,7 @@ svn://linalg.org/fflas-ffpack/
 
 == Types to potentially include in M2, or at least at the engine level:==
 
-FFPACK Field types:
+FFPACK Field types:<br>
 "modular-positive.h":<br>
 Modular<double> <br>
 Modular<float> <br>

@@ -18,7 +18,8 @@ FFPACK documentation
 Types to potentially include in M2, or at least at the engine level:
 --------------------------------------------------------------------
 
-FFPACK Field types: "modular-positive.h":  
+FFPACK Field types:  
+"modular-positive.h":  
 Modular<double>  
 Modular<float>  
 "modular-int.h":  
