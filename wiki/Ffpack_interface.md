@@ -195,9 +195,27 @@ see
 ` `**`FFPACK::IsSingular`**`(`  
 `const Field& F,`  
 `#rows(A),  `  
-`#cols(A)`  
+`#cols(A),`  
 `matrix A,`  
 `leading dim of A`  
+`)`
+
+`rank(A) =  `**`FFPACK::RowRankProfile`**` (`  
+`const Field& F, `  
+`#rows(A),  `  
+`#cols(A),`  
+`matrix A,`  
+`leading dim of A,`  
+`[out] size_t* rkprofile ( size(rkprofile) = rank(A) )`  
+`)`
+
+`rank(A) =  `**`FFPACK::ColumnRankProfile`**` (`  
+`const Field& F, `  
+`#rows(A),  `  
+`#cols(A),`  
+`matrix A,`  
+`leading dim of A,`  
+`[out] size_t* rkprofile ( size(rkprofile) = rank(A) )`  
 `)`
 
 **`FFPACK::NullSpaceBasis`**`(`  
