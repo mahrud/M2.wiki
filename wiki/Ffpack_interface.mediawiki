@@ -39,6 +39,8 @@ MatCopy allocates new space C and makes a copy of matrix A into the new allocate
  const size_t leadingDimension(matrixA) 
  )
 
+----
+
 level 1 BLAS :<br>
 
 '''FFLAS::fscal''' * Computes  x =  alpha* x.
@@ -62,6 +64,8 @@ level 1 BLAS :<br>
  		 const typename Field::Element* Y (dense vector of size N), const size_t incY (stride of Y), <br>
  ) 
 optional: '''fswap''', '''fcopy'''
+
+----
 
 level 2 BLAS :<br>
 '''FFLAS::fadd''' * Computes  C = A +  B.<br>
@@ -118,6 +122,8 @@ optional interface: '''FFLAS::ftrsv''' triangular solve; computes X = (op(A)^-1)
   const typename Field::Element* A (size NxN), const size_t leadingDimension(A),<br>
  [in][out] typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
  ''')'''
+
+----
 
 level 3 BLAS :<br>
 '''FFLAS::fgemm''' computes C = alpha.op(A)*op(B) + beta.C where op(A)=A or  op(A)=transpose(A)<br>

@@ -59,6 +59,8 @@ allocated space. Leading dimension of matrix C is \#cols(A) !
 `const size_t leadingDimension(matrixA) `  
 `)`
 
+------------------------------------------------------------------------
+
 level 1 BLAS :  
 **FFLAS::fscal** \* Computes x = alpha\* x.
 
@@ -84,6 +86,8 @@ size\_t incX (stride of X),
 const typename Field::Element\* Y (dense vector of size N), const
 size\_t incY (stride of Y),  
 ) optional: **fswap**, **fcopy**
+
+------------------------------------------------------------------------
 
 level 2 BLAS :  
 **FFLAS::fadd** \* Computes C = A + B.  
@@ -147,6 +151,8 @@ leadingDimension(A),
 \[in\]\[out\] typename Field::Element\* X (dense vector of size N),
 const size\_t incX (stride of X),  
 **)**
+
+------------------------------------------------------------------------
 
 level 3 BLAS :  
 **FFLAS::fgemm** computes C = alpha.op(A)\*op(B) + beta.C where op(A)=A
