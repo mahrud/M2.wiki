@@ -196,7 +196,7 @@ compute a permutation of A: ( P A, A P, invP (A) or A inv(P) depending on parame
  [in][out] square matrix A,
  leading dim of A,
  const size_t * P ( dim(P)= #rows(A) )
-)
+ )
 
 
  '''FFPACK::NullSpaceBasis'''(

@@ -230,9 +230,8 @@ on parameters 'side' and 'trans').
 `const int iend (TODO),`  
 `[in][out] square matrix A,`  
 `leading dim of A,`  
-`const size_t * P ( dim(P)= #rows(A) )`
-
-)
+`const size_t * P ( dim(P)= #rows(A) )`  
+`)`
 
 **`FFPACK::NullSpaceBasis`**`(`  
 `const Field &F, `  
