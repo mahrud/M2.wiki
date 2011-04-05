@@ -28,7 +28,7 @@ The FFLAS routine ftrsm (triangular solve) is build on BLAS, so only routines re
 
 ==Functions to interface to:==
 === FFLAS functions (wrappers for BLAS functions)===
-see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ] for online available documentation; for recent documentation checkout the latest FFPACK trunk!
+see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ] &nbsp; for online available documentation; for recent documentation checkout the latest FFPACK trunk!
 
 level 1 BLAS :<br>
 '''FFLAS::fscal''' * Computes  x =  alpha* x.
