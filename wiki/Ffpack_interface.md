@@ -288,6 +288,17 @@ zeroes.
 
 info: is a reference to a locally defined int. in case of success info
 is =0 and \>0 if the system is inconsistent.  
+TODO:
+
+` `**`FFPACK::ColumnEchelonForm`**`, `**`FFPACK::RowEchelonForm`**`,`**`FFPACK::ReducedColumnEchelonForm`**`,`**`FFPACK::ReducedRowEchelonForm`**`  : Documentation is for me hard to understand.`  
+` `**`FFPACK::CharPoly`**  
+` `**`FFPACK::MinPoly`**  
+` `**`FFPACK::LUdivine`**`  Compute the LQUP factorization of the given matrix`
+
+Optional interface to
+
+`ftrtri : compute the inverse of a triangular matrix.`  
+` ftrtrm : compute U*L of the Square Matrix A=[L\U].`  
 
 also include: LU decomposition, row reduction, multiplication
 
