@@ -174,22 +174,48 @@ optional interface to **ftrsm**: Triangular System Solve
 
 see
 [ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
-**FFPACK::Rank**(Field, rowdim, coldim, matrix A, leading dim of A)
 
-**FFPACK::Det** (Field &F, \#rows(A), \#rcolsA), pointer to the first
-element of matrix A ,leading dim of A)
+**`FFPACK::Rank`**`( `  
+`Field, `  
+`#rows(A),  `  
+`#colsA, `  
+`matrix A, `  
+`leading dim of A`  
+`)`
 
-**FFPACK::NullSpaceBasis**(Field, side: FFLAS::FflasRight or
-FFLAS::FflasLeft, \#rows(A), \#cols(A), matrix A, leading dim of A ,
-\[out\] NullSpace, \[out\] leadingDimension(NullSpace), \[out\] dim of
-nullspace )  
-type (NullSpace): pointer to Field::Element, NullSpace is allocated
+**`FFPACK::Det`**` (`  
+`Field &F, `  
+`#rows(A),  `  
+`#cols(A),`  
+`matrix A,`  
+`leading dim of A`  
+`)`
+
+**`FFPACK::NullSpaceBasis`**`(`  
+`Field, `  
+`side: FFLAS::FflasRight or FFLAS::FflasLeft,`  
+`#rows(A), `  
+`#cols(A), `  
+`matrix A, `  
+`leading dim of A ,`  
+`[out] NullSpace, `  
+`[out] leadingDimension(NullSpace), `  
+`[out] dim of nullspace `  
+`)`
+
+type (NullSpace): pointer to Field::Element; NullSpace is allocated
 inside of NullSpaceBasis().
 
-**FFPACK::Invert2**(Field, \#rows, matrix A to invert, leading dim (A) ,
-pointer to the pre-allocated storage for the inverse AInv, leading
-dimension (AInv) \[out\] nullspacedim )  
-remark: 'Invert2' is faster than the 'Invert' function.
+**`FFPACK::Invert2`**`(`  
+`Field, #rows(A), `  
+`matrix A to invert, `  
+`leading dim (A), `  
+`pointer to the pre-allocated storage for the inverse AInv, `  
+`leading dimension (AInv),`  
+`[out] nullspacedim `  
+`)`
+
+'Invert2' is faster than the 'Invert' function.
 
 Solves Ax=b  
 **FFPACK::Solve** (Field, rows (A), matrix A, leading dimension of A ,
@@ -207,9 +233,8 @@ side==FFPACK::FflasRight NRHS=\#rows(X)(=rows(B)),
 \[in\]\[out\] preallocated solution X matrix ,  
 \[in\] ldX,  
 \[in\] matrix B, \[in\] ldB,  
-\[in\]\[out\] &info **)**  
-info: is a reference to a locally defined int. in case of success info
-is =0 and \>0 if the system is inconsistent.  
+\[in\]\[out\] &info **)** info: is a reference to a locally defined int.
+in case of success info is =0 and \>0 if the system is inconsistent.  
 
 also include: LU decomposition, row reduction, multiplication
 
