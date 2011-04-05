@@ -175,8 +175,8 @@ optional interface to **ftrsm**: Triangular System Solve
 
 see
 [ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
+size\_t rank = **FFPACK::Rank**(
 
-**`FFPACK::Rank`**`( `  
 `const Field &F, `  
 `#rows(A),  `  
 `#colsA, `  
