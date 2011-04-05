@@ -319,8 +319,6 @@ Optional interface to
 `ftrtri : compute the inverse of a triangular matrix.`  
 ` ftrtrm : compute U*L of the Square Matrix A=[L\U].`  
 
-also include: LU decomposition, row reduction, multiplication
-
 Terms/abbreviations:
 --------------------
 
