@@ -176,7 +176,7 @@ see
 [ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
 
 **`FFPACK::Rank`**`( `  
-`Field &F, `  
+`const Field &F, `  
 `#rows(A),  `  
 `#colsA, `  
 `matrix A, `  
@@ -184,15 +184,23 @@ see
 `)`
 
 **`FFPACK::Det`**` (`  
-`Field &F, `  
+`const Field &F, `  
 `#rows(A),  `  
 `#cols(A),`  
 `matrix A,`  
 `leading dim of A`  
 `)`
 
+` `**`FFPACK::IsSingular`**`(`  
+`const Field& F,`  
+`#rows(A),  `  
+`#cols(A)`  
+`matrix A,`  
+`leading dim of A`  
+`)`
+
 **`FFPACK::NullSpaceBasis`**`(`  
-`Field &F, `  
+`const Field &F, `  
 `side: FFLAS::FflasRight or FFLAS::FflasLeft,`  
 `#rows(A), `  
 `#cols(A), `  
@@ -207,7 +215,7 @@ type (NullSpace): pointer to Field::Element; NullSpace is allocated
 inside of NullSpaceBasis().
 
 **`FFPACK::Invert2`**`(`  
-`Field &F, `  
+`const Field &F, `  
 `#rows(A), `  
 `matrix A to invert, leading dim (A), `  
 `pointer to the pre-allocated storage for the inverse AInv, `  
@@ -220,7 +228,7 @@ inside of NullSpaceBasis().
 Solve Ax=b  
 rank(A) = **FFPACK::Solve** (
 
-`Field &F, `  
+`const Field &F, `  
 `rows (A), `  
 `matrix A, leading dim (A),`  
 `preallocated pointer for the solution X , `  
@@ -234,7 +242,7 @@ zeroes.
 **FFPACK::fgesv** solves AX=B (side=FFPACK::FflasLeft) or XA=B
 (side=FFPACK::FflasRight)
 
-`rank(A) = `**`fgesv`` ``(`**`  [in] Field &F`  
+`rank(A) = `**`fgesv`` ``(`**`  [in] const Field &F`  
 `[in] side, `  
 `[in] #rows(A),[in] #cols(A), `  
 `[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),`  
