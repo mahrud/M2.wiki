@@ -219,7 +219,7 @@ inside of NullSpaceBasis().
 'Invert2' is faster than the 'Invert' function.
 
 Solve Ax=b  
-**FFPACK::Solve** (
+rank(A) = **FFPACK::Solve** (
 
 `Field &F, `  
 `rows (A), `  
