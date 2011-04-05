@@ -234,18 +234,20 @@ Solve Ax=b
 the preallocated memory for the solution x must be initialized with
 zeroes.  
 **FFPACK::fgesv** solves AX=B (side=FFPACK::FflasLeft) or XA=B
-(side=FFPACK::FflasRight)  
-rank(A) = **fgesv (** \[in\] reference to Field,  
-\[in\] side,  
-\[in\] \#rows(A),\[in\] \#cols(A),  
-\[in\] NRHS: if side==FFPACK::FflasLeft NRHS=\#cols(X)(=cols(B)); if
-side==FFPACK::FflasRight NRHS=\#rows(X)(=rows(B)),  
-\[in\] matrix A, \[in\] ldA ,  
-\[in\]\[out\] preallocated solution X matrix ,  
-\[in\] ldX,  
-\[in\] matrix B, \[in\] ldB,  
-\[in\]\[out\] &info **)** info: is a reference to a locally defined int.
-in case of success info is =0 and \>0 if the system is inconsistent.  
+(side=FFPACK::FflasRight)
+
+`rank(A) = `**`fgesv`` ``(`**`  [in] reference to Field,`  
+`[in] side, `  
+`[in] #rows(A),[in] #cols(A), `  
+`[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),`  
+`[in] matrix A, [in] ldA , `  
+`[in][out] preallocated solution X matrix ,`  
+`[in] ldX, `  
+`[in] matrix B, [in] ldB,`  
+`[in][out] &info `**`)`**
+
+info: is a reference to a locally defined int. in case of success info
+is =0 and \>0 if the system is inconsistent.  
 
 also include: LU decomposition, row reduction, multiplication
 
