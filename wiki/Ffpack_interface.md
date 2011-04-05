@@ -235,7 +235,7 @@ the preallocated memory for the solution x must be initialized with
 zeroes.  
 **FFPACK::fgesv** solves AX=B (side=FFPACK::FflasLeft) or XA=B
 (side=FFPACK::FflasRight)  
-systemRank(?) = **fgesv (** \[in\] reference to Field,  
+rank(A) = **fgesv (** \[in\] reference to Field,  
 \[in\] side,  
 \[in\] \#rows(A),\[in\] \#cols(A),  
 \[in\] NRHS: if side==FFPACK::FflasLeft NRHS=\#cols(X)(=cols(B)); if
