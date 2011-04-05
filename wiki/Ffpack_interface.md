@@ -21,7 +21,7 @@ Types to potentially include in M2, or at least at the engine level:
 FFPACK Field types:  
 "modular-balanced.h":  
 ModularBalanced <double>  
-ModularBalanced <float> optional: "modular-positive.h":  
+optional: ModularBalanced <float> optional: "modular-positive.h":  
 Modular<double>  
 Modular<float> "modular-int.h":  
 Modular<int>

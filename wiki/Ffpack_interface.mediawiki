@@ -11,7 +11,7 @@ svn://linalg.org/fflas-ffpack/
 FFPACK Field types:<br>
 "modular-balanced.h":<br>
  ModularBalanced <double><br>
- ModularBalanced <float>
+ optional: ModularBalanced <float>
 optional: "modular-positive.h":<br>
  Modular<double> <br>
  Modular<float> 
