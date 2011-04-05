@@ -175,7 +175,7 @@ see [http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html ffpack.h] for onli
  leading dim of A
  )
 
-  '''FFPACK::IsSingular'''(
+bool  '''FFPACK::IsSingular'''(
  const Field& F,
  #rows(A),  
  #cols(A),

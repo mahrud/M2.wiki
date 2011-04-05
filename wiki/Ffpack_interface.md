@@ -210,7 +210,8 @@ FFPACK trunk
 `leading dim of A`  
 `)`
 
-` `**`FFPACK::IsSingular`**`(`  
+bool **FFPACK::IsSingular**(
+
 `const Field& F,`  
 `#rows(A),  `  
 `#cols(A),`  
