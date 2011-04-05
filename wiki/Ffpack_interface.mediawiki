@@ -32,10 +32,10 @@ see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ], for all f
 
 level 1 BLAS :<br>
 '''FFLAS::fscal''' * Computes  x =  alpha* x.
- static void '''FFLAS::fscal''' (const Field   	F,
- 		size of vector X,
- 		 const typename Field::Element alpha,
- 		 typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), 
+ static void '''FFLAS::fscal''' (const Field   	F,<br>
+ 		size of vector X,<br>
+ 		 const typename Field::Element alpha,<br>
+ 		 typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
  ) 
 
 '''FFLAS::faxpy''' * Computes  y =  alpha* x+y.<br>
