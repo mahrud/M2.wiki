@@ -48,13 +48,13 @@ see [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
 for all functions checkout the latest FFPACK trunk
 
 level 1 BLAS :  
-**FFLAS::fscal** \* Computes x = alpha\* x.  
-static void **FFLAS::fscal** (const Field F,  
-size of vector X,  
-const typename Field::Element alpha,  
-typename Field::Element\* X (dense vector of size N), const size\_t incX
-(stride of X),  
-)
+**FFLAS::fscal** \* Computes x = alpha\* x.
+
+`static void `**`FFLAS::fscal`**` (const Field    F,`  
+`       size of vector X,`  
+`        const typename Field::Element alpha,`  
+`        typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), `  
+`) `
 
 **FFLAS::faxpy** \* Computes y = alpha\* x+y.  
 static void **FFLAS::fscal** (const Field F,  

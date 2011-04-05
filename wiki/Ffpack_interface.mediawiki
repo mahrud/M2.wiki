@@ -31,11 +31,11 @@ The FFLAS routine ftrsm (triangular solve) is build on BLAS, so only routines re
 see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ], for all functions checkout the latest FFPACK trunk
 
 level 1 BLAS :<br>
-'''FFLAS::fscal''' * Computes  x =  alpha* x.<br>
- static void '''FFLAS::fscal''' (const Field   	F,<br>
- 		size of vector X,<br>
- 		 const typename Field::Element alpha,<br>
- 		 typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), <br>
+'''FFLAS::fscal''' * Computes  x =  alpha* x.
+ static void '''FFLAS::fscal''' (const Field   	F,
+ 		size of vector X,
+ 		 const typename Field::Element alpha,
+ 		 typename Field::Element* X (dense vector of size N), const size_t incX (stride of X), 
  ) 
 
 '''FFLAS::faxpy''' * Computes  y =  alpha* x+y.<br>
