@@ -143,7 +143,7 @@ optional interface to '''ftrsm''': Triangular System Solve
 ===Linear Algebra Functions===
 see [http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html ffpack.h]<br> 
 
-size_t rank =  '''FFPACK::Rank'''( 
+ size_t rank =  '''FFPACK::Rank'''( 
  const Field &F, 
  #rows(A),  
  #colsA, 
@@ -151,7 +151,7 @@ size_t rank =  '''FFPACK::Rank'''(
  leading dim of A
  )
 
- '''FFPACK::Det''' (
+ Field::Element det =  '''FFPACK::Det''' (
  const Field &F, 
  #rows(A),  
  #cols(A),
@@ -199,7 +199,7 @@ compute a permutation of A: ( P A, A P, invP (A) or A inv(P) depending on parame
  )
 
 
- '''FFPACK::NullSpaceBasis'''(
+ dim( Nullspace(A) ) = '''FFPACK::NullSpaceBasis'''(
  const Field &F, 
  side: FFLAS::FflasRight or FFLAS::FflasLeft,
  #rows(A), 
@@ -213,7 +213,7 @@ compute a permutation of A: ( P A, A P, invP (A) or A inv(P) depending on parame
 type (NullSpace): pointer to Field::Element;
 NullSpace is allocated inside of NullSpaceBasis().
 
- '''FFPACK::Invert2'''(
+  dim( Nullspace(A) ) = '''FFPACK::Invert2'''(
  const Field &F, 
  #rows(A), 
  matrix A to invert, leading dim (A), 

@@ -175,8 +175,8 @@ optional interface to **ftrsm**: Triangular System Solve
 
 see
 [ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
-size\_t rank = **FFPACK::Rank**(
 
+`size_t rank =  `**`FFPACK::Rank`**`( `  
 `const Field &F, `  
 `#rows(A),  `  
 `#colsA, `  
@@ -184,7 +184,7 @@ size\_t rank = **FFPACK::Rank**(
 `leading dim of A`  
 `)`
 
-**`FFPACK::Det`**` (`  
+`Field::Element det =  `**`FFPACK::Det`**` (`  
 `const Field &F, `  
 `#rows(A),  `  
 `#cols(A),`  
@@ -233,7 +233,7 @@ on parameters 'side' and 'trans').
 `const size_t * P ( dim(P)= #rows(A) )`  
 `)`
 
-**`FFPACK::NullSpaceBasis`**`(`  
+`dim( Nullspace(A) ) = `**`FFPACK::NullSpaceBasis`**`(`  
 `const Field &F, `  
 `side: FFLAS::FflasRight or FFLAS::FflasLeft,`  
 `#rows(A), `  
@@ -248,7 +248,7 @@ on parameters 'side' and 'trans').
 type (NullSpace): pointer to Field::Element; NullSpace is allocated
 inside of NullSpaceBasis().
 
-**`FFPACK::Invert2`**`(`  
+` dim( Nullspace(A) ) = `**`FFPACK::Invert2`**`(`  
 `const Field &F, `  
 `#rows(A), `  
 `matrix A to invert, leading dim (A), `  
