@@ -176,7 +176,7 @@ see
 [ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
 
 **`FFPACK::Rank`**`( `  
-`Field, `  
+`Field &F, `  
 `#rows(A),  `  
 `#colsA, `  
 `matrix A, `  
@@ -192,7 +192,7 @@ see
 `)`
 
 **`FFPACK::NullSpaceBasis`**`(`  
-`Field, `  
+`Field &F, `  
 `side: FFLAS::FflasRight or FFLAS::FflasLeft,`  
 `#rows(A), `  
 `#cols(A), `  
@@ -207,7 +207,8 @@ type (NullSpace): pointer to Field::Element; NullSpace is allocated
 inside of NullSpaceBasis().
 
 **`FFPACK::Invert2`**`(`  
-`Field, #rows(A), `  
+`Field &F, `  
+`#rows(A), `  
 `matrix A to invert, `  
 `leading dim (A), `  
 `pointer to the pre-allocated storage for the inverse AInv, `  
@@ -217,11 +218,21 @@ inside of NullSpaceBasis().
 
 'Invert2' is faster than the 'Invert' function.
 
-Solves Ax=b  
-**FFPACK::Solve** (Field, rows (A), matrix A, leading dimension of A ,
-preallocated pointer for the solution X , incx, pointer to the right
-hand sind matrix B, incb); the preallocated memory for the solution x
-must be initialized with zeroes.  
+Solve Ax=b  
+**FFPACK::Solve** (
+
+`Field &F, `  
+`rows (A), `  
+`matrix A, `  
+`leading dimension of A ,`  
+`preallocated pointer for the solution X , `  
+`incx (stride), `  
+`pointer to the right hand side matrix B,  `  
+`incb (stride)`  
+`);`
+
+the preallocated memory for the solution x must be initialized with
+zeroes.  
 **FFPACK::fgesv** solves AX=B (side=FFPACK::FflasLeft) or XA=B
 (side=FFPACK::FflasRight)  
 systemRank(?) = **fgesv (** \[in\] reference to Field,  
