@@ -234,7 +234,7 @@ zeroes.
 **FFPACK::fgesv** solves AX=B (side=FFPACK::FflasLeft) or XA=B
 (side=FFPACK::FflasRight)
 
-`rank(A) = `**`fgesv`` ``(`**`  [in] reference to Field,`  
+`rank(A) = `**`fgesv`` ``(`**`  [in] Field &F`  
 `[in] side, `  
 `[in] #rows(A),[in] #cols(A), `  
 `[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),`  
