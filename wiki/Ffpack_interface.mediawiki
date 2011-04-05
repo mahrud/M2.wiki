@@ -9,14 +9,15 @@ svn://linalg.org/fflas-ffpack/
 == Types to potentially include in M2, or at least at the engine level:==
 
 FFPACK Field types:<br>
-"modular-positive.h":<br>
+"modular-balanced.h":<br>
+ ModularBalanced <double><br>
+ ModularBalanced <float>
+optional: "modular-positive.h":<br>
  Modular<double> <br>
  Modular<float> 
 "modular-int.h":<br>
  Modular<int> 
-"modular-balanced.h":<br>
- ModularBalanced <double><br>
- ModularBalanced <float>
+
   
 A matrix is just an array of Field::Element's (i.e. Field::Element*), stored row-wise (row-major matrix format)
 

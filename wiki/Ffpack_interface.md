@@ -19,12 +19,12 @@ Types to potentially include in M2, or at least at the engine level:
 --------------------------------------------------------------------
 
 FFPACK Field types:  
-"modular-positive.h":  
+"modular-balanced.h":  
+ModularBalanced <double>  
+ModularBalanced <float> optional: "modular-positive.h":  
 Modular<double>  
 Modular<float> "modular-int.h":  
-Modular<int> "modular-balanced.h":  
-ModularBalanced <double>  
-ModularBalanced <float>
+Modular<int>
 
 A matrix is just an array of Field::Element's (i.e. Field::Element\*),
 stored row-wise (row-major matrix format)
