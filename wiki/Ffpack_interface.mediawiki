@@ -30,7 +30,17 @@ The FFLAS routine ftrsm (triangular solve) is build on BLAS, so only routines re
 === FFLAS functions (wrappers for BLAS functions)===
 see [http://www.linalg.org/linbox-html/class_f_f_l_a_s.html fflas.h ] &nbsp; for online available documentation; for recent documentation checkout the latest FFPACK trunk!
 
+MatCopy allocates new space C and makes a copy of matrix A into the new allocated space. Leading dimension of matrix C is  #cols(A) !
+ Field::Element* MatCopy (
+ const Field& F,
+ #rows(A),
+ #cols(A),
+ const Field::Element * matrixA,
+ const size_t leadingDimension(matrixA) 
+ )
+
 level 1 BLAS :<br>
+
 '''FFLAS::fscal''' * Computes  x =  alpha* x.
  static void '''FFLAS::fscal''' (const Field   	F,<br>
  		size of vector X,<br>
