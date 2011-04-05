@@ -221,7 +221,7 @@ see
 compute a permutation of A: ( P A, A P, invP (A) or A inv(P) depending
 on parameters 'side' and 'trans').
 
-`void applyP( `  
+`void  `**`FFPACK::applyP`**`( `  
 `const Field& F,`  
 `const FFLAS_SIDE Side: FflasLeft for row permutation and  FflasRight for a column permutation`  
 `const FFLAS_TRANSPOSE Trans==FflasTrans for the inverse permutation P,`  
