@@ -190,8 +190,9 @@ optional interface to **ftrsm**: Triangular System Solve
 
 ### Linear Algebra Functions
 
-see
-[ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)  
+see [ffpack.h](http://www.linalg.org/linbox-html/class_f_f_p_a_c_k.html)
+for online available documentation; for recent file checkout the FFPACK
+trunk  
 
 `size_t rank =  `**`FFPACK::Rank`**`( `  
 `const Field &F, `  
