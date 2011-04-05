@@ -44,8 +44,9 @@ Functions to interface to:
 
 ### FFLAS functions (wrappers for BLAS functions)
 
-see [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html),
-for all functions checkout the latest FFPACK trunk
+see [fflas.h](http://www.linalg.org/linbox-html/class_f_f_l_a_s.html)
+for online available documentation; for recent documentation checkout
+the latest FFPACK trunk!
 
 level 1 BLAS :  
 **FFLAS::fscal** \* Computes x = alpha\* x.
