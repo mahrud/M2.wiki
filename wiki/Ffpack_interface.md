@@ -209,10 +209,9 @@ inside of NullSpaceBasis().
 **`FFPACK::Invert2`**`(`  
 `Field &F, `  
 `#rows(A), `  
-`matrix A to invert, `  
-`leading dim (A), `  
+`matrix A to invert, leading dim (A), `  
 `pointer to the pre-allocated storage for the inverse AInv, `  
-`leading dimension (AInv),`  
+`leading dim (AInv),`  
 `[out] nullspacedim `  
 `)`
 
@@ -223,8 +222,7 @@ rank(A) = **FFPACK::Solve** (
 
 `Field &F, `  
 `rows (A), `  
-`matrix A, `  
-`leading dimension of A ,`  
+`matrix A, leading dim (A),`  
 `preallocated pointer for the solution X , `  
 `incx (stride), `  
 `pointer to the right hand side matrix B,  `  
@@ -240,10 +238,10 @@ zeroes.
 `[in] side, `  
 `[in] #rows(A),[in] #cols(A), `  
 `[in] NRHS: if side==FFPACK::FflasLeft NRHS=#cols(X)(=cols(B)); if side==FFPACK::FflasRight NRHS=#rows(X)(=rows(B)),`  
-`[in] matrix A, [in] ldA , `  
+`[in] matrix A, [in]  leading dim (A), `  
 `[in][out] preallocated solution X matrix ,`  
-`[in] ldX, `  
-`[in] matrix B, [in] ldB,`  
+`[in] leading dim (X), `  
+`[in] matrix B, [in] leading dim (B), `  
 `[in][out] &info `**`)`**
 
 info: is a reference to a locally defined int. in case of success info
