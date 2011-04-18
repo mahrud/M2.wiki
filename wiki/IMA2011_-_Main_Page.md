@@ -13,5 +13,8 @@ first).
 [Daily Schedule IMA2011](/wiki/Daily_Schedule_IMA2011 "wikilink")
 -----------------------------------------------------------
 
-[Participants](/wiki/Participants "wikilink")
----------------------------------------
+[Projects IMA2011](/wiki/Projects_IMA2011 "wikilink")
+-----------------------------------------------
+
+[Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
+-------------------------------------------------------
