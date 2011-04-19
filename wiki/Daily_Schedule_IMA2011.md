@@ -41,36 +41,18 @@ Friday
 </tr>
 <tr>
 <td>
-
-7:30-8:30
-
 </td>
 <td rowspan=7>
 </td>
 <td>
-
-Breakfast on your own
-
 </td>
 <td>
-
-Breakfast on your own
-
 </td>
 <td>
-
-Breakfast on your own
-
 </td>
 <td>
-
-Breakfast on your own
-
 </td>
 <td>
-
-Breakfast on your own
-
 </td>
 </tr>
 <tr>
