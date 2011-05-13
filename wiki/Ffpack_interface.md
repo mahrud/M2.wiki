@@ -279,7 +279,7 @@ inside of NullSpaceBasis().
 'Invert2' is faster than the 'Invert' function.
 
 Solve Ax=b  
-rank(A) = **FFPACK::Solve** (
+pointer to x = **FFPACK::Solve** (
 
 `const Field &F, `  
 `rows (A), `  

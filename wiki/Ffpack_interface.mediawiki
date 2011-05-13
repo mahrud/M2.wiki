@@ -240,7 +240,7 @@ NullSpace is allocated inside of NullSpaceBasis().
 'Invert2' is faster than the 'Invert' function.
 
 Solve Ax=b<br>
- rank(A) = '''FFPACK::Solve''' (
+ pointer to x = '''FFPACK::Solve''' (
  const Field &F, 
  rows (A), 
  matrix A, leading dim (A),
