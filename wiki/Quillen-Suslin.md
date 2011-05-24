@@ -111,6 +111,7 @@ To Do List for after the Workshop
         complicated over fields that are not algebraically closed, and
         even more complicated over Z. See the first section of A.
         Fabianska's dissertation.
+    -   **Status: Done.**
 -   **patch (Brett)** - Given a set of local solutions to the unimodular
     row problem, use the patching process described in the
     Logar-Sturmfels paper to patch them together for a solution over the
