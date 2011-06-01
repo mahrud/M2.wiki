@@ -6,16 +6,13 @@ layout: wiki
 
 Givaro example:
 
-`GFqDom`<long>`::Residu_t prime,exponent;`
-
+`GFqDom`<long>`::Residu_t prime,exponent;`  
 `   std::vector<GFqDom`<long>`::Residu_t> irreducible_11_2;`  
-`   irreducible_11_2.resize(3,1);`
-
+`   irreducible_11_2.resize(3,1);`  
 `   irreducible_11_2[0]=6; // 6`  
 `   irreducible_11_2[1]=9; // + 9*11`  
-`   irreducible_11_2[2]=1; // + 11^2`
-
-`   GFqDom`<long>` gfqField(11,2,irreducible_11_2);`  
+`   irreducible_11_2[2]=1; // + 11^2`  
+`   GFqDom`<long>` gfqField(11,2,irreducible_11_2);`
 
 get Characteristic:
 
