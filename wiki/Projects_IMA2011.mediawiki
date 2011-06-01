@@ -16,7 +16,7 @@
 *Jost
 *Taipale
 
-==[[Numerical Algebraic Geometry]]==
+==[[Numerical Algebraic Geometry (IMA 2011)]]==
 *Bates
 *del Campo
 *Gross

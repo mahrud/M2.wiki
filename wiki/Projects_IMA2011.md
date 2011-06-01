@@ -30,8 +30,8 @@ layout: wiki
 -   Jost
 -   Taipale
 
-[Numerical Algebraic Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
------------------------------------------------------------------------
+[Numerical Algebraic Geometry (IMA 2011)](/wiki/Numerical_Algebraic_Geometry_(IMA_2011) "wikilink")
+---------------------------------------------------------------------------------------------
 
 -   Bates
 -   del Campo
