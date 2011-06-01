@@ -29,3 +29,5 @@ get Generator:
 get Mod Polynomial representation
 
 `gfqField.irreducible()`
+
+the mod polynomial is coded in a long int as a+b\*char+c\*char^2 + ....
