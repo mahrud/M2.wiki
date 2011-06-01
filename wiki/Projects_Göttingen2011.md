@@ -92,6 +92,12 @@ layout: wiki
 -   Stillman
 -   Kroeker
 
+[givaro interface](givaro_interface "wikilink")
+-----------------------------------------------
+
+-   Stillman
+-   Kroeker
+
 [Monomial Algebras](/wiki/Monomial_Algebras "wikilink")
 -------------------------------------------------
 

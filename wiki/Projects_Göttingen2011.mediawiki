@@ -59,6 +59,10 @@
 *Stillman
 *Kroeker
 
+==[[givaro interface]]==
+*Stillman
+*Kroeker
+
 ==[[Monomial Algebras]]==
 *Eisenbud
 *Boehm
