@@ -4,7 +4,68 @@ permalink: wiki/Projects_IMA2011/
 layout: wiki
 ---
 
-under construction.
+[Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
+-------------------------------------------------------
+
+-   Gross
+-   Karwa
+-   Sullivant
+
+[Biology](/wiki/Biology "wikilink")
+-----------------------------
+
+-   Hinkelmann
+-   Murrugarra
+-   Velasquez
+
+[Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
+---------------------------------------------
+
+-   Erman
+-   Stamate
+
+[Intersection Theory](/wiki/Intersection_Theory "wikilink")
+-----------------------------------------------------
+
+-   Jost
+-   Taipale
+
+[Numerical Algebraic Geometry](/wiki/Numerical_Algebraic_Geometry "wikilink")
+-----------------------------------------------------------------------
+
+-   Bates
+-   del Campo
+-   Gross
+-   Krone
+-   Verschelde
+
+[Posets](/wiki/Posets "wikilink")
+---------------------------
+
+-   Whieldon
+
+[Representation theory](/wiki/Representation_theory "wikilink")
+---------------------------------------------------------
+
+-   Raicu
+
+[Singularities](/wiki/Singularities "wikilink")
+-----------------------------------------
+
+-   Teitler
+
+[Tropical Geometry, Polytopes](/wiki/Tropical_Geometry,_Polytopes "wikilink")
+-----------------------------------------------------------------------
+
+-   Cook II
+-   Jensen
+-   Yu
+
+[Quillen-Suslin?](/wiki/Quillen-Suslin? "wikilink")
+---------------------------------------------
+
+-   Barwick
+-   Snapp
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
