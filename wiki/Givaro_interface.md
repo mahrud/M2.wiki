@@ -24,9 +24,14 @@ get Cardinality :
 
 get Generator:
 
-`wrong way (does not work as expected) :`  
-`gen = gfqField.generator();`  
-`correct way:`  
+------------------------------------------------------------------------
+
+wrong way (does not work as expected) :
+
+`gen = gfqField.generator();`
+
+correct way:
+
 `GFqDom`<long>`::Element  gen;`  
 `gfqField.generator(gen);`
 
