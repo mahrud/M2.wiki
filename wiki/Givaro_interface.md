@@ -22,7 +22,7 @@ get Cardinality :
 
 `gfqField.cardinality();`
 
-get Generator:
+**get Generator:**
 
 ------------------------------------------------------------------------
 
