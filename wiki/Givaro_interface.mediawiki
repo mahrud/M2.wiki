@@ -12,10 +12,10 @@ Givaro example:
  GFqDom<long> gfqField( 11, 2, irreducible_11_2);
 
  
-get Characteristic:
+'''get Characteristic:'''
    gfqField.characteristic();
 
-get Cardinality :
+'''get Cardinality :'''
  gfqField.cardinality();
 
 
@@ -28,6 +28,6 @@ correct way:
  gfqField.generator(gen);
 
 
-get Mod Polynomial representation	
+'''get mod polynomial representation	'''
  gfqField.irreducible()
 the mod polynomial is coded in a 'long int' (depends on GfqDom template parameter) as  a + b*char + c*char^2 + ....

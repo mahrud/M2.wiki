@@ -16,11 +16,11 @@ Givaro example:
   
 `GFqDom`<long>` gfqField( 11, 2, irreducible_11_2);`
 
-get Characteristic:
+**get Characteristic:**
 
 `  gfqField.characteristic();`
 
-get Cardinality :
+**get Cardinality :**
 
 `gfqField.cardinality();`
 
@@ -37,7 +37,7 @@ correct way:
 `GFqDom`<long>`::Element  gen;`  
 `gfqField.generator(gen);`
 
-get Mod Polynomial representation
+'''get mod polynomial representation '''
 
 `gfqField.irreducible()`
 
