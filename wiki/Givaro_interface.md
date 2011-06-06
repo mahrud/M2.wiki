@@ -45,9 +45,11 @@ the mod polynomial is coded in a 'long int' (depends on GfqDom template
 parameter) : if the polynomial is = 'a + b\*x + c\*x^2 ' then the
 representation is a + b\*char + c\*char^2 + ....
 
-**construct a field element** It seems that in this field object
-(GFqDom<long>) elements are represented via the generator exponent.
-therefore one would construct an element as follows:
+**construct a field element**
+
+It seems that in this field object (GFqDom<long>) elements are
+represented via the generator exponent. therefore one would construct an
+element as follows:
 
 `el = GFqDom`<long>`::Element(generatorExponent);`
 
