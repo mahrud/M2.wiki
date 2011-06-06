@@ -46,7 +46,8 @@ parameter) : if the polynomial is = 'a + b\*x + c\*x^2 ' then the
 representation is a + b\*char + c\*char^2 + ....
 
 It seems that in this field Objects (GFqDom<long>) elements are
-represented via the generator exponent. And the convert()-Function
-converts back the element (generator exponent) to a polynomial
-representation. (if the polynomial is 'a+b\*x+c\*x^2+...' then the
-representation is a + b\*char + c\*char^2 +...)
+represented via the generator exponent.  
+And the convert()-Function converts the element (generator exponent)
+back to a polynomial representation: if the polynomial is
+'a+b\*x+c\*x^2+...' then the representation is a + b\*char + c\*char^2
++...)
