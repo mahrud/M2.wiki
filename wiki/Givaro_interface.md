@@ -24,7 +24,7 @@ Givaro GFqDom\<\> example:
 
 `gfqField.cardinality();`
 
-**get generator:**
+**get multiplicative group generator:**
 
 ------------------------------------------------------------------------
 

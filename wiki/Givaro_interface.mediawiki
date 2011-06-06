@@ -19,7 +19,7 @@ Givaro GFqDom<> example:
  gfqField.cardinality();
 
 
-'''get generator:'''
+'''get multiplicative group generator:'''
 ----
 wrong way (does not work as expected) :
  GFqDom<long>::Element   gen = gfqField.generator();
