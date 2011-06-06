@@ -45,7 +45,10 @@ The''' convert()'''-Function converts the element (generator exponent) back to a
 
 
 '''additive neutral element'''
+
 gfqField.zero
 
+
 '''multiplicative neutral element'''
+
 gfqField.one

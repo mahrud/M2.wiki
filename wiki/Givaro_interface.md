@@ -61,6 +61,10 @@ back to a polynomial representation: if the polynomial is
 'a+b\*x+c\*x^2+...' then the polynomial representation is a + b\*char +
 c\*char^2 +...)
 
-**additive neutral element** gfqField.zero
+**additive neutral element**
 
-**multiplicative neutral element** gfqField.one
+gfqField.zero
+
+**multiplicative neutral element**
+
+gfqField.one
