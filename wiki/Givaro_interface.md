@@ -28,7 +28,7 @@ get Cardinality :
 
 wrong way (does not work as expected) :
 
-`gen = gfqField.generator();`
+`GFqDom`<long>`::Element   gen = gfqField.generator();`
 
 correct way:
 
