@@ -53,7 +53,8 @@ element as follows:
 
 `el = GFqDom`<long>`::Element(generatorExponent);`
 
-`i didn't figure out  what GFqDom`<long>`::init(elOut,input) exactly does , but 'init()' does not work as i would expect.`
+I didn't figure out what GFqDom<long>::init(elOut,input) exactly does ,
+but 'init()' does not work as i would expect.
 
 The*' convert()*'-Function converts the element (generator exponent)
 back to a polynomial representation: if the polynomial is
