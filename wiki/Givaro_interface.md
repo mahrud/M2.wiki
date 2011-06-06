@@ -4,7 +4,7 @@ permalink: wiki/Givaro_interface/
 layout: wiki
 ---
 
-Givaro example:
+Givaro GFqDom\<\> example:
 
 `GFqDom`<long>`::Residu_t prime,exponent;`  
   

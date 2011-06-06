@@ -1,4 +1,4 @@
-Givaro example:
+Givaro GFqDom<> example:
 
 
  GFqDom<long>::Residu_t prime,exponent;
