@@ -42,4 +42,11 @@ correct way:
 `gfqField.irreducible()`
 
 the mod polynomial is coded in a 'long int' (depends on GfqDom template
-parameter) as a + b\*char + c\*char^2 + ....
+parameter) : if the polynomial is = 'a + b\*x + c\*x^2 ' then the
+representation is a + b\*char + c\*char^2 + ....
+
+It seems that in this field Objects (GFqDom<long>) elements are
+represented via the generator exponent. And the convert()-Function
+converts back the element (generator exponent) to a polynomial
+representation. (if the polynomial is 'a+b\*x+c\*x^2+...' then the
+representation is a + b\*char + c\*char^2 +...)
