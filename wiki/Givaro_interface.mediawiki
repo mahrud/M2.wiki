@@ -16,6 +16,7 @@ get Characteristic:
 get Cardinality :
  gfqField.cardinality();
 
+
 '''get Generator:'''
 ----
 wrong way (does not work as expected) :
