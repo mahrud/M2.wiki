@@ -16,15 +16,15 @@ Givaro GFqDom\<\> example:
   
 `GFqDom`<long>` gfqField( 11, 2, irreducible_11_2);`
 
-**get Characteristic:**
+**get characteristic:**
 
 `  gfqField.characteristic();`
 
-**get Cardinality :**
+**get cardinality :**
 
 `gfqField.cardinality();`
 
-**get Generator:**
+**get generator:**
 
 ------------------------------------------------------------------------
 
