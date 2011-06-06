@@ -39,4 +39,5 @@ get Mod Polynomial representation
 
 `gfqField.irreducible()`
 
-the mod polynomial is coded in a long int as a+b\*char+c\*char^2 + ....
+the mod polynomial is coded in a 'long int' (depends on GfqDom template
+parameter) as a + b\*char + c\*char^2 + ....
