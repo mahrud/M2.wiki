@@ -24,7 +24,11 @@ get Cardinality :
 
 get Generator:
 
-`gfqField.generator();`
+`wrong way (does not work as expected) :`  
+`gen = gfqField.generator();`  
+`correct way:`  
+`GFqDom`<long>`::Element  gen;`  
+`gfqField.generator(gen);`
 
 get Mod Polynomial representation
 
