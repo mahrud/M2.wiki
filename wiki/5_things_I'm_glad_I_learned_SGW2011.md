@@ -4,8 +4,8 @@ permalink: wiki/5_things_I'm_glad_I_learned_SGW2011/
 layout: wiki
 ---
 
-[Return to the Main SGW2011
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=SGW2011_-_Main_Page)
+<b> Please find your name and write, like an answer to a FAQ, 5 things
+you can't believe you did not know about M2. </b>
 
 Courtney Gibbons
 ----------------
