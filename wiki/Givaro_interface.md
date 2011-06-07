@@ -7,10 +7,9 @@ layout: wiki
 Givaro GFqDom\<\> example:  
 (usage is only possible if
 
-`NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `  
-`is 0`
+`NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `
 
-)
+is 0 )
 
 `GFqDom`<long>`::Residu_t prime,exponent;`  
   
