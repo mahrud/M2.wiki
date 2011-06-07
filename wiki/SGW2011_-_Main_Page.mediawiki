@@ -18,6 +18,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons]
 * [mailto:kahle@mis.mpg.de Thomas Kahle]
+* [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
 * [http://www.math.ku.edu/~bstone/ Branden Stone]
 * [http://www.reed.edu/~iswanson/ Irena Swanson]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]

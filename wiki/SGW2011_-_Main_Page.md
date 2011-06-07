@@ -42,6 +42,8 @@ communicate with each other through this page and this larger project.
     University
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/)
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
+-   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
+    Kentucky
 -   [Branden Stone](http://www.math.ku.edu/~bstone/)
 -   [Irena Swanson](http://www.reed.edu/~iswanson/)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
