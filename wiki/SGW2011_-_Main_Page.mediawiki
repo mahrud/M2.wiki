@@ -14,4 +14,5 @@ You may find a bug while at the workshop.  Share that with us here.
 Please include either a mailto or a link to a web page to help us communicate with each other through this page and this larger project. 
 
 * [mailto:kahle@mis.mpg.de Thomas Kahle]
+* [http://www.math.ku.edu/~bstone/ Branden Stone]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
