@@ -9,7 +9,7 @@ Givaro GFqDom\<\> example:
 
 `NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `
 
-is 0 )
+is zero )
 
 `GFqDom`<long>`::Residu_t prime,exponent;`  
   
