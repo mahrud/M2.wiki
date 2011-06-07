@@ -7,7 +7,9 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [[MSRI2010 - Main Page]], MSRI workshop, January 8-12, 2010.
 * [[CC2010 -Main Page]], Colorado College workshop, August 8-12, 2010.
 * [[Göttingen2011 - Main Page]], Göttingen workshop, February 28 - March 4, 2011.
+* [[SGW2011 - Main Page]], MSRI Summer Graduate Workshop, June 6-17, 2011.
 * [[IMA2011 - Main Page]], IMA workshop, July 24-29, 2011.
+
 
 == [[Projects]] ==
 

@@ -24,6 +24,8 @@ Workshops
     workshop, August 8-12, 2010.
 -   [Göttingen2011 - Main Page](/wiki/Göttingen2011_-_Main_Page "wikilink"),
     Göttingen workshop, February 28 - March 4, 2011.
+-   [SGW2011 - Main Page](/wiki/SGW2011_-_Main_Page "wikilink"), MSRI Summer
+    Graduate Workshop, June 6-17, 2011.
 -   [IMA2011 - Main Page](/wiki/IMA2011_-_Main_Page "wikilink"), IMA workshop,
     July 24-29, 2011.
 
