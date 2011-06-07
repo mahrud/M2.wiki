@@ -35,6 +35,7 @@ The participants
 Please include either a mailto or a link to a web page to help us
 communicate with each other through this page and this larger project.
 
+-   [Christine Berkesch](http://www.math.su.se/~cberkesc/)
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Branden Stone](http://www.math.ku.edu/~bstone/)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
