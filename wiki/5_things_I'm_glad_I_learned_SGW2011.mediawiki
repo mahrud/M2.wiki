@@ -1,6 +1,31 @@
 
-
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=SGW2011_-_Main_Page  Return to the Main SGW2011 page]
+
+== Courtney Gibbons ==
+
+I wish I had known about the command '''prune''' earlier in my M2 career. Consider a module generated as the cokernel of a random map as below:
+
+                            R = ZZ/101[x,y];
+                            S = R/ideal(x^2);
+                            M = coker random(S^1,S^{5:-3})
+                            prune M
+                            betti res (M, LengthLimit => 5)
+                            betti res (prune M, LengthLimit => 5)
+
+The output shows that the cokernel of the random map isn't minimally presented by default:
+
+                            i3 : M = coker random(S^1,S^{5:-3})
+                            o3 = cokernel | -11xy2-5y3 -33xy2-19y3 32xy2-25y3 26xy2-y3 -32xy2+46y3 |
+                                                        1
+                            o3 : S-module, quotient of S
+                            i4 : prune M
+                            o4 = cokernel | y3 xy2 |
+                                                        1
+                            o4 : S-module, quotient of S
+
+
+At this workshop, I learned two very useful commands: '''apply''' and '''peek'''.  With respect to '''apply''', I may never write a '''for''' loop again.  And with '''peek''', I will always be able to figure out the keys of a hash table!
+
 
 == Branden Stone ==
 *How to comment out a block of code:  {* comments here *}
