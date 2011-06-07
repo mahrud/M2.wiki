@@ -37,6 +37,7 @@ communicate with each other through this page and this larger project.
 
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
+-   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/)
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Branden Stone](http://www.math.ku.edu/~bstone/)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
