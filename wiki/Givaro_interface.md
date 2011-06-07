@@ -5,11 +5,12 @@ layout: wiki
 ---
 
 Givaro GFqDom\<\> example:  
-(usage is only possible if
+(usage is possible if
 
 `NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `
 
-is zero )
+is zero, otherwise Extension\<\> field has to be used, which has a
+slightly different interface )
 
 `GFqDom`<long>`::Residu_t prime,exponent;`  
   
