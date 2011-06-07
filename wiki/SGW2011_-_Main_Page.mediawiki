@@ -1,0 +1,17 @@
+This page is dedicated to the Macaulay2 workshop at Gottingen, February 28 - March 4, 2011.
+Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
+
+==[[Daily Schedule Göttingen2011]]==
+
+== [[Projects Göttingen2011]] ==
+
+== [[How-To Göttingen2011]] ==
+
+== [[Bugs Göttingen2011]] ==
+
+== [[Things I wish Macaulay2 could do]] ==
+
+== [[Future of M2 / Infrastructure Göttingen2011]] ==
+
+== [[5 things I wish I knew Göttingen2011]] ==
+Please add to this page, under your name, 5 things you can't believe you did not already know about M2 and wish you had.  If someone else "takes yours" mention this as it will let us know that one is extra useful.
