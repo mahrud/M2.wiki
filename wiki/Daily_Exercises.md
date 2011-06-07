@@ -6,3 +6,5 @@ layout: wiki
 
 Tuesday
 -------
+
+-   \[Problems\_Tuesday.pdf Tuesday Exercises\]
