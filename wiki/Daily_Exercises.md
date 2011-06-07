@@ -7,4 +7,5 @@ layout: wiki
 Tuesday
 -------
 
--   \[Problems\_Tuesday.pdf Tuesday Exercises\]
+-   [Tuesday
+    Exercises](http://www.reed.edu/~iswanson/Problems_Tuesday.pdf)
