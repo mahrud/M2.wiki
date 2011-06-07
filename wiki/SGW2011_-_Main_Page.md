@@ -44,8 +44,9 @@ communicate with each other through this page and this larger project.
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
     Kentucky
--   [Branden Stone](http://www.math.ku.edu/~bstone/)
--   [Irena Swanson](http://www.reed.edu/~iswanson/)
+-   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
+    Kansas
+-   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
     Tulane University
