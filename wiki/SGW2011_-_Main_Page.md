@@ -28,3 +28,12 @@ it, or consider it for future development.
 ---------------------------------------
 
 You may find a bug while at the workshop. Share that with us here.
+
+The participants
+----------------
+
+Please include either a mailto or a link to a web page to help us
+communicate with each other through this page and this larger project.
+
+-   [Thomas Kahle](mailto:kahle@mis.mpg.de)
+-   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
