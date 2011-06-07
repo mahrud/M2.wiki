@@ -4,8 +4,8 @@ permalink: wiki/SGW2011_-_Main_Page/
 layout: wiki
 ---
 
-This page is dedicated to the Macaulay2 workshop at Gottingen, February
-28 - March 4, 2011. Add useful information here ([create your
+This page is dedicated to the Macaulay2 workshop at MSRI, June 6 - June
+17, 2011. Add useful information here ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
