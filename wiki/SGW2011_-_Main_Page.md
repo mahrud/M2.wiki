@@ -9,27 +9,22 @@ This page is dedicated to the Macaulay2 workshop at Gottingen, February
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
-[Daily Schedule Göttingen2011](/wiki/Daily_Schedule_Göttingen2011 "wikilink")
------------------------------------------------------------------------
+[5 things I'm glad I learned SGW2011](5_things_I'm_glad_I_learned_SGW2011 "wikilink")
+-------------------------------------------------------------------------------------
 
-[Projects Göttingen2011](/wiki/Projects_Göttingen2011 "wikilink")
------------------------------------------------------------
+On this page place ideas/information you found particularly helpful.
+This helps us know what to share next time and is a good resource for
+those learning the program who could not join us for this workshop.
 
-[How-To Göttingen2011](/wiki/How-To_Göttingen2011 "wikilink")
--------------------------------------------------------
+[Things I wish Macaulay2 could do SGW2011](/wiki/Things_I_wish_Macaulay2_could_do_SGW2011 "wikilink")
+-----------------------------------------------------------------------------------------------
 
-[Bugs Göttingen2011](/wiki/Bugs_Göttingen2011 "wikilink")
----------------------------------------------------
+You may find that there are thing you wish Macaulay2 could do that it
+can't yet, or you don't know about yet, or can't figure out. This is a
+good place to share that and we'll try to either let you know how to do
+it, or consider it for future development.
 
-[Things I wish Macaulay2 could do](/wiki/Things_I_wish_Macaulay2_could_do "wikilink")
--------------------------------------------------------------------------------
+[Bugs SGW2011](/wiki/Bugs_SGW2011 "wikilink")
+---------------------------------------
 
-[Future of M2 / Infrastructure Göttingen2011](/wiki/Future_of_M2_/_Infrastructure_Göttingen2011 "wikilink")
------------------------------------------------------------------------------------------------------
-
-[5 things I wish I knew Göttingen2011](5_things_I_wish_I_knew_Göttingen2011 "wikilink")
----------------------------------------------------------------------------------------
-
-Please add to this page, under your name, 5 things you can't believe you
-did not already know about M2 and wish you had. If someone else "takes
-yours" mention this as it will let us know that one is extra useful.
+You may find a bug while at the workshop. Share that with us here.
