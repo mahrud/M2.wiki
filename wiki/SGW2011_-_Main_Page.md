@@ -40,4 +40,5 @@ communicate with each other through this page and this larger project.
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/)
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Branden Stone](http://www.math.ku.edu/~bstone/)
+-   [Irena Swanson](http://www.reed.edu/~iswanson/)
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)

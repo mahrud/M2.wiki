@@ -17,4 +17,5 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons]
 * [mailto:kahle@mis.mpg.de Thomas Kahle]
 * [http://www.math.ku.edu/~bstone/ Branden Stone]
+* [http://www.reed.edu/~iswanson/ Irena Swanson]
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
