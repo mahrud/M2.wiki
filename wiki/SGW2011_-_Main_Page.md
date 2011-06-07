@@ -9,6 +9,9 @@ This page is dedicated to the Macaulay2 workshop at MSRI, June 6 - June
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
+[Daily Exercises](/wiki/Daily_Exercises "wikilink")
+---------------------------------------------
+
 [5 things I'm glad I learned SGW2011](5_things_I'm_glad_I_learned_SGW2011 "wikilink")
 -------------------------------------------------------------------------------------
 

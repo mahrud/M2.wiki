@@ -1,6 +1,8 @@
 This page is dedicated to the Macaulay2 workshop at MSRI, June 6 - June 17, 2011.
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
 
+== [[Daily Exercises]] ==
+
 == [[5 things I'm glad I learned SGW2011]] ==
 On this page place ideas/information you found particularly helpful.  This helps us know what to share next time and is a good resource for those learning the program who could not join us for this workshop.  
 
