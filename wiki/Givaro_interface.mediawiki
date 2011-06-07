@@ -1,4 +1,4 @@
-Givaro GFqDom<> example:
+Givaro GFqDom<> example:<br>
 (usage is only possible if 
  NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) 
  is 0

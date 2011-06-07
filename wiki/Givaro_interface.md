@@ -4,7 +4,8 @@ permalink: wiki/Givaro_interface/
 layout: wiki
 ---
 
-Givaro GFqDom\<\> example: (usage is only possible if
+Givaro GFqDom\<\> example:  
+(usage is only possible if
 
 `NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `  
 `is 0`
