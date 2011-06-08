@@ -13,6 +13,24 @@ you did not know about M2. </b>
 Courtney Gibbons
 ----------------
 
+Brandon Stone shared a neat trick with me this time! Let's say you want
+a function to tell the user something about the input. You can do this
+in one line using C syntax (**\<\<**). For example, given the function f
+as below,
+
+`                           f = t -> (`  
+`                           if even t == true then   (<< "Your number " << t << " is even." << endl)`  
+`                           else (<< "Your number " << t << "i s odd." << endl)`  
+`                           )`
+
+evaluating f(6) and f(19) yields
+
+`                           i10 : f(6)`  
+`                           Your number 6 is even.`  
+`                           `  
+`                           i11 : f(19)`  
+`                           Your number 19 is odd.`
+
 I wish I had known about the command **prune** earlier in my M2 career.
 Consider a module generated as the cokernel of a random map as below:
 
@@ -35,10 +53,10 @@ presented by default:
 `                                                       1`  
 `                           o4 : S-module, quotient of S`
 
-At this workshop, I learned two very useful commands: **apply** and
-**peek**. With respect to **apply**, I may never write a **for** loop
-again. And with **peek**, I will always be able to figure out the keys
-of a hash table!
+At an earlier workshop, I learned two very useful commands: **apply**
+and **peek**. With respect to **apply**, I may never write a **for**
+loop again. And with **peek**, I will always be able to figure out the
+keys of a hash table!
 
 Branden Stone
 -------------
