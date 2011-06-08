@@ -1,7 +1,7 @@
 This page is dedicated to the Macaulay2 workshop at MSRI, June 6 - June 17, 2011.
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
 
-== Group Project Selections == 
+== [[Group Projects]] == 
 
 [https://spreadsheets.google.com/spreadsheet/viewform?formkey=dFNLZEFaend6TjFkR0l5Z1I2eTBHSnc6MQ  Group Project Form]
 
