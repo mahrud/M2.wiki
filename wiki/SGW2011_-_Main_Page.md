@@ -9,6 +9,12 @@ This page is dedicated to the Macaulay2 workshop at MSRI, June 6 - June
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
+Group Project Selections
+------------------------
+
+[Group Project
+Form](https://spreadsheets.google.com/spreadsheet/viewform?formkey=dFNLZEFaend6TjFkR0l5Z1I2eTBHSnc6MQ)
+
 [Daily Exercises](/wiki/Daily_Exercises "wikilink")
 ---------------------------------------------
 
