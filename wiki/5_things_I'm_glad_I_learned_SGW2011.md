@@ -13,7 +13,7 @@ you did not know about M2. </b>
 Courtney Gibbons
 ----------------
 
-Brandon Stone shared a neat trick with me this time! Let's say you want
+Branden Stone shared a neat trick with me this time! Let's say you want
 a function to tell the user something about the input. You can do this
 in one line using C syntax (**\<\<**). For example, given the function f
 as below,
