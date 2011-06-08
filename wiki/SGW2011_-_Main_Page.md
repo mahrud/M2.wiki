@@ -46,7 +46,8 @@ communicate with each other through this page and this larger project.
 
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
--   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/)
+-   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
+    of Nebraska-Lincoln
 -   [Thomas Kahle](mailto:kahle@mis.mpg.de)
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
     Kentucky
