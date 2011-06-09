@@ -28,7 +28,7 @@ those learning the program who could not join us for this workshop.
 [Things I wish Macaulay2 could do SGW2011](/wiki/Things_I_wish_Macaulay2_could_do_SGW2011 "wikilink")
 -----------------------------------------------------------------------------------------------
 
-You may find that there are thing you wish Macaulay2 could do that it
+You may find that there are things you wish Macaulay2 could do that it
 can't yet, or you don't know about yet, or can't figure out. This is a
 good place to share that and we'll try to either let you know how to do
 it, or consider it for future development.
