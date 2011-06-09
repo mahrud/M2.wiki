@@ -44,6 +44,45 @@ At an earlier workshop, I learned two very useful commands: '''apply''' and '''p
 
 == Branden Stone ==
 
+*To determine if an element f is in an ideal I, use the colon I:f; if you get the unit ideal, you know that f is an element of I
+*If an element f is in an ideal I, you can determine the coefficients of the generators of I needed to write f as a combination of the generators of I; below is an example:
+
+                                            i1 : R = ZZ/101[x,y]
+                                            
+                                            o1 = R
+                                            
+                                            o1 : PolynomialRing
+                                            
+                                            i2 : I = ideal"x+y,xy-y2,x3"
+                                            
+                                                                      2   3
+                                            o2 = ideal (x + y, x*y - y , x )
+                                            
+                                            o2 : Ideal of R
+                                            
+                                            i3 : f = x^3*y+x*y^3
+                                            
+                                                  3       3
+                                            o3 = x y + x*y
+                                            
+                                            o3 : R
+                                            
+                                            i4 : I:f
+                                            
+                                            o4 = ideal 1
+                                            
+                                            o4 : Ideal of R
+                                            
+                                            i5 : f//gens I
+                                            
+                                            o5 = {1} | x2y-xy2+y3 |
+                                                 {2} | y2         |
+                                                 {3} | 0          |
+                                            
+                                                         3       1
+                                            o5 : Matrix R  <--- R  
+
+ 
 *To get the elements from a matrix M, use: flatten entries M
 *How to comment out a block of code:  {* comments here *}
 *Debugging: For example, in emacs, when an error occurs you can goto the error message and hit return to go to the error in your code.
