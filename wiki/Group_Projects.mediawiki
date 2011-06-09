@@ -3,35 +3,41 @@ John Ash<br>
 Thanh Vu<br>
 Juliane Capaverde Clemson<br>
 Yang Zheng UNL<br>
+<br>
 
-2
+2<br>
 Abbey Bourdon<br>
 Cristobal Vidales Lemus Boston U<br>
 Sara Malec GSU<br>
 Lan Nguyen Purdue<br>
 
+<br>
 6<br>
 Ruth Davidson NCSU<br>
 Andrew Critch UCB<br>
 Laura Silverstein SDSU<br>
 
+<br>
 7<br>
 Sepideh Shafiei NEU<br>
 Brian Johnson UNL<br>
 Mathew Titus OSU<br>
 
+<br>
 9<br>
 Julia Przybyla CMU<br>
 Kristine Jones Cornell<br>
 Augustine Okeefe Tulane<br>
 Federico Galletto NEU<br>
 
+<br>
 10.1<br>
 Sumi Seo UMiss<br>
 Vitaly Lorman JHU<br>
 Vinay Kalyankar UAF<br>
 Matthew Stamps UCD<br>
 
+<br>
 10.2<br>
 Ela Celikbas UNL<br>
 Danika Lindsay CSU<br>
@@ -39,18 +45,21 @@ Soumya Sanyal UMiss<br>
 Stephen Sturgeon UK<br>
 Kaixian Yu MTU<br>
 
+<br>
 10.3<br>
 Andrea Heald UV<br>
 Aline Hosry UMiss<br>
 Dennis Moore UK<br>
 Jose Rodriguez UCB<br>
 
+<br>
 11<br>
 Sean Clark UV<br>
 Josh Schwartz UV<br>
 Radoslav Zlatev Cornell<br>
 Anton Preslicka GSU<br>
 
+<br>
 12<br>
 Courtney Gibbons UNL<br>
 Branden Stone UK<br>
@@ -58,6 +67,7 @@ Sarah Mayes UMich<br>
 Jack Kenneth Jeffries UU<br>
 Bryan White UNM<br>
 
+<br>
 13<br>
 Franklin Pacheco UToronto<br>
 Jinhgao Li BinghamtonU<br>
