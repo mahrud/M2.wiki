@@ -46,6 +46,8 @@ communicate with each other through this page and this larger project.
 
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
+-   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
+    Nebraska-Lincoln
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
     of Nebraska-Lincoln
 -   [Thomas Kahle](http://www.thomas-kahle.de)
@@ -53,12 +55,12 @@ communicate with each other through this page and this larger project.
     Arkansas
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
     Kentucky
+-   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
+    Tulane University
 -   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
     of Missouri-Columbia
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
--   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
-    Tulane University
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
