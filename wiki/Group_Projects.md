@@ -59,7 +59,7 @@ Anton Preslicka GSU
   
 12  
 Courtney Gibbons UNL  
-Branden Stone UK  
+Branden Stone KU  
 Sarah Mayes UMich  
 Jack Kenneth Jeffries UU  
 Bryan White UNM  
