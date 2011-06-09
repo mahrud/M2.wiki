@@ -49,4 +49,5 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:s-zyang8@math.unl.edu Zheng Yang], University of Nebraska-Lincoln
 * [mailto:aline.hosry@mail.mizzou.edu Aline Hosry], University of Missouri-Columbia
 * [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
+* [mailto:gunturkun@ms.uky.edu Sema Gunturkun], University of Kentucky
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]
