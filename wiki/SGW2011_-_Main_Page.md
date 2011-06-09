@@ -72,6 +72,8 @@ communicate with each other through this page and this larger project.
     of Missouri-Columbia
 -   [Sepideh Shafiei](mailto:sepideh.shafiee@gmail.com), Northeastern
     University
+-   [Laura Silverstein](mailto:lnsilverstein@gmail.com), San Diego State
+    University
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
