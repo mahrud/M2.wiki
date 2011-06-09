@@ -1,4 +1,4 @@
-==[[Algebraic Statistics (IMA2011]]==
+==[[Algebraic Statistics (IMA2011)]]==
 *Gross
 *Karwa
 *Sullivant

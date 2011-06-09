@@ -4,8 +4,8 @@ permalink: wiki/Projects_IMA2011/
 layout: wiki
 ---
 
-[Algebraic Statistics (IMA2011](/wiki/Algebraic_Statistics_(IMA2011 "wikilink")
--------------------------------------------------------------------------
+[Algebraic Statistics (IMA2011)](/wiki/Algebraic_Statistics_(IMA2011) "wikilink")
+---------------------------------------------------------------------------
 
 -   Gross
 -   Karwa
