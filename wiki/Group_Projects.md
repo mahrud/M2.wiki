@@ -6,36 +6,36 @@ layout: wiki
 
 1  
 John Ash  
-Thanh Vu  
 Juliane Capaverde Clemson  
+Thanh Vu  
 Yang Zheng UNL  
   
 2  
-Abbey Bourdon  
-Cristobal Vidales Lemus Boston U  
+Abbey Bourdon Wesleyan  
 Sara Malec GSU  
 Lan Nguyen Purdue  
+Cristobal Vidales Lemus Boston U  
   
 6  
-Ruth Davidson NCSU  
 Andrew Critch UCB  
+Ruth Davidson NCSU  
 Laura Silverstein SDSU  
   
 7  
-Sepideh Shafiei NEU  
 Brian Johnson UNL  
+Sepideh Shafiei NEU  
 Mathew Titus OSU  
   
 9  
-Julia Przybyla CMU  
-Kristine Jones Cornell  
-Augustine Okeefe Tulane  
 Federico Galetto NEU  
+Kristine Jones Cornell  
+Augustine O'Keefe Tulane  
+Julia Przybyla CMU  
   
 10.1  
-Sumi Seo UMiss  
-Vitaly Lorman JHU  
 Vinay Kalyankar UAF  
+Vitaly Lorman JHU  
+Sumi Seo UMiss  
 Matthew Stamps UCD  
   
 10.2  
@@ -44,7 +44,7 @@ Danika Lindsay CSU
 Soumya Sanyal UMiss  
 Stephen Sturgeon UK  
 Kaixian Yu MTU  
-  
+
 10.3  
 Andrea Heald UV  
 Aline Hosry UMiss  
@@ -53,19 +53,19 @@ Jose Rodriguez UCB
   
 11  
 Sean Clark UV  
+Anton Preslicka GSU  
 Josh Schwartz UV  
 Radoslav Zlatev Cornell  
-Anton Preslicka GSU  
   
 12  
 Courtney Gibbons UNL  
-Branden Stone KU  
-Sarah Mayes UMich  
 Jack Kenneth Jeffries UU  
+Sarah Mayes UMich  
+Branden Stone UK  
 Bryan White UNM  
   
 13  
-Franklin Pacheco UToronto  
-Jinhgao Li BinghamtonU  
 Amanda Croll UNL  
 Sema Gunturken UK  
+Jinhgao Li BinghamtonU  
+Franklin Pacheco UToronto  
