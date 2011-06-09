@@ -14,7 +14,7 @@ Yang Zheng UNL
 Abbey Bourdon Wesleyan  
 Sara Malec GSU  
 Lan Nguyen Purdue  
-Cristobal Vidales Lemus Boston U  
+Cristobal Lemus Brandeis U  
   
 6  
 Andrew Critch UCB  
