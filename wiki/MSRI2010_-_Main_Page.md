@@ -73,6 +73,7 @@ Hikes
 The participants
 ----------------
 
+-   [Julia Przybyla](mailto:przyb1je@cmich.edu)
 -   [Elizabeth Arnold](http://www.math.jmu.edu/~arnoldea)
 -   [Hirotachi Abo](http://www.webpages.uidaho.edu/~abo/)
 -   [David Berlekamp](mailto:daffyd@math.berkeley.edu)
