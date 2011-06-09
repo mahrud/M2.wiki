@@ -34,5 +34,6 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
+* [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
 
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]
