@@ -30,7 +30,7 @@ Mathew Titus OSU
 Julia Przybyla CMU  
 Kristine Jones Cornell  
 Augustine Okeefe Tulane  
-Federico Galletto NEU  
+Federico Galetto NEU  
   
 10.1  
 Sumi Seo UMiss  
