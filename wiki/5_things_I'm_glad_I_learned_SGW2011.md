@@ -78,8 +78,11 @@ Branden Stone
 `                                                                     2   3`  
 `                                           o2 = ideal (x + y, x*y - y , x )`  
 `                                           `  
-`                                           o2 : Ideal of R`  
-`                                           `  
+`                                           o2 : Ideal of R`
+
+Now consider the element f below; if we colon it in to I, we get the
+unit ideal. This tells us that f is an element of I.
+
 `                                           i3 : f = x^3*y+x*y^3`  
 `                                           `  
 `                                                 3       3`  
