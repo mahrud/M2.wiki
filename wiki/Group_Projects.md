@@ -4,7 +4,8 @@ permalink: wiki/Group_Projects/
 layout: wiki
 ---
 
-1 John Ash Thanh Vu Juliane Capaverde Clemson Yang Zheng UNL
+1  
+John Ash Thanh Vu Juliane Capaverde Clemson Yang Zheng UNL
 
 2 Abbey Bourdon Cristobal Vidales Lemus Boston U Sara Malec GSU Lan
 Nguyen Purdue
