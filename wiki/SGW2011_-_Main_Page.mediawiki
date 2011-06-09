@@ -21,7 +21,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
-* [mailto:kahle@mis.mpg.de Thomas Kahle]
+* [http://www.thomas-kahle.de Thomas Kahle]
 * [mailto:vinay.kalyankar@gmail.com Vinay Kalyankar], University of Arkansas
 * [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas

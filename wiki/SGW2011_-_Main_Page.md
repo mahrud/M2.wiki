@@ -48,7 +48,7 @@ communicate with each other through this page and this larger project.
     University
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
     of Nebraska-Lincoln
--   [Thomas Kahle](mailto:kahle@mis.mpg.de)
+-   [Thomas Kahle](http://www.thomas-kahle.de)
 -   [Vinay Kalyankar](mailto:vinay.kalyankar@gmail.com), University of
     Arkansas
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
