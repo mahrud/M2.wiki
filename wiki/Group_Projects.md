@@ -61,7 +61,7 @@ Radoslav Zlatev Cornell
 Courtney Gibbons UNL  
 Jack Kenneth Jeffries UU  
 Sarah Mayes UMich  
-Branden Stone UK  
+Branden Stone KU  
 Bryan White UNM  
   
 13  
