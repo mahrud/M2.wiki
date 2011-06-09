@@ -35,6 +35,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
 * [http://dauns.math.tulane.edu/~aokeefe/ Augustine (Tina) O'Keefe] Tulane University
 * [http://web.missouri.edu/sds2p8/ Soumya Deepta Sanyal] University of Missouri-Columbia
+* [mailto:jrs4vf@virginia.edu Joshua Schwartz] University of Virginia
 * [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
 * [mailto:lnsilverstein@gmail.com Laura Silverstein], San Diego State University
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas

@@ -70,6 +70,7 @@ communicate with each other through this page and this larger project.
     Tulane University
 -   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
     of Missouri-Columbia
+-   [Joshua Schwartz](mailto:jrs4vf@virginia.edu) University of Virginia
 -   [Sepideh Shafiei](mailto:sepideh.shafiee@gmail.com), Northeastern
     University
 -   [Laura Silverstein](mailto:lnsilverstein@gmail.com), San Diego State
