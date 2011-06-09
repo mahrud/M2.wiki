@@ -29,3 +29,4 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [http://dauns.math.tulane.edu/~aokeefe/ Augustine (Tina) O'Keefe] Tulane University
 * [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
+* [http://web.missouri.edu/sds2p8/ Soumya Deepta Sanyal] University of Missouri-Columbia
