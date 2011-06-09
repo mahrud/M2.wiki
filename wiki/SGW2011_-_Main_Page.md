@@ -83,6 +83,7 @@ communicate with each other through this page and this larger project.
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
 -   [Franklin](http://www.franklinvp.com), University of Toronto
+-   [1](http://www4.ncsu.edu/~redavids/),North Carolina State University
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
