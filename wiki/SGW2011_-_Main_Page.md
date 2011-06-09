@@ -85,6 +85,8 @@ communicate with each other through this page and this larger project.
 -   [Franklin](http://www.franklinvp.com), University of Toronto
 -   [Ruth Davidson](http://www4.ncsu.edu/~redavids),North Carolina State
     University
+-   [Sumi Seo](mailto:sscz8@mail.missouri.edu), University of
+    Missouri-Columbia
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
