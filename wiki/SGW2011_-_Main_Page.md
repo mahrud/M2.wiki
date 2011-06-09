@@ -55,6 +55,8 @@ communicate with each other through this page and this larger project.
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
     Nebraska-Lincoln
+-   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
+    Michigan
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
     of Nebraska-Lincoln
 -   [Brian Johnson](http://www.math.unl.edu/~s-bjohns67/) University of

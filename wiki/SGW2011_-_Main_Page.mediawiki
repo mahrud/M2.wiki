@@ -26,6 +26,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:sic5ag@virginia.edu Sean Clark], University of Virginia
 * [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
+* [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
 * [mailto:kejones@math.cornell.edu Kristine Jones], Cornell University
