@@ -9,6 +9,9 @@ This page is dedicated to the Macaulay2 workshop at MSRI, June 6 - June
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
+Here is a link to the [workshop
+schedule](http://www.msri.org/web/msri/scientific/workshops/summer-graduate-workshops/show/-/event/Wm551).
+
 [Group Projects](/wiki/Group_Projects "wikilink")
 -------------------------------------------
 
