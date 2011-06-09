@@ -46,5 +46,6 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.franklinvp.com Franklin], University of Toronto
 * [http://www4.ncsu.edu/~redavids Ruth Davidson],North Carolina State University
 * [mailto:sscz8@mail.missouri.edu Sumi Seo], University of Missouri-Columbia
-*[mailto:s-zyang8@math.unl.edu Zheng Yang], University of Nebraska-Lincoln
+* [mailto:s-zyang8@math.unl.edu Zheng Yang], University of Nebraska-Lincoln
+* [mailto:aline.hosry@mail.mizzou.edu Aline Hosry], University of Missouri-Columbia
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]
