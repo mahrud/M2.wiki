@@ -1,65 +1,65 @@
 1<br>
-John Ash
-Thanh Vu
-Juliane Capaverde Clemson
-Yang Zheng UNL
+John Ash<br>
+Thanh Vu<br>
+Juliane Capaverde Clemson<br>
+Yang Zheng UNL<br>
 
 2
-Abbey Bourdon
-Cristobal Vidales Lemus Boston U
-Sara Malec GSU
-Lan Nguyen Purdue
+Abbey Bourdon<br>
+Cristobal Vidales Lemus Boston U<br>
+Sara Malec GSU<br>
+Lan Nguyen Purdue<br>
 
-6
-Ruth Davidson NCSU
-Andrew Critch UCB
-Laura Silverstein SDSU
+6<br>
+Ruth Davidson NCSU<br>
+Andrew Critch UCB<br>
+Laura Silverstein SDSU<br>
 
-7
-Sepideh Shafiei NEU
-Brian Johnson UNL
-Mathew Titus OSU
+7<br>
+Sepideh Shafiei NEU<br>
+Brian Johnson UNL<br>
+Mathew Titus OSU<br>
 
-9
-Julia Przybyla CMU
-Kristine Jones Cornell
-Augustine Okeefe Tulane
-Federico Galletto NEU
+9<br>
+Julia Przybyla CMU<br>
+Kristine Jones Cornell<br>
+Augustine Okeefe Tulane<br>
+Federico Galletto NEU<br>
 
-10.1
-Sumi Seo UMiss
-Vitaly Lorman JHU
-Vinay Kalyankar UAF
-Matthew Stamps UCD
+10.1<br>
+Sumi Seo UMiss<br>
+Vitaly Lorman JHU<br>
+Vinay Kalyankar UAF<br>
+Matthew Stamps UCD<br>
 
-10.2
-Ela Celikbas UNL
-Danika Lindsay CSU
-Soumya Sanyal UMiss
-Stephen Sturgeon UK
-Kaixian Yu MTU
+10.2<br>
+Ela Celikbas UNL<br>
+Danika Lindsay CSU<br>
+Soumya Sanyal UMiss<br>
+Stephen Sturgeon UK<br>
+Kaixian Yu MTU<br>
 
-10.3
-Andrea Heald UV
-Aline Hosry UMiss
-Dennis Moore UK
-Jose Rodriguez UCB
+10.3<br>
+Andrea Heald UV<br>
+Aline Hosry UMiss<br>
+Dennis Moore UK<br>
+Jose Rodriguez UCB<br>
 
-11
-Sean Clark UV
-Josh Schwartz UV
-Radoslav Zlatev Cornell
-Anton Preslicka GSU
+11<br>
+Sean Clark UV<br>
+Josh Schwartz UV<br>
+Radoslav Zlatev Cornell<br>
+Anton Preslicka GSU<br>
 
-12
-Courtney Gibbons UNL
-Branden Stone UK
-Sarah Mayes UMich
-Jack Kenneth Jeffries UU
-Bryan White UNM
+12<br>
+Courtney Gibbons UNL<br>
+Branden Stone UK<br>
+Sarah Mayes UMich<br>
+Jack Kenneth Jeffries UU<br>
+Bryan White UNM<br>
 
-13
-Franklin Pacheco UToronto
-Jinhgao Li BinghamtonU
-Amanda Croll UNL
-Sema Gunturken UK
+13<br>
+Franklin Pacheco UToronto<br>
+Jinhgao Li BinghamtonU<br>
+Amanda Croll UNL<br>
+Sema Gunturken UK<br>
