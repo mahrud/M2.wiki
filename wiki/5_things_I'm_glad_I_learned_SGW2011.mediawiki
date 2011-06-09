@@ -72,6 +72,8 @@ Now consider the element f below; if we colon it in to I, we get the unit ideal.
                                             i4 : I:f
                                             
                                             o4 = ideal 1
+
+Using the // command, we can find the desired coefficients:
                                             
                                             o4 : Ideal of R
                                             
@@ -83,8 +85,10 @@ Now consider the element f below; if we colon it in to I, we get the unit ideal.
                                             
                                                          3       1
                                             o5 : Matrix R  <--- R  
+Thus, we can write our element as follows:
 
- 
+                        f = x^3*y + x*y^3 = (x^2*y - x*y^2 + y^3)*(x+y) + y^2*(x*y-y^2) + 0*x^3 
+                     
 *To get the elements from a matrix M, use: flatten entries M
 *How to comment out a block of code:  {* comments here *}
 *Debugging: For example, in emacs, when an error occurs you can goto the error message and hit return to go to the error in your code.

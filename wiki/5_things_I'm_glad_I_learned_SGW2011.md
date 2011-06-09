@@ -92,8 +92,10 @@ unit ideal. This tells us that f is an element of I.
 `                                           `  
 `                                           i4 : I:f`  
 `                                           `  
-`                                           o4 = ideal 1`  
-`                                           `  
+`                                           o4 = ideal 1`
+
+Using the // command, we can find the desired coefficients:
+
 `                                           o4 : Ideal of R`  
 `                                           `  
 `                                           i5 : f//gens I`  
@@ -104,6 +106,11 @@ unit ideal. This tells us that f is an element of I.
 `                                           `  
 `                                                        3       1`  
 `                                           o5 : Matrix R  <--- R  `
+
+Thus, we can write our element as follows:
+
+`                       f = x^3*y + x*y^3 = (x^2*y - x*y^2 + y^3)*(x+y) + y^2*(x*y-y^2) + 0*x^3 `  
+`                    `
 
 -   To get the elements from a matrix M, use: flatten entries M
 -   How to comment out a block of code: {\* comments here \*}
