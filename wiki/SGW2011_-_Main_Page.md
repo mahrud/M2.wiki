@@ -46,6 +46,7 @@ communicate with each other through this page and this larger project.
 
 -   [Jinghao Li](mailto:jinghao@math.binghamton.edu), SUNY Binghamton
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
+-   [Cristobal Lemus](mailto:lemus@brandeis.edu), Brandeis University
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
