@@ -51,6 +51,8 @@ communicate with each other through this page and this larger project.
     Nebraska-Lincoln
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
     of Nebraska-Lincoln
+-   [Brian Johnson](http://www.math.unl.edu/~s-bjohns67/) University of
+    Nebraska-Lincoln
 -   [Thomas Kahle](http://www.thomas-kahle.de)
 -   [Vinay Kalyankar](mailto:vinay.kalyankar@gmail.com), University of
     Arkansas
@@ -65,8 +67,6 @@ communicate with each other through this page and this larger project.
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
--   [Brian Johnson](http://www.math.unl.edu/~s-bjohns67/) University of
-    Nebraska-Lincoln
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)

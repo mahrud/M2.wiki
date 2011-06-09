@@ -23,6 +23,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
+* [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
 * [http://www.thomas-kahle.de Thomas Kahle]
 * [mailto:vinay.kalyankar@gmail.com Vinay Kalyankar], University of Arkansas
 * [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
@@ -32,6 +33,5 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
-* [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
 
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]
