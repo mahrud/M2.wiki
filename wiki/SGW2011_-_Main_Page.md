@@ -41,6 +41,8 @@ You may find a bug while at the workshop. Share that with us here.
 The participants
 ----------------
 
+![centre\|600px\|Group Photo(unofficial): click to
+enlarge](GroupPicture.jpg "fig:centre|600px|Group Photo(unofficial): click to enlarge")
 Please include either a mailto or a link to a web page to help us
 communicate with each other through this page and this larger project.
 
