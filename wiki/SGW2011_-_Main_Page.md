@@ -91,6 +91,8 @@ communicate with each other through this page and this larger project.
     Missouri-Columbia
 -   [Zheng Yang](mailto:s-zyang8@math.unl.edu), University of
     Nebraska-Lincoln
+-   [Kaixian(Kai) Yu](mailto:kaixiany@gmail.com), Michigan Technological
+    University
 -   [Aline Hosry](mailto:aline.hosry@mail.mizzou.edu), University of
     Missouri-Columbia
 -   [Juliane Capaverde](mailto:jcapave@clemson.edu), Clemson University

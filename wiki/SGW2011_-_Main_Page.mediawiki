@@ -48,6 +48,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www4.ncsu.edu/~redavids Ruth Davidson],North Carolina State University
 * [mailto:sscz8@mail.missouri.edu Sumi Seo], University of Missouri-Columbia
 * [mailto:s-zyang8@math.unl.edu Zheng Yang], University of Nebraska-Lincoln
+* [mailto:kaixiany@gmail.com Kaixian(Kai) Yu], Michigan Technological University
 * [mailto:aline.hosry@mail.mizzou.edu Aline Hosry], University of Missouri-Columbia
 * [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
 * [mailto:gunturkun@ms.uky.edu Sema Gunturkun], University of Kentucky
