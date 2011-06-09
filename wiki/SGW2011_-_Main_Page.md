@@ -57,6 +57,8 @@ communicate with each other through this page and this larger project.
     of Nebraska-Lincoln
 -   [Brian Johnson](http://www.math.unl.edu/~s-bjohns67/) University of
     Nebraska-Lincoln
+-   [Kristine Jones](mailto:kejones@math.cornell.edu), Cornell
+    University
 -   [Thomas Kahle](http://www.thomas-kahle.de)
 -   [Vinay Kalyankar](mailto:vinay.kalyankar@gmail.com), University of
     Arkansas

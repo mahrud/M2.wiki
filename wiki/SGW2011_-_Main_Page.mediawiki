@@ -27,6 +27,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
+* [mailto:kejones@math.cornell.edu Kristine Jones], Cornell University
 * [http://www.thomas-kahle.de Thomas Kahle]
 * [mailto:vinay.kalyankar@gmail.com Vinay Kalyankar], University of Arkansas
 * [mailto:lemus@brandeis.edu Cristobal Lemus], Brandeis University
