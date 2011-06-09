@@ -91,6 +91,7 @@ communicate with each other through this page and this larger project.
     Nebraska-Lincoln
 -   [Aline Hosry](mailto:aline.hosry@mail.mizzou.edu), University of
     Missouri-Columbia
+-   [Juliane Capaverde](mailto:jcapave@clemson.edu), Clemson University
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
