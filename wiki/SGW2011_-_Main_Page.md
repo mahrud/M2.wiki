@@ -44,6 +44,7 @@ The participants
 Please include either a mailto or a link to a web page to help us
 communicate with each other through this page and this larger project.
 
+-   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley

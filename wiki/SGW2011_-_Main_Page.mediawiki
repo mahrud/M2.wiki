@@ -19,6 +19,7 @@ You may find a bug while at the workshop.  Share that with us here.
 ==The participants==
 Please include either a mailto or a link to a web page to help us communicate with each other through this page and this larger project. 
 
+* [mailto:johnash@math.unm.edu John Ash], University of New Mexico
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
 * [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
