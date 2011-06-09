@@ -53,6 +53,8 @@ communicate with each other through this page and this larger project.
     Arkansas
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
     Kentucky
+-   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
+    of Missouri-Columbia
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
@@ -60,5 +62,3 @@ communicate with each other through this page and this larger project.
 -   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
     Tulane University
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
--   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
-    of Missouri-Columbia
