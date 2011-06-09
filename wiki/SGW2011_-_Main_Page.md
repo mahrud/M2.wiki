@@ -49,6 +49,8 @@ communicate with each other through this page and this larger project.
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
+-   [Ela Celikbas](mailto:s-ecelikb1@math.unl.edu), University of
+    Nebraska-Lincoln
 -   [Sean Clark](mailto:sic5ag@virginia.edu), University of Virginia
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
