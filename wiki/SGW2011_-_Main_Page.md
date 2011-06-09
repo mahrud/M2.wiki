@@ -46,6 +46,7 @@ communicate with each other through this page and this larger project.
 
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
+-   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
     Nebraska-Lincoln
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
@@ -64,3 +65,6 @@ communicate with each other through this page and this larger project.
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
+
+Facebook group: [Commutative Algebra, MSRI Spring
+2011](http://www.facebook.com/home.php?sk=group_191941797524137)
