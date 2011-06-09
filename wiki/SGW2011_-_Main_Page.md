@@ -72,6 +72,7 @@ communicate with each other through this page and this larger project.
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
 -   [Sepideh Shafiei](mailto:sepideh.shafiee@gmail.com), Northeastern
     University
+-   [Franklin](http://www.franklinvp.com), University of Toronto
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)

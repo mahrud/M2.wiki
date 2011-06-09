@@ -37,5 +37,6 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
 * [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
+* [http://www.franklinvp.com Franklin], University of Toronto
 
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]
