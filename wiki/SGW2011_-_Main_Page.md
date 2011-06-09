@@ -46,13 +46,11 @@ enlarge](GroupPicture.jpg "fig:centre|600px|Group Photo(unofficial): click to en
 Please include either a mailto or a link to a web page to help us
 communicate with each other through this page and this larger project.
 
--   [Jinghao Li](mailto:jinghao@math.binghamton.edu), SUNY Binghamton
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
--   [Cristobal Lemus](mailto:lemus@brandeis.edu), Brandeis University
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
--   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Sean Clark](mailto:sic5ag@virginia.edu), University of Virginia
+-   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
     Nebraska-Lincoln
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
@@ -62,19 +60,21 @@ communicate with each other through this page and this larger project.
 -   [Thomas Kahle](http://www.thomas-kahle.de)
 -   [Vinay Kalyankar](mailto:vinay.kalyankar@gmail.com), University of
     Arkansas
+-   [Cristobal Lemus](mailto:lemus@brandeis.edu), Brandeis University
+-   [Jinghao Li](mailto:jinghao@math.binghamton.edu), SUNY Binghamton
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
     Kentucky
 -   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
     Tulane University
 -   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
     of Missouri-Columbia
+-   [Sepideh Shafiei](mailto:sepideh.shafiee@gmail.com), Northeastern
+    University
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
--   [Sepideh Shafiei](mailto:sepideh.shafiee@gmail.com), Northeastern
-    University
 -   [Franklin](http://www.franklinvp.com), University of Toronto
 
 Facebook group: [Commutative Algebra, MSRI Spring

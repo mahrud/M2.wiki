@@ -20,25 +20,25 @@ You may find a bug while at the workshop.  Share that with us here.
 [[File:GroupPicture.jpg|thumb|centre|600px|Group Photo(unofficial): click to enlarge]]
 Please include either a mailto or a link to a web page to help us communicate with each other through this page and this larger project. 
 
-* [mailto:jinghao@math.binghamton.edu Jinghao Li], SUNY Binghamton
 * [mailto:johnash@math.unm.edu John Ash], University of New Mexico
-* [mailto:lemus@brandeis.edu Cristobal Lemus], Brandeis University
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
-* [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [mailto:sic5ag@virginia.edu Sean Clark], University of Virginia
+* [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
 * [http://www.thomas-kahle.de Thomas Kahle]
 * [mailto:vinay.kalyankar@gmail.com Vinay Kalyankar], University of Arkansas
+* [mailto:lemus@brandeis.edu Cristobal Lemus], Brandeis University
+* [mailto:jinghao@math.binghamton.edu Jinghao Li], SUNY Binghamton
 * [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
 * [http://dauns.math.tulane.edu/~aokeefe/ Augustine (Tina) O'Keefe] Tulane University
 * [http://web.missouri.edu/sds2p8/ Soumya Deepta Sanyal] University of Missouri-Columbia
+* [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
 * [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
-* [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
 * [http://www.franklinvp.com Franklin], University of Toronto
 
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]
