@@ -25,6 +25,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:lemus@brandeis.edu Cristobal Lemus], Brandeis University
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
 * [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
+* [mailto:sic5ag@virginia.edu Sean Clark], University of Virginia
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
 * [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln

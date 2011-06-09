@@ -52,6 +52,7 @@ communicate with each other through this page and this larger project.
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
+-   [Sean Clark](mailto:sic5ag@virginia.edu), University of Virginia
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
     Nebraska-Lincoln
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
