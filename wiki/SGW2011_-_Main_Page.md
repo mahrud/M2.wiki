@@ -87,7 +87,8 @@ communicate with each other through this page and this larger project.
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
--   [Franklin](http://www.franklinvp.com), University of Toronto
+-   [Franklin Vera Pacheco](http://www.franklinvp.com), University of
+    Toronto
 -   [Ruth Davidson](http://www4.ncsu.edu/~redavids),North Carolina State
     University
 -   [Sumi Seo](mailto:sscz8@mail.missouri.edu), University of
