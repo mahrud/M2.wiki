@@ -28,12 +28,17 @@ Please include either a mailto or a link to a web page to help us communicate wi
 
 * [mailto:johnash@math.unm.edu John Ash], University of New Mexico
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
-*[mailto:s-ecelikb1@math.unl.edu Ela Celikbas], University of Nebraska-Lincoln
+* [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
+* [mailto:s-ecelikb1@math.unl.edu Ela Celikbas], University of Nebraska-Lincoln
 * [mailto:sic5ag@virginia.edu Sean Clark], University of Virginia
 * [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
+* [http://www4.ncsu.edu/~redavids Ruth Davidson],North Carolina State University
 * [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan
+* [http://www.math.neu.edu/~fgaletto Federico Galetto] Northeastern University
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
+* [mailto:gunturkun@ms.uky.edu Sema Gunturkun], University of Kentucky
+* [mailto:aline.hosry@mail.mizzou.edu Aline Hosry], University of Missouri-Columbia
 * [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
 * [mailto:kejones@math.cornell.edu Kristine Jones], Cornell University
 * [http://www.thomas-kahle.de Thomas Kahle]
@@ -45,19 +50,14 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://dauns.math.tulane.edu/~aokeefe/ Augustine (Tina) O'Keefe] Tulane University
 * [http://web.missouri.edu/sds2p8/ Soumya Deepta Sanyal] University of Missouri-Columbia
 * [mailto:jrs4vf@virginia.edu Joshua Schwartz] University of Virginia
+* [mailto:sscz8@mail.missouri.edu Sumi Seo], University of Missouri-Columbia
 * [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
 * [mailto:lnsilverstein@gmail.com Laura Silverstein], San Diego State University
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor], Colorado College
-* [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
 * [http://www.franklinvp.com Franklin Vera Pacheco], University of Toronto
-* [http://www4.ncsu.edu/~redavids Ruth Davidson],North Carolina State University
-* [mailto:sscz8@mail.missouri.edu Sumi Seo], University of Missouri-Columbia
 * [mailto:s-zyang8@math.unl.edu Zheng Yang], University of Nebraska-Lincoln
 * [mailto:kaixiany@gmail.com Kaixian(Kai) Yu], Michigan Technological University
-* [mailto:aline.hosry@mail.mizzou.edu Aline Hosry], University of Missouri-Columbia
-* [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
-* [mailto:gunturkun@ms.uky.edu Sema Gunturkun], University of Kentucky
-* [http://www.math.neu.edu/~fgaletto Federico Galetto] Northeastern University
+* [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
 Facebook group: [http://www.facebook.com/home.php?sk=group_191941797524137 Commutative Algebra, MSRI Spring 2011]

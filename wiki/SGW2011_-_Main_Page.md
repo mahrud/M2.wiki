@@ -59,16 +59,25 @@ communicate with each other through this page and this larger project.
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
+-   [Juliane Capaverde](mailto:jcapave@clemson.edu), Clemson University
 -   [Ela Celikbas](mailto:s-ecelikb1@math.unl.edu), University of
     Nebraska-Lincoln
 -   [Sean Clark](mailto:sic5ag@virginia.edu), University of Virginia
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
     Nebraska-Lincoln
+-   [Ruth Davidson](http://www4.ncsu.edu/~redavids),North Carolina State
+    University
 -   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
     Michigan
+-   [Federico Galetto](http://www.math.neu.edu/~fgaletto) Northeastern
+    University
 -   [Courtney Gibbons](http://www.math.unl.edu/~s-cgibbon5/), University
     of Nebraska-Lincoln
+-   [Sema Gunturkun](mailto:gunturkun@ms.uky.edu), University of
+    Kentucky
+-   [Aline Hosry](mailto:aline.hosry@mail.mizzou.edu), University of
+    Missouri-Columbia
 -   [Brian Johnson](http://www.math.unl.edu/~s-bjohns67/) University of
     Nebraska-Lincoln
 -   [Kristine Jones](mailto:kejones@math.cornell.edu), Cornell
@@ -86,6 +95,8 @@ communicate with each other through this page and this larger project.
 -   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
     of Missouri-Columbia
 -   [Joshua Schwartz](mailto:jrs4vf@virginia.edu) University of Virginia
+-   [Sumi Seo](mailto:sscz8@mail.missouri.edu), University of
+    Missouri-Columbia
 -   [Sepideh Shafiei](mailto:sepideh.shafiee@gmail.com), Northeastern
     University
 -   [Laura Silverstein](mailto:lnsilverstein@gmail.com), San Diego State
@@ -95,24 +106,13 @@ communicate with each other through this page and this larger project.
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/),
     Colorado College
--   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
 -   [Franklin Vera Pacheco](http://www.franklinvp.com), University of
     Toronto
--   [Ruth Davidson](http://www4.ncsu.edu/~redavids),North Carolina State
-    University
--   [Sumi Seo](mailto:sscz8@mail.missouri.edu), University of
-    Missouri-Columbia
 -   [Zheng Yang](mailto:s-zyang8@math.unl.edu), University of
     Nebraska-Lincoln
 -   [Kaixian(Kai) Yu](mailto:kaixiany@gmail.com), Michigan Technological
     University
--   [Aline Hosry](mailto:aline.hosry@mail.mizzou.edu), University of
-    Missouri-Columbia
--   [Juliane Capaverde](mailto:jcapave@clemson.edu), Clemson University
--   [Sema Gunturkun](mailto:gunturkun@ms.uky.edu), University of
-    Kentucky
--   [Federico Galetto](http://www.math.neu.edu/~fgaletto) Northeastern
-    University
+-   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
