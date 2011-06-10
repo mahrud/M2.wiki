@@ -88,6 +88,8 @@ communicate with each other through this page and this larger project.
 -   [Cristobal Lemus](mailto:lemus@brandeis.edu), Brandeis University
 -   [Jinghao Li](mailto:jinghao@math.binghamton.edu), SUNY Binghamton
 -   [Vitaly Lorman](mailto:lorman@gmail.com), Johns Hopkins University
+-   [Sara Malec](mailto:matslmx@langate.gsu.edu), Georgia State
+    University
 -   [Dennis Moore](http://www.ms.uky.edu/~dmoore/), University of
     Kentucky
 -   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)

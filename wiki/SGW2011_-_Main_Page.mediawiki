@@ -46,6 +46,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:lemus@brandeis.edu Cristobal Lemus], Brandeis University
 * [mailto:jinghao@math.binghamton.edu Jinghao Li], SUNY Binghamton
 * [mailto:lorman@gmail.com Vitaly Lorman], Johns Hopkins University
+* [mailto:matslmx@langate.gsu.edu Sara Malec], Georgia State University
 * [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
 * [http://dauns.math.tulane.edu/~aokeefe/ Augustine (Tina) O'Keefe] Tulane University
 * [http://web.missouri.edu/sds2p8/ Soumya Deepta Sanyal] University of Missouri-Columbia
