@@ -41,6 +41,15 @@ it, or consider it for future development.
 
 You may find a bug while at the workshop. Share that with us here.
 
+[References from Irena](/wiki/References_from_Irena "wikilink")
+---------------------------------------------------------
+
+-   [Integral Closure](http://www.reed.edu/~iswanson/book)
+-   [Homological
+    Algebra](http://www.reed.edu/~iswanson/homologicalalgebra.pdf)
+-   [Primary
+    Decomposition](http://www.reed.edu/~iswanson/primaryDecomposition.pdf)
+
 The participants
 ----------------
 
@@ -86,7 +95,8 @@ communicate with each other through this page and this larger project.
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
--   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
+-   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/),
+    Colorado College
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
 -   [Franklin Vera Pacheco](http://www.franklinvp.com), University of
     Toronto

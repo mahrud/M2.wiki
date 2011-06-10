@@ -18,6 +18,11 @@ You may find that there are things you wish Macaulay2 could do that it can't yet
 == [[Bugs SGW2011]] ==
 You may find a bug while at the workshop.  Share that with us here.
 
+== [[References from Irena]] == 
+* [http://www.reed.edu/~iswanson/book Integral Closure]
+* [http://www.reed.edu/~iswanson/homologicalalgebra.pdf Homological Algebra]
+* [http://www.reed.edu/~iswanson/primaryDecomposition.pdf Primary Decomposition]
+
 ==The participants==
 [[File:GroupPicture.jpg|thumb|centre|600px|Group Photo(unofficial): click to enlarge]]
 Please include either a mailto or a link to a web page to help us communicate with each other through this page and this larger project. 
@@ -45,7 +50,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:lnsilverstein@gmail.com Laura Silverstein], San Diego State University
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
-* [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]
+* [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor], Colorado College
 * [http://www.math.cornell.edu/~rzlatev Radoslav Zlatev] Cornell
 * [http://www.franklinvp.com Franklin Vera Pacheco], University of Toronto
 * [http://www4.ncsu.edu/~redavids Ruth Davidson],North Carolina State University
