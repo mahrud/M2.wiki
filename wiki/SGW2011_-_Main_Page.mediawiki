@@ -54,6 +54,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:sscz8@mail.missouri.edu Sumi Seo], University of Missouri-Columbia
 * [mailto:sepideh.shafiee@gmail.com Sepideh Shafiei], Northeastern University
 * [mailto:lnsilverstein@gmail.com Laura Silverstein], San Diego State University
+* [http://www.math.ucdavis.edu/~mtstamps/ Matthew Stamps], University of California, Davis
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor], Colorado College

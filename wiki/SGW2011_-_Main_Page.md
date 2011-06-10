@@ -103,6 +103,8 @@ communicate with each other through this page and this larger project.
     University
 -   [Laura Silverstein](mailto:lnsilverstein@gmail.com), San Diego State
     University
+-   [Matthew Stamps](http://www.math.ucdavis.edu/~mtstamps/), University
+    of California, Davis
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
