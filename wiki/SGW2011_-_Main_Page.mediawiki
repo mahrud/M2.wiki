@@ -27,6 +27,7 @@ You may find a bug while at the workshop.  Share that with us here.
 Please include either a mailto or a link to a web page to help us communicate with each other through this page and this larger project. 
 
 * [mailto:johnash@math.unm.edu John Ash], University of New Mexico
+* [mailto:abourdon@wesleyan.edu Abbey Bourdon], Wesleyan University
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
 * [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
 * [mailto:s-ecelikb1@math.unl.edu Ela Celikbas], University of Nebraska-Lincoln
