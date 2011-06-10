@@ -48,7 +48,7 @@ References from Irena
 -   [Homological
     Algebra](http://www.reed.edu/~iswanson/homologicalalgebra.pdf)
 -   [Primary
-    Decomposition](http://www.reed.edu/~iswanson/primaryDecomposition.pdf)
+    Decomposition](http://www.reed.edu/~iswanson/primarydecomposition.pdf)
 
 The participants
 ----------------
