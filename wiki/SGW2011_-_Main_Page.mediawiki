@@ -21,7 +21,6 @@ You may find a bug while at the workshop.  Share that with us here.
 == References from Irena == 
 * [http://www.reed.edu/~iswanson/book Integral Closure]
 * [http://www.reed.edu/~iswanson/homologicalalgebra.pdf Homological Algebra]
-* [http://www.reed.edu/~iswanson/primarydecomposition.pdf Primary Decomposition]
 
 ==The participants==
 [[File:GroupPicture.jpg|thumb|centre|600px|Group Photo(unofficial): click to enlarge]]

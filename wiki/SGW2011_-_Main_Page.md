@@ -47,8 +47,6 @@ References from Irena
 -   [Integral Closure](http://www.reed.edu/~iswanson/book)
 -   [Homological
     Algebra](http://www.reed.edu/~iswanson/homologicalalgebra.pdf)
--   [Primary
-    Decomposition](http://www.reed.edu/~iswanson/primarydecomposition.pdf)
 
 The participants
 ----------------
