@@ -41,8 +41,8 @@ it, or consider it for future development.
 
 You may find a bug while at the workshop. Share that with us here.
 
-[References from Irena](/wiki/References_from_Irena "wikilink")
----------------------------------------------------------
+References from Irena
+---------------------
 
 -   [Integral Closure](http://www.reed.edu/~iswanson/book)
 -   [Homological
