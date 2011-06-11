@@ -54,11 +54,10 @@ The participants
 \[\[<File:GroupPicture.jpg%7Cthumb%7Ccentre%7C600px%7CGroup>
 Photo(unofficial): click to enlarge.
 
-Low: Federico, Danika, Soumya, Dan Erman, Dennis, Thomas, Jinghao,
+Low: Federico, Danika, Soumya, Danerman, Dennis, Thomas, Jinghao,
 (Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Sumi, Juliane,
 Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine,
-Amelia
-
+Amelia  
 High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh,
 Radoslav, Lan, Vinay, Josh, Kaixian, Sean, Jose, Irena
 
