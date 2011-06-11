@@ -118,6 +118,8 @@ communicate with each other through this page and this larger project.
 -   [Kaixian(Kai) Yu](mailto:kaixiany@gmail.com), Michigan Technological
     University
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
+-   [Preslicka Anton](mailto:matajpx@langate.gsu.edu) Georgia State
+    University
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
