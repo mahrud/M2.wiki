@@ -51,20 +51,17 @@ References from Irena
 The participants
 ----------------
 
-\[\[<File:GroupPicture.jpg%7Cthumb%7Ccentre%7C600px%7CGroup>
-Photo(unofficial): click to enlarge.
-
+![centre\|600px\|Group Photo(unofficial): click to enlarge.  
 Low: Federico, Danika, Soumya, Danerman, Dennis, Thomas, Jinghao,
 (Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Sumi, Juliane,
 Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine,
 Amelia  
 High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh,
-Radoslav, Lan, Vinay, Josh, Kaixian, Sean, Jose, Irena
-
+Radoslav, Lan, Vinay, Josh, Kaixian, Sean, Jose, Irena  
 Lost in the woods getting poison oak: Brian, Anton, John, Cristobal,
-Matthew\]\] Please include either a mailto or a link to a web page to
-help us communicate with each other through this page and this larger
-project.
+Matthew](GroupPicture.jpg "fig:centre|600px|Group Photo(unofficial): click to enlarge. Low: Federico, Danika, Soumya, Danerman, Dennis, Thomas, Jinghao, (Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Sumi, Juliane, Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine, Amelia High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh, Radoslav, Lan, Vinay, Josh, Kaixian, Sean, Jose, Irena Lost in the woods getting poison oak: Brian, Anton, John, Cristobal, Matthew")
+Please include either a mailto or a link to a web page to help us
+communicate with each other through this page and this larger project.
 
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
 -   [Abbey Bourdon](mailto:abourdon@wesleyan.edu), Wesleyan University
