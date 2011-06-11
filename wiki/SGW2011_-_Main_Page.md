@@ -51,10 +51,21 @@ References from Irena
 The participants
 ----------------
 
-![centre\|600px\|Group Photo(unofficial): click to
-enlarge](GroupPicture.jpg "fig:centre|600px|Group Photo(unofficial): click to enlarge")
-Please include either a mailto or a link to a web page to help us
-communicate with each other through this page and this larger project.
+\[\[<File:GroupPicture.jpg%7Cthumb%7Ccentre%7C600px%7CGroup>
+Photo(unofficial): click to enlarge.
+
+Low: Federico, Danika, Soumya, Dan Erman, Dennis, Thomas, Jinghao,
+(Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Sumi, Juliane,
+Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine,
+Amelia
+
+High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh,
+Radoslav, Lan, Vinay, Josh, Kaixian, Sean, Jose, Irena
+
+Lost in the woods getting poison oak: Brian, Anton, John, Cristobal,
+Matthew\]\] Please include either a mailto or a link to a web page to
+help us communicate with each other through this page and this larger
+project.
 
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
 -   [Abbey Bourdon](mailto:abourdon@wesleyan.edu), Wesleyan University
@@ -95,6 +106,8 @@ communicate with each other through this page and this larger project.
     Kentucky
 -   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
     Tulane University
+-   [Anton Preslicka](mailto:matajpx@langate.gsu.edu) Georgia State
+    University
 -   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
     of Missouri-Columbia
 -   [Joshua Schwartz](mailto:jrs4vf@virginia.edu) University of Virginia
@@ -118,8 +131,6 @@ communicate with each other through this page and this larger project.
 -   [Kaixian(Kai) Yu](mailto:kaixiany@gmail.com), Michigan Technological
     University
 -   [Radoslav Zlatev](http://www.math.cornell.edu/~rzlatev) Cornell
--   [Anton Preslicka](mailto:matajpx@langate.gsu.edu) Georgia State
-    University
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
