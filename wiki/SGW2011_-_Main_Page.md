@@ -53,13 +53,13 @@ The participants
 
 ![centre\|600px\|Group Photo(unofficial): click to enlarge.  
 Low: Federico, Danika, Soumya, Danerman, Dennis, Thomas, Jinghao,
-(Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Sumi, Juliane,
-Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine,
-Amelia  
+(Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Franklin
+(<small>even lower</small>), Sumi, Juliane, Ela, Amanda, Mathew, Sara,
+Ruth, Sarah, Laura, Augustine, Kristine, Amelia  
 High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh,
 Radoslav, Lan, Stephen, Vinay, Josh, Kaixian, Sean, Jose, Irena  
 Lost in the woods getting poison oak: Brian, Anton, John, Cristobal,
-Matthew](GroupPicture.jpg "fig:centre|600px|Group Photo(unofficial): click to enlarge. Low: Federico, Danika, Soumya, Danerman, Dennis, Thomas, Jinghao, (Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Sumi, Juliane, Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine, Amelia High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh, Radoslav, Lan, Stephen, Vinay, Josh, Kaixian, Sean, Jose, Irena Lost in the woods getting poison oak: Brian, Anton, John, Cristobal, Matthew")
+Matthew](GroupPicture.jpg "fig:centre|600px|Group Photo(unofficial): click to enlarge. Low: Federico, Danika, Soumya, Danerman, Dennis, Thomas, Jinghao, (Andrew) Critch, Aline, Sema, Christine, Zheng, Courtney, Franklin (even lower), Sumi, Juliane, Ela, Amanda, Mathew, Sara, Ruth, Sarah, Laura, Augustine, Kristine, Amelia High: Julia, Bryan, Andy, Abbey, Jack, Branden, Vitaly, Sepideh, Radoslav, Lan, Stephen, Vinay, Josh, Kaixian, Sean, Jose, Irena Lost in the woods getting poison oak: Brian, Anton, John, Cristobal, Matthew")
 Please include either a mailto or a link to a web page to help us
 communicate with each other through this page and this larger project.
 
