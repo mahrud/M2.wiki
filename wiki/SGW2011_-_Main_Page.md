@@ -41,12 +41,14 @@ it, or consider it for future development.
 
 You may find a bug while at the workshop. Share that with us here.
 
-References from Irena
----------------------
+References and files from Irena and Amelia
+------------------------------------------
 
 -   [Integral Closure](http://www.reed.edu/~iswanson/book)
 -   [Homological
     Algebra](http://www.reed.edu/~iswanson/homologicalalgebra.pdf)
+-   [M2 file with the primary decomposition examples from
+    6-13](http://www.reed.edu/~iswanson/PDexamples.m2)
 
 The participants
 ----------------
