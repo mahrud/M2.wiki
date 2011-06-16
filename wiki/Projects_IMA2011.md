@@ -62,8 +62,14 @@ layout: wiki
 -   Jensen
 -   Yu
 
-[Quillen-Suslin?](/wiki/Quillen-Suslin? "wikilink")
----------------------------------------------
+[Curves](/wiki/Curves "wikilink")
+---------------------------
+
+-   Geiss
+-   Keem
+
+[Quillen-Suslin](/wiki/Quillen-Suslin "wikilink")
+-------------------------------------------
 
 -   Barwick
 -   Snapp

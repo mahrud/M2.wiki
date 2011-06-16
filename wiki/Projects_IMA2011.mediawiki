@@ -38,9 +38,11 @@
 *Jensen
 *Yu
 
+==[[Curves]]==
+*Geiss
+*Keem
 
-
-==[[Quillen-Suslin?]]==
+==[[Quillen-Suslin]]==
 *Barwick
 *Snapp
 *?Stephen Sturgeon
