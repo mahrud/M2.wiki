@@ -38,8 +38,8 @@ layout: wiki
 -   Krone
 -   Verschelde
 
-[Posets](/wiki/Posets "wikilink")
----------------------------
+[Posets (IMA2011)](/wiki/Posets_(IMA2011) "wikilink")
+-----------------------------------------------
 
 -   Whieldon
 
