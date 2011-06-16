@@ -28,7 +28,7 @@ layout: wiki
 
 -   Jost
 -   Taipale
--   Whieldon
+-   Whieldon?
 
 [Numerical Algebraic Geometry (IMA 2011)](/wiki/Numerical_Algebraic_Geometry_(IMA_2011) "wikilink")
 ---------------------------------------------------------------------------------------------
@@ -49,13 +49,14 @@ layout: wiki
 
 -   Raicu
 
-[Singularities](/wiki/Singularities "wikilink")
------------------------------------------
+[Multiplier ideals of monomial space curves](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink")
+---------------------------------------------------------------------------------------------------
 
 -   Teitler
+-   Whieldon?
 
-[Tropical Geometry, GFan, Polymake?](/wiki/Tropical_Geometry,_GFan,_Polymake? "wikilink")
------------------------------------------------------------------------------------
+[Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
+---------------------------------------------------------------------------------
 
 -   Cook II
 -   Jensen
@@ -66,6 +67,8 @@ layout: wiki
 
 -   Barwick
 -   Snapp
+-   ?Stephen Sturgeon
+-   ?Yi Zhang
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
