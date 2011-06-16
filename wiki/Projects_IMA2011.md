@@ -7,72 +7,72 @@ layout: wiki
 [Algebraic Statistics (IMA2011)](/wiki/Algebraic_Statistics_(IMA2011) "wikilink")
 ---------------------------------------------------------------------------
 
--   Gross
--   Karwa
--   Sullivant
+-   Elizabeth Gross
+-   Vishesh Karwa
+-   Seth Sullivant
 
-[Biology](/wiki/Biology "wikilink")
------------------------------
+[Biology?](/wiki/Biology? "wikilink")
+-------------------------------
 
--   Hinkelmann?
--   Murrugarra
+-   Franziska Hinkelmann?
+-   David Murrugarra
 
 [Boij-Soederberg?](/wiki/Boij-Soederberg? "wikilink")
 -----------------------------------------------
 
--   Erman
--   Stamate
+-   Daniel Erman
+-   Dumitru Stamate
 
 [Intersection Theory](/wiki/Intersection_Theory "wikilink")
 -----------------------------------------------------
 
--   Jost
--   Taipale
--   Whieldon?
+-   Christine Jost
+-   Kaisa Taipale
+-   Gwyneth Whieldon?
 
 [Numerical Algebraic Geometry (IMA 2011)](/wiki/Numerical_Algebraic_Geometry_(IMA_2011) "wikilink")
 ---------------------------------------------------------------------------------------------
 
--   Bates
--   Martin del Campo
--   Verschelde
--   Gross
--   Krone
+-   Daniel Bates
+-   Abraham Martin del Campo
+-   Jan Verschelde
+-   Elizabeth Gross
+-   Robert Krone
 
 [Posets (IMA2011)](/wiki/Posets_(IMA2011) "wikilink")
 -----------------------------------------------
 
--   Whieldon
+-   Gwyneth Whieldon
 
 [Representation theory](/wiki/Representation_theory "wikilink")
 ---------------------------------------------------------
 
--   Raicu
+-   Clauidu Raicu
 
 [Multiplier ideals of monomial space curves](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink")
 ---------------------------------------------------------------------------------------------------
 
--   Teitler
--   Whieldon?
+-   Zach Teitler
+-   Gwyneth Whieldon?
 
 [Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
 ---------------------------------------------------------------------------------
 
--   Cook II
--   Jensen
--   Yu
+-   David Cook II
+-   Anders Jensen
+-   Josephine Yu
 
 [Curves](/wiki/Curves "wikilink")
 ---------------------------
 
--   Geiss
--   Keem
+-   Florian Geiss
+-   Changoo Keem
 
 [Quillen-Suslin](/wiki/Quillen-Suslin "wikilink")
 -------------------------------------------
 
--   Barwick
--   Snapp
+-   Brett Barwick
+-   Bart Snapp
 -   ?Stephen Sturgeon
 -   ?Yi Zhang
 

@@ -1,50 +1,50 @@
 ==[[Algebraic Statistics (IMA2011)]]==
-*Gross
-*Karwa
-*Sullivant
+*Elizabeth Gross
+*Vishesh Karwa
+*Seth Sullivant
 
-==[[Biology]]==
-*Hinkelmann?
-*Murrugarra
+==[[Biology?]]==
+*Franziska Hinkelmann?
+*David Murrugarra
 
 ==[[Boij-Soederberg?]]==
-*Erman
-*Stamate
+*Daniel Erman
+*Dumitru Stamate
 
 ==[[Intersection Theory]]==
-*Jost
-*Taipale
-*Whieldon?
+*Christine Jost
+*Kaisa Taipale
+*Gwyneth Whieldon?
 
 ==[[Numerical Algebraic Geometry (IMA 2011)]]==
-*Bates
-*Martin del Campo
-*Verschelde
-*Gross
-*Krone
+*Daniel Bates
+*Abraham Martin del Campo
+*Jan Verschelde
+*Elizabeth Gross
+*Robert Krone
 
 ==[[Posets (IMA2011)]]==
-*Whieldon
+*Gwyneth Whieldon
 
 ==[[Representation theory]]==
-*Raicu
+*Clauidu Raicu
 
 ==[[Multiplier ideals of monomial space curves]]==
-*Teitler
-*Whieldon?
+*Zach Teitler
+*Gwyneth Whieldon?
 
 ==[[Tropical Geometry, GFan; Polymake]]==
-*Cook II
-*Jensen
-*Yu
+*David Cook II
+*Anders Jensen
+*Josephine Yu
 
 ==[[Curves]]==
-*Geiss
-*Keem
+*Florian Geiss
+*Changoo Keem
 
 ==[[Quillen-Suslin]]==
-*Barwick
-*Snapp
+*Brett Barwick
+*Bart Snapp
 *?Stephen Sturgeon
 *?Yi Zhang
 
