@@ -19,9 +19,9 @@
 ==[[Numerical Algebraic Geometry (IMA 2011)]]==
 *Bates
 *Martin del Campo
+*Verschelde
 *Gross
 *Krone
-*Verschelde
 
 ==[[Posets (IMA2011)]]==
 *Whieldon

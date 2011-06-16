@@ -35,9 +35,9 @@ layout: wiki
 
 -   Bates
 -   Martin del Campo
+-   Verschelde
 -   Gross
 -   Krone
--   Verschelde
 
 [Posets (IMA2011)](/wiki/Posets_(IMA2011) "wikilink")
 -----------------------------------------------
