@@ -28,6 +28,7 @@ layout: wiki
 
 -   Jost
 -   Taipale
+-   Whieldon
 
 [Numerical Algebraic Geometry (IMA 2011)](/wiki/Numerical_Algebraic_Geometry_(IMA_2011) "wikilink")
 ---------------------------------------------------------------------------------------------
