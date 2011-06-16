@@ -119,6 +119,8 @@ communicate with each other through this page and this larger project.
     of California, Davis
 -   [Branden Stone](http://www.math.ku.edu/~bstone/), University of
     Kansas
+-   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu), University of
+    Kentucky
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/),
     Colorado College

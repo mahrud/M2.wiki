@@ -66,6 +66,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:lnsilverstein@gmail.com Laura Silverstein], San Diego State University
 * [http://www.math.ucdavis.edu/~mtstamps/ Matthew Stamps], University of California, Davis
 * [http://www.math.ku.edu/~bstone/ Branden Stone], University of Kansas
+* [mailto:stephen.sturgeon@uky.edu Stephen Sturgeon], University of Kentucky
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor], Colorado College
 * [http://www.franklinvp.com Franklin Vera Pacheco], University of Toronto
