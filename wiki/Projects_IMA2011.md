@@ -54,8 +54,8 @@ layout: wiki
 
 -   Teitler
 
-[Tropical Geometry, Polytopes](/wiki/Tropical_Geometry,_Polytopes "wikilink")
------------------------------------------------------------------------
+[Tropical Geometry, GFan, Polymake?](/wiki/Tropical_Geometry,_GFan,_Polymake? "wikilink")
+-----------------------------------------------------------------------------------
 
 -   Cook II
 -   Jensen

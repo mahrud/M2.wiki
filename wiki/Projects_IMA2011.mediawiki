@@ -32,7 +32,7 @@
 ==[[Singularities]]==
 *Teitler
 
-==[[Tropical Geometry, Polytopes]]==
+==[[Tropical Geometry, GFan, Polymake?]]==
 *Cook II
 *Jensen
 *Yu
