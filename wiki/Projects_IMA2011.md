@@ -47,7 +47,7 @@ layout: wiki
 [Representation theory](/wiki/Representation_theory "wikilink")
 ---------------------------------------------------------
 
--   Clauidu Raicu
+-   Claudiu Raicu
 
 [Multiplier ideals of monomial space curves](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink")
 ---------------------------------------------------------------------------------------------------

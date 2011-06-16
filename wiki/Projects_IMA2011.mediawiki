@@ -27,7 +27,7 @@
 *Gwyneth Whieldon
 
 ==[[Representation theory]]==
-*Clauidu Raicu
+*Claudiu Raicu
 
 ==[[Multiplier ideals of monomial space curves]]==
 *Zach Teitler
