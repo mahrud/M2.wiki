@@ -16,7 +16,6 @@ layout: wiki
 
 -   Hinkelmann
 -   Murrugarra
--   Velasquez
 
 [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
 ---------------------------------------------
