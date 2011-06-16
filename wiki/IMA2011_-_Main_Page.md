@@ -37,7 +37,7 @@ first).
 -   Anton Leykin (Organizer)
 -   Frank W. Moore
 -   David Murrugarra
--   Sonja Petrović (Organizer)
+-   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer)
 -   Claudiu Raicu
 -   Gregory G. Smith
 -   Bart Snapp

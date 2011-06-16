@@ -24,7 +24,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *  Anton Leykin (Organizer)
 * Frank W. Moore
 * David Murrugarra
-* Sonja Petrović (Organizer)
+* [http://www.math.uic.edu/~petrovic Sonja Petrović] (Organizer)
 * Claudiu Raicu
 * Gregory G. Smith
 * Bart Snapp
