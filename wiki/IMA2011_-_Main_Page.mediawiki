@@ -2,5 +2,7 @@ This page is dedicated to the Macaulay2 workshop at the Institute for Mathematic
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
 
 ==[[Daily Schedule IMA2011]]==
+
 ==[[Projects IMA2011]]==
+
 ==[[Participants IMA2011]]==
