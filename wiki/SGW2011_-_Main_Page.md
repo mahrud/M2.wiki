@@ -141,3 +141,8 @@ communicate with each other through this page and this larger project.
 
 Facebook group: [Commutative Algebra, MSRI Spring
 2011](http://www.facebook.com/home.php?sk=group_191941797524137)
+
+The song
+--------
+
+-   [The Song](http://www-personal.umich.edu/~erman/MSRI/msrisong.pdf)
