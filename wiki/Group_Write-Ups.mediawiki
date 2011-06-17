@@ -9,3 +9,7 @@
 == 12. Betti Decomposition of Complete Intersections ==
 
 * [http://www.wolframalpha.com/input/?i=weather+tomorrow+berkeley+ca Link coming soon]
+
+== 13. Extended notions of multiplicities for modules ==
+
+* [http://wiki.macaulay2.com/Macaulay2/images/4/47/BSmultiplicity.pdf Project Summary]

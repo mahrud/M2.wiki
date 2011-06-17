@@ -20,3 +20,9 @@ layout: wiki
 
 -   [Link coming
     soon](http://www.wolframalpha.com/input/?i=weather+tomorrow+berkeley+ca)
+
+13. Extended notions of multiplicities for modules
+--------------------------------------------------
+
+-   [Project
+    Summary](http://wiki.macaulay2.com/Macaulay2/images/4/47/BSmultiplicity.pdf)
