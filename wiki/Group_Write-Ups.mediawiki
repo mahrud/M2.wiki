@@ -8,7 +8,7 @@
 
 == 12. Betti Decomposition of Complete Intersections ==
 
-* [http://www.wolframalpha.com/input/?i=weather+tomorrow+berkeley+ca Link coming soon]
+* [http://www.math.ku.edu/~bstone/MSRI2011/group12/Sum-Up.pdf Group 12 Sum-Up]
 
 == 13. Extended notions of multiplicities for modules ==
 
