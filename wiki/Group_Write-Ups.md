@@ -13,6 +13,8 @@ layout: wiki
 2. The Seidenberg-Stolzenberg "Algorithm" to Compute Integral Closure
 ---------------------------------------------------------------------
 
+![](Example.jpg "Example.jpg")
+
 6. Radical Conditional Independence Ideals
 ------------------------------------------
 
