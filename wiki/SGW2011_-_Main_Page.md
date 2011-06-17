@@ -76,8 +76,6 @@ communicate with each other through this page and this larger project.
 -   [Ela Celikbas](mailto:s-ecelikb1@math.unl.edu), University of
     Nebraska-Lincoln
 -   [Sean Clark](mailto:sic5ag@virginia.edu), University of Virginia
--   [Julia Przybyla](mailto:przyb1je@cmich.edu), Central Michigan
-    University
 -   [Andrew Critch](http://math.berkeley.edu/~critch/), UC Berkeley
 -   [Amanda Croll](http://www.math.unl.edu/~s-acroll1/), University of
     Nebraska-Lincoln
@@ -110,6 +108,8 @@ communicate with each other through this page and this larger project.
 -   [Augustine (Tina) O'Keefe](http://dauns.math.tulane.edu/~aokeefe/)
     Tulane University
 -   [Anton Preslicka](mailto:matajpx@langate.gsu.edu) Georgia State
+    University
+-   [Julia Przybyla](mailto:przyb1je@cmich.edu), Central Michigan
     University
 -   [Soumya Deepta Sanyal](http://web.missouri.edu/sds2p8/) University
     of Missouri-Columbia

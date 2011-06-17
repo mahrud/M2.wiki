@@ -42,7 +42,6 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
 * [mailto:s-ecelikb1@math.unl.edu Ela Celikbas], University of Nebraska-Lincoln
 * [mailto:sic5ag@virginia.edu Sean Clark], University of Virginia
-* [mailto:przyb1je@cmich.edu Julia Przybyla], Central Michigan University
 * [http://math.berkeley.edu/~critch/ Andrew Critch], UC Berkeley
 * [http://www.math.unl.edu/~s-acroll1/ Amanda Croll], University of Nebraska-Lincoln
 * [http://www4.ncsu.edu/~redavids Ruth Davidson],North Carolina State University
@@ -62,6 +61,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.ms.uky.edu/~dmoore/ Dennis Moore], University of Kentucky
 * [http://dauns.math.tulane.edu/~aokeefe/ Augustine (Tina) O'Keefe] Tulane University
 * [mailto:matajpx@langate.gsu.edu Anton Preslicka] Georgia State University
+* [mailto:przyb1je@cmich.edu Julia Przybyla], Central Michigan University
 * [http://web.missouri.edu/sds2p8/ Soumya Deepta Sanyal] University of Missouri-Columbia
 * [mailto:jrs4vf@virginia.edu Joshua Schwartz] University of Virginia
 * [mailto:sscz8@mail.missouri.edu Sumi Seo], University of Missouri-Columbia
