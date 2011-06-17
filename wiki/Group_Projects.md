@@ -68,4 +68,4 @@ Bryan White UNM
 Amanda Croll UNL  
 Sema Gunturken UK  
 Jinhgao Li BinghamtonU  
-Franklin Pacheco UToronto  
+Franklin Vera Pacheco UToronto  
