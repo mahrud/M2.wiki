@@ -2,6 +2,10 @@
 
 * [http://www.math.unl.edu/~s-bjohns67/Files/Project.pdf Updating Seidenberg]
 
+== 2. The Seidenberg-Stolzenberg "Algorithm" to Compute Integral Closure ==
+
+[[File:Integral Closure.pdf]]
+
 == 6. Radical Conditional Independence Ideals ==
 
 * [http://www-personal.umich.edu/~erman/MSRI/CA2011ProjectSummary.pdf Infinite Classes of Radical CI Ideals]
