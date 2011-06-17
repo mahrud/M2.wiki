@@ -28,6 +28,12 @@ layout: wiki
 -   [Project
     Summary](http://www.math.ucdavis.edu/~mtstamps/Group_10.1_WriteUp.pdf)
 
+10.2 Boij-Soederberg Theory for Monomial Edge Ideals
+----------------------------------------------------
+
+-   [The Boij Soederberg Decomposition of Monomial Edge
+    Ideals](http://www-personal.umich.edu/~erman/MSRI/10.2-ProjectReport-June17.pdf)
+
 12. Betti Decomposition of Complete Intersections
 -------------------------------------------------
 
