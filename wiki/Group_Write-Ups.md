@@ -13,7 +13,8 @@ layout: wiki
 10.1. Boij-Soederberg Theory for Stanley-Reisner Rings
 ------------------------------------------------------
 
--   [Write-up](http://www.math.ucdavis.edu/~mtstamps/Group_10.1_WriteUp.pdf)
+-   [Project
+    Summary](http://www.math.ucdavis.edu/~mtstamps/Group_10.1_WriteUp.pdf)
 
 12. Betti Decomposition of Complete Intersections
 -------------------------------------------------
