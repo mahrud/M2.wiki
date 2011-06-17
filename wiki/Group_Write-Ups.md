@@ -34,6 +34,12 @@ layout: wiki
 -   [The Boij Soederberg Decomposition of Monomial Edge
     Ideals](http://www-personal.umich.edu/~erman/MSRI/10.2-ProjectReport-June17.pdf)
 
+11 Monomial Curves
+------------------
+
+-   [Some Combinatorial Conjectures on a Family of Binomial
+    Ideals](http://www-personal.umich.edu/~erman/MSRI/WriteupDraftv4.pdf)
+
 12. Betti Decomposition of Complete Intersections
 -------------------------------------------------
 

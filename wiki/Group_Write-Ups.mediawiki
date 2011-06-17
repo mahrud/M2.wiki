@@ -18,6 +18,10 @@
 
 * [http://www-personal.umich.edu/~erman/MSRI/10.2-ProjectReport-June17.pdf The Boij Soederberg Decomposition of Monomial Edge Ideals]
 
+== 11 Monomial Curves ==
+
+* [http://www-personal.umich.edu/~erman/MSRI/WriteupDraftv4.pdf Some Combinatorial Conjectures on a Family of Binomial Ideals]
+
 == 12. Betti Decomposition of Complete Intersections ==
 
 * [http://www.math.ku.edu/~bstone/MSRI2011/group12/Sum-Up.pdf Group 12 Sum-Up]
