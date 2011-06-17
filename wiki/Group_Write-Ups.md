@@ -4,6 +4,12 @@ permalink: wiki/Group_Write-Ups/
 layout: wiki
 ---
 
+6. Radical Conditional Independence Ideals
+------------------------------------------
+
+-   [Infinite Classes of Radical CI
+    Ideals](http://www-personal.umich.edu/~erman/MSRI/CA2011ProjectSummary.pdf)
+
 7. Minors of Hypermatrices
 --------------------------
 

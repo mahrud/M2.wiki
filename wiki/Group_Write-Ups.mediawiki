@@ -1,3 +1,7 @@
+== 6. Radical Conditional Independence Ideals ==
+
+* [http://www-personal.umich.edu/~erman/MSRI/CA2011ProjectSummary.pdf Infinite Classes of Radical CI Ideals]
+
 == 7. Minors of Hypermatrices ==
 
 * [http://www.math.unl.edu/~s-bjohns67/Files/Hypermatrices.pdf Minors of Hypermatrices]
