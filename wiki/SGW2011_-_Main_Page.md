@@ -18,6 +18,9 @@ schedule](http://www.msri.org/web/msri/scientific/workshops/summer-graduate-work
 [Group Project
 Form](https://spreadsheets.google.com/spreadsheet/viewform?formkey=dFNLZEFaend6TjFkR0l5Z1I2eTBHSnc6MQ)
 
+[Group Write-Ups](/wiki/Group_Write-Ups "wikilink")
+---------------------------------------------
+
 [Daily Exercises](/wiki/Daily_Exercises "wikilink")
 ---------------------------------------------
 
