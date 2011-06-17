@@ -10,7 +10,8 @@ layout: wiki
 -   [Minors of
     Hypermatrices](http://www.math.unl.edu/~s-bjohns67/Files/Hypermatrices.pdf)
 
-== 10.1. Boij-Soederberg Theory for Stanley-Reisner Rings
+10.1. Boij-Soederberg Theory for Stanley-Reisner Rings
+------------------------------------------------------
 
 -   [Write-up](http://www.math.ucdavis.edu/~mtstamps/Group_10.1_WriteUp.pdf)
 
