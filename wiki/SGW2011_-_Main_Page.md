@@ -129,6 +129,8 @@ communicate with each other through this page and this larger project.
 -   [Irena Swanson](http://www.reed.edu/~iswanson/), Reed College
 -   [Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/),
     Colorado College
+-   [Mathew Titus](http://www.math.oregonstate.edu/people/view/titusm),
+    Oregon State University
 -   [Franklin Vera Pacheco](http://www.franklinvp.com), University of
     Toronto
 -   [Zheng Yang](mailto:s-zyang8@math.unl.edu), University of

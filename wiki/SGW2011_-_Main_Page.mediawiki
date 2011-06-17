@@ -72,6 +72,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [mailto:stephen.sturgeon@uky.edu Stephen Sturgeon], University of Kentucky
 * [http://www.reed.edu/~iswanson/ Irena Swanson], Reed College
 * [http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor], Colorado College
+* [http://www.math.oregonstate.edu/people/view/titusm Mathew Titus], Oregon State University
 * [http://www.franklinvp.com Franklin Vera Pacheco], University of Toronto
 * [mailto:s-zyang8@math.unl.edu Zheng Yang], University of Nebraska-Lincoln
 * [mailto:kaixiany@gmail.com Kaixian(Kai) Yu], Michigan Technological University
