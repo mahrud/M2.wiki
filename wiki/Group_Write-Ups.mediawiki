@@ -1,3 +1,7 @@
 == 7. Minors of Hypermatrices ==
 
 * [http://www.math.unl.edu/~s-bjohns67/Files/Hypermatrices.pdf Minors of Hypermatrices]
+
+== 12. Convex Betti Decomposition of Complete Intersections ==
+
+* [http://www.wolframalpha.com/input/?i=weather+tomorrow+berkeley+ca Link coming soon]
