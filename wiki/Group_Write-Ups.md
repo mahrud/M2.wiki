@@ -4,6 +4,12 @@ permalink: wiki/Group_Write-Ups/
 layout: wiki
 ---
 
+1. Updating Seidenberg's Constructive Approach to Computation
+-------------------------------------------------------------
+
+-   [Updating
+    Seidenberg](http://www.math.unl.edu/~s-bjohns67/Files/Project.pdf)
+
 6. Radical Conditional Independence Ideals
 ------------------------------------------
 

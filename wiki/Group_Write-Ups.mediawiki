@@ -1,3 +1,7 @@
+== 1. Updating Seidenberg's Constructive Approach to Computation ==
+
+* [http://www.math.unl.edu/~s-bjohns67/Files/Project.pdf Updating Seidenberg]
+
 == 6. Radical Conditional Independence Ideals ==
 
 * [http://www-personal.umich.edu/~erman/MSRI/CA2011ProjectSummary.pdf Infinite Classes of Radical CI Ideals]
