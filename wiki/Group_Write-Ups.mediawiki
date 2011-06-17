@@ -4,7 +4,7 @@
 
 == 2. The Seidenberg-Stolzenberg "Algorithm" to Compute Integral Closure ==
 
-[[File:Example.jpg]]
+[[File:Integral Closure.pdf]]
 
 == 6. Radical Conditional Independence Ideals ==
 
