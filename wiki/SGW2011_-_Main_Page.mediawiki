@@ -50,6 +50,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 * [http://www.math.unl.edu/~s-cgibbon5/ Courtney Gibbons], University of Nebraska-Lincoln
 * [mailto:gunturkun@ms.uky.edu Sema Gunturkun], University of Kentucky
 * [mailto:aline.hosry@mail.mizzou.edu Aline Hosry], University of Missouri-Columbia
+* [http://www.math.utah.edu/~jeffries/ Jack Jeffries], University of Utah
 * [http://www.math.unl.edu/~s-bjohns67/ Brian Johnson] University of Nebraska-Lincoln
 * [mailto:kejones@math.cornell.edu Kristine Jones], Cornell University
 * [http://www.thomas-kahle.de Thomas Kahle]

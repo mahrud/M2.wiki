@@ -91,6 +91,8 @@ communicate with each other through this page and this larger project.
     Kentucky
 -   [Aline Hosry](mailto:aline.hosry@mail.mizzou.edu), University of
     Missouri-Columbia
+-   [Jack Jeffries](http://www.math.utah.edu/~jeffries/), University of
+    Utah
 -   [Brian Johnson](http://www.math.unl.edu/~s-bjohns67/) University of
     Nebraska-Lincoln
 -   [Kristine Jones](mailto:kejones@math.cornell.edu), Cornell
