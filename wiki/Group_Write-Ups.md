@@ -40,6 +40,12 @@ layout: wiki
 -   [The Boij Soederberg Decomposition of Monomial Edge
     Ideals](http://www-personal.umich.edu/~erman/MSRI/10.2-ProjectReport-June17.pdf)
 
+10.2 Boij-Soederberg Theory and Alexander Duality
+-------------------------------------------------
+
+-   [The Boij Soederberg Decomposition of Monomial Edge
+    Ideals](http://www-personal.umich.edu/~erman/MSRI/WriteUpp.pdf)
+
 11 Monomial Curves
 ------------------
 
