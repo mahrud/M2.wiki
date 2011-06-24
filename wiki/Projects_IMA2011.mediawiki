@@ -4,7 +4,6 @@
 *Seth Sullivant
 
 ==[[Biology?]]==
-*Franziska Hinkelmann?
 *David Murrugarra
 
 ==[[Boij-Soederberg?]]==
@@ -20,18 +19,25 @@
 *Daniel Bates
 *Abraham Martin del Campo
 *Jan Verschelde
-*Elizabeth Gross
+*Elizabeth Gross (part-time)
 *Robert Krone
 
 ==[[Posets (IMA2011)]]==
 *Gwyneth Whieldon
+*Stephen Sturgeon??
+
+==[[Primary decomposition (IMA2011)]]==
+*Frank Moore
+*Franziska Hinkelmann
+*Yi Zhang
+*Stephen Sturgeon
 
 ==[[Representation theory]]==
 *Claudiu Raicu
 
 ==[[Multiplier ideals of monomial space curves]]==
 *Zach Teitler
-*Gwyneth Whieldon?
+*Gwyneth Whieldon??
 
 ==[[Tropical Geometry, GFan; Polymake]]==
 *David Cook II
@@ -45,8 +51,6 @@
 ==[[Quillen-Suslin]]==
 *Brett Barwick
 *Bart Snapp
-*?Stephen Sturgeon
-*?Yi Zhang
 
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

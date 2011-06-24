@@ -14,7 +14,6 @@ layout: wiki
 [Biology?](/wiki/Biology? "wikilink")
 -------------------------------
 
--   Franziska Hinkelmann?
 -   David Murrugarra
 
 [Boij-Soederberg?](/wiki/Boij-Soederberg? "wikilink")
@@ -36,13 +35,22 @@ layout: wiki
 -   Daniel Bates
 -   Abraham Martin del Campo
 -   Jan Verschelde
--   Elizabeth Gross
+-   Elizabeth Gross (part-time)
 -   Robert Krone
 
 [Posets (IMA2011)](/wiki/Posets_(IMA2011) "wikilink")
 -----------------------------------------------
 
 -   Gwyneth Whieldon
+-   Stephen Sturgeon??
+
+[Primary decomposition (IMA2011)](/wiki/Primary_decomposition_(IMA2011) "wikilink")
+-----------------------------------------------------------------------------
+
+-   Frank Moore
+-   Franziska Hinkelmann
+-   Yi Zhang
+-   Stephen Sturgeon
 
 [Representation theory](/wiki/Representation_theory "wikilink")
 ---------------------------------------------------------
@@ -53,7 +61,7 @@ layout: wiki
 ---------------------------------------------------------------------------------------------------
 
 -   Zach Teitler
--   Gwyneth Whieldon?
+-   Gwyneth Whieldon??
 
 [Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
 ---------------------------------------------------------------------------------
@@ -73,8 +81,6 @@ layout: wiki
 
 -   Brett Barwick
 -   Bart Snapp
--   ?Stephen Sturgeon
--   ?Yi Zhang
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
