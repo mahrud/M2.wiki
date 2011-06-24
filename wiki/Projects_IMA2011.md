@@ -76,8 +76,8 @@ layout: wiki
 -   Florian Geiss
 -   Changoo Keem
 
-[Quillen-Suslin](/wiki/Quillen-Suslin "wikilink")
--------------------------------------------
+[Quillen-Suslin (IMA2011)](/wiki/Quillen-Suslin_(IMA2011) "wikilink")
+---------------------------------------------------------------
 
 -   Brett Barwick
 -   Bart Snapp
