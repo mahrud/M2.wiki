@@ -28,6 +28,12 @@ layout: wiki
 -   [Minors of
     Hypermatrices](http://www.math.unl.edu/~s-bjohns67/Files/Hypermatrices.pdf)
 
+9. Free Resolutions and Algebraic Statistics
+--------------------------------------------
+
+-   [Project
+    Summary](http://wiki.macaulay2.com/Macaulay2/images/0/03/Results.pdf)
+
 10.1. Boij-Soederberg Theory for Stanley-Reisner Rings
 ------------------------------------------------------
 
