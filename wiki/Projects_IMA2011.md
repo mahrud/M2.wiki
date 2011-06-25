@@ -16,9 +16,10 @@ layout: wiki
 
 -   David Murrugarra
 
-[Boij-Soederberg?](/wiki/Boij-Soederberg? "wikilink")
------------------------------------------------
+[Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
+---------------------------------------------
 
+-   David Eisenbud
 -   Daniel Erman
 -   Dumitru Stamate
 
