@@ -14,6 +14,7 @@ layout: wiki
 [Biology?](/wiki/Biology? "wikilink")
 -------------------------------
 
+-   Franziska Hinkelmann
 -   David Murrugarra
 
 [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
