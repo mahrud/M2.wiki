@@ -75,7 +75,7 @@ layout: wiki
 ---------------------------
 
 -   Florian Geiss
--   Changoo Keem
+-   Changho Keem
 
 [Quillen-Suslin (IMA2011)](/wiki/Quillen-Suslin_(IMA2011) "wikilink")
 ---------------------------------------------------------------

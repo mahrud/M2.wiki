@@ -47,7 +47,7 @@
 
 ==[[Curves]]==
 *Florian Geiss
-*Changoo Keem
+*Changho Keem
 
 ==[[Quillen-Suslin (IMA2011)]]==
 *Brett Barwick
