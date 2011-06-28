@@ -233,7 +233,7 @@ Projects
 16:15-16:45
 
 </td>
-<td rowspan=2>
+<td rowspan=3>
 
 Arriving
 
@@ -290,11 +290,6 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 <td>
 
 18:00 - ?
-
-</td>
-<td>
-
-Arriving
 
 </td>
 <td>

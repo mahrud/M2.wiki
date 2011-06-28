@@ -63,7 +63,7 @@
 </tr>
 <tr>
 <td>16:15-16:45</td>
-<td rowspan=2> Arriving </td>
+<td rowspan=3> Arriving </td>
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>
@@ -78,7 +78,6 @@
 </tr>
 <tr>
 <td>18:00 - ?</td>
-<td>Arriving</td>
 <td> Reception </td>
 <td> Dinner on your own </td>
 <td> Social event TBD
