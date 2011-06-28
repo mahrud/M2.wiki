@@ -42,7 +42,7 @@ first).
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 -   Bart Snapp
 -   Dumitru Stamate
--   Michael E. Stillman(Organizer)
+-   Michael E. Stillman (Organizer)
 -   Stephen Sturgeon
 -   Seth Sullivant
 -   Kaisa Taipale
