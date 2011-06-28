@@ -21,7 +21,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Vishesh Karwa
 * Changho Keem
 * Robert Krone
-*  Anton Leykin (Organizer)
+* Anton Leykin (Organizer)
 * Frank W. Moore
 * David Murrugarra
 * [http://www.math.uic.edu/~petrovic Sonja Petrović] (Organizer)
