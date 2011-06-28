@@ -24,7 +24,8 @@ first).
 -   Abraham Martin del Campo
 -   David Cook II
 -   David Eisenbud (Organizer)
--   Daniel Erman
+-   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
+    Michigan
 -   Florian Geiß
 -   [Dan Grayson](http://dangrayson.com/) (Organizer)
 -   Elizabeth Gross

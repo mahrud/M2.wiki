@@ -11,7 +11,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Abraham Martin del Campo
 * David Cook II
 * David  Eisenbud (Organizer)
-* Daniel Erman
+* [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan
 * Florian Geiß
 * [http://dangrayson.com/ Dan Grayson] (Organizer)
 * Elizabeth Gross
