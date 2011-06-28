@@ -30,7 +30,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Bart Snapp
 * Dumitru Stamate
 * Michael E. Stillman (Organizer)
-* Stephen Sturgeon
+* [mailto:stephen.sturgeon@uky.edu Stephen Sturgeon]
 * Seth Sullivant
 * Kaisa Taipale
 * Zach Teitler

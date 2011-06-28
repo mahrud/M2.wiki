@@ -43,7 +43,7 @@ first).
 -   Bart Snapp
 -   Dumitru Stamate
 -   Michael E. Stillman (Organizer)
--   Stephen Sturgeon
+-   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu)
 -   Seth Sullivant
 -   Kaisa Taipale
 -   Zach Teitler
