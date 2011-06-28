@@ -289,10 +289,13 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 <tr>
 <td>
 
-6:00 - ?
+18:00 - ?
 
 </td>
 <td>
+
+Arriving
+
 </td>
 <td>
 
