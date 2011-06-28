@@ -26,7 +26,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * David Murrugarra
 * [http://www.math.uic.edu/~petrovic Sonja Petrović] (Organizer)
 * Claudiu Raicu
-* Gregory G. Smith
+* [http://www.mast.queensu.ca/~ggsmith/ Gregory G. Smith]
 * Bart Snapp
 * Dumitru Stamate
 * Michael E. Stillman(Organizer)

@@ -39,7 +39,7 @@ first).
 -   David Murrugarra
 -   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer)
 -   Claudiu Raicu
--   Gregory G. Smith
+-   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 -   Bart Snapp
 -   Dumitru Stamate
 -   Michael E. Stillman(Organizer)
