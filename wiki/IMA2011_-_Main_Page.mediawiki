@@ -6,7 +6,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 ==[[Projects IMA2011]]==
 
 ==[[Participants IMA2011]]==
-* Brett Barwick
+* [http://www.math.sc.edu/~barwicjb/ Brett Barwick], University of South Carolina
 * Daniel Bates
 * Abraham Martin del Campo
 * [http://www.ms.uky.edu/~dcook/ David Cook II]

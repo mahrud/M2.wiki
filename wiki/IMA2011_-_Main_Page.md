@@ -19,7 +19,8 @@ first).
 [Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
 -------------------------------------------------------
 
--   Brett Barwick
+-   [Brett Barwick](http://www.math.sc.edu/~barwicjb/), University of
+    South Carolina
 -   Daniel Bates
 -   Abraham Martin del Campo
 -   [David Cook II](http://www.ms.uky.edu/~dcook/)
