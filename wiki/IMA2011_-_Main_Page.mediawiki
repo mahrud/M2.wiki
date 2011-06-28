@@ -15,7 +15,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Florian Geiß
 * [http://dangrayson.com/ Dan Grayson] (Organizer)
 * Elizabeth Gross
-* Franziska B Hinkelmann
+* [http://www.math.vt.edu/people/fhinkel/ Franziska B Hinkelmann]
 * Anders Jensen
 * Christine Jost
 * Vishesh Karwa

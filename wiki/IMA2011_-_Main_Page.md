@@ -29,7 +29,7 @@ first).
 -   Florian Geiß
 -   [Dan Grayson](http://dangrayson.com/) (Organizer)
 -   Elizabeth Gross
--   Franziska B Hinkelmann
+-   [Franziska B Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   Anders Jensen
 -   Christine Jost
 -   Vishesh Karwa
