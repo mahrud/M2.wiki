@@ -22,7 +22,7 @@ first).
 -   Brett Barwick
 -   Daniel Bates
 -   Abraham Martin del Campo
--   David Cook II
+-   [David Cook II](http://www.ms.uky.edu/~dcook/)
 -   [David Eisenbud (Organizer)](http://www.msri.org/~de/), UC Berkeley
 -   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
     Michigan

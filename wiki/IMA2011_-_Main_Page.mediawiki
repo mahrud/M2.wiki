@@ -9,7 +9,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Brett Barwick
 * Daniel Bates
 * Abraham Martin del Campo
-* David Cook II
+* [http://www.ms.uky.edu/~dcook/ David Cook II]
 * [http://www.msri.org/~de/ David  Eisenbud (Organizer)], UC Berkeley
 * [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan
 * Florian Geiß
