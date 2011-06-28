@@ -23,7 +23,7 @@ first).
 -   Daniel Bates
 -   Abraham Martin del Campo
 -   David Cook II
--   David Eisenbud (Organizer)
+-   [David Eisenbud (Organizer)](http://www.msri.org/~de/), UC Berkeley
 -   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
     Michigan
 -   Florian Geiß

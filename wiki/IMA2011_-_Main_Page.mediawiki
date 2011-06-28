@@ -10,7 +10,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Daniel Bates
 * Abraham Martin del Campo
 * David Cook II
-* David  Eisenbud (Organizer)
+* [http://www.msri.org/~de/ David  Eisenbud (Organizer)], UC Berkeley
 * [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan
 * Florian Geiß
 * [http://dangrayson.com/ Dan Grayson] (Organizer)
