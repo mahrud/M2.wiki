@@ -78,10 +78,10 @@
 </tr>
 <tr>
 <td>6:00 - ?</td>
-<td>Reception??</td>
+<td>Reception</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
-<td> Dinner Party??
+<td> Social event 
  </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
