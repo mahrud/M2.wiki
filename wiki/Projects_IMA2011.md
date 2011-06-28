@@ -29,7 +29,7 @@ layout: wiki
 
 -   Christine Jost
 -   Kaisa Taipale
--   Gwyneth Whieldon?
+-   Gwyneth Whieldon??
 
 [Numerical Algebraic Geometry (IMA 2011)](/wiki/Numerical_Algebraic_Geometry_(IMA_2011) "wikilink")
 ---------------------------------------------------------------------------------------------
@@ -44,7 +44,7 @@ layout: wiki
 -----------------------------------------------
 
 -   Gwyneth Whieldon
--   Stephen Sturgeon??
+-   Stephen Sturgeon
 
 [Primary decomposition (IMA2011)](/wiki/Primary_decomposition_(IMA2011) "wikilink")
 -----------------------------------------------------------------------------
@@ -52,7 +52,6 @@ layout: wiki
 -   Frank Moore
 -   Franziska Hinkelmann
 -   Yi Zhang
--   Stephen Sturgeon
 
 [Representation theory](/wiki/Representation_theory "wikilink")
 ---------------------------------------------------------

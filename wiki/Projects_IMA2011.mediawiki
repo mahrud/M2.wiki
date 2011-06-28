@@ -15,7 +15,7 @@
 ==[[Intersection Theory]]==
 *Christine Jost
 *Kaisa Taipale
-*Gwyneth Whieldon?
+*Gwyneth Whieldon??
 
 ==[[Numerical Algebraic Geometry (IMA 2011)]]==
 *Daniel Bates
@@ -26,13 +26,12 @@
 
 ==[[Posets (IMA2011)]]==
 *Gwyneth Whieldon
-*Stephen Sturgeon??
+*Stephen Sturgeon
 
 ==[[Primary decomposition (IMA2011)]]==
 *Frank Moore
 *Franziska Hinkelmann
 *Yi Zhang
-*Stephen Sturgeon
 
 ==[[Representation theory]]==
 *Claudiu Raicu
