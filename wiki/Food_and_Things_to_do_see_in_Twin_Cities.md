@@ -4,5 +4,5 @@ permalink: wiki/Food_and_Things_to_do/see_in_Twin_Cities/
 layout: wiki
 ---
 
-\[<http://www.ima.umn.edu/visitor-folder/dining/>, IMA University Area
-Dining Guide\]
+[, IMA University Area Dining
+Guide](http://www.ima.umn.edu/visitor-folder/dining/)
