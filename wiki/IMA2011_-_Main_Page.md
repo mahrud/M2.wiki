@@ -16,6 +16,9 @@ first).
 [Projects IMA2011](/wiki/Projects_IMA2011 "wikilink")
 -----------------------------------------------
 
+[Food IMA2011](/wiki/Food_IMA2011 "wikilink")
+---------------------------------------
+
 [Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
 -------------------------------------------------------
 
