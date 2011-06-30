@@ -7,8 +7,6 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 ==[[Food IMA2011]]==
 
-[http://www.ima.umn.edu/visitor-folder/dining/, IMA University Area Dining Guide]
-
 ==[[Participants IMA2011]]==
 * [http://www.math.sc.edu/~barwicjb/ Brett Barwick], University of South Carolina
 * Daniel Bates
