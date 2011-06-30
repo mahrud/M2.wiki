@@ -19,6 +19,9 @@ first).
 [Food IMA2011](/wiki/Food_IMA2011 "wikilink")
 ---------------------------------------
 
+\[<http://www.ima.umn.edu/visitor-folder/dining/>, IMA University Area
+Dining Guide\]
+
 [Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
 -------------------------------------------------------
 
