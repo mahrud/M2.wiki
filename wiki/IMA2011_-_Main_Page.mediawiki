@@ -33,7 +33,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Dumitru Stamate
 * Michael E. Stillman (Organizer)
 * [mailto:stephen.sturgeon@uky.edu Stephen Sturgeon]
-* Seth Sullivant
+* [http://www4.ncsu.edu/~smsulli2/ Seth Sullivant]
 * Kaisa Taipale
 * Zach Teitler
 * Jan Verschelde

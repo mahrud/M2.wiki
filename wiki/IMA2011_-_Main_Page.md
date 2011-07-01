@@ -49,7 +49,7 @@ first).
 -   Dumitru Stamate
 -   Michael E. Stillman (Organizer)
 -   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu)
--   Seth Sullivant
+-   [Seth Sullivant](http://www4.ncsu.edu/~smsulli2/)
 -   Kaisa Taipale
 -   Zach Teitler
 -   Jan Verschelde
