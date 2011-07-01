@@ -10,7 +10,7 @@ Givaro GFqDom\<\> example:
 `NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `
 
 is zero, otherwise Extension\<\> field has to be used, which has a
-slightly different interface )
+slightly different constructor interface )
 
 `GFqDom`<long>`::Residu_t prime,exponent;`  
   
