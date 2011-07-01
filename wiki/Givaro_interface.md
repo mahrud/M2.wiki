@@ -75,6 +75,8 @@ gfqField.zero
 
 gfqField.one
 
+------------------------------------------------------------------------
+
 ### Givaro::Extension
 
 Usage example:
