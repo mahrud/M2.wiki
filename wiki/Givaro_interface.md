@@ -74,3 +74,20 @@ gfqField.zero
 **multiplicative neutral element**
 
 gfqField.one
+
+====ivaro::Extension===
+
+Usage:
+
+`   int prime    = 11;`  
+`   `  
+`   GFqDom`<long>` gfqBaseField( prime );`
+
+`   Extension<>::Pol_t  pdomain(gfqBaseField);`
+
+`   int modPolynomialDegree = 2;`  
+`   Extension<>::PolElement irreducible_11_2( modPolynomialDegree + 1 );`  
+  
+`   irreducible_11_2[0]=6; // 6`  
+`   irreducible_11_2[1]=9; // + 9*11`  
+`   irreducible_11_2[2]=1; // + 11^2`
