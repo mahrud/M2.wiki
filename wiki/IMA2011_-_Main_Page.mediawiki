@@ -38,5 +38,5 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * Zach Teitler
 * Jan Verschelde
 * Gwyneth Whieldon
-* Josephine Yu
+* [http://people.math.gatech.edu/~jyu67 Josephine Yu]
 * Yi Zhang

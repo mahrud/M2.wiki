@@ -54,5 +54,5 @@ first).
 -   Zach Teitler
 -   Jan Verschelde
 -   Gwyneth Whieldon
--   Josephine Yu
+-   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
 -   Yi Zhang
