@@ -294,7 +294,7 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 </td>
 <td>
 
-Reception
+Welcome Reception
 
 </td>
 <td>
@@ -304,7 +304,7 @@ Dinner on your own
 </td>
 <td>
 
-Social event TBD
+Social event: 7pm at the Town Hall Brewery
 
 </td>
 <td>
