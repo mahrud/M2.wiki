@@ -36,7 +36,7 @@ QuillenSuslin Package for Macaulay2
 
 [H. Park, Symbolic Computation and Signal Processing
 (2004)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.5579&rep=rep1&type=pdf)
-(See "Park's Causal Conversion Algorithm, pg. 218. This algorithm is
+(See "Park's Causal Conversion Algorithm", pg. 218. This algorithm is
 'nice' in the sense that it reduces the problem to completing a
 unimodular row over a polynomial ring, for which all of the code has
 been written. The downside to this is that the exponents on the elements

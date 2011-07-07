@@ -9,7 +9,7 @@ The Quillen-Suslin Theorem states that any projective module M over a polynomial
 *'''Potential areas for expansion''':
 **Use the existing code or slight modifications thereof to implement Suslin's Stability Theorem, which factors a matrix in SL_n(k[x_1,...,x_m]) into a product of elementary matrices for n \geq 3 and m \geq 1.  A paper by H. Park and C. Woodburn detailing an algorithm for such a factorization is available at [http://www.math.uiuc.edu/K-theory/0019/ http://www.math.uiuc.edu/K-theory/0019/].
 **Extend the algorithm to work over Laurent polynomial rings.  There is some information about algorithms in the following two papers:
-[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.5579&rep=rep1&type=pdf H. Park, Symbolic Computation and Signal Processing (2004)] (See "Park's Causal Conversion Algorithm, pg. 218.  This algorithm is 'nice' in the sense that it reduces the problem to completing a unimodular row over a polynomial ring, for which all of the code has been written.  The downside to this is that the exponents on the elements of the matrix grow exponentially.)
+[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.5579&rep=rep1&type=pdf H. Park, Symbolic Computation and Signal Processing (2004)] (See "Park's Causal Conversion Algorithm", pg. 218.  This algorithm is 'nice' in the sense that it reduces the problem to completing a unimodular row over a polynomial ring, for which all of the code has been written.  The downside to this is that the exponents on the elements of the matrix grow exponentially.)
 
 [http://www.hlombardi.free.fr/liens/Unimodlaurent.pdf M. Amidou & I. Yengui, An Algorithm for Unimodular Completion over Laurent Polynomial Rings (2008)]
 
