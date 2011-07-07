@@ -23,6 +23,7 @@ layout: wiki
 -   David Eisenbud
 -   Daniel Erman
 -   Dumitru Stamate
+-   Brett Barwick?
 
 [Intersection Theory](/wiki/Intersection_Theory "wikilink")
 -----------------------------------------------------

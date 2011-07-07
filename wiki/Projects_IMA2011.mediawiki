@@ -11,6 +11,7 @@
 *David Eisenbud
 *Daniel Erman
 *Dumitru Stamate
+*Brett Barwick?
 
 ==[[Intersection Theory]]==
 *Christine Jost
