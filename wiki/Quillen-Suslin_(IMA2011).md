@@ -7,7 +7,9 @@ layout: wiki
 In the time before the workshop, the group should discuss a few key
 ideas/goals/questions.
 
--   \[7Jul2011\] what is the status of this package?
+-   \[7Jul2011\] what is the status of this package? -- see the
+    Quillen-Suslin project pages from previous workshops for some
+    ideas..
 -   \[7Jul2011\] to-do list =?
 
 The following information is \*copied\* here from the CC2010 workshop wiki Quillen-Suslin project page:
@@ -16,8 +18,7 @@ The following information is \*copied\* here from the CC2010 workshop wiki Quill
 The Quillen-Suslin Theorem states that any projective module M over a
 polynomial ring k\[x\_1,\\ldots,x\_n\] is free. Given a presentation of
 a projective module M by generators and relations, one would like to be
-able to compute a free generating set for M. Our goal is to begin
-implementing such an algorithm into a new package for Macaulay2.
+able to compute a free generating set for M.
 
 Recommended Reading
 -------------------
