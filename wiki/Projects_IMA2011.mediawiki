@@ -38,7 +38,7 @@
 
 ==[[Multiplier ideals of monomial space curves]]==
 *Zach Teitler
-*Gwyneth Whieldon??
+*TBD
 
 ==[[Tropical Geometry, GFan; Polymake]]==
 *David Cook II

@@ -62,7 +62,7 @@ layout: wiki
 ---------------------------------------------------------------------------------------------------
 
 -   Zach Teitler
--   Gwyneth Whieldon??
+-   TBD
 
 [Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
 ---------------------------------------------------------------------------------
