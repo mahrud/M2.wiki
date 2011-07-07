@@ -14,6 +14,10 @@ ideas.)
 For example, one subset of this group is likely to work on the interface
 between Macaulay 2 and R. Vishesh wrote the interface between R and 4ti2
 already, and some of us might want to get acquainted with this as well.
+--Sonja 7Jul2011
 
 ... \*please fill in your ideas/goals/questions/hopes/ draft algorithms
 that need to be put into M2...\*
+
+[Return to the Main IMA2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
