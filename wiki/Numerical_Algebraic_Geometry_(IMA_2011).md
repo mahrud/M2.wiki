@@ -1,0 +1,11 @@
+---
+title: Numerical Algebraic Geometry (IMA 2011)
+permalink: wiki/Numerical_Algebraic_Geometry_(IMA_2011)/
+layout: wiki
+---
+
+In the time before the workshop, the group should discuss a few key
+ideas/goals/questions.
+
+[Return to the Main IMA2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
