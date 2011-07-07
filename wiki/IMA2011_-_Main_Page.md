@@ -46,7 +46,8 @@ workshop; check it out for maps and other relevant information.
 -   Anton Leykin (Organizer)
 -   Frank W. Moore
 -   David Murrugarra
--   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer)
+-   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer),
+    Penn State (Statistics)
 -   Claudiu Raicu
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 -   Bart Snapp
