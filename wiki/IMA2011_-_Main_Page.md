@@ -10,6 +10,10 @@ information here ([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
+We are grateful to the IMA for creating an official
+[webpage](http://www.ima.umn.edu/2010-2011/SW7.25-29.11/) for this
+workshop; check it out for maps and other relevant information.
+
 [Daily Schedule IMA2011](/wiki/Daily_Schedule_IMA2011 "wikilink")
 -----------------------------------------------------------
 
