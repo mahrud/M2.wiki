@@ -4,31 +4,58 @@ permalink: wiki/Quillen-Suslin_(IMA2011)/
 layout: wiki
 ---
 
-In the time before the workshop, the group should discuss a few key
-ideas/goals/questions.
-
--   \[7Jul2011\] what is the status of this package? -- see the
-    Quillen-Suslin project pages from previous workshops for some
-    ideas..
--   \[7Jul2011\] to-do list =?
-
-The following information is \*copied\* here from the CC2010 workshop wiki Quillen-Suslin project page:
--------------------------------------------------------------------------------------------------------
-
 The Quillen-Suslin Theorem states that any projective module M over a
-polynomial ring k\[x\_1,\\ldots,x\_n\] is free. Given a presentation of
-a projective module M by generators and relations, one would like to be
-able to compute a free generating set for M.
+polynomial ring R\[x\_1,\\ldots,x\_n\], with R a PID, is free. Given a
+presentation of a projective module M by generators and relations, we
+can algorithmically construct a free generating set for M.
 
-Recommended Reading
+QuillenSuslin Package for Macaulay2
+-----------------------------------
+
+-   **Current status of the package**:
+    -   Work began during the 2010 Colorado College Macaulay2 workshop
+        and has continued over the past year.
+    -   All algorithms implementing a modification of the
+        Logar-Sturmfels algorithm for computing a free basis of a
+        projective module over R\[x\_1,...,x\_n\] with R = QQ, ZZ, or
+        ZZ/p with p a prime integer have been completed. A preliminary
+        report on the package is in progress.
+
+<!-- -->
+
+-   **Potential areas for expansion**:
+    -   Use the existing code or slight modifications thereof to
+        implement Suslin's Stability Theorem, which factors a matrix in
+        SL\_n(k\[x\_1,...,x\_m\]) into a product of elementary matrices
+        for n \\geq 3 and m \\geq 1. A paper by H. Park and C. Woodburn
+        detailing an algorithm for such a factorization is available at
+        [<http://www.math.uiuc.edu/K-theory/0019/>](http://www.math.uiuc.edu/K-theory/0019/).
+    -   Extend the algorithm to work over Laurent polynomial rings.
+        There is some information about algorithms in the following two
+        papers:
+
+[H. Park, Symbolic Computation and Signal Processing
+(2004)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.88.5579&rep=rep1&type=pdf)
+(See "Park's Causal Conversion Algorithm, pg. 218. This algorithm is
+'nice' in the sense that it reduces the problem to completing a
+unimodular row over a polynomial ring, for which all of the code has
+been written. The downside to this is that the exponents on the elements
+of the matrix grow exponentially.)
+
+[M. Amidou & I. Yengui, An Algorithm for Unimodular Completion over
+Laurent Polynomial Rings
+(2008)](http://www.hlombardi.free.fr/liens/Unimodlaurent.pdf)
+
+Useful Papers/Links
 -------------------
 
 -   Logar, Alessandro; Sturmfels, Bernd, Algorithms for the
     Quillen-Suslin theorem. J. Algebra 145 (1992), no. 1, 231--239.
+-   [Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for
+    the Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
+    23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
 
-[Laubenbacher, Reinhard C.; Woodburn, Cynthia J. A new algorithm for the
-Quillen-Suslin theorem. Beiträge Algebra Geom. 41 (2000), no. 1,
-23--31.](http://www.emis.de/journals/BAG/vol.41/no.1/3.html)
+<!-- -->
 
 -   An algorithm to compute such a generating set for a projective
     module has already been implemented in Maple, and the documentation
@@ -42,6 +69,9 @@ Documentation](http://wwwb.math.rwth-aachen.de/QuillenSuslin/)
     thesis:
 
 [<http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf>](http://wwwb.math.rwth-aachen.de/~fabianska/PSLHomepage/DissertationAF.pdf)
+
+To-Do List
+----------
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
