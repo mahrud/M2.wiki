@@ -4,11 +4,70 @@ permalink: wiki/Intersection_Theory/
 layout: wiki
 ---
 
-In the time before the workshop, the group should discuss a few key
-ideas/goals/questions.
+Discussion
+==========
 
--   Christine has an algorithm that needs implementing. Some ideas/plan
-    should be posted here.
+-   Christine: My plan is to implement an existing algorithm for the
+    computation of Chern and Segre classes, so I've posted a project
+    description below. What are your plans and ideas?
+
+Chern and Segre classes of projective varieties
+===============================================
+
+Chern and Segre classes are important invariants of varieties and
+schemes, mainly in intersection theory and enumerative geometry. The aim
+of this project is to implement the algorithms from the following
+papers:
+
+-   [Chern Numbers of Smooth Varieties via Homotopy Continuation and
+    Intersection Theory](#Chern "wikilink")
+
+<!-- -->
+
+-   [A method to compute Segre classes](#Segre "wikilink")
+
+There exists a [test
+implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
+
+### To Do List
+
+-   Implement the symbolic version properly
+    -   check user input for correctness
+    -   write documentation
+    -   testing
+-   Implement a numerical version using the [regenerative
+    cascade](#cascade "wikilink") from Bertini
+
+### Questions
+
+What needs to be done to turn the test implementation into a usable
+program?
+
+### Relevant papers
+
+-   <div id="chern">
+    </div>
+
+    [Chern Numbers of Smooth Varieties via Homotopy Continuation and
+    Intersection Theory](http://arxiv.org/abs/0909.2111) (Sandra Di
+    Rocco, David Eklund, Chris Peterson, Andrew J. Sommese)
+
+-   <div id="Segre">
+
+    A method to compute Segre classes (David Eklund, Christine Jost,
+    Chris Peterson), unfortunately not on the arxiv yet
+
+    -   [slides for talk by
+        David](http://www.math.kth.se/~dirocco/ML2011/CIAMWORKSHOP/25/segretalk.pdf)
+    -   [poster by
+        Christine](http://www2.math.su.se/~jost/posterGAeL.pdf)
+
+-   <div id="cascade">
+    </div>
+
+    [Regenerative cascade homotopies for solving polynomial
+    systems](http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf)
+    (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
