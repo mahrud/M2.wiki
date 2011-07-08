@@ -20,7 +20,7 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 **	write documentation
 **	testing
 **      ...
-*Implement a numerical version using the [[#cascade|regenerative cascade]] from [http://www.nd.edu/~sommese/bertini/ Bertini]
+*Implement a numerical version using the regenerative cascade from [http://www.nd.edu/~sommese/bertini/ Bertini]
 
 === Questions ===
 
@@ -28,11 +28,11 @@ What needs to be done to turn the test implementation into a usable program?
 
 === Relevant papers ===
 
-* <div id="chern"></div>[http://arxiv.org/abs/0909.2111	 Chern Numbers of Smooth Varieties via Homotopy Continuation and Intersection Theory] (Sandra Di Rocco, David Eklund, Chris Peterson, Andrew J. Sommese) 
-* <div id="Segre">A method to compute Segre classes (David Eklund, Christine Jost, Chris Peterson), unfortunately not on the arxiv yet
+* [http://arxiv.org/abs/0909.2111	 Chern Numbers of Smooth Varieties via Homotopy Continuation and Intersection Theory] (Sandra Di Rocco, David Eklund, Chris Peterson, Andrew J. Sommese) 
+* A method to compute Segre classes (David Eklund, Christine Jost, Chris Peterson), unfortunately not on the arxiv yet
 ** [http://www.math.kth.se/~dirocco/ML2011/CIAMWORKSHOP/25/segretalk.pdf slides for talk by David]
 ** [http://www2.math.su.se/~jost/posterGAeL.pdf poster by Christine]
-* <div id="cascade"></div>[http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf Regenerative cascade homotopies for solving polynomial systems] (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
+* [http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf Regenerative cascade homotopies for solving polynomial systems] (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
 
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

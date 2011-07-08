@@ -35,8 +35,7 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   write documentation
     -   testing
     -   ...
--   Implement a numerical version using the [regenerative
-    cascade](#cascade "wikilink") from
+-   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
 
 ### Questions
@@ -46,27 +45,16 @@ program?
 
 ### Relevant papers
 
--   <div id="chern">
-    </div>
-
-    [Chern Numbers of Smooth Varieties via Homotopy Continuation and
+-   [Chern Numbers of Smooth Varieties via Homotopy Continuation and
     Intersection Theory](http://arxiv.org/abs/0909.2111) (Sandra Di
     Rocco, David Eklund, Chris Peterson, Andrew J. Sommese)
-
--   <div id="Segre">
-
-    A method to compute Segre classes (David Eklund, Christine Jost,
+-   A method to compute Segre classes (David Eklund, Christine Jost,
     Chris Peterson), unfortunately not on the arxiv yet
-
     -   [slides for talk by
         David](http://www.math.kth.se/~dirocco/ML2011/CIAMWORKSHOP/25/segretalk.pdf)
     -   [poster by
         Christine](http://www2.math.su.se/~jost/posterGAeL.pdf)
-
--   <div id="cascade">
-    </div>
-
-    [Regenerative cascade homotopies for solving polynomial
+-   [Regenerative cascade homotopies for solving polynomial
     systems](http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf)
     (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
 
