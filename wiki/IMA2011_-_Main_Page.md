@@ -39,7 +39,7 @@ workshop; check it out for maps and other relevant information.
 -   Elizabeth Gross
 -   [Franziska B Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   Anders Jensen
--   Christine Jost
+-   [Christine Jost](http://www.math.su.se/~jost/)
 -   Vishesh Karwa
 -   Changho Keem
 -   Robert Krone
