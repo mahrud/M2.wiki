@@ -36,7 +36,8 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   testing
     -   ...
 -   Implement a numerical version using the [regenerative
-    cascade](#cascade "wikilink") from Bertini
+    cascade](#cascade "wikilink") from
+    [Bertini](http://www.nd.edu/~sommese/bertini/)
 
 ### Questions
 

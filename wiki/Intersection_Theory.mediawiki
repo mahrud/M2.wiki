@@ -20,7 +20,7 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 **	write documentation
 **	testing
 **      ...
-*Implement a numerical version using the [[#cascade|regenerative cascade]] from Bertini
+*Implement a numerical version using the [[#cascade|regenerative cascade]] from [http://www.nd.edu/~sommese/bertini/ Bertini]
 
 === Questions ===
 
