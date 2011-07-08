@@ -5,7 +5,7 @@ layout: wiki
 ---
 
 The Quillen-Suslin Theorem states that any projective module M over a
-polynomial ring R\[x\_1,\\ldots,x\_n\], with R a PID, is free. Given a
+polynomial ring R\[x\_1,...,x\_n\], with R a PID, is free. Given a
 presentation of a projective module M by generators and relations, we
 can algorithmically construct a free generating set for M.
 

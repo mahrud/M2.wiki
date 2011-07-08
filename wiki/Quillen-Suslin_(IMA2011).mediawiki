@@ -1,4 +1,4 @@
-The Quillen-Suslin Theorem states that any projective module M over a polynomial ring R[x_1,\ldots,x_n], with R a PID, is free.  Given a presentation of a projective module M by generators and relations, we can algorithmically construct a free generating set for M.
+The Quillen-Suslin Theorem states that any projective module M over a polynomial ring R[x_1,...,x_n], with R a PID, is free.  Given a presentation of a projective module M by generators and relations, we can algorithmically construct a free generating set for M.
 
 == QuillenSuslin Package for Macaulay2 ==
 
