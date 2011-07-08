@@ -6,11 +6,10 @@
 = Chern and Segre classes of projective varieties =
 
 
-Chern and Segre classes are important invariants of varieties and schemes, mainly in intersection theory and enumerative geometry. The aim of this project is to implement the algorithms from the following papers:
-
-* [[#Chern|Chern Numbers of Smooth Varieties via Homotopy Continuation and Intersection Theory]]
-
-* [[#Segre|A method to compute Segre classes]]
+Chern and Segre classes are important invariants of varieties and schemes, mainly in intersection theory and enumerative geometry. The aim of this project is to implement the algorithms from the following articles:
+* Chern Numbers of Smooth Varieties via Homotopy Continuation and Intersection Theory
+* A method to compute Segre classes
+(See relevant papers below.)
 
 There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implementation]. 
 
@@ -20,6 +19,7 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 **	check user input for correctness
 **	write documentation
 **	testing
+**      ...
 *Implement a numerical version using the [[#cascade|regenerative cascade]] from Bertini
 
 === Questions ===
