@@ -58,6 +58,7 @@ workshop; check it out for maps and other relevant information.
 -   Kaisa Taipale
 -   Zach Teitler
 -   Jan Verschelde
--   Gwyneth Whieldon
+-   [Gwyneth
+    Whieldon](http://www.math.cornell.edu/~whieldon/Main_Details.html)
 -   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
 -   Yi Zhang
