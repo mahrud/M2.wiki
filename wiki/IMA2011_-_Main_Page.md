@@ -45,7 +45,8 @@ workshop; check it out for maps and other relevant information.
 -   Robert Krone
 -   Anton Leykin (Organizer)
 -   Frank W. Moore
--   David Murrugarra
+-   [David
+    Murrugarra](http://www.math.vt.edu/people/davidmur/About_Me.html)
 -   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer),
     Penn State - Statistics
 -   [Claudiu Raicu](http://www.math.berkeley.edu/~claudiu)
