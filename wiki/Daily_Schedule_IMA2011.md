@@ -240,7 +240,7 @@ Arriving
 </td>
 <td>
 
-Break
+Break, group photo
 
 </td>
 <td>
@@ -267,7 +267,7 @@ Future of M2
 </td>
 <td>
 
-Projects
+Welcome Reception
 
 </td>
 <td>
@@ -294,7 +294,7 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 </td>
 <td>
 
-Welcome Reception
+Dinner on your own
 
 </td>
 <td>

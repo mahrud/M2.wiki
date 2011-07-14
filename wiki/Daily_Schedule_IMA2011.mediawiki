@@ -64,21 +64,21 @@
 <tr>
 <td>16:15-16:45</td>
 <td rowspan=3> Arriving </td>
-<td> Break </td>
+<td> Break, group photo </td>
 <td> Break </td>
 <td> Break </td>
 <td> Future of M2 </td>
 </tr>
 <tr>
 <td>16:45-18:00</td>
-<td> Projects </td>
+<td> Welcome Reception </td>
 <td> Projects </td>
 <td> Projects </td>
 <td> Future of M2 & Closing (Finish between 17 and 17:30) </td>
 </tr>
 <tr>
 <td>18:00 - ?</td>
-<td> Welcome Reception </td>
+<td> Dinner on your own </td>
 <td> Dinner on your own </td>
 <td> Social event: 7pm at the Town Hall Brewery
  </td>
