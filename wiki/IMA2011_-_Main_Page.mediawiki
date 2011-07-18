@@ -12,7 +12,7 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 ==[[Participants IMA2011]]==
 * [http://www.math.sc.edu/~barwicjb/ Brett Barwick], University of South Carolina
 * Daniel Bates
-* Abraham Martin del Campo
+* [http://www.math.tamu.edu/~asanchez/ Abraham Martin del Campo]
 * [http://www.ms.uky.edu/~dcook/ David Cook II]
 * [http://www.msri.org/~de/ David  Eisenbud (Organizer)], UC Berkeley
 * [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan

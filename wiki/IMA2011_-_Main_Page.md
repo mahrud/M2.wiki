@@ -29,7 +29,7 @@ workshop; check it out for maps and other relevant information.
 -   [Brett Barwick](http://www.math.sc.edu/~barwicjb/), University of
     South Carolina
 -   Daniel Bates
--   Abraham Martin del Campo
+-   [Abraham Martin del Campo](http://www.math.tamu.edu/~asanchez/)
 -   [David Cook II](http://www.ms.uky.edu/~dcook/)
 -   [David Eisenbud (Organizer)](http://www.msri.org/~de/), UC Berkeley
 -   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
