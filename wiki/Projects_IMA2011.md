@@ -63,8 +63,8 @@ layout: wiki
 ---------------------------------------------------------------------------------------------------
 
 **Goal**: Combinatorially compute multiplier ideals of monomial space
-curves, following Howard Thompson's theorem in
-[1](http://arxiv.org/abs/1006.1915). See [ project page for
+curves, following [Howard Thompson's
+theorem](http://arxiv.org/abs/1006.1915). See [ project page for
 details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 
 -   Zach Teitler
