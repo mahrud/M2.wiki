@@ -53,7 +53,8 @@ workshop; check it out for maps and other relevant information.
 -   [Claudiu Raicu](http://www.math.berkeley.edu/~claudiu)
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
 -   [Bart Snapp](http://www.math.osu.edu/~snapp/)
--   Dumitru Stamate
+-   [Dumitru Stamate](mailto:dumitru.stamate@fmi.unibuc.ro), University
+    of Bucharest, Romania
 -   Michael E. Stillman (Organizer)
 -   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu)
 -   [Seth Sullivant](http://www4.ncsu.edu/~smsulli2/)
