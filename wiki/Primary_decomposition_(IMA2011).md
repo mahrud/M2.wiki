@@ -12,3 +12,6 @@ ideas/goals/questions.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
+
+I (Franzi) would like to implement [Primary Decomposition via
+GTZ](http://www.math.uiuc.edu/Macaulay2/dev/projects/primary-decomposition).
