@@ -51,7 +51,7 @@ workshop; check it out for maps and other relevant information.
     Penn State - Statistics
 -   [Claudiu Raicu](http://www.math.berkeley.edu/~claudiu)
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/)
--   Bart Snapp
+-   [Bart Snapp](http://www.math.osu.edu/~snapp/)
 -   Dumitru Stamate
 -   Michael E. Stillman (Organizer)
 -   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu)

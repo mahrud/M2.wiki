@@ -31,7 +31,7 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 * [http://www.math.uic.edu/~petrovic Sonja Petrović] (Organizer), Penn State - Statistics
 * [http://www.math.berkeley.edu/~claudiu Claudiu Raicu]
 * [http://www.mast.queensu.ca/~ggsmith/ Gregory G. Smith]
-* Bart Snapp
+* [http://www.math.osu.edu/~snapp/ Bart Snapp]
 * Dumitru Stamate
 * Michael E. Stillman (Organizer)
 * [mailto:stephen.sturgeon@uky.edu Stephen Sturgeon]
