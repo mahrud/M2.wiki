@@ -44,7 +44,8 @@ workshop; check it out for maps and other relevant information.
 -   Changho Keem
 -   Robert Krone
 -   Anton Leykin (Organizer)
--   Frank W. Moore
+-   [W. Frank Moore](http://www.math.wfu.edu/Faculty/Moore.html), Wake
+    Forest University
 -   [David
     Murrugarra](http://www.math.vt.edu/people/davidmur/About_Me.html)
 -   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer),
