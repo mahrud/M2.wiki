@@ -57,7 +57,8 @@ workshop; check it out for maps and other relevant information.
 -   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu)
 -   [Seth Sullivant](http://www4.ncsu.edu/~smsulli2/)
 -   Kaisa Taipale
--   [Zach Teitler](http://math.boisestate.edu/~zteitler/)
+-   [Zach Teitler](http://math.boisestate.edu/~zteitler/), Boise State
+    University
 -   Jan Verschelde
 -   [Gwyneth
     Whieldon](http://www.math.cornell.edu/~whieldon/Main_Details.html)
