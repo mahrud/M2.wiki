@@ -68,11 +68,6 @@ Intro to the workshop & Registration
 </td>
 <td>
 
-Break
-
-</td>
-<td>
-
 Presentations
 
 </td>
