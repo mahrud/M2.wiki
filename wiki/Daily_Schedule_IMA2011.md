@@ -323,7 +323,15 @@ Dinner on your own
 ### Presentation Speakers
 
 -   Monday
-    -   TBD
+    -   Intro to SVN and packages (Dan Grayson: svn, Sonja Petrovic:
+        packages)
+    -   Overview of numerical (Anton Leykin)
+
+<!-- -->
+
+-   Tuesday
+    -   David Eisenbud
+    -   tbd
 
 <!-- -->
 
