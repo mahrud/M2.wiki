@@ -21,9 +21,10 @@
 ==[[Numerical Algebraic Geometry (IMA 2011)]]==
 *Daniel Bates
 *Abraham Martin del Campo
-*Jan Verschelde
-*Elizabeth Gross (part-time)
 *Robert Krone
+*Jan Verschelde
+*Henry Duong (part-time)
+*Elizabeth Gross (part-time)
 
 ==[[Posets (IMA2011)]]==
 *Gwyneth Whieldon
@@ -44,6 +45,7 @@
 
 ==[[Tropical Geometry, GFan; Polymake]]==
 *David Cook II
+*Henry Duong
 *Anders Jensen
 *Josephine Yu
 

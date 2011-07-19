@@ -37,9 +37,10 @@ layout: wiki
 
 -   Daniel Bates
 -   Abraham Martin del Campo
--   Jan Verschelde
--   Elizabeth Gross (part-time)
 -   Robert Krone
+-   Jan Verschelde
+-   Henry Duong (part-time)
+-   Elizabeth Gross (part-time)
 
 [Posets (IMA2011)](/wiki/Posets_(IMA2011) "wikilink")
 -----------------------------------------------
@@ -74,6 +75,7 @@ details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 ---------------------------------------------------------------------------------
 
 -   David Cook II
+-   Henry Duong
 -   Anders Jensen
 -   Josephine Yu
 
