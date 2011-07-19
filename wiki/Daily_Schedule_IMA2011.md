@@ -63,7 +63,7 @@ Friday
 </td>
 <td rowspan = 2>
 
-Intro to the workshop & Registration (until 10:30)
+Intro to the workshop & Registration
 
 </td>
 <td>
@@ -122,7 +122,7 @@ Break
 </td>
 <td>
 
-Break (10:30-10:45) & Projects (10:45-12:15)
+Projects
 
 </td>
 <td>
