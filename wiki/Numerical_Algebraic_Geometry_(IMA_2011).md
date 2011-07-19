@@ -59,7 +59,7 @@ Agenda
 Comments
 ========
 
--   July 19: Anton posted agenda; feelfree to edit.
+-   July 19: Anton posted agenda; feel free to edit.
 
 [Return to the IMA2011 projects
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011)

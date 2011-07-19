@@ -21,7 +21,7 @@
 ** Henry thinks on how to go about arbitrary precision linear algebra in M2.
 
 =Comments=
-* July 19: Anton posted agenda; feelfree to edit.
+* July 19: Anton posted agenda; feel free to edit.
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011 Return to the IMA2011 projects page]
 
