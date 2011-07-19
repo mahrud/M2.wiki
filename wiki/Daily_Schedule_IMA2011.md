@@ -61,9 +61,14 @@ Friday
 9:00-10:00
 
 </td>
-<td rowspan = 2>
+<td>
 
 Intro to the workshop & Registration
+
+</td>
+<td>
+
+Break
 
 </td>
 <td>
