@@ -47,5 +47,12 @@ ideals via Bruns's Normaliz software.
 
 [Zteitler](/wiki/User%3AZteitler "wikilink") 07:16, 18 July 2011 (UTC)
 
+It should be possible to compute the symbolic power by just computing an
+ordinary power, then saturating by the maximal ideal at the origin (the
+singular point of the curve), since the unwanted primary components
+concentrate there.
+
+[Zteitler](/wiki/User%3AZteitler "wikilink") 17:50, 20 July 2011 (UTC)
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
