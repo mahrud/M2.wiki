@@ -58,9 +58,9 @@ Agenda
 
 <!-- -->
 
--   <i> Toolbox:</i> Build tools that are useful for implementing
-    existing and future symbolic-numeric algorithms (and implement
-    some!).
+-   <i> Symbolic-Numeric Toolbox:</i> Build tools that are useful for
+    implementing existing and future symbolic-numeric algorithms (and
+    implement some!).
     -   Dan is suggesting this (see comments below), though we (all or
         some appropriate subset) will need to think about how this fits
         into other existing packages, as well as the current numerical
