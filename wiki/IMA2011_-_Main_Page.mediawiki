@@ -11,7 +11,7 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 
 ==[[Participants IMA2011]]==
 * [http://www.math.sc.edu/~barwicjb/ Brett Barwick], University of South Carolina
-* [http://www.math.colostate.edu/~bates/ Daniel Bates], Colorado State University
+* [http://www.math.colostate.edu/~bates/ Dan Bates], Colorado State University
 * [http://www.math.tamu.edu/~asanchez/ Abraham Martin del Campo]
 * [http://www.ms.uky.edu/~dcook/ David Cook II], University of Kentucky
 * [http://www.msri.org/~de/ David  Eisenbud (Organizer)], UC Berkeley
