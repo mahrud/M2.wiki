@@ -28,7 +28,8 @@ workshop; check it out for maps and other relevant information.
 
 -   [Brett Barwick](http://www.math.sc.edu/~barwicjb/), University of
     South Carolina
--   Daniel Bates
+-   [Daniel Bates](http://www.math.colostate.edu/~bates/), Colorado
+    State University
 -   [Abraham Martin del Campo](http://www.math.tamu.edu/~asanchez/)
 -   [David Cook II](http://www.ms.uky.edu/~dcook/), University of
     Kentucky
