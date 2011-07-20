@@ -18,6 +18,16 @@ ideas.)
 
 <!-- -->
 
+-   \[20Jul2011\] I think that there are some issues with the graphical
+    models package to work on: for example, making sure that the all the
+    functions involving directed/ mixed graphs are compatible (some
+    functions only take mixed graphs as input, but they should be able
+    to handle both mixed graphs and digraphs, or vice versa). Also, I
+    would like to see the addition of undirected graphical models to the
+    graphical models package. --Seth
+
+<!-- -->
+
 -   ... please fill in your ideas/goals/questions/hopes/ draft
     algorithms that need to be put into M2...\*
 

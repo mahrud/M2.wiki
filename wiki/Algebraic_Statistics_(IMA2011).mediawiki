@@ -2,7 +2,10 @@ In the time before the workshop this group should discuss their goals and projec
 
 *[7Jul2011] For example, one subset of this group is likely to work on the interface between Macaulay 2 and R. Vishesh wrote the interface between R and 4ti2 already, and some of us might want to get acquainted with this as well.  --Sonja
 
+*[20Jul2011]  I think that there are some issues with the graphical models package to work on:  for example, making sure that the all the functions involving directed/ mixed graphs are compatible (some functions only take mixed graphs as input, but they should be able to handle both mixed graphs and digraphs, or vice versa).  Also, I would like to see the addition of undirected graphical models to the graphical models package.  --Seth
+
 *... please fill in your ideas/goals/questions/hopes/ draft algorithms that need to be put into M2...*
+
 
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
