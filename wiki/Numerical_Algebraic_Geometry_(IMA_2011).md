@@ -96,7 +96,8 @@ Comments
     above. For example, for the genus algorithm, we need one polynomial
     system to find all singular points in a certain (generic)
     projection, then a bunch of other parameter homotopies to do
-    "monodromy loops" around the ramification points.
+    "monodromy loops" around the ramification points. (The current work
+    and plans for NAG4M2 are a great start in this direction!)
 
 [Return to the IMA2011 projects
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011)
