@@ -77,8 +77,8 @@ Comments
 -   More on the toolbox (from Dan): There are now algorithms for
     computing the geometric genus of a curve
     (Bates-Peterson-Sommese-Wampler), chern classes (Di
-    Rocco-Eklund-Peterson-Sommese, Bates-Eklund-Peterson, Di
-    Rocco-Eklund-Jost-Peterson), low-degree generators of irreducible
+    Rocco-Eklund-Peterson-Sommese, Bates-Eklund-Peterson,
+    Eklund-Jost-Peterson), low-degree generators of irreducible
     components of algebraic sets
     (Bates-Hauenstein-McCoy-Peterson-Sommese - the "LLL method"), real
     curves and surfaces within higher-dimensional complex components
