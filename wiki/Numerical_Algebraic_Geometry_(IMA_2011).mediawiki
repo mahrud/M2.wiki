@@ -20,8 +20,13 @@
 ** Henry, Josephine, Anders (and Anton) use NumericalAlgebraicGeometry to slice amoebas and extract integer vectors from their tentacles.
 ** Henry thinks on how to go about arbitrary precision linear algebra in M2.
 
+* <i> Toolbox:</i> Build tools that are useful for implementing existing and future symbolic-numeric algorithms (and implement some!).
+** Dan is suggesting this (see comments below), though we (all or some appropriate subset) will need to think about how this fits into other existing packages, as well as the current numerical linear algebra capabilities within Macaulay2.
+** The main idea is to have available several operations that are common in hybrid symbolic-numeric operations, then implement several (though this latter part will likely stretch beyond this workshop).
+
 =Comments=
 * July 19: Anton posted agenda; feel free to edit.
+* More on the toolbox (from Dan):  There are now algorithms for computing the geometric genus of a curve (Bates-Peterson-Sommese-Wampler), chern classes (Di Rocco-Eklund-Peterson-Sommese, Bates-Eklund-Peterson, Di Rocco-Eklund-Jost-Peterson), low-degree generators of irreducible components of algebraic sets (Bates-Hauenstein-McCoy-Peterson-Sommese - the "LLL method"), real curves and surfaces within higher-dimensional complex components (Lu-Bates-Sommese-Wampler, Besana-Di Rocco-Hauenstein-Sommese-Wampler), etc., all with numerical algebraic geometry plus a bit of symbolic manipulation.  Most of these have barely been implemented anywhere - maybe a few ad hoc, partial implementations using Maple - and my goal is to build an environment (using some of the existing work in NAG4M2) where these sorts of algorithms can be (a) implemented efficiently and (b) found and used (!).  I won't put all the details here, but the idea is to finish the basic Bertini/M2 interface (as indicated by Anton above), then build some M2 functions to build certain sorts of polynomial systems and/or homotopies that can be plugged in to the algorithms above.  For example, for the genus algorithm, we need one polynomial system to find all singular points in a certain (generic) projection, then a bunch of other parameter homotopies to do "monodromy loops" around the ramification points.  
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011 Return to the IMA2011 projects page]
 
