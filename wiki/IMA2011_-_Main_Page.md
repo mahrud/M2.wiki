@@ -38,7 +38,8 @@ workshop; check it out for maps and other relevant information.
     Michigan
 -   Florian Geiß
 -   [Dan Grayson](http://dangrayson.com/) (Organizer)
--   Elizabeth Gross
+-   [Elizabeth Gross](http://www.math.uic.edu/~lizgross/), University of
+    Illinois, Chicago
 -   [Franziska B Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   Anders Jensen
 -   [Christine Jost](http://www.math.su.se/~jost/)
