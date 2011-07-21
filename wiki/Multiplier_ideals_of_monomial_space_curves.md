@@ -54,5 +54,16 @@ concentrate there.
 
 [Zteitler](/wiki/User%3AZteitler "wikilink") 17:50, 20 July 2011 (UTC)
 
+A draft of a paper on Macaulay2 package for computing multiplier ideals
+of monomial ideals is available here:
+
+[3](http://math.boisestate.edu/~zteitler/math/computing_multiplier_ideals.pdf)
+
+I had hoped to finish this earlier, to be available for reading ahead of
+next week's workshop. Oh, well. Still the draft is mostly complete and
+hopefully will help.
+
+[Zteitler](/wiki/User%3AZteitler "wikilink") 21:09, 21 July 2011 (UTC)
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
