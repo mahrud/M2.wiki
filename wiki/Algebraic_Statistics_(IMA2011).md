@@ -28,6 +28,11 @@ ideas.)
 
 <!-- -->
 
+-   \[21Jul2011\] FYI: Vishesh will present his R4ti2 interface during
+    the workshop.
+
+<!-- -->
+
 -   ... please fill in your ideas/goals/questions/hopes/ draft
     algorithms that need to be put into M2...\*
 
