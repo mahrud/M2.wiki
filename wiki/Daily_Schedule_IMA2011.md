@@ -63,7 +63,7 @@ Friday
 </td>
 <td>
 
-Intro to the workshop & Registration
+Intro to the workshop
 
 </td>
 <td>

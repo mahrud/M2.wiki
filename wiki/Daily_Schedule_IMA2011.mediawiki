@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td>9:00-10:00</td>
-<td>Intro to the workshop & Registration</td>
+<td>Intro to the workshop</td>
 <td> Presentations</td>
 <td> Presentations </td>
 <td> Ask Dan & Mike</td>
