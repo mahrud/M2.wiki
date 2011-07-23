@@ -14,6 +14,7 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 * [http://www.math.colostate.edu/~bates/ Dan Bates], Colorado State University
 * [http://www.math.tamu.edu/~asanchez/ Abraham Martin del Campo]
 * [http://www.ms.uky.edu/~dcook/ David Cook II], University of Kentucky
+* Henry Duong
 * [http://www.msri.org/~de/ David  Eisenbud (Organizer)], UC Berkeley
 * [http://www-personal.umich.edu/~erman/ Daniel Erman], University of Michigan
 * Florian Geiß
@@ -42,4 +43,3 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 * [http://www.math.cornell.edu/~whieldon/Main_Details.html Gwyneth Whieldon]
 * [http://people.math.gatech.edu/~jyu67 Josephine Yu]
 * Yi Zhang
-* Henry Duong

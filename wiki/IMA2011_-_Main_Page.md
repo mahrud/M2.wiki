@@ -33,6 +33,7 @@ workshop; check it out for maps and other relevant information.
 -   [Abraham Martin del Campo](http://www.math.tamu.edu/~asanchez/)
 -   [David Cook II](http://www.ms.uky.edu/~dcook/), University of
     Kentucky
+-   Henry Duong
 -   [David Eisenbud (Organizer)](http://www.msri.org/~de/), UC Berkeley
 -   [Daniel Erman](http://www-personal.umich.edu/~erman/), University of
     Michigan
@@ -70,4 +71,3 @@ workshop; check it out for maps and other relevant information.
     Whieldon](http://www.math.cornell.edu/~whieldon/Main_Details.html)
 -   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
 -   Yi Zhang
--   Henry Duong
