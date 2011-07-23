@@ -42,3 +42,4 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 * [http://www.math.cornell.edu/~whieldon/Main_Details.html Gwyneth Whieldon]
 * [http://people.math.gatech.edu/~jyu67 Josephine Yu]
 * Yi Zhang
+* Henry Duong
