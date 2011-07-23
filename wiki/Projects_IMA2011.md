@@ -41,6 +41,7 @@ layout: wiki
 -   Jan Verschelde
 -   Henry Duong (part-time)
 -   Elizabeth Gross (part-time)
+-   Bart Snapp?
 
 [Posets (IMA2011)](/wiki/Posets_(IMA2011) "wikilink")
 -----------------------------------------------

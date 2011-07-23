@@ -25,6 +25,7 @@
 *Jan Verschelde
 *Henry Duong (part-time)
 *Elizabeth Gross (part-time)
+*Bart Snapp?
 
 ==[[Posets (IMA2011)]]==
 *Gwyneth Whieldon
