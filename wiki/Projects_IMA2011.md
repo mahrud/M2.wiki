@@ -16,6 +16,7 @@ layout: wiki
 
 -   Franziska Hinkelmann
 -   David Murrugarra
+-   Bart Snapp?
 
 [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
 ---------------------------------------------
