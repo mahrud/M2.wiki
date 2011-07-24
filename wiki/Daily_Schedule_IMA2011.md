@@ -196,7 +196,7 @@ Presentations
 </td>
 <td rowspan = 4>
 
-Outdoor activity??
+Free afternoon/outdoor activity
 
 </td>
 <td>

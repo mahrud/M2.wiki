@@ -52,7 +52,7 @@
 <td>14:30-15:30</td>
 <td rowspan = 2> Projects</td>
 <td> Presentations </td>
-<td rowspan = 4> Outdoor activity??</td>
+<td rowspan = 4> Free afternoon/outdoor activity</td>
 <td> Presentations</td>
 <td rowspan = 2> Projects </td>
 </tr>
