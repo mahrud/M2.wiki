@@ -1,3 +1,8 @@
+* Presentations (including "Intro", "Ask Mike&Dan", etc.) will take place in '''[http://www1.umn.edu/twincities/maps/LindH/ Lind] 305
+'''
+* Projects: '''Lind 303''' and '''Lind 340'''
+* IMA staff, reception: '''4th floor of Lind'''
+
 <table border="1">
 <tr>
 <td></td>
@@ -27,6 +32,7 @@
 </tr>
 <tr>
 <td>10:00-10:15</td>
+<td> Break </td>
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>

@@ -4,6 +4,14 @@ permalink: wiki/Daily_Schedule_IMA2011/
 layout: wiki
 ---
 
+-   Presentations (including "Intro", "Ask Mike&Dan", etc.) will take
+    place in '''[Lind](http://www1.umn.edu/twincities/maps/LindH/) 305
+
+'''
+
+-   Projects: **Lind 303** and **Lind 340**
+-   IMA staff, reception: **4th floor of Lind**
+
 <table border="1">
 <tr>
 <td>
@@ -91,6 +99,11 @@ Presentations
 <td>
 
 10:00-10:15
+
+</td>
+<td>
+
+Break
 
 </td>
 <td>
