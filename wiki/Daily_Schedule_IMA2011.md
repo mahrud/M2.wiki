@@ -338,7 +338,8 @@ Dinner on your own
 -   Monday AM
     -   Intro to SVN and packages (Dan Grayson: svn, Sonja Petrovic:
         packages)
-    -   Overview of numerical (Anton Leykin)
+    -   Overview of the numerical algebraic geometry group agenda (Anton
+        Leykin)
 
 <!-- -->
 
