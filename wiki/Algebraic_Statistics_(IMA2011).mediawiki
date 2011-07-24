@@ -6,6 +6,8 @@ In the time before the workshop this group should discuss their goals and projec
 
 *[21Jul2011] FYI: Vishesh will present his R4ti2 interface during the workshop. 
 
+*[23Jul2011] In regards to possible functionality that would be useful from R, it would be nice if a user could run the Metropolis-Hastings algorithm in M2 using a Markov basis.  Maybe we can discuss which functions in R are available for this and what we can already do in M2. --Elizabeth
+
 
 *... please fill in your ideas/goals/questions/hopes/ draft algorithms that need to be put into M2...*
 
