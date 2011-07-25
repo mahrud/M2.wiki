@@ -6,6 +6,8 @@ layout: wiki
 
 We use subversion to edit our code and share with others.
 
+Extensive SVN documentation: <http://svnbook.red-bean.com/>
+
 To check if you are online properly: svn ls
 <svn://svn.macaulay2.com/Macaulay2>
 
