@@ -15,7 +15,6 @@ layout: wiki
 -------------------------------
 
 -   David Murrugarra
--   Bart Snapp?
 
 [Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
 ---------------------------------------------
