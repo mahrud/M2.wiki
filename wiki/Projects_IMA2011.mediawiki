@@ -43,7 +43,6 @@
 ==[[Multiplier ideals of monomial space curves]]==
 '''Goal''': Combinatorially compute multiplier ideals of monomial space curves, following [http://arxiv.org/abs/1006.1915 Howard Thompson's theorem]. See [[Multiplier ideals of monomial space curves | project page for details]].
 *Zach Teitler
-*Greg Smith
 
 ==[[Tropical Geometry, GFan; Polymake]]==
 *David Cook II
