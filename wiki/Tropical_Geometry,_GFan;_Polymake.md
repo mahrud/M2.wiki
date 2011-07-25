@@ -15,7 +15,6 @@ To-do List:
 <!-- -->
 
 -   Polymake Interface
-    -   Polymake objects are used in gfanInterface2
     -   Improve documentation
 
 <!-- -->
