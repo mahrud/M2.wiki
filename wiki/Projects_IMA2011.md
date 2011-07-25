@@ -14,7 +14,6 @@ layout: wiki
 [Biology?](/wiki/Biology? "wikilink")
 -------------------------------
 
--   Franziska Hinkelmann
 -   David Murrugarra
 -   Bart Snapp?
 
