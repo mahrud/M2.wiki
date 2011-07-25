@@ -1,3 +1,4 @@
+* Registration and '''coffee''' at 9am on Monday is at the IMA: 4th floor of Lind Hall
 * Presentations (including "Intro", "Ask Mike&Dan", etc.) will take place in '''[http://www1.umn.edu/twincities/maps/LindH/ Lind] 305
 '''
 * Projects: '''Lind 303''' and '''Lind 340'''
@@ -24,7 +25,7 @@
 </tr>
 <tr>
 <td>9:00-10:00</td>
-<td>Intro to the workshop</td>
+<td>Coffee, registration, and intro to the workshop</td>
 <td> Presentations</td>
 <td> Presentations </td>
 <td> Ask Dan & Mike</td>
@@ -48,11 +49,11 @@
 </tr>
 <tr>
 <td>12:15-14:30</td>
-<td> Lunch </td>
-<td> Lunch </td>
-<td> Lunch/Walk</td>
-<td> Lunch </td>
-<td> Lunch </td>
+<td> Lunch on your own</td>
+<td> Lunch on your own </td>
+<td> Lunch on your own</td>
+<td> Lunch on your own </td>
+<td> Lunch on your own </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>
@@ -99,18 +100,26 @@
 
 * Tuesday AM
 ** David Eisenbud
-** tbd
+** (tbd)
 
 * Tuesday PM
+** Vishesh Karwa
+** Zach Teitler
 ** tbd
 
 * Wednesday AM
 ** tbd
+** tbd
+** tbd
 
 * Thursday PM
 ** tbd
+** tbd
+** tbd
 
 * Friday AM
+** tbd
+** tbd
 ** tbd
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

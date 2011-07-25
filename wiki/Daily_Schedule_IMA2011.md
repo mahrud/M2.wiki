@@ -4,6 +4,8 @@ permalink: wiki/Daily_Schedule_IMA2011/
 layout: wiki
 ---
 
+-   Registration and **coffee** at 9am on Monday is at the IMA: 4th
+    floor of Lind Hall
 -   Presentations (including "Intro", "Ask Mike&Dan", etc.) will take
     place in '''[Lind](http://www1.umn.edu/twincities/maps/LindH/) 305
 
@@ -71,7 +73,7 @@ Friday
 </td>
 <td>
 
-Intro to the workshop
+Coffee, registration, and intro to the workshop
 
 </td>
 <td>
@@ -167,27 +169,27 @@ Projects
 </td>
 <td>
 
-Lunch
+Lunch on your own
 
 </td>
 <td>
 
-Lunch
+Lunch on your own
 
 </td>
 <td>
 
-Lunch/Walk
+Lunch on your own
 
 </td>
 <td>
 
-Lunch
+Lunch on your own
 
 </td>
 <td>
 
-Lunch
+Lunch on your own
 
 </td>
 </tr>
@@ -345,26 +347,34 @@ Dinner on your own
 
 -   Tuesday AM
     -   David Eisenbud
-    -   tbd
+    -   (tbd)
 
 <!-- -->
 
 -   Tuesday PM
+    -   Vishesh Karwa
+    -   Zach Teitler
     -   tbd
 
 <!-- -->
 
 -   Wednesday AM
     -   tbd
+    -   tbd
+    -   tbd
 
 <!-- -->
 
 -   Thursday PM
     -   tbd
+    -   tbd
+    -   tbd
 
 <!-- -->
 
 -   Friday AM
+    -   tbd
+    -   tbd
     -   tbd
 
 [Return to the Main IMA2011
