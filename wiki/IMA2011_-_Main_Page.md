@@ -83,7 +83,8 @@ workshop; check it out for maps and other relevant information.
 -   [Bart Snapp](http://www.math.osu.edu/~snapp/), Ohio State University
 -   [Dumitru Stamate](mailto:dumitru.stamate@fmi.unibuc.ro), University
     of Bucharest, Romania
--   Michael E. Stillman (Organizer)
+-   [Michael E. Stillman](http://en.wikipedia.org/wiki/Rickrolling)
+    (Organizer)
 -   [Stephen Sturgeon](mailto:stephen.sturgeon@uky.edu)
 -   [Seth Sullivant](http://www4.ncsu.edu/~smsulli2/)
 -   Kaisa Taipale
