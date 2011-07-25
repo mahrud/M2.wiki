@@ -21,7 +21,8 @@ If you'd like to add a file that has never been checked in before, run:
 
 To check a file in, run: '''svn ci -m 'adding some text to README' '''.
 
-To update your repository: '''svn up '''.
+To update your repository: '''svn up '''; run this command from the
+folder IMA-2011, for example.
 
 To see summary of changes that other people have made: **svn log** .
 
