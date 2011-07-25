@@ -43,7 +43,7 @@ Agenda
     developed by Robert.
     -   All functions should be able to take both exact (in QQ\[...\])
         and approximate (in CC\[...\]) input.
-    -   Termination criterium in dual basis computation for a
+    -   Termination criterion in dual basis computation for a
         positive-dimensional ideal.
     -   Flesh out DualSpace data type.
 
