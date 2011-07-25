@@ -9,7 +9,7 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 
 ==[[Food IMA2011]]==
 
-==[[Bug]]==
+==[[Bugs]]==
 
 ==[[Things I wish Macaulay2 could do]]==
 
