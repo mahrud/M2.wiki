@@ -31,12 +31,18 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
 ### To Do List
 
 -   Implement the symbolic version properly
+    -   <s>turn the test implementation into a package</s>
+    -   write proper documentation for segreClass and CFClass (rename to
+        chernClass?)
+        -   find nice examples
+        -   explain degree
+    -   output as polynomial in the hyperplane class?
     -   check user input for correctness
-    -   write documentation
     -   testing
-    -   ...
+    -   Segre classes for general smooth ambient space?
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
+    -   --\> NAG group
 
 ### Questions
 
