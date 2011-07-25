@@ -6,6 +6,12 @@ layout: wiki
 
 To-do List:
 
+-   Polyhedra package
+    -   Try to make it faster by replacing Fourier-Motzkin with
+        something faster
+
+<!-- -->
+
 -   Gfan Interface -- Which version of Gfan is included in M2?
     -   Plan: keep the same framework, keeping in mind the possibility
         of better data structure for polyhedral fans
