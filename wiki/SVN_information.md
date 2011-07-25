@@ -19,3 +19,5 @@ we are working on right now.
 To check a file in, run: svn ci -m 'adding some text to README'.
 
 To update your repository: svn up.
+
+To see summary of changes that other people have made: svn log.

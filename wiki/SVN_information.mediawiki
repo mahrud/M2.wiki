@@ -10,3 +10,5 @@ This command will download the contents of the IMA-2011 folder, including all th
 To check a file in, run:   svn ci -m 'adding some text to README'.
 
 To update your repository:  svn up.
+
+To see summary of changes that other people have made: svn log.
