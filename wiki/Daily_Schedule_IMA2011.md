@@ -360,7 +360,7 @@ Dinner on your own
 -   Wednesday AM
     -   tbd
     -   tbd
-    -   tbd
+    -   Gwyn Whieldon: Posets package
 
 <!-- -->
 
