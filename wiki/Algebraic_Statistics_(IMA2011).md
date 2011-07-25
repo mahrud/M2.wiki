@@ -49,7 +49,7 @@ ideas.)
 -   add/edit functions for undirected graphs?
 -   trekIdeal doesn't do what it is supposed to when you give it
     statements S (the ideal may not always be the same so edit the
-    documentation and edit method accordingly)
+    documentation and edit method accordingly) -- make 2 methods.
 -   a bug in covarianceMatrix - only for the MixedGraph option: there is
     no such thing as R\#GaussRing\#0, instead it should just be
     R\#GaussRing. For a Digraph, the method works; for a MixedGraph, the
