@@ -4,6 +4,7 @@ To-do List:
 ** Plan: keep the same framework, keeping in mind the possibility of better data structure for polyhedral fans 
 ** Improve documentation
 ** Make it more stable for changes in Gfan
+** Figure out missing features in the interface
 
 * Polymake Interface
 ** Improve documentation

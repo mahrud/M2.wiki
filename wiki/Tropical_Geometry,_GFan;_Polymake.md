@@ -11,6 +11,7 @@ To-do List:
         of better data structure for polyhedral fans
     -   Improve documentation
     -   Make it more stable for changes in Gfan
+    -   Figure out missing features in the interface
 
 <!-- -->
 
