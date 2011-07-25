@@ -56,5 +56,7 @@ ideas.)
     method does not work. We found this by calling trekIdeal.
 -   is there a method that gets the vanishing ideal of a MixedGraph??
 
+What GraphicalModels.m2 should look like:
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
