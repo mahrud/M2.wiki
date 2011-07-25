@@ -80,7 +80,7 @@ workshop; check it out for maps and other relevant information.
 -   [Claudiu Raicu](http://www.math.berkeley.edu/~claudiu)
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/), Queen's
     University, Canada
--   [Bart Snapp](http://www.math.osu.edu/~snapp/)
+-   [Bart Snapp](http://www.math.osu.edu/~snapp/), Ohio State University
 -   [Dumitru Stamate](mailto:dumitru.stamate@fmi.unibuc.ro), University
     of Bucharest, Romania
 -   Michael E. Stillman (Organizer)
