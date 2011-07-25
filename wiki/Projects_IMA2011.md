@@ -69,6 +69,7 @@ theorem](http://arxiv.org/abs/1006.1915). See [ project page for
 details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 
 -   Zach Teitler
+-   Bart Snapp
 
 [Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
 ---------------------------------------------------------------------------------
