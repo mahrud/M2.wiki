@@ -15,3 +15,11 @@ page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
 
 I (Franzi) would like to implement [Primary Decomposition via
 GTZ](http://www.math.uiuc.edu/Macaulay2/dev/projects/primary-decomposition).
+
+Frank et al have implemented GTZ and GTZ with GenPos
+(trunk/Macaulay2/packages/PrimaryDecomposition), it's working but slow.
+
+-   get package to run under 1.4
+-   run existing tests
+-   code review
+-   identify parts that can be speed up

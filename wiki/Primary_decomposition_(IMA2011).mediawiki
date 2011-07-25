@@ -8,3 +8,11 @@ In the time before the workshop, the group should discuss a few key ideas/goals/
 
 I (Franzi) would like to implement
 [http://www.math.uiuc.edu/Macaulay2/dev/projects/primary-decomposition Primary Decomposition via GTZ].
+
+Frank et al have implemented GTZ and GTZ with GenPos (trunk/Macaulay2/packages/PrimaryDecomposition), it's working but slow. 
+
+
+* get package to run under 1.4
+* run existing tests
+* code review
+* identify parts that can be speed up
