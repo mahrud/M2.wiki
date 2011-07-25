@@ -23,6 +23,8 @@ To-do List:
 <!-- -->
 
 -   Numerical Tropical Geometry
+    -   Computes tropical curves using the Numerical Algebraic Geometry
+        package
 
 Relevant Software
 
