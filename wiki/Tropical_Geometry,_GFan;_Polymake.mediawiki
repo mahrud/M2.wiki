@@ -6,6 +6,8 @@ To-do List:
 ** Make it more stable for changes in Gfan
 
 * Polymake Interface
+** Polymake objects are used in gfanInterface2
+** Improve documentation
 
 * Tropical.m2
 
