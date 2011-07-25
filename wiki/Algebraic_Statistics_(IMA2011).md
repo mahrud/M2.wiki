@@ -60,3 +60,19 @@ What GraphicalModels.m2 should look like:
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
+
+### Redoing the Gaussian Graphical Models Package
+
+-   Separate the computation of graphical models vanishing ideal from
+    the computation of ideals defined by t-separation. Give these
+    functions new names.
+
+<!-- -->
+
+-   Can't currently compute both the vanishing ideal of a directed graph
+    and the t-separation ideal in the same Gaussian ring.
+
+<!-- -->
+
+-   Make all Gaussian graphical model computations work for all graph
+    classes (mixed graph, bigraph, digraph, and graph)
