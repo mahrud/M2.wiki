@@ -15,7 +15,7 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 
 ==[[5 things I wish I knew IMA2011]]==
 
-==[[HOW-TO IMA-2011 (e.g. SVN information)]]==
+==[[SVN information]]==
 
 ==[[Things to do/see in Twin Cities]]==
 

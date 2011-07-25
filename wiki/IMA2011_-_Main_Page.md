@@ -32,8 +32,8 @@ workshop; check it out for maps and other relevant information.
 [5 things I wish I knew IMA2011](5_things_I_wish_I_knew_IMA2011 "wikilink")
 ---------------------------------------------------------------------------
 
-[HOW-TO IMA-2011 (e.g. SVN information)](/wiki/HOW-TO_IMA-2011_(e.g._SVN_information) "wikilink")
--------------------------------------------------------------------------------------------
+[SVN information](/wiki/SVN_information "wikilink")
+---------------------------------------------
 
 [Things to do/see in Twin Cities](/wiki/Things_to_do/see_in_Twin_Cities "wikilink")
 -----------------------------------------------------------------------------
