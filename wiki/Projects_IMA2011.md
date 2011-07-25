@@ -70,6 +70,7 @@ details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 
 -   Zach Teitler
 -   Bart Snapp
+-   Claudiu Raicu
 
 [Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
 ---------------------------------------------------------------------------------
