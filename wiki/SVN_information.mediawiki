@@ -73,6 +73,7 @@ To get version control commands inside emacs: '''C-x v C-h'''
 == Some potentially helpful webpages: ==
 
 [http://www.gnu.org/software/emacs/tour/ Basic general emacs commands]
+
 [http://www.gnu.org/software/emacs/manual/html_node/emacs/Diff-Mode.html Emacs Diff mode commands]
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

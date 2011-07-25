@@ -82,6 +82,7 @@ Some potentially helpful webpages:
 ----------------------------------
 
 [Basic general emacs commands](http://www.gnu.org/software/emacs/tour/)
+
 [Emacs Diff mode
 commands](http://www.gnu.org/software/emacs/manual/html_node/emacs/Diff-Mode.html)
 
