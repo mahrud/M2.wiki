@@ -7,9 +7,10 @@ layout: wiki
 In the time before the workshop, the group should discuss a few key
 ideas/goals/questions.
 
--   Gfan Interface
+-   Gfan Interface -- Which version of Gfan is included in M2?
 -   Polymake Interface
 -   Tropical.m2
+-   Numerical Tropical Geometry
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
