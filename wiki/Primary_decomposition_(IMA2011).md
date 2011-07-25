@@ -23,3 +23,5 @@ Frank et al have implemented GTZ and GTZ with GenPos
 -   run existing tests
 -   code review
 -   identify parts that can be speed up
+-   [GTZ paper from
+    1988](http://www.math.vt.edu/people/fhinkel/science.pdf)

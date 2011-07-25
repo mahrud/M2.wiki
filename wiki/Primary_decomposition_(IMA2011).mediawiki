@@ -16,3 +16,4 @@ Frank et al have implemented GTZ and GTZ with GenPos (trunk/Macaulay2/packages/P
 * run existing tests
 * code review
 * identify parts that can be speed up
+* [http://www.math.vt.edu/people/fhinkel/science.pdf GTZ paper from 1988]
