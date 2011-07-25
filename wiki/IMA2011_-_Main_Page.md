@@ -68,7 +68,7 @@ workshop; check it out for maps and other relevant information.
 -   [Elizabeth Gross](http://www.math.uic.edu/~lizgross/), University of
     Illinois, Chicago
 -   [Franziska B Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
--   Anders Jensen
+-   [Anders Jensen](http://home.imf.au.dk/jensen/)
 -   [Christine Jost](http://www.math.su.se/~jost/)
 -   Vishesh Karwa
 -   Changho Keem
