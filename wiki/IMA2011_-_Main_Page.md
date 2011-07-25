@@ -66,7 +66,8 @@ workshop; check it out for maps and other relevant information.
 -   Kaisa Taipale
 -   [Zach Teitler](http://math.boisestate.edu/~zteitler/), Boise State
     University
--   Jan Verschelde
+-   [Jan Verschelde](http://www.math.uic.edu/~jan/), University of
+    Illinois at Chicago
 -   [Gwyneth
     Whieldon](http://www.math.cornell.edu/~whieldon/Main_Details.html)
 -   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
