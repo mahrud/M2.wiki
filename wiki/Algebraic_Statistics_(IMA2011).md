@@ -50,6 +50,10 @@ ideas.)
 -   trekIdeal doesn't do what it is supposed to when you give it
     statements S (the ideal may not always be the same so edit the
     documentation and edit method accordingly)
+-   a bug in covarianceMatrix: there is no such thing as
+    R\#GaussRing\#0, instead it should just be R\#GaussRing. For a
+    Digraph, the method works; for a MixedGraph, the method does not
+    work. We found this by calling trekIdeal!
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
