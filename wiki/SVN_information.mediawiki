@@ -69,7 +69,8 @@ To see summary of changes that other people have made: '''svn log''' .
 
 To get version control commands inside emacs: '''C-x v C-h''' 
 
-Some potentially helpful webpages:
+
+== Some potentially helpful webpages: ==
 
 [http://www.gnu.org/software/emacs/tour/ Basic general emacs commands]
 [http://www.gnu.org/software/emacs/manual/html_node/emacs/Diff-Mode.html Emacs Diff mode commands]
