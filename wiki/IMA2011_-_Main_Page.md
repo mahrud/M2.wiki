@@ -70,7 +70,7 @@ workshop; check it out for maps and other relevant information.
 -   Vishesh Karwa
 -   Changho Keem
 -   Robert Krone
--   Anton Leykin (Organizer)
+-   [Anton Leykin](http://people.math.gatech.edu/~aleykin3/) (Organizer)
 -   [W. Frank Moore](http://www.math.wfu.edu/Faculty/Moore.html), Wake
     Forest University
 -   [David
