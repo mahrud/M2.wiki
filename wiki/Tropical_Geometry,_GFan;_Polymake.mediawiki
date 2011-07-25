@@ -10,6 +10,8 @@ To-do List:
 ** Improve documentation
 
 * Tropical.m2
+** Implement ray-shooting
+** projections
 
 * Numerical Tropical Geometry
 ** Computes tropical curves using the Numerical Algebraic Geometry package

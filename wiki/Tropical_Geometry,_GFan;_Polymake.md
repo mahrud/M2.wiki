@@ -21,6 +21,8 @@ To-do List:
 <!-- -->
 
 -   Tropical.m2
+    -   Implement ray-shooting
+    -   projections
 
 <!-- -->
 
