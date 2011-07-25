@@ -8,6 +8,7 @@ In the time before the workshop, the group should discuss a few key
 ideas/goals/questions.
 
 -   Gfan Interface -- Which version of Gfan is included in M2?
+    -   sdf
 -   Polymake Interface
 -   Tropical.m2
 -   Numerical Tropical Geometry
