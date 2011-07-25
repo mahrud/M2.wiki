@@ -9,6 +9,12 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 
 ==[[Food IMA2011]]==
 
+==[[Bug]]==
+
+==[[Things I wish Macaulay2 could do]]==
+
+==[[5 things I wish I knew]]==
+
 ==[[Things to do/see in Twin Cities]]==
 
 * [https://www.niceridemn.org/ Ride a bike]

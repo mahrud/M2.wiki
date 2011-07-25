@@ -23,6 +23,15 @@ workshop; check it out for maps and other relevant information.
 [Food IMA2011](/wiki/Food_IMA2011 "wikilink")
 ---------------------------------------
 
+[Bug](/wiki/Bug "wikilink")
+---------------------
+
+[Things I wish Macaulay2 could do](/wiki/Things_I_wish_Macaulay2_could_do "wikilink")
+-------------------------------------------------------------------------------
+
+[5 things I wish I knew](5_things_I_wish_I_knew "wikilink")
+-----------------------------------------------------------
+
 [Things to do/see in Twin Cities](/wiki/Things_to_do/see_in_Twin_Cities "wikilink")
 -----------------------------------------------------------------------------
 
