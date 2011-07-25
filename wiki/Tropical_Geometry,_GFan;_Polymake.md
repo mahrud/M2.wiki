@@ -4,8 +4,7 @@ permalink: wiki/Tropical_Geometry,_GFan;_Polymake/
 layout: wiki
 ---
 
-In the time before the workshop, the group should discuss a few key
-ideas/goals/questions.
+To-do List:
 
 -   Gfan Interface -- Which version of Gfan is included in M2?
     -   Plan: keep the same framework, keeping in mind the possibility
