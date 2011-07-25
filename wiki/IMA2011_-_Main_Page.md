@@ -23,8 +23,19 @@ workshop; check it out for maps and other relevant information.
 [Food IMA2011](/wiki/Food_IMA2011 "wikilink")
 ---------------------------------------
 
-[Things to do in Twin Cities](/wiki/Things_to_do_in_Twin_Cities "wikilink")
----------------------------------------------------------------------
+[Things to do/see in Twin Cities](/wiki/Things_to_do/see_in_Twin_Cities "wikilink")
+-----------------------------------------------------------------------------
+
+-   [Ride a bike](https://www.niceridemn.org/)
+-   [Walker Art Center](http://www.walkerart.org/) (free on Thursday
+    night)
+-   ... and the Minneapolis sculpture garden
+    [1](http://garden.walkerart.org/index.wac)
+-   Go to a lake (Calhoun or Harriet) by bus or bike and walk around, or
+    stay at a beach, or [rent a
+    boat](http://www.minneapolisparks.org/default.asp?PageID=797).
+-   Go on a [bigger boat](http://www.twincitiescruises.com/index.html)
+    for a cruise on a Mississippi river.
 
 [Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
 -------------------------------------------------------
