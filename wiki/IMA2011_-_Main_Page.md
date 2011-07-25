@@ -23,6 +23,9 @@ workshop; check it out for maps and other relevant information.
 [Food IMA2011](/wiki/Food_IMA2011 "wikilink")
 ---------------------------------------
 
+[Things to do in Twin Cities](/wiki/Things_to_do_in_Twin_Cities "wikilink")
+---------------------------------------------------------------------
+
 [Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
 -------------------------------------------------------
 
