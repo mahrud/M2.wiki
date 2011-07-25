@@ -34,8 +34,8 @@ workshop; check it out for maps and other relevant information.
 -   Go to a lake (Calhoun or Harriet) by bus or bike and walk around, or
     stay at a beach, or [rent a
     boat](http://www.minneapolisparks.org/default.asp?PageID=797).
--   Go on a [bigger boat](http://www.twincitiescruises.com/index.html)
-    for a cruise on a Mississippi river.
+-   Take a [bigger boat](http://www.twincitiescruises.com/index.html)
+    for a cruise on the Mississippi river.
 
 [Participants IMA2011](/wiki/Participants_IMA2011 "wikilink")
 -------------------------------------------------------
