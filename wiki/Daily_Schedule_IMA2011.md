@@ -347,7 +347,7 @@ Dinner on your own
 
 -   Tuesday AM
     -   David Eisenbud
-    -   (tbd)
+    -   Seth Sullivant
 
 <!-- -->
 

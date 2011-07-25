@@ -100,7 +100,7 @@
 
 * Tuesday AM
 ** David Eisenbud
-** (tbd)
+** Seth Sullivant
 
 * Tuesday PM
 ** Vishesh Karwa
