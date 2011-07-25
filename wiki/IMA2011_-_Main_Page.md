@@ -72,7 +72,7 @@ workshop; check it out for maps and other relevant information.
 -   [Christine Jost](http://www.math.su.se/~jost/)
 -   Vishesh Karwa
 -   Changho Keem
--   Robert Krone
+-   [Robert Krone](http://www.math.gatech.edu/users/rkrone3)
 -   [Anton Leykin](http://people.math.gatech.edu/~aleykin3/) (Organizer)
 -   [W. Frank Moore](http://www.math.wfu.edu/Faculty/Moore.html), Wake
     Forest University
