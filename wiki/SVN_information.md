@@ -78,5 +78,11 @@ To see summary of changes that other people have made: **svn log** .
 
 To get version control commands inside emacs: **C-x v C-h**
 
+Some potentially helpful webpages:
+
+[Basic general emacs commands](http://www.gnu.org/software/emacs/tour/)
+[Emacs Diff mode
+commands](http://www.gnu.org/software/emacs/manual/html_node/emacs/Diff-Mode.html)
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
