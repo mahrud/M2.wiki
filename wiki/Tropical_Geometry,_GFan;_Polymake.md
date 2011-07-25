@@ -8,9 +8,21 @@ In the time before the workshop, the group should discuss a few key
 ideas/goals/questions.
 
 -   Gfan Interface -- Which version of Gfan is included in M2?
-    -   sdf
+    -   Plan: keep the same framework, keeping in mind the possibility
+        of better data structure for polyhedral fans
+    -   Improve documentation
+    -   Make it more stable for changes in Gfan
+
+<!-- -->
+
 -   Polymake Interface
+
+<!-- -->
+
 -   Tropical.m2
+
+<!-- -->
+
 -   Numerical Tropical Geometry
 
 Relevant Software
