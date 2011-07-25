@@ -44,5 +44,9 @@ ideas.)
 -   ... please fill in your ideas/goals/questions/hopes/ draft
     algorithms that need to be put into M2...\*
 
+-- To-do list --
+
+-   add/edit functions for undirected graphs?
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
