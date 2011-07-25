@@ -15,6 +15,7 @@
 * <i>Dual bases and Hilbert functions:</i> NumericalHilbert is developed by Robert.
 ** All functions should be able to take both exact (in QQ[...]) and approximate (in CC[...]) input. 
 ** Termination criterium in dual basis computation for a positive-dimensional ideal.
+** Flesh out DualSpace data type.
 
 * <i>Tropical G meets Numerical AG:</i> Compute tropical curves using heuristics and numerics. 
 ** Henry, Josephine, Anders (and Anton) use NumericalAlgebraicGeometry to slice amoebas and extract integer vectors from their tentacles.

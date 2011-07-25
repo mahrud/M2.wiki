@@ -45,6 +45,7 @@ Agenda
         and approximate (in CC\[...\]) input.
     -   Termination criterium in dual basis computation for a
         positive-dimensional ideal.
+    -   Flesh out DualSpace data type.
 
 <!-- -->
 
