@@ -107,9 +107,9 @@
 ** Zach Teitler
 
 * Wednesday AM
-** tbd
-** tbd
 ** Gwyn Whieldon:  Posets package
+** tbd
+** tbd
 
 * Thursday PM
 ** tbd
