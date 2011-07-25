@@ -12,5 +12,9 @@ ideas/goals/questions.
 -   Tropical.m2
 -   Numerical Tropical Geometry
 
+Relevant Software
+
+-   [Gfan](http://home.imf.au.dk/jensen/software/gfan/gfan.html)
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
