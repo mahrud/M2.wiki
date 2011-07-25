@@ -44,11 +44,6 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     [Bertini](http://www.nd.edu/~sommese/bertini/)
     -   --\> NAG group
 
-### Questions
-
-What needs to be done to turn the test implementation into a usable
-program?
-
 ### Relevant papers
 
 -   [Chern Numbers of Smooth Varieties via Homotopy Continuation and
