@@ -340,21 +340,20 @@ Dinner on your own
 -   Monday AM
     -   Intro to SVN and packages (Dan Grayson: svn, Sonja Petrovic:
         packages)
-    -   Overview of the numerical algebraic geometry group agenda (Anton
-        Leykin)
 
 <!-- -->
 
 -   Tuesday AM
     -   David Eisenbud
-    -   Seth Sullivant
+    -   Anton Leykin: Overview of the numerical algebraic geometry group
+        agenda
 
 <!-- -->
 
 -   Tuesday PM
     -   Vishesh Karwa
+    -   Seth Sullivant
     -   Zach Teitler
-    -   tbd
 
 <!-- -->
 
