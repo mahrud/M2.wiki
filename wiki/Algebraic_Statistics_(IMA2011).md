@@ -44,9 +44,7 @@ ideas.)
 -   ... please fill in your ideas/goals/questions/hopes/ draft
     algorithms that need to be put into M2...\*
 
-<!-- -->
-
--   -   GraphicalModels:
+### GraphicalModels
 
 -   add/edit functions for undirected graphs?
 -   trekIdeal doesn't do what it is supposed to when you give it

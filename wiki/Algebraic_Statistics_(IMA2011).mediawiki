@@ -11,7 +11,8 @@ In the time before the workshop this group should discuss their goals and projec
 
 *... please fill in your ideas/goals/questions/hopes/ draft algorithms that need to be put into M2...*
 
-** GraphicalModels:
+
+=== GraphicalModels ===
 * add/edit functions for undirected graphs?
 * trekIdeal doesn't do what it is supposed to when you give it statements S (the ideal may not always be the same so edit the documentation and edit method accordingly)
 
