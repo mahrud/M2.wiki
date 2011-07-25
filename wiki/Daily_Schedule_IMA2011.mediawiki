@@ -114,7 +114,7 @@
 * Thursday PM
 ** tbd
 ** tbd
-** tbd
+** Dan Grayson: Homotopy theory for proof checking
 
 * Friday AM
 ** tbd

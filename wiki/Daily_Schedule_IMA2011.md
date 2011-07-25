@@ -367,7 +367,7 @@ Dinner on your own
 -   Thursday PM
     -   tbd
     -   tbd
-    -   tbd
+    -   Dan Grayson: Homotopy theory for proof checking
 
 <!-- -->
 
