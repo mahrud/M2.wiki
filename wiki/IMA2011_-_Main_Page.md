@@ -32,6 +32,14 @@ workshop; check it out for maps and other relevant information.
 [5 things I wish I knew IMA2011](5_things_I_wish_I_knew_IMA2011 "wikilink")
 ---------------------------------------------------------------------------
 
+[SVN information](/wiki/SVN_information "wikilink")
+---------------------------------------------
+
+To check if you are online properly: svn ls
+<svn://svn.macaulay2.com/Macaulay2> To check out stuff from the
+repository: svn co
+<svn://svn.macaulay2.com/Macaulay2/workshops/IMA-2011>
+
 [Things to do/see in Twin Cities](/wiki/Things_to_do/see_in_Twin_Cities "wikilink")
 -----------------------------------------------------------------------------
 
