@@ -29,8 +29,8 @@ workshop; check it out for maps and other relevant information.
 [Things I wish Macaulay2 could do IMA2011](/wiki/Things_I_wish_Macaulay2_could_do_IMA2011 "wikilink")
 -----------------------------------------------------------------------------------------------
 
-[5 things I wish I knew](5_things_I_wish_I_knew "wikilink")
------------------------------------------------------------
+[5 things I wish I knew IMA2011](5_things_I_wish_I_knew_IMA2011 "wikilink")
+---------------------------------------------------------------------------
 
 [Things to do/see in Twin Cities](/wiki/Things_to_do/see_in_Twin_Cities "wikilink")
 -----------------------------------------------------------------------------
