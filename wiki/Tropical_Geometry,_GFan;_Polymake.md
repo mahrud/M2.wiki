@@ -26,6 +26,12 @@ To-do List:
 
 <!-- -->
 
+-   Tropical Sparse Resultants
+    -   Use gfanInterface2 to compute tropical resultants
+    -   Compare various methods
+
+<!-- -->
+
 -   Tropical.m2
     -   Implement ray-shooting
     -   projections

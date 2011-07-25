@@ -12,6 +12,10 @@ To-do List:
 * Polymake Interface
 ** Improve documentation
 
+* Tropical Sparse Resultants
+**  Use gfanInterface2 to compute tropical resultants 
+** Compare various methods
+
 * Tropical.m2
 ** Implement ray-shooting
 ** projections
