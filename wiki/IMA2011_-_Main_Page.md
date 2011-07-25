@@ -23,11 +23,11 @@ workshop; check it out for maps and other relevant information.
 [Food IMA2011](/wiki/Food_IMA2011 "wikilink")
 ---------------------------------------
 
-[Bugs](/wiki/Bugs "wikilink")
------------------------
+[Bugs IMA2011](/wiki/Bugs_IMA2011 "wikilink")
+---------------------------------------
 
-[Things I wish Macaulay2 could do](/wiki/Things_I_wish_Macaulay2_could_do "wikilink")
--------------------------------------------------------------------------------
+[Things I wish Macaulay2 could do IMA2011](/wiki/Things_I_wish_Macaulay2_could_do_IMA2011 "wikilink")
+-----------------------------------------------------------------------------------------------
 
 [5 things I wish I knew](5_things_I_wish_I_knew "wikilink")
 -----------------------------------------------------------
