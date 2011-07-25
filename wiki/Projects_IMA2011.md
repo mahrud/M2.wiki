@@ -89,7 +89,6 @@ details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 ---------------------------------------------------------------
 
 -   Brett Barwick
--   Bart Snapp
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
