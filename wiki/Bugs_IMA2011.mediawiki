@@ -11,3 +11,8 @@
 but these do not:
 <pre>R = QQ[x..z]; indices matrix{{x}}, indices matrix{{x,y}}, indices matrix{{x,z}}, indices matrix{{y,z}}</pre>
 Can someone test this on the compiled trunk?
+
+[Jan Verschelde] Entering a polynomial like "+1*x" fails in M2.
+<pre>R = CC[x]; p = +1*x</pre>
+This gives an error "no method for prefix operator + applied to object
+--         x (of class R)"

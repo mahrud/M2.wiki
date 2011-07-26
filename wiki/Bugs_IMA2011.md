@@ -44,3 +44,10 @@ but these do not:
     R = QQ[x..z]; indices matrix{{x}}, indices matrix{{x,y}}, indices matrix{{x,z}}, indices matrix{{y,z}}
 
 Can someone test this on the compiled trunk?
+
+\[Jan Verschelde\] Entering a polynomial like "+1\*x" fails in M2.
+
+    R = CC[x]; p = +1*x
+
+This gives an error "no method for prefix operator + applied to object
+-- x (of class R)"
