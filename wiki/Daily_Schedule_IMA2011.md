@@ -352,9 +352,9 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   Vishesh Karwa
-    -   Seth Sullivant
-    -   Zach Teitler
+    -   Vishesh Karwa: R4ti2 interface
+    -   Seth Sullivant:
+    -   Zach Teitler: Computing multiplier ideals
 
 <!-- -->
 
