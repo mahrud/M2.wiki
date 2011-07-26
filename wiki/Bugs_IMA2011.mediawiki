@@ -2,3 +2,12 @@
 *Executing '''ideal(1) == ZZ''' returns '''true''' but '''ideal(1_QQ) == QQ''' returns an error as Macaulay2 tries to calculate '''1_QQ % ideal(1_QQ)'''.
 *Sometimes when performing a calculation (such as computing a determinant of a matrix with determinant 1) over a rational function field, Macaulay2 will return a fraction such as -1/-1 instead of simplifying this to 1.  Although not technically a bug, it seems strange to me that Macaulay2 doesn't automatically convert this to 1.
 *For a rational function f in a rational function field frac(R[x_1,...,x_n]), using the command '''support f''' seems to return '''(support numerator f)|(support denominator f)''', which leads to variables potentially being repeated in the list.  Of course this can be fixed by using '''unique support f''', but I was curious if there was a reason for the current output being the way it is.
+
+==Seg. Faults==
+* Executing the command '''indices''' on some matrices (perhaps those which use all possible indices?) seems to cause a seg-fault in the M2-1.4 stable release (I've tested this on both a Linux box and a Cygwin/WinXP box).  Examples: These cause seg-faults:
+<pre>R = QQ[x..z]; indices matrix {{x,y,z}}</pre>
+<pre>indices matrix {{1}}</pre>
+<pre>R = QQ[x]; indices matrix {{x}}</pre>
+but these do not:
+<pre>R = QQ[x..z]; indices matrix{{x}}, indices matrix{{x,y}}, indices matrix{{x,z}}, indices matrix{{y,z}}</pre>
+Can someone test this on the compiled trunk?

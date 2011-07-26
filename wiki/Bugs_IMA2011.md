@@ -22,3 +22,25 @@ that I get seems unexpected.
     leads to variables potentially being repeated in the list. Of course
     this can be fixed by using **unique support f**, but I was curious
     if there was a reason for the current output being the way it is.
+
+Seg. Faults
+-----------
+
+-   Executing the command **indices** on some matrices (perhaps those
+    which use all possible indices?) seems to cause a seg-fault in the
+    M2-1.4 stable release (I've tested this on both a Linux box and a
+    Cygwin/WinXP box). Examples: These cause seg-faults:
+
+<!-- -->
+
+    R = QQ[x..z]; indices matrix {{x,y,z}}
+
+    indices matrix {{1}}
+
+    R = QQ[x]; indices matrix {{x}}
+
+but these do not:
+
+    R = QQ[x..z]; indices matrix{{x}}, indices matrix{{x,y}}, indices matrix{{x,z}}, indices matrix{{y,z}}
+
+Can someone test this on the compiled trunk?
