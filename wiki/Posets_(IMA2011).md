@@ -17,7 +17,8 @@ ideas/goals/questions.
 
 -   To do list=
     -   Poset Isomorphism
-    -   Grading Posets (Stephen)
+    -   Grading Posets (Stephen)-Complete, Does not check for
+        ungradeable poset
     -   Poset of Lower Order Ideals
     -   Flag f-vectors
     -   Dual Poset
