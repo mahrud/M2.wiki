@@ -38,6 +38,7 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
         -   explain degree
     -   output as polynomial in the hyperplane class?
     -   check user input for correctness
+    -   allow different kinds of user input (ideal, variety)
     -   testing
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)

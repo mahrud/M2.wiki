@@ -22,6 +22,7 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 ***         explain degree
 **      output as polynomial in the hyperplane class?
 **	check user input for correctness
+**      allow different kinds of user input (ideal, variety)
 **	testing
 *Implement a numerical version using the regenerative cascade from [http://www.nd.edu/~sommese/bertini/ Bertini]
 **      --> NAG group
