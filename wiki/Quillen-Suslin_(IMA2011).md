@@ -84,6 +84,7 @@ To-Do List
     polynomials given by Yengui in the above paper. Make this an
     optional strategy of the methods mentioned above, via Strategy =\>
     Park or Strategy =\> Yengui.
+-   Construct a 'LaurentPolynomial' class?
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
