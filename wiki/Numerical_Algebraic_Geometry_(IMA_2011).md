@@ -16,8 +16,8 @@ Agenda
     -   Jan, Sonja, Elizabeth are in charge of the interface for
         PHCpack: work on functions for numerical irreducible
         decomposition: e.g., make cascade return witness sets, export
-        monodromyBreakup, etc. === Make sure any new methods are
-        documented. ===
+        monodromyBreakup, etc. --- Make sure any new methods are
+        documented. ---
 
 <!-- -->
 
