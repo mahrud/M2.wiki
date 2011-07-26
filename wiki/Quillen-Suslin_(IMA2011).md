@@ -85,6 +85,10 @@ To-Do List
     polynomials given by Amidou-Yengui in the above paper. Make this an
     optional strategy of the methods mentioned above, via Strategy =\>
     Park or Strategy =\> AY.
+-   Merge methods for Laurent polynomial rings into current
+    QuillenSuslin package and have the methods automatically determine
+    the appropriate algorithm based on whether the matrix or module is
+    defined over a QuotientField or a PolynomialRing.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
