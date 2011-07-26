@@ -6,14 +6,17 @@ In the time before the workshop, the group should discuss a few key ideas/goals/
 
 *To do list=
 **Poset Isomorphism
-**<strike> Grading Posets (Stephen)</strike>- Does not check for ungradeable poset
+**<strike> Grading Posets </strike>- Does not check for ungradeable poset
 **Poset of Lower Order Ideals (Stephen)
 **Flag f-vectors
-**<strike>Dual Poset(Stephen)</strike>
+**<strike>Dual Poset</strike>
 **Hasse Diagram Graph [IMPLEMENTED, needs tests]
-**Comparability Graph (David)
+**<strike> Comparability Graph </strike>
 **Non-Comparability Graph (David)
 [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
+**Cache values of isLattice, isGraded, posetGrading, isDistributiveLattice, various invariants
+**tikz Poset, drawPoset, etc. (Gwyn)
+**distributive lattice code
 
 Suggestions from Vic Reiner for Posets package:
 
@@ -24,7 +27,7 @@ Suggestions from Vic Reiner for Posets package:
 *[26Jul2011] the Moebius function [IMPLEMENTED, needs tests]
 *[26Jul2011] zeta polynomial Z(P,m)
 *[26Jul2011] test whether P is ranked, and compute the rank-generating-function if so
-*[26Jul2011] test whether P is a lattice
+*[26Jul2011] <strike> test whether P is a lattice </strike>
 *[26Jul2011] (attempt) to test for poset isomorphism between two posets.
 *[26Jul2011] implement simplicial maps
 *[26Jul2011] loading workspace for GAP?  batch call GAP?

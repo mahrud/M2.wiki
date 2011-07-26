@@ -17,17 +17,21 @@ ideas/goals/questions.
 
 -   To do list=
     -   Poset Isomorphism
-    -   ~~Grading Posets (Stephen)~~- Does not check for ungradeable
-        poset
+    -   ~~Grading Posets~~- Does not check for ungradeable poset
     -   Poset of Lower Order Ideals (Stephen)
     -   Flag f-vectors
-    -   ~~Dual Poset(Stephen)~~
+    -   ~~Dual Poset~~
     -   Hasse Diagram Graph \[IMPLEMENTED, needs tests\]
-    -   Comparability Graph (David)
+    -   ~~Comparability Graph~~
     -   Non-Comparability Graph (David)
 
 [Function list for Stembridge's Posets
 Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
+
+-   -   Cache values of isLattice, isGraded, posetGrading,
+        isDistributiveLattice, various invariants
+    -   tikz Poset, drawPoset, etc. (Gwyn)
+    -   distributive lattice code
 
 Suggestions from Vic Reiner for Posets package:
 
@@ -39,7 +43,7 @@ Suggestions from Vic Reiner for Posets package:
 -   \[26Jul2011\] zeta polynomial Z(P,m)
 -   \[26Jul2011\] test whether P is ranked, and compute the
     rank-generating-function if so
--   \[26Jul2011\] test whether P is a lattice
+-   \[26Jul2011\] ~~test whether P is a lattice~~
 -   \[26Jul2011\] (attempt) to test for poset isomorphism between two
     posets.
 -   \[26Jul2011\] implement simplicial maps
