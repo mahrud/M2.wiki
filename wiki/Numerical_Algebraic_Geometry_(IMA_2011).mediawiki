@@ -2,7 +2,7 @@
 
 * <i>Interfaces:</i> Some functions in NumericalAlgebraicGeometry already have ability to easily substitute one homotopy solver with another. The idea is to have all interfaces to Numerical AG software as separate packages that would integrate seemlessly and use the same data types. 
 ** Dan(Bates) will look at the interface for Bertini. 
-** Jan, Sonja, Elizabeth are in charge of the interface for PHCpack: work on functions for numerical irreducible decomposition: e.g., make cascade return witness sets, export monodromyBreakup, etc.
+** Jan, Sonja, Elizabeth are in charge of the interface for PHCpack: work on functions for numerical irreducible decomposition: e.g., make cascade return witness sets, export monodromyBreakup, etc.  === Make sure any new methods are documented. ===
 
 * <i>Data types:</i> NAGtypes.m2 collects the common data types such as Point and WitnessSet.
 ** Discuss what the common types should be. (Everybody in the group should participate.)
