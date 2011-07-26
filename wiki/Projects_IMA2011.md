@@ -47,6 +47,7 @@ layout: wiki
 
 -   Gwyneth Whieldon
 -   Stephen Sturgeon
+-   David Cook
 
 [Primary decomposition (IMA2011)](/wiki/Primary_decomposition_(IMA2011) "wikilink")
 -----------------------------------------------------------------------------
