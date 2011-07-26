@@ -47,9 +47,10 @@ Suggestions from Vic Reiner for Posets package:
     simplicial complexes)
 -   \[26Jul2011\] better algorithms for clique complexes of graphs
 -   \[26Jul2011\] Hibi ring and P-partition ring
--   \[26Jul2011\] comparability graph checks?
--   \[26Jul2011\] examine Curtis-Green package for additional Poset
-    libraries
+-   \[26Jul2011\] given a graph, identify if it is a comparability graph
+-   \[26Jul2011\] examine [Curtis-Green
+    package](http://www.haverford.edu/math/cgreene/posets.html) for
+    additional Poset libraries
 
 For poset isomorphism test for posets P, P', few ideas:
 
