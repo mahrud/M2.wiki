@@ -69,7 +69,8 @@ workshop; check it out for maps and other relevant information.
     Illinois, Chicago
 -   [Franziska B Hinkelmann](http://www.math.vt.edu/people/fhinkel/)
 -   [Anders Jensen](http://home.imf.au.dk/jensen/)
--   [Christine Jost](http://www.math.su.se/~jost/)
+-   [Christine Jost](http://www.math.su.se/~jost/), Stockholm
+    University, Sweden
 -   Vishesh Karwa
 -   Changho Keem
 -   [Robert Krone](http://www.math.gatech.edu/users/rkrone3)
