@@ -361,7 +361,7 @@ Dinner on your own
 -   Wednesday AM
     -   Gwyn Whieldon: Posets package
     -   Daniel Erman: Tensor complexes
-    -   tbd
+    -   Abraham: NumericalSchubertCalculus package (or related)
 
 <!-- -->
 
