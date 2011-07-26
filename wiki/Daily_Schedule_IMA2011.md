@@ -352,8 +352,8 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   Vishesh Karwa: R4ti2 interface
     -   Seth Sullivant: Gaussian graphical models
+    -   Vishesh Karwa: R4ti2 interface
     -   Zach Teitler: Computing multiplier ideals
 
 <!-- -->
