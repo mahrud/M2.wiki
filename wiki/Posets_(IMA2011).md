@@ -25,6 +25,9 @@ ideas/goals/questions.
     -   Comparability Graph
     -   Non-Comparability Graph
 
+[Function list for Stembridge's Posets
+Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
+
 Suggestions from Vic Reiner for Posets package:
 
 -   \[26Jul2011\] J(P) = distributive lattice or order ideals
