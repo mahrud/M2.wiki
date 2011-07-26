@@ -347,7 +347,7 @@ Dinner on your own
 -   Tuesday AM
     -   Anton Leykin: Overview of the numerical algebraic geometry group
         agenda
-    -   David Eisenbud
+    -   David Eisenbud: ..
 
 <!-- -->
 
