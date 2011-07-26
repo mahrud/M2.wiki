@@ -49,6 +49,7 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   computing pinch points, ...
     -   Euler characteristic
     -   Include Aluffi's algorithm or implementation
+    -   Include examples
 
 ### Relevant papers
 
