@@ -101,7 +101,6 @@
 ** Anton Leykin: Overview of the numerical algebraic geometry group agenda
 ** David Eisenbud
 
-
 * Tuesday PM
 ** Vishesh Karwa
 ** Seth Sullivant
