@@ -46,7 +46,6 @@
 *Claudiu Raicu
 
 ==[[Tropical Geometry, GFan; Polymake]]==
-*David Cook II
 *Henry Duong
 *Anders Jensen
 *Josephine Yu

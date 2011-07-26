@@ -76,7 +76,6 @@ details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 [Tropical Geometry, GFan; Polymake](/wiki/Tropical_Geometry,_GFan;_Polymake "wikilink")
 ---------------------------------------------------------------------------------
 
--   David Cook II
 -   Henry Duong
 -   Anders Jensen
 -   Josephine Yu
