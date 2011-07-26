@@ -368,7 +368,7 @@ Dinner on your own
 
 -   Thursday PM
     -   Josephine Yu: Tropical resultants
-    -   tbd
+    -   Brett Barwick: Quillen-Suslin package
     -   Dan Grayson: Homotopy theory for proof checking
 
 <!-- -->
