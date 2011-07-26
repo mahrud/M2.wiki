@@ -26,6 +26,12 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 **      Segre classes for general smooth ambient space?
 *Implement a numerical version using the regenerative cascade from [http://www.nd.edu/~sommese/bertini/ Bertini]
 **      --> NAG group
+* Ideas for future work
+**      Segre classes s(X,Y) for more general Y
+**      CSM classes
+**      computing pinch points, ...
+**      Euler characteristic
+**      Include Aluffi's algorithm or implementation
 
 === Relevant papers ===
 

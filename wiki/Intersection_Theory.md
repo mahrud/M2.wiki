@@ -43,6 +43,12 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
     -   --\> NAG group
+-   Ideas for future work
+    -   Segre classes s(X,Y) for more general Y
+    -   CSM classes
+    -   computing pinch points, ...
+    -   Euler characteristic
+    -   Include Aluffi's algorithm or implementation
 
 ### Relevant papers
 
