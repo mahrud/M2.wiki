@@ -367,7 +367,7 @@ Dinner on your own
 <!-- -->
 
 -   Thursday PM
-    -   tbd
+    -   Josephine Yu: Tropical resultants
     -   tbd
     -   Dan Grayson: Homotopy theory for proof checking
 
