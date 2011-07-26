@@ -31,6 +31,11 @@
 *Stephen Sturgeon
 *David Cook II
 
+==[[Graphs Plus(IMA2011)]]==
+*Gwyneth Whieldon
+*Stephen Sturgeon
+*David Cook II
+
 ==[[Primary decomposition (IMA2011)]]==
 *Frank Moore
 *Franziska Hinkelmann
