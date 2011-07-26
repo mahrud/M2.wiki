@@ -360,7 +360,7 @@ Dinner on your own
 
 -   Wednesday AM
     -   Gwyn Whieldon: Posets package
-    -   tbd
+    -   Daniel Erman: Tensor complexes
     -   tbd
 
 <!-- -->
