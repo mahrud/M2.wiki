@@ -5,7 +5,8 @@ layout: wiki
 ---
 
 -   Registration and **coffee** at 9am on Monday is at the IMA: 4th
-    floor of Lind Hall
+    floor of Lind Hall. Coffee/tea will be there all day, every day,
+    including light breakfast food in the morning!
 -   Presentations (including "Intro", "Ask Mike&Dan", etc.) will take
     place in '''[Lind](http://www1.umn.edu/twincities/maps/LindH/) 305
 
