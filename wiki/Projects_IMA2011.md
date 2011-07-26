@@ -29,7 +29,7 @@ layout: wiki
 
 -   Christine Jost
 -   Kaisa Taipale
--   Gwyneth Whieldon??
+-   Gwyneth Whieldon
 
 [Numerical Algebraic Geometry (IMA 2011)](/wiki/Numerical_Algebraic_Geometry_(IMA_2011) "wikilink")
 ---------------------------------------------------------------------------------------------

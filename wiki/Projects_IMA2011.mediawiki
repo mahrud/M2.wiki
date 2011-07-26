@@ -15,7 +15,7 @@
 ==[[Intersection Theory]]==
 *Christine Jost
 *Kaisa Taipale
-*Gwyneth Whieldon??
+*Gwyneth Whieldon
 
 ==[[Numerical Algebraic Geometry (IMA 2011)]]==
 *Daniel Bates
