@@ -73,5 +73,17 @@ Documentation](http://wwwb.math.rwth-aachen.de/QuillenSuslin/)
 To-Do List
 ----------
 
+-   Implement Park's 'causal conversion algorithm' to return a product
+    of elementary matrices consisting of Laurent polynomials as well as
+    an invertible change of variables which convert a unimodular row of
+    Laurent polynomials into a unimodular row of polynomials.
+-   Implement Laurent polynomial versions of the core methods of the
+    QuillenSuslin package, such as qsAlgorithm, completeMatrix, and
+    getFreeBasis.
+-   Implement the strategy for unimodular completion of a row of Laurent
+    polynomials given by Yengui in the above paper. Make this an
+    optional strategy of the methods mentioned above, via Strategy =\>
+    Park or Strategy =\> Yengui.
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
