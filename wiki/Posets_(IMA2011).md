@@ -41,6 +41,15 @@ Suggestions from Vic Reiner for Posets package:
 -   \[26Jul2011\] test whether P is a lattice
 -   \[26Jul2011\] (attempt) to test for poset isomorphism between two
     posets.
+-   \[26Jul2011\] implement simplicial maps
+-   \[26Jul2011\] loading workspace for GAP? batch call GAP?
+-   \[26Jul2011\] cup products, cohomology operations (Posets or
+    simplicial complexes)
+-   \[26Jul2011\] better algorithms for clique complexes of graphs
+-   \[26Jul2011\] Hibi ring and P-partition ring
+-   \[26Jul2011\] comparability graph checks?
+-   \[26Jul2011\] examine Curtis-Green package for additional Poset
+    libraries
 
 For poset isomorphism test for posets P, P', few ideas:
 
