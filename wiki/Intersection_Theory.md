@@ -39,7 +39,6 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   output as polynomial in the hyperplane class?
     -   check user input for correctness
     -   testing
-    -   Segre classes for general smooth ambient space?
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
     -   --\> NAG group
