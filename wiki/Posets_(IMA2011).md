@@ -17,13 +17,13 @@ ideas/goals/questions.
 
 -   To do list=
     -   Poset Isomorphism
-    -   Grading Posets
+    -   Grading Posets (Stephen)
     -   Poset of Lower Order Ideals
     -   Flag f-vectors
     -   Dual Poset
     -   Hasse Diagram Graph \[IMPLEMENTED, needs tests\]
-    -   Comparability Graph
-    -   Non-Comparability Graph
+    -   Comparability Graph (David)
+    -   Non-Comparability Graph (David)
 
 [Function list for Stembridge's Posets
 Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
