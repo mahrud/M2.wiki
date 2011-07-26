@@ -320,7 +320,8 @@ Dinner on your own
 </td>
 <td>
 
-Social event: 7pm at the Town Hall Brewery
+Social event: 7pm at the [Town Hall
+Brewery](http://www.townhallbrewery.com/)
 
 </td>
 <td>

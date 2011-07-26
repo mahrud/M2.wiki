@@ -87,7 +87,7 @@
 <td>18:00 - ?</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
-<td> Social event: 7pm at the Town Hall Brewery
+<td> Social event: 7pm at the [http://www.townhallbrewery.com/ Town Hall Brewery]
  </td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
