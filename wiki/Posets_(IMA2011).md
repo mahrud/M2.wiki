@@ -31,7 +31,7 @@ Suggestions from Vic Reiner for Posets package:
 -   \[26Jul2011\] all linear extensions of P
 -   \[26Jul2011\] all antichains in P = essentially the same as J(P)
 -   \[26Jul2011\] the Greene-Kleitman partition \\lambda(P)
--   \[26Jul2011\] the Moebius function (IMPLEMENTED, needs tests)
+-   \[26Jul2011\] the Moebius function \[IMPLEMENTED, needs tests\]
 -   \[26Jul2011\] zeta polynomial Z(P,m)
 -   \[26Jul2011\] test whether P is ranked, and compute the
     rank-generating-function if so
