@@ -29,7 +29,7 @@
 ==[[Posets (IMA2011)]]==
 *Gwyneth Whieldon
 *Stephen Sturgeon
-*David Cook
+*David Cook II
 
 ==[[Primary decomposition (IMA2011)]]==
 *Frank Moore
