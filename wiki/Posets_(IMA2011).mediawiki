@@ -15,3 +15,21 @@ In the time before the workshop, the group should discuss a few key ideas/goals/
 **Non-Comparability Graph
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
+
+Suggestions from Vic Reiner for Posets package:
+
+*[26Jul2011] J(P) = distributive lattice or order ideals
+*[26Jul2011] all linear extensions of P
+*[26Jul2011] all antichains in P = essentially the same as J(P)
+*[26Jul2011] the Greene-Kleitman partition \lambda(P)
+*[26Jul2011] the Moebius function (IMPLEMENTED, needs tests)
+*[26Jul2011] zeta polynomial Z(P,m)
+*[26Jul2011] test whether P is ranked, and compute the rank-generating-function if so
+*[26Jul2011] test whether P is a lattice
+*[26Jul2011] (attempt) to test for poset isomorphism between two posets.
+
+For poset isomorphism test for posets P, P', few ideas:
+* run Nauty isomorphism on Hasse diagrams P,P' to test possibility
+* find chains of P,P', throw out if # and sizes of chains not equal.
+* using chains, create hash tables H,H' for p in P and p' in P' with {p=>position of p in chains)} and {p'=>position of p' in chains)}, throw out if size/content not equal.
+* test isomorphism of graphs with conditions that p->p' only considered if H#p===H'#p'.
