@@ -98,8 +98,9 @@
 ** Intro to SVN and packages (Dan Grayson: svn, Sonja Petrovic: packages)
 
 * Tuesday AM
-** David Eisenbud
 ** Anton Leykin: Overview of the numerical algebraic geometry group agenda
+** David Eisenbud
+
 
 * Tuesday PM
 ** Vishesh Karwa
