@@ -17,11 +17,11 @@ ideas/goals/questions.
 
 -   To do list=
     -   Poset Isomorphism
-    -   Grading Posets (Stephen)-Complete, Does not check for
-        ungradeable poset
+    -   ~~Grading Posets (Stephen)~~- Does not check for ungradeable
+        poset
     -   Poset of Lower Order Ideals
     -   Flag f-vectors
-    -   Dual Poset
+    -   ~~Dual Poset~~
     -   Hasse Diagram Graph \[IMPLEMENTED, needs tests\]
     -   Comparability Graph (David)
     -   Non-Comparability Graph (David)
