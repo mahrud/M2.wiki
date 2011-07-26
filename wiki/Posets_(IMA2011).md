@@ -25,9 +25,6 @@ ideas/goals/questions.
     -   Comparability Graph
     -   Non-Comparability Graph
 
-[Return to the Main IMA2011
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
-
 Suggestions from Vic Reiner for Posets package:
 
 -   \[26Jul2011\] J(P) = distributive lattice or order ideals
@@ -51,3 +48,6 @@ For poset isomorphism test for posets P, P', few ideas:
     throw out if size/content not equal.
 -   test isomorphism of graphs with conditions that p-\>p' only
     considered if H\#p===H'\#p'.
+
+[Return to the Main IMA2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)

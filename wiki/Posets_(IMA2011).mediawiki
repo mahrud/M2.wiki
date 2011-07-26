@@ -14,8 +14,6 @@ In the time before the workshop, the group should discuss a few key ideas/goals/
 **Comparability Graph
 **Non-Comparability Graph
 
-[http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
-
 Suggestions from Vic Reiner for Posets package:
 
 *[26Jul2011] J(P) = distributive lattice or order ideals
@@ -33,3 +31,6 @@ For poset isomorphism test for posets P, P', few ideas:
 * find chains of P,P', throw out if # and sizes of chains not equal.
 * using chains, create hash tables H,H' for p in P and p' in P' with {p=>position of p in chains)} and {p'=>position of p' in chains)}, throw out if size/content not equal.
 * test isomorphism of graphs with conditions that p->p' only considered if H#p===H'#p'.
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
