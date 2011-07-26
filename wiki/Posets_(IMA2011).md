@@ -19,9 +19,9 @@ ideas/goals/questions.
     -   Poset Isomorphism
     -   ~~Grading Posets (Stephen)~~- Does not check for ungradeable
         poset
-    -   Poset of Lower Order Ideals
+    -   Poset of Lower Order Ideals (Stephen)
     -   Flag f-vectors
-    -   ~~Dual Poset~~
+    -   ~~Dual Poset(Stephen)~~
     -   Hasse Diagram Graph \[IMPLEMENTED, needs tests\]
     -   Comparability Graph (David)
     -   Non-Comparability Graph (David)
