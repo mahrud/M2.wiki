@@ -21,7 +21,7 @@ ideas/goals/questions.
     -   Poset of Lower Order Ideals
     -   Flag f-vectors
     -   Dual Poset
-    -   Hasse Diagram Graph
+    -   Hasse Diagram Graph \[IMPLEMENTED, needs tests\]
     -   Comparability Graph
     -   Non-Comparability Graph
 
