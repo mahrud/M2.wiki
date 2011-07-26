@@ -78,14 +78,13 @@ To-Do List
     as well as an invertible change of variables which convert a
     unimodular row of Laurent polynomials into a unimodular row of
     polynomials.
--   Implement Laurent polynomial versions of the core methods of the
-    QuillenSuslin package, such as qsAlgorithm, completeMatrix, and
-    getFreeBasis.
+-   (**Done**) Implement Laurent polynomial versions of the core methods
+    of the QuillenSuslin package, such as qsAlgorithm, completeMatrix,
+    and getFreeBasis.
 -   Implement the strategy for unimodular completion of a row of Laurent
-    polynomials given by Yengui in the above paper. Make this an
+    polynomials given by Amidou-Yengui in the above paper. Make this an
     optional strategy of the methods mentioned above, via Strategy =\>
-    Park or Strategy =\> Yengui.
--   Construct a 'LaurentPolynomial' class?
+    Park or Strategy =\> AY.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
