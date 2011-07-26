@@ -6,13 +6,13 @@ In the time before the workshop, the group should discuss a few key ideas/goals/
 
 *To do list=
 **Poset Isomorphism
-**<strike> Grading Posets </strike>- Does not check for ungradeable poset
+**<strike> Grading Posets </strike>: clean-up, tests, document
 **Poset of Lower Order Ideals (Stephen)
 **Flag f-vectors
-**<strike>Dual Poset</strike>
-**Hasse Diagram Graph [IMPLEMENTED, needs tests]
-**<strike> Comparability Graph </strike>
-**Non-Comparability Graph (David)
+**<strike>Dual Poset</strike>: clean-up, tests, document
+**<strike>Hasse Diagram Graph</strike>: clean-up, tests, document
+**<strike> Comparability Graph </strike>: clean-up, tests, document
+**<strike> Non-Comparability Graph</strike>: clean-up, tests, document
 [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
 **Cache values of isLattice, isGraded, posetGrading, isDistributiveLattice, various invariants
 **tikz Poset, drawPoset, etc. (Gwyn)
