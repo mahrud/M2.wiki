@@ -34,7 +34,7 @@ layout: wiki
 -   W-polynomial
 -   Zeta polynomial
 -   enumerate partitionLattice, nonCrossingPartitionLattice,
-    nonCrossingPairingLattice
+    nonCrossingPairingLattice (Gwyn)
 
 ### Suggestions
 
