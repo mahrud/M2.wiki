@@ -1,5 +1,5 @@
 ===To do list===
-* Integral Homology of simplicial complexes (David)
+* Integral Homology of simplicial complexes
 * Poset Isomorphism
 * <strike> Grading Posets </strike>: clean-up, tests, document
 * Poset of Lower Order Ideals (Stephen)
