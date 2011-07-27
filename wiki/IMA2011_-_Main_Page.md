@@ -73,7 +73,8 @@ workshop; check it out for maps and other relevant information.
     University, Sweden
 -   Vishesh Karwa
 -   Changho Keem
--   [Robert Krone](http://www.math.gatech.edu/users/rkrone3)
+-   [Robert Krone](http://www.math.gatech.edu/users/rkrone3), Georgia
+    Institute of Technology
 -   [Anton Leykin](http://people.math.gatech.edu/~aleykin3/) (Organizer)
 -   [W. Frank Moore](http://www.math.wfu.edu/Faculty/Moore.html), Wake
     Forest University
