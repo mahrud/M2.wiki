@@ -31,7 +31,7 @@ From Vic Reiner on 26 July. 2011 for Posets package:
 * given a graph, identify if it is a comparability graph
 * examine [http://www.haverford.edu/math/cgreene/posets.html Curtis-Green package] for additional Poset libraries
 
-===Pose Isomorphism===
+===Poset Isomorphism===
 For poset isomorphism test for posets P, P', few ideas:
 * run Nauty isomorphism on Hasse diagrams P,P' to test possibility
 * find chains of P,P', throw out if # and sizes of chains not equal.

@@ -45,7 +45,7 @@ From Vic Reiner on 26 July. 2011 for Posets package:
     package](http://www.haverford.edu/math/cgreene/posets.html) for
     additional Poset libraries
 
-### Pose Isomorphism
+### Poset Isomorphism
 
 For poset isomorphism test for posets P, P', few ideas:
 
