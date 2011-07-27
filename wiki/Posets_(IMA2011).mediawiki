@@ -24,6 +24,7 @@
 * strongConnComps(P)
 * W-polynomial
 * Zeta polynomial
+* enumerate partitionLattice, nonCrossingPartitionLattice, nonCrossingPairingLattice
 
 ===Suggestions===
 From Vic Reiner on 26 July. 2011 for Posets package:

@@ -33,6 +33,8 @@ layout: wiki
 -   strongConnComps(P)
 -   W-polynomial
 -   Zeta polynomial
+-   enumerate partitionLattice, nonCrossingPartitionLattice,
+    nonCrossingPairingLattice
 
 ### Suggestions
 
