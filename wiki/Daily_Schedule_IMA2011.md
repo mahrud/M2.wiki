@@ -376,7 +376,7 @@ Dinner on your own
 
 -   Friday AM
     -   tbd
-    -   tbd
+    -   Frank Moore: DGAlgebras
     -   tbd
 
 [Return to the Main IMA2011
