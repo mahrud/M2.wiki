@@ -375,7 +375,7 @@ Dinner on your own
 <!-- -->
 
 -   Friday AM
-    -   tbd
+    -   Claudiu Raicu: SchurRings
     -   Frank Moore: DGAlgebras
     -   tbd
 

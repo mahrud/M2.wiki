@@ -117,7 +117,7 @@
 ** Dan Grayson: Homotopy theory for proof checking
 
 * Friday AM
-** tbd
+** Claudiu Raicu: SchurRings
 ** Frank Moore: DGAlgebras
 ** tbd
 
