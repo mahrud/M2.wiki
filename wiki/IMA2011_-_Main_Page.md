@@ -38,9 +38,9 @@ workshop; check it out for maps and other relevant information.
 [Things to do/see in Twin Cities](/wiki/Things_to_do/see_in_Twin_Cities "wikilink")
 -----------------------------------------------------------------------------
 
--   [Ride a bike](https://www.niceridemn.org/)
+-   [Ride a bike](https://www.niceridemn.org/) --Who is going???
 -   [Walker Art Center](http://www.walkerart.org/) (free on Thursday
-    night)
+    night) --Who is going???
 -   ... and the Minneapolis sculpture garden
     [1](http://garden.walkerart.org/index.wac)
 -   Go to a lake (Calhoun or Harriet) by bus or bike and walk around, or
