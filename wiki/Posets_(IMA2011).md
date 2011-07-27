@@ -21,6 +21,18 @@ layout: wiki
     isDistributiveLattice, various invariants
 -   ~~tikz Poset, drawPoset, etc.~~: clean-up, tests, document (Gwyn)
 -   distributive lattice code
+-   antichains(P)
+-   isAtomicLattice
+-   autGraph(P) \<--Call Nauty?
+-   charPoly(P)
+-   isConnected(P)
+-   isEulerian(P)
+-   isomPoset(P,Q)
+-   flag f-poly
+-   flag h-poly
+-   strongConnComps(P)
+-   W-polynomial
+-   Zeta polynomial
 
 ### Suggestions
 

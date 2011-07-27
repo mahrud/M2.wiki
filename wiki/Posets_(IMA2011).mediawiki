@@ -12,6 +12,18 @@
 * Cache values of <strike>isLattice</strike>, <strike>isGraded</strike>, posetGrading, isDistributiveLattice, various invariants
 * <strike> tikz Poset, drawPoset, etc.</strike>: clean-up, tests, document (Gwyn)
 * distributive lattice code
+* antichains(P)
+* isAtomicLattice
+* autGraph(P) <--Call Nauty?
+* charPoly(P)
+* isConnected(P)
+* isEulerian(P)
+* isomPoset(P,Q)
+* flag f-poly
+* flag h-poly
+* strongConnComps(P)
+* W-polynomial
+* Zeta polynomial
 
 ===Suggestions===
 From Vic Reiner on 26 July. 2011 for Posets package:
