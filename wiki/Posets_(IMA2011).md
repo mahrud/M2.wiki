@@ -4,58 +4,48 @@ permalink: wiki/Posets_(IMA2011)/
 layout: wiki
 ---
 
-In the time before the workshop, the group should discuss a few key
-ideas/goals/questions.
+### To do list
 
--   \[7Jul2011\] See the posets groups from previous M2 workshops on
-    some ideas of what has been done.
--   \[7Jul2011\] status of the posets package = ? \[Gwyn, can you
-    summarize this? --Sonja\]
--   \[7Jul2011\] to-do list =?
+-   Poset Isomorphism
+-   ~~Grading Posets~~: clean-up, tests, document
+-   Poset of Lower Order Ideals (Stephen)
+-   Flag f-vectors
+-   ~~Dual Poset~~: clean-up, tests, document
+-   ~~Hasse Diagram Graph~~: clean-up, tests, document
+-   ~~Comparability Graph~~: clean-up, tests, document
+-   ~~Non-Comparability Graph~~: clean-up, tests, document
+-   Check [Function list for Stembridge's Posets
+    Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
+-   Cache values of ~~isLattice~~, ~~isGraded~~, posetGrading,
+    isDistributiveLattice, various invariants
+-   ~~tikz Poset, drawPoset, etc.~~: clean-up, tests, document (Gwyn)
+-   distributive lattice code
 
-<!-- -->
+### Suggestions
 
--   To do list=
-    -   Poset Isomorphism
-    -   ~~Grading Posets~~: clean-up, tests, document
-    -   Poset of Lower Order Ideals (Stephen)
-    -   Flag f-vectors
-    -   ~~Dual Poset~~: clean-up, tests, document
-    -   ~~Hasse Diagram Graph~~: clean-up, tests, document
-    -   ~~Comparability Graph~~: clean-up, tests, document
-    -   ~~Non-Comparability Graph~~: clean-up, tests, document
+From Vic Reiner on 26 July. 2011 for Posets package:
 
-[Function list for Stembridge's Posets
-Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
-
--   -   Cache values of ~~isLattice~~, ~~isGraded~~, posetGrading,
-        isDistributiveLattice, various invariants
-    -   tikz Poset, drawPoset, etc. (Gwyn)
-    -   distributive lattice code
-
-Suggestions from Vic Reiner for Posets package:
-
--   \[26Jul2011\] J(P) = distributive lattice or order ideals
--   \[26Jul2011\] all linear extensions of P
--   \[26Jul2011\] all antichains in P = essentially the same as J(P)
--   \[26Jul2011\] the Greene-Kleitman partition \\lambda(P)
--   \[26Jul2011\] the Moebius function \[IMPLEMENTED, needs tests\]
--   \[26Jul2011\] zeta polynomial Z(P,m)
--   \[26Jul2011\] test whether P is ranked, and compute the
+-   J(P) = distributive lattice or order ideals
+-   all linear extensions of P
+-   all antichains in P = essentially the same as J(P)
+-   the Greene-Kleitman partition \\lambda(P)
+-   ~~the Moebius function~~: clean-up, tests, document
+-   zeta polynomial Z(P,m)
+-   ~~test whether P is ranked~~, and compute the
     rank-generating-function if so
--   \[26Jul2011\] ~~test whether P is a lattice~~
--   \[26Jul2011\] (attempt) to test for poset isomorphism between two
-    posets.
--   \[26Jul2011\] implement simplicial maps
--   \[26Jul2011\] loading workspace for GAP? batch call GAP?
--   \[26Jul2011\] cup products, cohomology operations (Posets or
-    simplicial complexes)
--   \[26Jul2011\] better algorithms for clique complexes of graphs
--   \[26Jul2011\] Hibi ring and P-partition ring
--   \[26Jul2011\] given a graph, identify if it is a comparability graph
--   \[26Jul2011\] examine [Curtis-Green
+-   ~~test whether P is a lattice~~
+-   (attempt) to test for poset isomorphism between two posets.
+-   implement simplicial maps
+-   loading workspace for GAP? batch call GAP?
+-   cup products, cohomology operations (Posets or simplicial complexes)
+-   better algorithms for clique complexes of graphs
+-   Hibi ring and P-partition ring
+-   given a graph, identify if it is a comparability graph
+-   examine [Curtis-Green
     package](http://www.haverford.edu/math/cgreene/posets.html) for
     additional Poset libraries
+
+### Pose Isomorphism
 
 For poset isomorphism test for posets P, P', few ideas:
 

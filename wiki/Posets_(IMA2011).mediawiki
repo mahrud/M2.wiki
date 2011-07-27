@@ -1,42 +1,37 @@
-In the time before the workshop, the group should discuss a few key ideas/goals/questions.
+===To do list===
+* Poset Isomorphism
+* <strike> Grading Posets </strike>: clean-up, tests, document
+* Poset of Lower Order Ideals (Stephen)
+* Flag f-vectors
+* <strike> Dual Poset</strike>: clean-up, tests, document
+* <strike> Hasse Diagram Graph</strike>: clean-up, tests, document
+* <strike> Comparability Graph </strike>: clean-up, tests, document
+* <strike> Non-Comparability Graph</strike>: clean-up, tests, document
+* Check [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
+* Cache values of <strike>isLattice</strike>, <strike>isGraded</strike>, posetGrading, isDistributiveLattice, various invariants
+* <strike> tikz Poset, drawPoset, etc.</strike>: clean-up, tests, document (Gwyn)
+* distributive lattice code
 
-*[7Jul2011] See the posets groups from previous M2 workshops on some ideas of what has been done.
-*[7Jul2011] status of the posets package = ?   [Gwyn, can you summarize this? --Sonja]
-*[7Jul2011] to-do list =?
+===Suggestions===
+From Vic Reiner on 26 July. 2011 for Posets package:
+* J(P) = distributive lattice or order ideals
+* all linear extensions of P
+* all antichains in P = essentially the same as J(P)
+* the Greene-Kleitman partition \lambda(P)
+* <strike> the Moebius function</strike>: clean-up, tests, document
+* zeta polynomial Z(P,m)
+* <strike> test whether P is ranked</strike>, and compute the rank-generating-function if so
+* <strike> test whether P is a lattice </strike>
+* (attempt) to test for poset isomorphism between two posets.
+* implement simplicial maps
+* loading workspace for GAP?  batch call GAP?
+* cup products, cohomology operations (Posets or simplicial complexes)
+* better algorithms for clique complexes of graphs
+* Hibi ring and P-partition ring
+* given a graph, identify if it is a comparability graph
+* examine [http://www.haverford.edu/math/cgreene/posets.html Curtis-Green package] for additional Poset libraries
 
-*To do list=
-**Poset Isomorphism
-**<strike> Grading Posets </strike>: clean-up, tests, document
-**Poset of Lower Order Ideals (Stephen)
-**Flag f-vectors
-**<strike>Dual Poset</strike>: clean-up, tests, document
-**<strike>Hasse Diagram Graph</strike>: clean-up, tests, document
-**<strike> Comparability Graph </strike>: clean-up, tests, document
-**<strike> Non-Comparability Graph</strike>: clean-up, tests, document
-[http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
-**Cache values of <strike>isLattice</strike>, <strike>isGraded</strike>, posetGrading, isDistributiveLattice, various invariants
-**tikz Poset, drawPoset, etc. (Gwyn)
-**distributive lattice code
-
-Suggestions from Vic Reiner for Posets package:
-
-*[26Jul2011] J(P) = distributive lattice or order ideals
-*[26Jul2011] all linear extensions of P
-*[26Jul2011] all antichains in P = essentially the same as J(P)
-*[26Jul2011] the Greene-Kleitman partition \lambda(P)
-*[26Jul2011] the Moebius function [IMPLEMENTED, needs tests]
-*[26Jul2011] zeta polynomial Z(P,m)
-*[26Jul2011] test whether P is ranked, and compute the rank-generating-function if so
-*[26Jul2011] <strike> test whether P is a lattice </strike>
-*[26Jul2011] (attempt) to test for poset isomorphism between two posets.
-*[26Jul2011] implement simplicial maps
-*[26Jul2011] loading workspace for GAP?  batch call GAP?
-*[26Jul2011] cup products, cohomology operations (Posets or simplicial complexes)
-*[26Jul2011] better algorithms for clique complexes of graphs
-*[26Jul2011] Hibi ring and P-partition ring
-*[26Jul2011] given a graph, identify if it is a comparability graph
-*[26Jul2011] examine [http://www.haverford.edu/math/cgreene/posets.html Curtis-Green package] for additional Poset libraries
-
+===Pose Isomorphism===
 For poset isomorphism test for posets P, P', few ideas:
 * run Nauty isomorphism on Hasse diagrams P,P' to test possibility
 * find chains of P,P', throw out if # and sizes of chains not equal.
