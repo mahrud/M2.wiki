@@ -98,4 +98,4 @@ workshop; check it out for maps and other relevant information.
 -   [Gwyneth
     Whieldon](http://www.math.cornell.edu/~whieldon/Main_Details.html)
 -   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
--   [Yi Zhang](http://math.umn.edu/~zhang397/)
+-   [Yi Zhang](http://math.umn.edu/~zhang397/), University of Minnesota
