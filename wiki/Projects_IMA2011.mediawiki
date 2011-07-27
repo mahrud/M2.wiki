@@ -6,10 +6,11 @@
 ==[[Biology?]]==
 *David Murrugarra
 
-==[[Boij-Soederberg]]==
+==[[Tensor Complexes]]==
 *David Eisenbud
 *Daniel Erman
 *Dumitru Stamate
+*Greg Smith
 *Brett Barwick?
 
 ==[[Intersection Theory]]==

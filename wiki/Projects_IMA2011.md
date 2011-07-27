@@ -16,12 +16,13 @@ layout: wiki
 
 -   David Murrugarra
 
-[Boij-Soederberg](/wiki/Boij-Soederberg "wikilink")
----------------------------------------------
+[Tensor Complexes](/wiki/Tensor_Complexes "wikilink")
+-----------------------------------------------
 
 -   David Eisenbud
 -   Daniel Erman
 -   Dumitru Stamate
+-   Greg Smith
 -   Brett Barwick?
 
 [Intersection Theory](/wiki/Intersection_Theory "wikilink")
