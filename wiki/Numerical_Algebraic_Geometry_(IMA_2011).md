@@ -76,6 +76,9 @@ Comments
 ========
 
 -   July 19: Anton posted agenda; feel free to edit.
+
+<!-- -->
+
 -   More on the toolbox (from Dan): There are now algorithms for
     computing the geometric genus of a curve
     (Bates-Peterson-Sommese-Wampler), chern classes (Di
@@ -100,6 +103,46 @@ Comments
     projection, then a bunch of other parameter homotopies to do
     "monodromy loops" around the ramification points. (The current work
     and plans for NAG4M2 are a great start in this direction!)
+
+<!-- -->
+
+-   **NAGtypes** discussion and to-do list (7/26/11):
+    -   New/modified fields to **Point**:
+        -   ErrorBoundEstimate (should be **absolute**)
+        -   Multiplicity (either "path"-multiplicity or the actual
+            multiplicity)
+        -   MaxPrecision (max precision used during the homotopy
+            tracking)
+        -   WindingNumber
+        -   DeflationNumber (number of first-order deflations)
+    -   Service functions:
+        -   convertCoordsToFloats
+        -   residual(System,Point,Norm=\>...)
+        -   relativeError(Point)
+        -   areEqual -- move it from NAG
+        -   isReal(Point, Tolerance=\>...)
+        -   classify(Point) -- heuristic that says whether the point is
+            Regular, Singular, etc.
+    -   Additional WitnessSet fields
+        -   type? -- irreducible, reducible, unclassified
+    -   Service functions
+        -   degree
+        -   dim
+        -   union? (binary operator)
+    -   Prospective new type: something that represents a variety
+        numerically (produced by numerical irreducible decomposition),
+        what is a good name?
+        -   Decomposition?
+        -   NumericalVariety?
+        -   GeneralWitnessSet?
+    -   ... good structure?
+        -   a hashtable with dimensions for keys and lists of
+            (irreducible) WitnessSets as entries?
+        -   a list of WitnessSets?
+    -   ... service functions?
+        -   dim
+        -   isIrreducible?
+        -   isReduced?
 
 [Return to the IMA2011 projects
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011)

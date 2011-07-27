@@ -27,7 +27,40 @@
 
 =Comments=
 * July 19: Anton posted agenda; feel free to edit.
+
 * More on the toolbox (from Dan):  There are now algorithms for computing the geometric genus of a curve (Bates-Peterson-Sommese-Wampler), chern classes (Di Rocco-Eklund-Peterson-Sommese, Bates-Eklund-Peterson, Eklund-Jost-Peterson), low-degree generators of irreducible components of algebraic sets (Bates-Hauenstein-McCoy-Peterson-Sommese - the "LLL method"), real curves and surfaces within higher-dimensional complex components (Lu-Bates-Sommese-Wampler, Besana-Di Rocco-Hauenstein-Sommese-Wampler), etc., all with numerical algebraic geometry plus a bit of symbolic manipulation.  Most of these have barely been implemented anywhere - maybe a few ad hoc, partial implementations using Maple - and my goal is to build an environment (using some of the existing work in NAG4M2) where these sorts of algorithms can be (a) implemented efficiently and (b) found and used (!).  I won't put all the details here, but the idea is to finish the basic Bertini/M2 interface (as indicated by Anton above), then build some M2 functions to build certain sorts of polynomial systems and/or homotopies that can be plugged in to the algorithms above.  For example, for the genus algorithm, we need one polynomial system to find all singular points in a certain (generic) projection, then a bunch of other parameter homotopies to do "monodromy loops" around the ramification points.  (The current work and plans for NAG4M2 are a great start in this direction!)
+
+*'''NAGtypes''' discussion and to-do list (7/26/11): 
+** New/modified fields to '''Point''': 
+*** ErrorBoundEstimate (should be '''absolute''')
+*** Multiplicity (either "path"-multiplicity or the actual multiplicity)
+*** MaxPrecision (max precision used during the homotopy tracking)
+*** WindingNumber
+*** DeflationNumber (number of first-order deflations)
+** Service functions:
+*** convertCoordsToFloats
+*** residual(System,Point,Norm=>...)
+*** relativeError(Point)
+*** areEqual -- move it from NAG
+*** isReal(Point, Tolerance=>...)
+*** classify(Point) -- heuristic that says whether the point is Regular, Singular, etc.
+** Additional WitnessSet fields
+*** type? -- irreducible, reducible, unclassified
+** Service functions
+*** degree
+*** dim
+*** union? (binary operator)
+** Prospective new type: something that represents a variety numerically (produced by numerical irreducible decomposition), what is a good name?
+*** Decomposition?
+*** NumericalVariety?
+*** GeneralWitnessSet?
+** ... good structure? 
+*** a hashtable with dimensions for keys and lists of (irreducible) WitnessSets as entries?
+*** a list of WitnessSets?
+** ... service functions?
+*** dim
+*** isIrreducible?
+*** isReduced?
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011 Return to the IMA2011 projects page]
 
