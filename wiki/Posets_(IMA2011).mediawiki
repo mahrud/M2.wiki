@@ -9,7 +9,7 @@
 * <strike> Comparability Graph </strike>: clean-up, tests, document
 * <strike> Non-Comparability Graph</strike>: clean-up, tests, document
 * Check [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
-* Cache values of <strike>isLattice</strike>, <strike>isGraded</strike>, posetGrading, isDistributiveLattice, various invariants
+* Cache values of <strike>isLattice, isGraded, posetGrading</strike>, isDistributiveLattice, various invariants
 * <strike> tikz Poset, drawPoset, etc.</strike>: clean-up, tests, document (Gwyn)
 * distributive lattice code
 * antichains(P)

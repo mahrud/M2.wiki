@@ -17,7 +17,7 @@ layout: wiki
 -   ~~Non-Comparability Graph~~: clean-up, tests, document
 -   Check [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
--   Cache values of ~~isLattice~~, ~~isGraded~~, posetGrading,
+-   Cache values of ~~isLattice, isGraded, posetGrading~~,
     isDistributiveLattice, various invariants
 -   ~~tikz Poset, drawPoset, etc.~~: clean-up, tests, document (Gwyn)
 -   distributive lattice code
