@@ -6,6 +6,7 @@ layout: wiki
 
 ### To do list
 
+-   Integral Homology of simplicial complexes (David)
 -   Poset Isomorphism
 -   ~~Grading Posets~~: clean-up, tests, document
 -   Poset of Lower Order Ideals (Stephen)
