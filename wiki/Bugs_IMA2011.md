@@ -51,3 +51,19 @@ Can someone test this on the compiled trunk?
 
 This gives an error "no method for prefix operator + applied to object
 -- x (of class R)"
+
+SVD on degenerate cases
+-----------------------
+
+SVD doesn't work on a matrix whose target and/or source has dimension 0.
+
+    i7 : M = map(RR^1, RR^0, 0)
+
+    o7 = 0
+
+                    1
+    o7 : Matrix RR    <--- 0
+                  53
+
+    i8 : SVD M
+    stdio:8:1:(3): error: expected a matrix with positive dimensions
