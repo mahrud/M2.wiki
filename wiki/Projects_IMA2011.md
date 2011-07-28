@@ -49,11 +49,16 @@ layout: wiki
 -   Stephen Sturgeon
 -   David Cook II
 
-[Graphs Plus(IMA2011)](/wiki/Graphs_Plus(IMA2011) "wikilink")
--------------------------------------------------------
+[Graphs Plus (IMA2011)](/wiki/Graphs_Plus_(IMA2011) "wikilink")
+---------------------------------------------------------
 
 -   Gwyneth Whieldon
 -   Stephen Sturgeon
+-   David Cook II
+
+[GAP4M2 (IMA2011)](/wiki/GAP4M2_(IMA2011) "wikilink")
+-----------------------------------------------
+
 -   David Cook II
 
 [Primary decomposition (IMA2011)](/wiki/Primary_decomposition_(IMA2011) "wikilink")

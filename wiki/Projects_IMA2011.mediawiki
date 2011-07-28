@@ -31,9 +31,12 @@
 *Stephen Sturgeon
 *David Cook II
 
-==[[Graphs Plus(IMA2011)]]==
+==[[Graphs Plus (IMA2011)]]==
 *Gwyneth Whieldon
 *Stephen Sturgeon
+*David Cook II
+
+==[[GAP4M2 (IMA2011)]]==
 *David Cook II
 
 ==[[Primary decomposition (IMA2011)]]==
