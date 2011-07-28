@@ -23,6 +23,9 @@ Brett Barwick:
 Wish I had found the "Defining Rings inside of functions" inside the
 How-To section of the Gottingen workshop wiki.
 
+Also I always forget the clever methods for lists: **scan**, **any**,
+**all**...
+
 ===Bits from the 'Ask Dan&Mike' <session:===>
 
 -   use **net** for pretty printing.
