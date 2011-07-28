@@ -145,6 +145,7 @@ to the following methods:
     -   localMarkov
 -   Sonja added documentation nodes for
     -   conditionalIndependenceIdeal
+    -   sVariableName and 3 other similar crappy names.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
