@@ -4,7 +4,8 @@ permalink: wiki/5_things_I_wish_I_knew_IMA2011/
 layout: wiki
 ---
 
-`peek loadedFiles  !!`
+-   If you want to see the files that have loaded:
+         peek loadedFiles  
 
 Brett Barwick:
 
@@ -16,3 +17,18 @@ Brett Barwick:
     implicitly invoking a **use** command (which changes the ring that
     the user was working with), one can use something of the form
          R = QQ(monoid [x,y]) 
+
+<!-- -->
+
+-   Ask Dan&Mike:
+    -   use **net** for pretty printing.
+    -   equality: === structural check of equality, without any math; ==
+        is for mathematical equality. E.g.: two ideals are === if and
+        only if the generators are exactly the same in the same order.
+        Sometimes it is best to subtract two objects and check if the
+        answer is 0. You can also install your own new method for == to
+        define what equality is between two objects that you have
+        defined..
+    -   can we use M2 from C and vice versa? -there is no way to treat
+        M2 as a subroutine from C; but a lot of M2 is written in C or
+        C++. **there should be a help page on this!**
