@@ -107,9 +107,10 @@ to the following methods:
 <!-- -->
 
 -   TO DO: ~~make the declaration of all Gaussian rings include the
-    graph.~~
+    graph.~~ The **undirected** ring now carries with it the graph:
+    R\#graph.
 
-**The ring now carries with it the graph: R\#graph**
+<!-- -->
 
 -   TO DO; Change all methodss that take as input a Gaussian ring and a
     graph, just the input of the Gaussian ring should be needed.
