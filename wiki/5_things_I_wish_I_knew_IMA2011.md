@@ -18,10 +18,9 @@ Brett Barwick:
     the user was working with), one can use something of the form
          R = QQ(monoid [x,y]) 
 
-<!-- -->
+===Bits from the 'Ask Dan&Mike' <session:===>
 
--   Bits from the 'Ask Dan&Mike' session:
-    -   use **net** for pretty printing.
+-   -   use **net** for pretty printing.
     -   equality: === structural check of equality, without any math; ==
         is for mathematical equality. E.g.: two ideals are === if and
         only if the generators are exactly the same in the same order.
