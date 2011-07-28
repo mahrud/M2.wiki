@@ -1,8 +1,20 @@
 In the time before the workshop, the group should discuss a few key ideas/goals/questions.
 
 *[7Jul2011] status of the package = ?
-*[7Jul2011] to-do list = ?
 
+===To Do List===
+*Use reduction modulo an ideal instead of passing to a quotient ring.
+
+*Make sure we only change coordinates after a failed check of zero dimensional general position.
+
+*Minimize number of eliminates done, potentially by rewriting how one computes the 'minimal polynomial'
+in the zero dimensional case.
+
+*Look at the saturation code to see if that may be improved.
+
+*Look at the code that finds the separators to see if that may be improved.
+
+*Trace through an example in M2 and Singular in parallel to see where optimizations can be made.
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
 
