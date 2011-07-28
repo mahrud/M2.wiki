@@ -40,7 +40,9 @@ to the following methods:
 **<del>undirectedEdgesMatrix</del> 
 ** <del>other undirected gaussian methods </del> -they just end up calling the two methods right above so no need to double-check.
 
-*TO DO: for every method where a graph/digraph and a ring are inputs, check that the variable names match so that the method can actually be executed.(think: the ring R may not always be obtained by R=gaussianRing G; it could also be a bigger graph's ring.)
+*TO DO: for every method where a graph/digraph and a ring are inputs, check that the variable names match so that the method can actually be executed.(think: the ring R may not always be obtained by R=gaussianRing G; it could also be a bigger graph's ring.) Methods needing this change:
+** <del> conditionalIndependenceIdeal(Ring,Graph) </del>
+** any method that uses graph as input?
 
 *TO DO: <del>make the declaration of all Gaussian rings include the graph.</del> 
 '''The ring now carries with it the graph: R#graph'''

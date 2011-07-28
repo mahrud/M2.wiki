@@ -99,7 +99,10 @@ to the following methods:
 -   TO DO: for every method where a graph/digraph and a ring are inputs,
     check that the variable names match so that the method can actually
     be executed.(think: the ring R may not always be obtained by
-    R=gaussianRing G; it could also be a bigger graph's ring.)
+    R=gaussianRing G; it could also be a bigger graph's ring.) Methods
+    needing this change:
+    -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
+    -   any method that uses graph as input?
 
 <!-- -->
 
