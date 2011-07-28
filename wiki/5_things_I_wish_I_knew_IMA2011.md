@@ -7,7 +7,7 @@ layout: wiki
 -   If you want to see the files that have loaded:
          peek loadedFiles  
 
-Brett Barwick:
+### Brett
 
 -   If given a rational function field S = frac(R) for some polynomial
     ring R, one can recover R by using the command
