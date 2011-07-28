@@ -14,3 +14,6 @@ the goal is to call M2 from inside R, but R can call C++...)
 Don't know if this exists already, but a page that explained all the
 shortcuts you can do instead of doing an ugly for loop. Like "apply",
 "any", "all", "scan", etc.
+
+[Return to the Main IMA2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
