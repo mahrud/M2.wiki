@@ -18,6 +18,8 @@ ideas/goals/questions.
 
 -   Make sure we only change coordinates after a failed check of zero
     dimensional general position.
+    -   Put back in the change of coordinates if ideal is not in general
+        position.
 
 <!-- -->
 
