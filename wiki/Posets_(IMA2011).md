@@ -35,10 +35,12 @@ layout: wiki
 -   Zeta polynomial
 -   enumerate partitionLattice, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
+-   (28. July 2011) Zach Teitler asked for the intersection lattice of a
+    hyperplane arrangement.
 
 ### Suggestions
 
-From Vic Reiner on 26 July. 2011 for Posets package:
+From Vic Reiner on 26. July 2011 for Posets package:
 
 -   J(P) = distributive lattice or order ideals
 -   all linear extensions of P
