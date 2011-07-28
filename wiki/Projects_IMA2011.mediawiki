@@ -11,7 +11,6 @@
 *Daniel Erman
 *Dumitru Stamate
 *Greg Smith
-*Brett Barwick?
 
 ==[[Intersection Theory]]==
 *Christine Jost

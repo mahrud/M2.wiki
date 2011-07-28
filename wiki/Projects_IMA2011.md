@@ -23,7 +23,6 @@ layout: wiki
 -   Daniel Erman
 -   Dumitru Stamate
 -   Greg Smith
--   Brett Barwick?
 
 [Intersection Theory](/wiki/Intersection_Theory "wikilink")
 -----------------------------------------------------
