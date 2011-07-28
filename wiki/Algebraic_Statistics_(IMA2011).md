@@ -79,7 +79,11 @@ methods to update:
 -   -   ~~marginMap~~ needed markovRing
     -   ~~hiddenMap~~ needed markovRing
     -   ~~markovMatrices~~ needed markovRing
-    -   All undirected Gaussian methods should have the error check now.
+    -   ~~covarianceMatrix~~ for mixedGraph
+    -   ~~directedEdgesMatrix~~
+    -   ~~bidirectedEdgesMatrix~~
+    -   ~~gaussianParametrization~~
+    -   All undirected Gaussian methods should have the error check now:
 
 <!-- -->
 
@@ -90,11 +94,11 @@ methods to update:
 
 <!-- -->
 
--   TO DO: make the declaration of all Gaussian rings include the graph.
-    Change all methodss that take as input a Gaussian ring and a graph,
-    just the input of the Gaussian ring should be needed. (Currently, an
-    input that requires both R and G in most functions is just using G
-    to recover the names of the vertices.)
+-   TO DO: ~~make the declaration of all Gaussian rings include the
+    graph.~~ Change all methodss that take as input a Gaussian ring and
+    a graph, just the input of the Gaussian ring should be needed.
+    (Currently, an input that requires both R and G in most functions is
+    just using G to recover the names of the vertices.)
 
 ### Status report (Thursday):
 
