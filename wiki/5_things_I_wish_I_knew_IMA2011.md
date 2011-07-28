@@ -21,10 +21,11 @@ layout: wiki
 ### Sonja
 
 Wish I had found the "Defining Rings inside of functions" inside the
-How-To section of the Gottingen workshop wiki.
+How-To section of the Gottingen workshop wiki much before this week.
 
 Also I always forget the clever methods for lists: **scan**, **any**,
-**all**...
+**all**... I also forget the following for Laurent polynomial rings:
+QQ\[x,y,Inverses=\>true\].
 
 ### Frank
 
