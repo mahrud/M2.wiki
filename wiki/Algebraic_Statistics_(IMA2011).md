@@ -67,8 +67,8 @@ here; a sentence or two will do.
 
 <!-- -->
 
--   TO DO: 26JULY2011 -- make all gaussianRing methods take specific
-    variablenames as optional inputs, NOT as one long list.
+-   TO DO: 26JULY2011 ~~make all gaussianRing methods take specific
+    variablenames as optional inputs, NOT as one long list.~~
 
 <!-- -->
 

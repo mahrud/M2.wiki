@@ -21,7 +21,7 @@ Elizabeth and Vishesh shall add a brief description of what they did here; a sen
 
 *  Need to add material for doing computations when graphs have cyclic part (in the directed part) or have undirected edges.
 
-* TO DO: 26JULY2011  -- make all gaussianRing methods take specific variablenames as optional inputs, NOT as one long list.
+* TO DO: 26JULY2011  <del> make all gaussianRing methods take specific variablenames as optional inputs, NOT as one long list.</del>
 
 *<del>TO DO:</del> add error messages everywhere where necessary when the ring is not a gaussianRing !!!!! this is the line to be added
 <pre>
