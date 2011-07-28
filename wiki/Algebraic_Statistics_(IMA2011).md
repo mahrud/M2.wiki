@@ -75,9 +75,14 @@ ideas.)
 -   David adding tests and documentation nodes for the new undirected
     functions:
 
-Documentation and Test added for, 1. gaussianRing 2.
-undirectedEdgesMatrix 3. covarianceMatrix 4. gaussianVanishingIdeal 5.
-pairMarkov 6. localMarkov
+Documentation and Test added for,
+
+-   gaussianRing
+-   undirectedEdgesMatrix
+-   covarianceMatrix
+-   gaussianVanishingIdeal
+-   pairMarkov
+-   localMarkov
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
