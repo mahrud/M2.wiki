@@ -16,7 +16,7 @@
 * isAtomicLattice
 * autGraph(P) <--Call Nauty?
 * charPoly(P)
-* isConnected(P)
+* <strike>isConnected(P)</strike>
 * isEulerian(P)
 * isomPoset(P,Q)
 * flag f-poly

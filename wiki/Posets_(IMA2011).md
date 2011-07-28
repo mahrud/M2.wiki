@@ -25,7 +25,7 @@ layout: wiki
 -   isAtomicLattice
 -   autGraph(P) \<--Call Nauty?
 -   charPoly(P)
--   isConnected(P)
+-   ~~isConnected(P)~~
 -   isEulerian(P)
 -   isomPoset(P,Q)
 -   flag f-poly
