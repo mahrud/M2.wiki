@@ -7,8 +7,7 @@ In the time before the workshop, the group should discuss a few key ideas/goals/
 
 *Make sure we only change coordinates after a failed check of zero dimensional general position.
 
-*Minimize number of eliminates done, potentially by rewriting how one computes the 'minimal polynomial'
-in the zero dimensional case.
+*Minimize number of eliminates done, potentially by rewriting how one computes the 'minimal polynomial' in the zero dimensional case.
 
 *Look at the saturation code to see if that may be improved.
 

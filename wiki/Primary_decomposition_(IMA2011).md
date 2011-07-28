@@ -21,9 +21,9 @@ ideas/goals/questions.
 <!-- -->
 
 -   Minimize number of eliminates done, potentially by rewriting how one
-    computes the 'minimal polynomial'
+    computes the 'minimal polynomial' in the zero dimensional case.
 
-in the zero dimensional case.
+<!-- -->
 
 -   Look at the saturation code to see if that may be improved.
 
