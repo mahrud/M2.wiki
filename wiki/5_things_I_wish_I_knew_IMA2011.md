@@ -20,7 +20,7 @@ Brett Barwick:
 
 <!-- -->
 
--   Ask Dan&Mike:
+-   Bits from the 'Ask Dan&Mike' session:
     -   use **net** for pretty printing.
     -   equality: === structural check of equality, without any math; ==
         is for mathematical equality. E.g.: two ideals are === if and
