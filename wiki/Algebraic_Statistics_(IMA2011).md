@@ -39,6 +39,11 @@ ideas.)
     can discuss which functions in R are available for this and what we
     can already do in M2. --Elizabeth
 
+### Dynamic Markov Bases
+
+Elizabeth and Vishesh shall add a brief description of what they did
+here; a sentence or two will do.
+
 ### Redoing the Gaussian Graphical Models part of GraphicalModels.m2 Package
 
 -   Separate the computation of graphical models vanishing ideal from
@@ -67,14 +72,14 @@ ideas.)
 
 <!-- -->
 
--   ~~TO DO:~~ add **error messages** everywhere where necessary when
-    the ring is not a gaussianRing !!!!! this is the line:
+-   ~~TO DO:~~ add error messages everywhere where necessary when the
+    ring is not a gaussianRing !!!!! this is the line to be added
 
 <!-- -->
 
          if not R#?gaussianRing then error "expected a ring created with gaussianRing";
 
-methods to update:
+to the following methods:
 
 -   -   ~~marginMap~~ needed markovRing
     -   ~~hiddenMap~~ needed markovRing
@@ -83,7 +88,11 @@ methods to update:
     -   ~~directedEdgesMatrix~~
     -   ~~bidirectedEdgesMatrix~~
     -   ~~gaussianParametrization~~
-    -   All undirected Gaussian methods should have the error check now:
+    -   ~~gaussianRing~~
+    -   ~~covarianceMatrix~~
+    -   ~~undirectedEdgesMatrix~~
+    -   ~~other undirected gaussian methods~~ -they just end up calling
+        the two methods right above so no need to double-check.
 
 <!-- -->
 

@@ -8,8 +8,8 @@ In the time before the workshop this group should discuss their goals and projec
 
 *[23Jul2011] In regards to possible functionality that would be useful from R, it would be nice if a user could run the Metropolis-Hastings algorithm in M2 using a Markov basis.  Maybe we can discuss which functions in R are available for this and what we can already do in M2. --Elizabeth
 
-
-
+=== Dynamic Markov Bases ===
+Elizabeth and Vishesh shall add a brief description of what they did here; a sentence or two will do.
 
 === Redoing the Gaussian Graphical Models part of  GraphicalModels.m2  Package ===
 
@@ -23,11 +23,11 @@ In the time before the workshop this group should discuss their goals and projec
 
 * TO DO: 26JULY2011  -- make all gaussianRing methods take specific variablenames as optional inputs, NOT as one long list.
 
-*<del>TO DO:</del> add '''error messages''' everywhere where necessary when the ring is not a gaussianRing !!!!! this is the line:
+*<del>TO DO:</del> add error messages everywhere where necessary when the ring is not a gaussianRing !!!!! this is the line to be added
 <pre>
      if not R#?gaussianRing then error "expected a ring created with gaussianRing";
 </pre>
-methods to update:
+to the following methods:
 **<del> marginMap </del> needed markovRing
 **<del> hiddenMap </del> needed markovRing
 **<del> markovMatrices </del> needed markovRing
@@ -35,7 +35,10 @@ methods to update:
 **<del> directedEdgesMatrix</del>
 **<del> bidirectedEdgesMatrix</del>
 **<del> gaussianParametrization</del>
-**All undirected Gaussian methods should have the error check now:
+**<del>gaussianRing</del>
+**<del> covarianceMatrix</del>
+**<del>undirectedEdgesMatrix</del> 
+** <del>other undirected gaussian methods </del> -they just end up calling the two methods right above so no need to double-check.
 
 *TO DO: for every method where a graph/digraph and a ring are inputs, check that the variable names match so that the method can actually be executed.(think: the ring R may not always be obtained by R=gaussianRing G; it could also be a bigger graph's ring.)
 
