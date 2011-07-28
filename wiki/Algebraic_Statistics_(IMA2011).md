@@ -67,8 +67,8 @@ ideas.)
 
 <!-- -->
 
--   TO DO: add **error messages** everywhere where necessary when the
-    ring is not a gaussianRing !!!!! this is the line:
+-   ~~TO DO:~~ add **error messages** everywhere where necessary when
+    the ring is not a gaussianRing !!!!! this is the line:
 
 <!-- -->
 
@@ -103,17 +103,14 @@ methods to update:
 -   Seth and Sonja added methods to GraphicalModels.m2 to take care of
     undirected Gaussian case: gaussianRing, covarianceMatrix,
     local/pair/globalMarkov,..
--   David adding tests and documentation nodes for the new undirected
-    functions:
-
-Documentation and Test added for,
-
--   gaussianRing
--   undirectedEdgesMatrix
--   covarianceMatrix
--   gaussianVanishingIdeal
--   pairMarkov
--   localMarkov
+-   David adding tests and documentation nodes for the new
+    **undirected** functions:
+    -   gaussianRing
+    -   undirectedEdgesMatrix
+    -   covarianceMatrix
+    -   gaussianVanishingIdeal
+    -   pairMarkov
+    -   localMarkov
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
