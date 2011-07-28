@@ -11,6 +11,7 @@ layout: wiki
 -   ~~Grading Posets~~: clean-up, tests, document
 -   ~~Poset of Lower Order Ideals (Stephen)~~
 -   Flag f-vectors
+-   cellularResolution - up to sign function
 -   ~~Dual Poset~~: clean-up, tests, document
 -   ~~Hasse Diagram Graph~~: clean-up, tests, document
 -   ~~Comparability Graph~~: clean-up, tests, document
