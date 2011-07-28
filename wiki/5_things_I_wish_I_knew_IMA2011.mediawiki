@@ -16,3 +16,7 @@ Also I always forget the clever methods for lists: '''scan''', '''any''', '''all
 * To find out what methods there are for something, say ideal, ask: methods ideal. You can also ask for code for a particular method, e.g.: code tangentSheaf. If this is not illuminating, try code methods tangentSheaf.
 * If you have 2 packages and both export the same symbol (object, method), one overshadows the other. There will be a warning message explaining which one prevails. By the way you can always access method "a" from package "A" by typing A$a.
 * Do not use, say, "use R" for a particular ring R, inside of a method (package). Instead, you can access generators as "gens R" or "vars R".
+
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

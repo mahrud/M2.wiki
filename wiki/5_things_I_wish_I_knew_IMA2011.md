@@ -49,3 +49,6 @@ Also I always forget the clever methods for lists: **scan**, **any**,
 -   Do not use, say, "use R" for a particular ring R, inside of a method
     (package). Instead, you can access generators as "gens R" or "vars
     R".
+
+[Return to the Main IMA2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
