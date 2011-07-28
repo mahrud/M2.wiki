@@ -122,8 +122,18 @@ to the following methods:
 -   Elizabeth and Vishesh working on DynamicMarkovBases.m2 for
     hierarchical models
 -   Seth and Sonja added methods to GraphicalModels.m2 to take care of
-    undirected Gaussian case: gaussianRing, covarianceMatrix,
-    local/pair/globalMarkov,..
+    undirected Gaussian case:
+    -   gaussianRing,
+    -   covarianceMatrix,
+    -   localMarkov
+    -   pairMarkov
+    -   globalMarkov
+    -   undirectedEdgesMatrix
+    -   conditionalIndependenceIdeal
+    -   gaussianVanishingIdeal
+
+<!-- -->
+
 -   David adding tests and documentation nodes for the new
     **undirected** functions:
     -   gaussianRing
@@ -132,6 +142,8 @@ to the following methods:
     -   gaussianVanishingIdeal
     -   pairMarkov
     -   localMarkov
+-   Sonja added documentation nodes for
+    -   conditionalIndependenceIdeal
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
