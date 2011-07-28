@@ -11,7 +11,8 @@ ideas/goals/questions.
 
 ### To Do List
 
--   Use reduction modulo an ideal instead of passing to a quotient ring.
+-   Use reduction modulo an ideal instead of passing to a quotient ring
+    in the zero dimensional case.
 
 <!-- -->
 
