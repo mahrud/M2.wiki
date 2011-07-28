@@ -18,6 +18,11 @@ Brett Barwick:
     the user was working with), one can use something of the form
          R = QQ(monoid [x,y]) 
 
+### Sonja
+
+Wish I had found the "Defining Rings inside of functions" inside the
+How-To section of the Gottingen workshop wiki.
+
 ===Bits from the 'Ask Dan&Mike' <session:===>
 
 -   use **net** for pretty printing.
