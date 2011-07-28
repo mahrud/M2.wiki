@@ -20,7 +20,7 @@ layout: wiki
 -   Cache values of ~~isLattice, isGraded, posetGrading~~,
     isDistributiveLattice, various invariants
 -   ~~tikz Poset, drawPoset, etc.~~: clean-up, tests, document (Gwyn)
--   distributive lattice code
+-   isDistributive lattice code
 -   antichains(P)
 -   isAtomicLattice
 -   autGraph(P) \<--Call Nauty?
