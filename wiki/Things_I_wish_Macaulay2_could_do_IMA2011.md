@@ -4,4 +4,7 @@ permalink: wiki/Things_I_wish_Macaulay2_could_do_IMA2011/
 layout: wiki
 ---
 
-Why is there nothing here yet?
+### Vishesh
+
+To be able to call Macaulay2 from inside C or C++. Easily. (Ultimately,
+the goal is to call M2 from inside R, but R can call C++...)
