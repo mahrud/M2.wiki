@@ -69,5 +69,8 @@ ideas.)
 -   David adding tests and documentation nodes for the new undirected
     functions
 
+-- TO DO: 26JULY2011 -- make all gaussianRing methods take specific
+variablenames as optional inputs, NOT as one long list.
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
