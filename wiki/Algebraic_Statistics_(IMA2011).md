@@ -74,6 +74,22 @@ ideas.)
 
          if not R#?gaussianRing then error "expected a ring created with gaussianRing";
 
+methods to update:
+
+-   -   ~~marginMap~~ needed markovRing
+    -   ~~hiddenMap~~ needed markovRing
+    -   ~~markovMatrices~~ needed markovRing
+    -   All undirected Gaussian methods should have the error check now.
+
+<!-- -->
+
+-   TO DO: for every method where a graph/digraph and a ring are inputs,
+    check that the variable names match so that the method can actually
+    be executed.(think: the ring R may not always be obtained by
+    R=gaussianRing G; it could also be a bigger graph's ring.)
+
+<!-- -->
+
 -   TO DO: make the declaration of all Gaussian rings include the graph.
     Change all methodss that take as input a Gaussian ring and a graph,
     just the input of the Gaussian ring should be needed. (Currently, an
