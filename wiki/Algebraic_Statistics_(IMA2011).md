@@ -104,10 +104,9 @@ to the following methods:
 <!-- -->
 
 -   TO DO: ~~make the declaration of all Gaussian rings include the
-    graph.~~ Change all methodss that take as input a Gaussian ring and
-    a graph, just the input of the Gaussian ring should be needed.
-    (Currently, an input that requires both R and G in most functions is
-    just using G to recover the names of the vertices.)
+    graph.~~ **The ring now carries with it the graph: R\#graph**
+
+`Change all methodss that take as input a Gaussian ring and a graph, just the input of the Gaussian ring should be needed.  (Currently, an input that requires both R and G in most functions is just using G to recover the names of the vertices.)`
 
 ### Status report (Thursday):
 

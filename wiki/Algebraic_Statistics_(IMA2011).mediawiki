@@ -42,7 +42,8 @@ to the following methods:
 
 *TO DO: for every method where a graph/digraph and a ring are inputs, check that the variable names match so that the method can actually be executed.(think: the ring R may not always be obtained by R=gaussianRing G; it could also be a bigger graph's ring.)
 
-*TO DO: <del>make the declaration of all Gaussian rings include the graph.</del>  Change all methodss that take as input a Gaussian ring and a graph, just the input of the Gaussian ring should be needed.  (Currently, an input that requires both R and G in most functions is just using G to recover the names of the vertices.)
+*TO DO: <del>make the declaration of all Gaussian rings include the graph.</del> '''The ring now carries with it the graph: R#graph'''
+ Change all methodss that take as input a Gaussian ring and a graph, just the input of the Gaussian ring should be needed.  (Currently, an input that requires both R and G in most functions is just using G to recover the names of the vertices.)
 
 === Status report (Thursday): ===
 * Elizabeth and Vishesh working on DynamicMarkovBases.m2 for hierarchical models
