@@ -26,6 +26,17 @@ How-To section of the Gottingen workshop wiki.
 Also I always forget the clever methods for lists: **scan**, **any**,
 **all**...
 
+### Frank
+
+To get the coefficients involving a single monomial when there are
+several other variables around, use contract. For example,
+contract(x^2,x^2+a\*x^2+b\*x^2\*y).
+
+Meta-P and Meta-N are your friends.
+
+Computing grobner bases in lex order often gets faster when providing a
+hilbert polynomial when computed via grevlex.
+
 ===Bits from the 'Ask Dan&Mike' <session:===>
 
 -   use **net** for pretty printing.

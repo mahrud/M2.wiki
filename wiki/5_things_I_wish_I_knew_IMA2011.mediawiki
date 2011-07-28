@@ -9,6 +9,14 @@ Wish I had found the "Defining Rings inside of functions" inside the How-To sect
 
 Also I always forget the clever methods for lists: '''scan''', '''any''', '''all'''... 
 
+===Frank===
+To get the coefficients involving a single monomial when there are several other variables around, use contract.
+For example, contract(x^2,x^2+a*x^2+b*x^2*y).
+
+Meta-P and Meta-N are your friends.
+
+Computing grobner bases in lex order often gets faster when providing a hilbert polynomial when computed via grevlex.
+
 ===Bits from the 'Ask Dan&Mike' session:===
 * use '''net''' for pretty printing. 
 * equality:  === structural check of equality, without any math;  == is for mathematical equality. E.g.: two ideals are === if and only if the generators are exactly the same in the same order. Sometimes it is best to subtract two objects and check if the answer is 0.  You can also install your own new method for == to define what equality is between two objects that you have defined..
