@@ -17,6 +17,9 @@ workshop; check it out for maps and other relevant information.
 [Daily Schedule IMA2011](/wiki/Daily_Schedule_IMA2011 "wikilink")
 -----------------------------------------------------------
 
+Progress report: on Thursday, we are feeling like
+[this](http://xkcd.com/844/).
+
 [Projects IMA2011](/wiki/Projects_IMA2011 "wikilink")
 -----------------------------------------------
 
