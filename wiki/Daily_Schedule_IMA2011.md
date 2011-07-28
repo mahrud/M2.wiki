@@ -339,6 +339,10 @@ Dinner on your own
 
 ### Presentation Speakers
 
+( a video recording of the talks is available at
+[1](http://www.ima.umn.edu/videos/) \>\> IMA Hot Topics workshops and
+special events \>\> Macaulay2 )
+
 -   Monday AM
     -   Intro to SVN and packages (Dan Grayson: svn, Sonja Petrovic:
         packages)
