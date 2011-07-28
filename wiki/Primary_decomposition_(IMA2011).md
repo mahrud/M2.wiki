@@ -26,6 +26,17 @@ ideas/goals/questions.
 
 <!-- -->
 
+-   Method for quickly computing gb in lex order using hilbert hint.
+    Steps include:
+    -   gb in grevlex
+    -   homogenize gb
+    -   poincare
+    -   gb of homogenized ideal in lex with hilbert hint
+    -   dehomogenize
+    -   forceGB
+
+<!-- -->
+
 -   Look at the saturation code to see if that may be improved.
 
 <!-- -->
@@ -37,6 +48,11 @@ ideas/goals/questions.
 
 -   Trace through an example in M2 and Singular in parallel to see where
     optimizations can be made.
+
+<!-- -->
+
+-   Find a way around computing a GB or independent sets at the
+    beginning so that we can handle Franzi's example in M2
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
