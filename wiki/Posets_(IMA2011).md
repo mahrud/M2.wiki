@@ -9,7 +9,7 @@ layout: wiki
 -   Integral Homology of simplicial complexes (via GAP interface?)
 -   Poset Isomorphism
 -   ~~Grading Posets~~: clean-up, tests, document
--   Poset of Lower Order Ideals (Stephen)
+-   ~~Poset of Lower Order Ideals (Stephen)~~
 -   Flag f-vectors
 -   ~~Dual Poset~~: clean-up, tests, document
 -   ~~Hasse Diagram Graph~~: clean-up, tests, document
@@ -42,7 +42,7 @@ layout: wiki
 
 From Vic Reiner on 26. July 2011 for Posets package:
 
--   J(P) = distributive lattice or order ideals
+-   ~~J(P) = distributive lattice or order ideals~~
 -   all linear extensions of P
 -   all antichains in P = essentially the same as J(P)
 -   the Greene-Kleitman partition \\lambda(P)
