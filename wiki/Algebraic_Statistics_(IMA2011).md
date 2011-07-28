@@ -39,11 +39,6 @@ ideas.)
     can discuss which functions in R are available for this and what we
     can already do in M2. --Elizabeth
 
-<!-- -->
-
--   ... please fill in your ideas/goals/questions/hopes/ draft
-    algorithms that need to be put into M2...\*
-
 ### Redoing the Gaussian Graphical Models part of GraphicalModels.m2 Package
 
 -   Separate the computation of graphical models vanishing ideal from
@@ -64,6 +59,15 @@ ideas.)
 
 -   Need to add material for doing computations when graphs have cyclic
     part (in the directed part) or have undirected edges.
+
+### Status report (Thursday):
+
+-   Elizabeth and Vishesh working on DynamicMarkovBases.m2 for
+    hierarchical models
+-   Seth and Sonja added methods to GraphicalModels.m2 to take care of
+    undirected Gaussian case.
+-   David adding tests and documentation nodes for the new undirected
+    functions
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
