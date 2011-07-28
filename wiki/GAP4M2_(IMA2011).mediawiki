@@ -1,0 +1,3 @@
+===To do list===
+* <strike>Create and remove GAP workspaces</strike>: document, test
+* <strike>Call GAP via the workspace</strike>: document, test
