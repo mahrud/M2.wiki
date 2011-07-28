@@ -8,3 +8,9 @@ layout: wiki
 
 To be able to call Macaulay2 from inside C or C++. Easily. (Ultimately,
 the goal is to call M2 from inside R, but R can call C++...)
+
+### Seth
+
+Don't know if this exists already, but a page that explained all the
+shortcuts you can do instead of doing an ugly for loop. Like "apply",
+"any", "all", "scan", etc.
