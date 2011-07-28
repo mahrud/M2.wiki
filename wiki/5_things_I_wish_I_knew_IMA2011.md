@@ -39,3 +39,6 @@ Brett Barwick:
         method), one overshadows the other. There will be a warning
         message explaining which one prevails. By the way you can always
         access method "a" from package "A" by typing A$a.
+    -   Do not use, say, "use R" for a particular ring R, inside of a
+        method (package). Instead, you can access generators as "gens R"
+        or "vars R".

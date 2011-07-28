@@ -10,3 +10,4 @@ Brett Barwick:
 ** can we use M2 from C and vice versa? -there is no way to treat M2 as a subroutine from C; but a lot of M2 is written in C or C++. '''there should be a help page on this!'''
 ** To find out what methods there are for something, say ideal, ask: methods ideal. You can also ask for code for a particular method, e.g.: code tangentSheaf. If this is not illuminating, try code methods tangentSheaf.
 ** If you have 2 packages and both export the same symbol (object, method), one overshadows the other. There will be a warning message explaining which one prevails. By the way you can always access method "a" from package "A" by typing A$a.
+** Do not use, say, "use R" for a particular ring R, inside of a method (package). Instead, you can access generators as "gens R" or "vars R".
