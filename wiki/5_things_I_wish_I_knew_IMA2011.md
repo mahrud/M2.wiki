@@ -20,7 +20,7 @@ layout: wiki
 
 -   If you compute something (say a list L of 5000 ideals) that you
     would like to save for future use, you can use for example
-         print toExternalString L 
+         print toString L 
 
     to get it all as one line (no text wrapping), which can be selected,
     saved in a file, then reloaded later with only one execution.
