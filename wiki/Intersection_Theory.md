@@ -41,7 +41,7 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   <s>check user input for correctness</s>
     -   <s>allow different kinds of user input (ideal, variety)</s>
     -   internal commenting
-    -   write tests
+    -   <s>write tests</s>
     -   test and proofread everything
     -   Find name for package: CharacteristicClasses, ChernSegre? Find
         names for functions: chernClass vs chern vs ?
