@@ -32,14 +32,14 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
 
 -   Implement the symbolic version properly
     -   <s>turn the test implementation into a package</s>
-    -   write proper documentation for segreClass and CFClass (rename to
-        chernClass?)
+    -   write proper documentation for segreClass and <s>CFClass (rename
+        to </s>chernClass<s>?)</s>
         -   find nice examples
         -   explain degree
     -   <s>output as polynomial in the hyperplane class?</s>
-    -   Let user provide Chow ring
+    -   <s>Let user provide Chow ring</s>
     -   <s>check user input for correctness</s>
-    -   allow different kinds of user input (ideal, variety)
+    -   <s>allow different kinds of user input (ideal, variety)</s>
     -   testing
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
