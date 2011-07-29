@@ -11,10 +11,6 @@ layout: wiki
 -   Vishesh Karwa
 -   Seth Sullivant
 -   Sonja Petrovic
-
-[Biology?](/wiki/Biology? "wikilink")
--------------------------------
-
 -   David Murrugarra
 
 [Tensor Complexes](/wiki/Tensor_Complexes "wikilink")
@@ -40,6 +36,7 @@ layout: wiki
 -   Robert Krone
 -   Jan Verschelde
 -   Henry Duong (part-time)
+-   Anton Leykin
 -   Elizabeth Gross (part-time)
 -   Christine Jost (part-time)
 
