@@ -49,7 +49,7 @@ We are starting with decomposable hierarchical models.
 July 29th - The basic package is ready and we need to test and document
 the package.
 
-Too List:
+To do List:
 
 -   -   Add a lot of documentation and testing
     -   Test the package on larger graphs and see how fast it is (a
