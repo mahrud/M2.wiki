@@ -10,7 +10,6 @@ layout: wiki
 -   Poset Isomorphism
 -   ~~Grading Posets~~: clean-up, tests, document
 -   ~~Poset of Lower Order Ideals (Stephen)~~
--   Flag f-vectors
 -   cellularResolution - up to sign function
 -   ~~Dual Poset~~: clean-up, tests, document
 -   ~~Hasse Diagram Graph~~: clean-up, tests, document
@@ -20,7 +19,8 @@ layout: wiki
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
 -   Cache values of ~~isLattice, isGraded, posetGrading~~,
     isDistributiveLattice, various invariants
--   ~~tikz Poset, drawPoset, etc.~~: clean-up, tests, document (Gwyn)
+-   ~~tikz Poset, drawPoset, scaling tikz etc.~~: clean-up, tests,
+    document (Gwyn)
 -   isDistributive lattice code
 -   antichains(P)
 -   isAtomicLattice
@@ -34,7 +34,7 @@ layout: wiki
 -   strongConnComps(P)
 -   W-polynomial
 -   Zeta polynomial
--   enumerate partitionLattice, nonCrossingPartitionLattice,
+-   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
 -   (28. July 2011) Zach Teitler asked for the intersection lattice of a
     hyperplane arrangement.

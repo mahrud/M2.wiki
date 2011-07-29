@@ -3,7 +3,6 @@
 * Poset Isomorphism
 * <strike> Grading Posets </strike>: clean-up, tests, document
 * <strike>Poset of Lower Order Ideals (Stephen)</strike>
-* Flag f-vectors
 * cellularResolution - up to sign function
 * <strike> Dual Poset</strike>: clean-up, tests, document
 * <strike> Hasse Diagram Graph</strike>: clean-up, tests, document
@@ -11,7 +10,7 @@
 * <strike> Non-Comparability Graph</strike>: clean-up, tests, document
 * Check [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
 * Cache values of <strike>isLattice, isGraded, posetGrading</strike>, isDistributiveLattice, various invariants
-* <strike> tikz Poset, drawPoset, etc.</strike>: clean-up, tests, document (Gwyn)
+* <strike> tikz Poset, drawPoset, scaling tikz etc.</strike>: clean-up, tests, document (Gwyn)
 * isDistributive lattice code
 * antichains(P)
 * isAtomicLattice
@@ -25,7 +24,7 @@
 * strongConnComps(P)
 * W-polynomial
 * Zeta polynomial
-* enumerate partitionLattice, nonCrossingPartitionLattice, nonCrossingPairingLattice (Gwyn)
+* enumerate <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice (Gwyn)
 * (28. July 2011) Zach Teitler asked for the intersection lattice of a hyperplane arrangement.
 
 ===Suggestions===
