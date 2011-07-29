@@ -12,7 +12,8 @@ that I get seems unexpected.
 
 -   Executing **ideal(1) == ZZ** returns **true** but **ideal(1\_QQ) ==
     QQ** returns an error as Macaulay2 tries to calculate **1\_QQ %
-    ideal(1\_QQ)**. -- DRG: I have fixed this on the trunk.
+    ideal(1\_QQ)**. --[Dangrayson](/wiki/User%3ADangrayson "wikilink") 20:41,
+    29 July 2011 (UTC) I have fixed this on the trunk.
 -   Sometimes when performing a calculation (such as computing a
     determinant of a matrix with determinant 1) over a rational function
     field, Macaulay2 will return a fraction such as -1/-1 instead of
@@ -48,7 +49,8 @@ but these do not:
 
 Can someone test this on the compiled trunk?
 
-DRG: I have fixed the three above on the trunk.
+--[Dangrayson](/wiki/User%3ADangrayson "wikilink") 20:41, 29 July 2011 (UTC) I
+have fixed the three above on the trunk.
 
 \[Jan Verschelde\] Entering a polynomial like "+1\*x" fails in M2.
 
@@ -57,7 +59,8 @@ DRG: I have fixed the three above on the trunk.
 This gives an error "no method for prefix operator + applied to object
 -- x (of class R)"
 
-DRG: The problem above with +1 was fixed on the trunk a few months ago.
+--[Dangrayson](/wiki/User%3ADangrayson "wikilink") 20:41, 29 July 2011 (UTC)
+The problem above with +1 was fixed on the trunk a few months ago.
 
 SVD on degenerate cases
 -----------------------
@@ -75,7 +78,8 @@ SVD doesn't work on a matrix whose target and/or source has dimension 0.
     i8 : SVD M
     stdio:8:1:(3): error: expected a matrix with positive dimensions
 
-DRG: That's a misfeature of lapack, so someone will have to put in some
+--[Dangrayson](/wiki/User%3ADangrayson "wikilink") 20:41, 29 July 2011 (UTC)
+That's a misfeature of lapack, so someone will have to put in some
 special case code to make that work.
 
 toExternalString on unit, zero ideals
