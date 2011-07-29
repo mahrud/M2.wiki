@@ -22,7 +22,7 @@ layout: wiki
 -   ~~tikz Poset, drawPoset, scaling tikz etc.~~: clean-up, tests,
     document (Gwyn)
 -   ~~adjoinMin, adjoinMax~~
--   isDistributive lattice code
+-   ~~isDistributive lattice code~~
 -   antichains(P)
 -   isAtomicLattice
 -   autGraph(P) \<--Call Nauty?
