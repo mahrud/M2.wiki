@@ -65,6 +65,10 @@
 *Florian Geiss
 *Changho Keem
 
+==[[Modular Groebner Bases]]==
+*Florian Geiss
+*Mike Stillman
+
 ==[[Quillen-Suslin (IMA2011)]]==
 *Brett Barwick
 

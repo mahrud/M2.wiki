@@ -101,6 +101,12 @@ details](/wiki/Multiplier_ideals_of_monomial_space_curves "wikilink").
 -   Florian Geiss
 -   Changho Keem
 
+[Modular Groebner Bases](/wiki/Modular_Groebner_Bases "wikilink")
+-----------------------------------------------------------
+
+-   Florian Geiss
+-   Mike Stillman
+
 [Quillen-Suslin (IMA2011)](/wiki/Quillen-Suslin_(IMA2011) "wikilink")
 ---------------------------------------------------------------
 
