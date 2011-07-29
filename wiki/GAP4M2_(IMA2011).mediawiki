@@ -1,5 +1,3 @@
-===To do list===
-* <strike>Create and remove GAP workspaces</strike>: document, test
-* <strike>Call GAP via the workspace</strike>: document, test
+It is...done!
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_IMA2011 Return to the Projects IMA2011 page]
