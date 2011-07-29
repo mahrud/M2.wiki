@@ -173,5 +173,14 @@ to the following methods:
     -   conditionalIndependenceIdeal
     -   sVariableName and 3 other similar crappy names.
 
+### Status report (Fdiday):
+
+-   GraphicalModels.m2:
+    -   changed Markov matrices to take as input a list of vertex labels
+        instead of Digraph.
+    -   updated c.i. ideal to reflect this
+    -   deleted markovIdeal.
+    -   TO DO: document these changes
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
