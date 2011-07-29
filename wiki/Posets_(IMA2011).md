@@ -30,6 +30,9 @@ layout: wiki
 -   ~~isConnected(P)~~
 -   isEulerian(P)
 -   isomPoset(P,Q)
+-   ~~flagPoset(Poset,List)~~-subPoset given by grade list
+-   ~~flagChains (Poset,List)~~-maximal chains in flagPoset
+-   ~~fvector(Poset)~~
 -   flag f-poly
 -   flag h-poly
 -   strongConnComps(P)
