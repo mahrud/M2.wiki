@@ -23,7 +23,7 @@ layout: wiki
     document (Gwyn)
 -   ~~adjoinMin, adjoinMax~~
 -   ~~isDistributive lattice code~~
--   antichains(P)
+-   ~~antichains(P)~~
 -   isAtomicLattice
 -   autGraph(P) \<--Call Nauty?
 -   charPoly(P)

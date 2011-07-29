@@ -12,8 +12,8 @@
 * Cache values of <strike>isLattice, isGraded, posetGrading</strike>, isDistributiveLattice, various invariants
 * <strike> tikz Poset, drawPoset, scaling tikz etc.</strike>: clean-up, tests, document (Gwyn)
 * <strike> adjoinMin, adjoinMax </strike>
-* <strike>isDistributive lattice code</strike>
-* antichains(P)
+* <strike> isDistributive lattice code</strike>
+* <strike> antichains(P) </strike>
 * isAtomicLattice
 * autGraph(P) <--Call Nauty?
 * charPoly(P)
