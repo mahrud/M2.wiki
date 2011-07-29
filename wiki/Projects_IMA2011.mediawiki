@@ -3,6 +3,9 @@
 *Vishesh Karwa
 *Seth Sullivant
 *Sonja Petrovic
+*David Murrugarra (part-time)
+
+==[[Biology]]==
 *David Murrugarra
 
 ==[[Tensor Complexes]]==

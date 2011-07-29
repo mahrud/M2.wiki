@@ -11,6 +11,11 @@ layout: wiki
 -   Vishesh Karwa
 -   Seth Sullivant
 -   Sonja Petrovic
+-   David Murrugarra (part-time)
+
+[Biology](/wiki/Biology "wikilink")
+-----------------------------
+
 -   David Murrugarra
 
 [Tensor Complexes](/wiki/Tensor_Complexes "wikilink")
