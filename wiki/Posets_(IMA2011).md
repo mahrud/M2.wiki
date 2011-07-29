@@ -21,6 +21,7 @@ layout: wiki
     isDistributiveLattice, various invariants
 -   ~~tikz Poset, drawPoset, scaling tikz etc.~~: clean-up, tests,
     document (Gwyn)
+-   ~~adjoinMin, adjoinMax~~
 -   isDistributive lattice code
 -   antichains(P)
 -   isAtomicLattice

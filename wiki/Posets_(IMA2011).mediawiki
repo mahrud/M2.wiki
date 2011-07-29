@@ -11,6 +11,7 @@
 * Check [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
 * Cache values of <strike>isLattice, isGraded, posetGrading</strike>, isDistributiveLattice, various invariants
 * <strike> tikz Poset, drawPoset, scaling tikz etc.</strike>: clean-up, tests, document (Gwyn)
+* <strike> adjoinMin, adjoinMax </strike>
 * isDistributive lattice code
 * antichains(P)
 * isAtomicLattice
