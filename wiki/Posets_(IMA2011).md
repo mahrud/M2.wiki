@@ -36,13 +36,14 @@ layout: wiki
 -   Zeta polynomial
 -   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
--   (28. July 2011) ~~Zach Teitler asked for the intersection lattice of
+-   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
     a hyperplane arrangement.~~ clean-up, tests, document, subspace
     arrangement lattice
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
--   (28. July 2011) Dumitru Stamate asked for the divisor poset between
-    x^alpha and x^beta.
+-   (28. July 2011) Dumitru Stamate asked for the ~~divisor poset
+    between x^alpha and x^beta.~~ clean-up, tests, document, add method
+    for lists of exponents.
 -   Augmented poset from poset
 
 ### Suggestions
