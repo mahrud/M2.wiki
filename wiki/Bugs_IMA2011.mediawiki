@@ -47,3 +47,5 @@ value toExternalString ideal 0_R
 value toExternalString ideal 5_R
 </pre>
 [[User:Zteitler|Zteitler]] 17:36, 29 July 2011 (UTC)
+
+--[[User:Dangrayson|Dangrayson]] 20:39, 29 July 2011 (UTC) I have fixed this in the trunk.
