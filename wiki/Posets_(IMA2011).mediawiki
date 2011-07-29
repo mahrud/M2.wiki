@@ -26,7 +26,6 @@
 * <strike>fpoly</strike>
 * <strike>flag f-poly</strike>
 * flag h-poly
-* strongConnComps(P)
 * W-polynomial
 * Zeta polynomial
 * enumerate <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice (Gwyn)

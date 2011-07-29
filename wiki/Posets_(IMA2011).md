@@ -36,7 +36,6 @@ layout: wiki
 -   ~~fpoly~~
 -   ~~flag f-poly~~
 -   flag h-poly
--   strongConnComps(P)
 -   W-polynomial
 -   Zeta polynomial
 -   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,
