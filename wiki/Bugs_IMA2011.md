@@ -4,12 +4,15 @@ permalink: wiki/Bugs_IMA2011/
 layout: wiki
 ---
 
+Some bugs
+---------
+
 \[B. Barwick\] Not entirely sure that these are bugs, but the output
 that I get seems unexpected.
 
 -   Executing **ideal(1) == ZZ** returns **true** but **ideal(1\_QQ) ==
     QQ** returns an error as Macaulay2 tries to calculate **1\_QQ %
-    ideal(1\_QQ)**.
+    ideal(1\_QQ)**. -- DRG: I have fixed this on the trunk.
 -   Sometimes when performing a calculation (such as computing a
     determinant of a matrix with determinant 1) over a rational function
     field, Macaulay2 will return a fraction such as -1/-1 instead of
