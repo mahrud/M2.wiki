@@ -49,7 +49,12 @@ to the following methods:
 *TO DO; Change all methodss that take as input a Gaussian ring and a graph, just the input of the Gaussian ring should be needed.  (Currently, an input that requires both R and G in most functions is just using G to recover the names of the vertices.) we will use the functionality of the bullet above
 
 === Status report (Thursday): ===
-* Elizabeth and Vishesh working on DynamicMarkovBases.m2 for hierarchical models
+* Elizabeth and Vishesh working on DynamicMarkovBases.m2 for hierarchical models. Completed the following methods:
+**isChordal--checks if a graph is chordal
+**peo--returns a perfect elimination ordering given a graph
+**baseSets--returns base sets and their corresponding dependent vertices
+**separators--returns a list of one or two element minimal vertex separators
+
 * Seth and Sonja added methods to GraphicalModels.m2 to take care of undirected Gaussian case: 
 ** gaussianRing, 
 **covarianceMatrix, 

@@ -123,7 +123,16 @@ to the following methods:
 ### Status report (Thursday):
 
 -   Elizabeth and Vishesh working on DynamicMarkovBases.m2 for
-    hierarchical models
+    hierarchical models. Completed the following methods:
+    -   isChordal--checks if a graph is chordal
+    -   peo--returns a perfect elimination ordering given a graph
+    -   baseSets--returns base sets and their corresponding dependent
+        vertices
+    -   separators--returns a list of one or two element minimal vertex
+        separators
+
+<!-- -->
+
 -   Seth and Sonja added methods to GraphicalModels.m2 to take care of
     undirected Gaussian case:
     -   gaussianRing,
