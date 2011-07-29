@@ -10,6 +10,12 @@ Discussion
 -   Christine: My plan is to implement an existing algorithm for the
     computation of Chern and Segre classes, so I've posted a project
     description below. What are your plans and ideas?
+-   Kaisa: I am working on a chern polynomial functions. It looks like I
+    have accurate algorithms for chern polynomials of ideals and
+    modules, and something that works for many coherent sheaves. I also
+    have a function that seems to work for calculating the Chern
+    polynomial of a projective variety using the short exact sequence
+    that involves tangent sheaves.
 
 Chern and Segre classes of projective varieties
 ===============================================
@@ -77,11 +83,13 @@ page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
 Chern polynomials of projective varieties
 =========================================
 
-Kaisa is working on a chern polynomial functions. It looks like I have
-accurate algorithms for chern polynomials of ideals and modules, and
-something that works for many coherent sheaves. I also have a function
-that seems to work for calculating the Chern polynomial of a projective
-variety using the short exact sequence that involves tangent sheaves.
+Chern polynomials are useful for compactly representing Chern classes of
+varieties. The file I added to svn has functions for chern polynomials
+of ideals/modules/coherent sheaves, chern polynomials for the tangent
+sheaf of a projective variety, and a little function that
+combinatorially takes a hilbert series to a chern polynomial. CAVEAT:
+taking the chern polynomial of (tangentSheaf ProjectiveVariety) will
+\*not\* give the correct output!! This is still a mystery to me.
 
 ### To Do List
 
