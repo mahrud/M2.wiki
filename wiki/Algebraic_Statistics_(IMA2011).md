@@ -119,6 +119,21 @@ to the following methods:
     (Currently, an input that requires both R and G in most functions is
     just using G to recover the names of the vertices.) we will use the
     functionality of the bullet above
+-   TO DO: similar to above, but for digraphs. In particular, there are
+    problems when the digraph G is simply **ignored** by the method if
+    it is passed along the ring...-- see for example the comments in the
+    code in covarianceMatrix(Ring,Digraph). The following test better
+    return true one day:
+
+<!-- -->
+
+    G1 = digraph {{a,{b,c}}, {b,{c,d}}, {c,{}}, {d,{}}, {e,{a,b}}}
+    R1 = gaussianRing G
+    S1=covarianceMatrix R1
+    S2 = covarianceMatrix(R1,G1)
+    entries S1 === entries S2
+    S3=covarianceMatrix(R,G1)
+    entries S3===entries S2
 
 ### Status report (Thursday):
 
