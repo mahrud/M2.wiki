@@ -69,13 +69,13 @@ We are starting with decomposable hierarchical models.
 
 <!-- -->
 
--   TO DO: 26JULY2011 ~~make all gaussianRing methods take specific
+-   ~~TO DO: 26JULY2011 make all gaussianRing methods take specific
     variablenames as optional inputs, NOT as one long list.~~
 
 <!-- -->
 
--   ~~TO DO:~~ add error messages everywhere where necessary when the
-    ring is not a gaussianRing !!!!! this is the line to be added
+-   ~~TO DO: add error messages everywhere where necessary when the ring
+    is not a gaussianRing~~. this is the line to be added
 
 <!-- -->
 
