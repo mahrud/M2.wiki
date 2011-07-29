@@ -28,8 +28,9 @@ ideas.)
 
 <!-- -->
 
--   \[21Jul2011\] FYI: Vishesh will present his R4ti2 interface during
-    the workshop.
+-   \[21Jul2011\] FYI: Vishesh will present his
+    [R4ti2](http:/personal.psu.edu/vkk106/R4ti2) interface during the
+    workshop.
 
 <!-- -->
 
