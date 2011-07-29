@@ -177,7 +177,7 @@ to the following methods:
 
 -   GraphicalModels.m2:
     -   changed Markov matrices to take as input a list of vertex labels
-        instead of Digraph.
+        instead of Graph.
     -   updated c.i. ideal to reflect this
     -   deleted markovIdeal.
     -   Fixed gaussianRing to look like markovRing in the sense that
