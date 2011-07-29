@@ -180,6 +180,11 @@ to the following methods:
         instead of Digraph.
     -   updated c.i. ideal to reflect this
     -   deleted markovIdeal.
+    -   Fixed gaussianRing to look like markovRing in the sense that
+        htere is now a hidden hash table called gaussianRingList that
+        stores all previously created gaussianRings, indexed by the
+        coefficient rings, variable names, and number of nodes (or
+        vertices of digraph or graph).
     -   TO DO: document these changes: ~~markovMatrices~~,
         conditionalIdndependenceIdeal.
 
