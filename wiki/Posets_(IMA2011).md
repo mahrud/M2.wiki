@@ -53,9 +53,11 @@ layout: wiki
 
 From Vic Reiner on 26. July 2011 for Posets package:
 
--   ~~J(P) = distributive lattice or order ideals~~
+-   ~~J(P) = distributive lattice or order ideals~~: clean-up, tests,
+    document
 -   all linear extensions of P
--   all antichains in P = essentially the same as J(P)
+-   ~~all antichains in P = essentially the same as J(P)~~: clean-up,
+    tests, document
 -   the Greene-Kleitman partition \\lambda(P)
 -   ~~the Moebius function~~: clean-up, tests, document
 -   zeta polynomial Z(P,m)
