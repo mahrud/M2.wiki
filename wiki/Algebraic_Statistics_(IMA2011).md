@@ -91,11 +91,8 @@ To do List:
 -   ~~TO DO: add error messages everywhere where necessary when the ring
     is not a gaussianRing~~. this is the line to be added
 
-<!-- -->
-
-         if not R#?gaussianRing then error "expected a ring created with gaussianRing";
-
-to the following methods:
+*' if not R\#?gaussianRing then error "expected a ring created with
+gaussianRing";*' to the following methods:
 
 -   -   ~~marginMap~~ needed markovRing
     -   ~~hiddenMap~~ needed markovRing
@@ -124,7 +121,8 @@ to the following methods:
 
 -   TO DO: ~~make the declaration of all Gaussian rings include the
     graph.~~ The **undirected** ring now carries with it the graph:
-    R\#graph.
+    R.graph. Also, the **directed** ring now carries with it the graph:
+    R.graph.
 
 <!-- -->
 
@@ -136,18 +134,8 @@ to the following methods:
 -   TO DO: similar to above, but for digraphs. In particular, there are
     problems when the digraph G is simply **ignored** by the method if
     it is passed along the ring...-- see for example the comments in the
-    code in covarianceMatrix(Ring,Digraph). The following test better
-    return true one day:
-
-<!-- -->
-
-    G1 = digraph {{a,{b,c}}, {b,{c,d}}, {c,{}}, {d,{}}, {e,{a,b}}}
-    R1 = gaussianRing G
-    S1=covarianceMatrix R1
-    S2 = covarianceMatrix(R1,G1)
-    entries S1 === entries S2
-    S3=covarianceMatrix(R,G1)
-    entries S3===entries S2
+    code in covarianceMatrix(Ring,Digraph). ---I believe most of this
+    has been fixed now -if not, code contains comments...
 
 ### Status report (Thursday):
 
@@ -189,7 +177,7 @@ to the following methods:
     -   conditionalIndependenceIdeal
     -   sVariableName and 3 other similar crappy names.
 
-### Status report (Fdiday):
+### Status report (Friday):
 
 -   GraphicalModels.m2:
     -   changed Markov matrices to take as input a list of vertex labels
@@ -208,6 +196,8 @@ to the following methods:
         -   ~~markovMatrices~~,
         -   conditionalIdndependenceIdeal,
         -   covarianceMatrix .
+    -   TO DO: nothing has been done for **mixedGraphs** in terms of
+        streamlining, fixing silly input, etc etc.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
