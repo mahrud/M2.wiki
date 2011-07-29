@@ -28,7 +28,7 @@ layout: wiki
 -   autGraph(P) \<--Call Nauty?
 -   charPoly(P)
 -   ~~isConnected(P)~~
--   isEulerian(P)
+-   ~~isEulerian(P)~~: clean-up, tests, document
 -   isomPoset(P,Q)
 -   ~~flagPoset(Poset,List)~~-subPoset given by grade list
 -   ~~flagChains (Poset,List)~~-maximal chains in flagPoset
