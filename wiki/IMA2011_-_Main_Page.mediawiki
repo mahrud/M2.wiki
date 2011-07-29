@@ -19,14 +19,6 @@ Progress report: on Thursday, we are feeling like [http://xkcd.com/844/ this].
 
 ==[[SVN information]]==
 
-==[[Things to do/see in Twin Cities]]==
-
-* [https://www.niceridemn.org/ Ride a bike] 
-* [http://www.walkerart.org/ Walker Art Center] (free on Thursday night)
-* ... and the Minneapolis sculpture garden [http://garden.walkerart.org/index.wac]
-* Go to a lake (Calhoun or Harriet) by bus or bike and walk around, or stay at a beach, or [http://www.minneapolisparks.org/default.asp?PageID=797 rent a boat]. 
-* Take a [http://www.twincitiescruises.com/index.html bigger boat] for a cruise on the Mississippi river.
-
 ==[[Participants IMA2011]]==
 * [http://www.math.sc.edu/~barwicjb/ Brett Barwick], University of South Carolina
 * [http://www.math.colostate.edu/~bates/ Dan Bates], Colorado State University
