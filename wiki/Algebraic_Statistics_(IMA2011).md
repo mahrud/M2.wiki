@@ -41,8 +41,10 @@ ideas.)
 
 ### Dynamic Markov Bases
 
-Elizabeth and Vishesh shall add a brief description of what they did
-here; a sentence or two will do.
+Creating a package to generate elements of a Markov basis given a
+specified model on an as needed basis (i.e. instead of generating the
+entire set of basis elements and choosing one at random). We are
+starting with decomposable graphical models.
 
 ### Redoing the Gaussian Graphical Models part of GraphicalModels.m2 Package
 

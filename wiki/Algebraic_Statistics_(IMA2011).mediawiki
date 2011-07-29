@@ -9,7 +9,7 @@ In the time before the workshop this group should discuss their goals and projec
 *[23Jul2011] In regards to possible functionality that would be useful from R, it would be nice if a user could run the Metropolis-Hastings algorithm in M2 using a Markov basis.  Maybe we can discuss which functions in R are available for this and what we can already do in M2. --Elizabeth
 
 === Dynamic Markov Bases ===
-Elizabeth and Vishesh shall add a brief description of what they did here; a sentence or two will do.
+Creating a package to generate elements of a Markov basis given a specified model on an as needed basis (i.e. instead of generating the entire set of basis elements and choosing one at random). We are starting with decomposable graphical models.
 
 === Redoing the Gaussian Graphical Models part of  GraphicalModels.m2  Package ===
 
