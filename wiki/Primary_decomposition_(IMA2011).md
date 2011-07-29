@@ -4,22 +4,25 @@ permalink: wiki/Primary_decomposition_(IMA2011)/
 layout: wiki
 ---
 
-In the time before the workshop, the group should discuss a few key
-ideas/goals/questions.
+### Goal
 
--   \[7Jul2011\] status of the package = ?
+(Re?)implement the GTZ primary decomposition algorithm in Macaulay2, so
+that Macaulay2 is roughly the same speed as Singular.
+
+All code is found in the repository for this workshop, in the
+PrimaryDecomposition directory.
 
 ### To Do List
 
--   ---Use reduction modulo an ideal instead of passing to a quotient
-    ring in the zero dimensional case.---
+-   <s>Use reduction modulo an ideal instead of passing to a quotient
+    ring in the zero dimensional case.</s>
 
 <!-- -->
 
--   Make sure we only change coordinates after a failed check of zero
-    dimensional general position.
-    -   Put back in the change of coordinates if ideal is not in general
-        position.
+-   <s>Make sure we only change coordinates after a failed check of zero
+    dimensional general position.</s>
+    -   <s>Put back in the change of coordinates if ideal is not in
+        general position.</s>
 
 <!-- -->
 
@@ -28,14 +31,28 @@ ideas/goals/questions.
 
 <!-- -->
 
--   Method for quickly computing gb in lex order using hilbert hint.
-    Steps include:
+-   Mike: Implement factorizing Grobner bases. (in the engine?) In
+    particular, make Franzi's example work!
+
+<!-- -->
+
+-   <s>Method for quickly computing gb in lex order using hilbert hint.
+    Steps include: </s>
     -   gb in grevlex
     -   homogenize gb
     -   poincare
     -   gb of homogenized ideal in lex with hilbert hint
     -   dehomogenize
     -   forceGB
+
+<!-- -->
+
+-   New isPrimary command using isPrimaryZeroDim, and rename
+    isPrimaryZeroDim to actually describe the behavior.
+
+<!-- -->
+
+-   Generalized quick GB command
 
 <!-- -->
 
@@ -65,9 +82,5 @@ GTZ](http://www.math.uiuc.edu/Macaulay2/dev/projects/primary-decomposition).
 Frank et al have implemented GTZ and GTZ with GenPos
 (trunk/Macaulay2/packages/PrimaryDecomposition), it's working but slow.
 
--   get package to run under 1.4
--   run existing tests
--   code review
--   identify parts that can be speed up
 -   [GTZ paper from
     1988](http://www.math.vt.edu/people/fhinkel/science.pdf)
