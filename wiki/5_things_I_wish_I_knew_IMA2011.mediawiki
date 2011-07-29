@@ -3,6 +3,7 @@
 ===Brett===
 *If given a rational function field S = frac(R) for some polynomial ring R, one can recover R by using the command <pre>last S.baseRings</pre>
 *In order to create a new polynomial ring within a method without implicitly invoking a '''use''' command (which changes the ring that the user was working with), one can use something of the form <pre> R = QQ(monoid [x,y]) </pre>
+*If you compute something (say a list L of 5000 ideals) that you would like to save for future use, you can use for example <pre> print toExternalString L </pre> to get it all as one line (no text wrapping), which can be selected, saved in a file, then reloaded later with only one execution.
 
 ===Sonja===
 Wish I had found the "Defining Rings inside of functions" inside the How-To section of the Gottingen workshop wiki much before this week.

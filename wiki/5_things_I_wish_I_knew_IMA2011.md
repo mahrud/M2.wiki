@@ -18,6 +18,13 @@ layout: wiki
     the user was working with), one can use something of the form
          R = QQ(monoid [x,y]) 
 
+-   If you compute something (say a list L of 5000 ideals) that you
+    would like to save for future use, you can use for example
+         print toExternalString L 
+
+    to get it all as one line (no text wrapping), which can be selected,
+    saved in a file, then reloaded later with only one execution.
+
 ### Sonja
 
 Wish I had found the "Defining Rings inside of functions" inside the
