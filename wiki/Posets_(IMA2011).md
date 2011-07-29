@@ -42,6 +42,7 @@ layout: wiki
     for posets.
 -   (28. July 2011) Dumitru Stamate asked for the divisor poset between
     x^alpha and x^beta.
+-   Augmented poset from poset
 
 ### Suggestions
 
