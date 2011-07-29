@@ -23,7 +23,7 @@
 * <strike>flagPoset(Poset,List)</strike>-subPoset given by grade list
 * <strike>flagChains (Poset,List)</strike>-maximal chains in flagPoset
 * <strike>fvector(Poset)</strike>
-* flag f-poly
+* <strike>flag f-poly</strike>
 * flag h-poly
 * strongConnComps(P)
 * W-polynomial
