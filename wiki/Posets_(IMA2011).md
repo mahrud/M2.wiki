@@ -38,6 +38,8 @@ layout: wiki
     nonCrossingPairingLattice (Gwyn)
 -   (28. July 2011) Zach Teitler asked for the intersection lattice of a
     hyperplane arrangement.
+-   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
+    for posets.
 
 ### Suggestions
 
