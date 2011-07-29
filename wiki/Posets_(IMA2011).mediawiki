@@ -36,7 +36,7 @@
 ===Suggestions===
 From Vic Reiner on 26. July 2011 for Posets package:
 * <strike>J(P) = distributive lattice or order ideals</strike>: clean-up, tests, document
-* all linear extensions of P
+* <strike>all linear extensions of P</strike> - Slow
 * <strike>all antichains in P = essentially the same as J(P)</strike>: clean-up, tests, document
 * the Greene-Kleitman partition \lambda(P)
 * <strike> the Moebius function</strike>: clean-up, tests, document
