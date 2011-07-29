@@ -20,6 +20,8 @@ DRG: I have fixed the three above on the trunk.
 This gives an error "no method for prefix operator + applied to object
 --         x (of class R)"
 
+DRG: The problem above with +1 was fixed on the trunk a few months ago.
+
 ==SVD on degenerate cases==
 SVD doesn't work on a matrix whose target and/or source has dimension 0.
 <pre>i7 : M = map(RR^1, RR^0, 0)

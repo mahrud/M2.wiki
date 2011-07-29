@@ -57,6 +57,8 @@ DRG: I have fixed the three above on the trunk.
 This gives an error "no method for prefix operator + applied to object
 -- x (of class R)"
 
+DRG: The problem above with +1 was fixed on the trunk a few months ago.
+
 SVD on degenerate cases
 -----------------------
 
