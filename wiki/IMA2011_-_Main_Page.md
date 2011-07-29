@@ -23,8 +23,8 @@ Progress report: on Thursday, we are feeling like
 [Projects IMA2011](/wiki/Projects_IMA2011 "wikilink")
 -----------------------------------------------
 
-[Food IMA2011](/wiki/Food_IMA2011 "wikilink")
----------------------------------------
+[Food and Things to do/see in Twin Cities](/wiki/Food_and_Things_to_do/see_in_Twin_Cities "wikilink")
+-----------------------------------------------------------------------------------------------
 
 [Bugs IMA2011](/wiki/Bugs_IMA2011 "wikilink")
 ---------------------------------------
