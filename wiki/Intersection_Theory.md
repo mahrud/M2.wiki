@@ -41,6 +41,8 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   <s>check user input for correctness</s>
     -   <s>allow different kinds of user input (ideal, variety)</s>
     -   testing
+    -   Find name for package: CharacteristicClasses, ChernSegre? Find
+        names for functions: chernClass vs chern vs ?
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
     -   --\> NAG group
