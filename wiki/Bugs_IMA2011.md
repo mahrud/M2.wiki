@@ -75,6 +75,9 @@ SVD doesn't work on a matrix whose target and/or source has dimension 0.
     i8 : SVD M
     stdio:8:1:(3): error: expected a matrix with positive dimensions
 
+DRG: That's a misfeature of lapack, so someone will have to put in some
+special case code to make that work.
+
 toExternalString on unit, zero ideals
 -------------------------------------
 
