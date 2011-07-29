@@ -11,6 +11,8 @@ In the time before the workshop this group should discuss their goals and projec
 === Dynamic Markov Bases ===
 Our goal is to create a package to generate elements of a Markov basis given a specified model on an as needed basis (i.e. instead of generating the entire set of basis elements and choosing one at random). We are starting with decomposable hierarchical models.
 
+July 29th - The basic package is ready and we need to test and document the package.
+
 === Redoing the Gaussian Graphical Models part of  GraphicalModels.m2  Package ===
 
 *  Separate the computation of graphical models vanishing ideal from the computation of ideals defined by t-separation.  Give these functions new names.

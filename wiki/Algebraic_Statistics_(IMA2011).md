@@ -46,6 +46,9 @@ given a specified model on an as needed basis (i.e. instead of
 generating the entire set of basis elements and choosing one at random).
 We are starting with decomposable hierarchical models.
 
+July 29th - The basic package is ready and we need to test and document
+the package.
+
 ### Redoing the Gaussian Graphical Models part of GraphicalModels.m2 Package
 
 -   Separate the computation of graphical models vanishing ideal from
