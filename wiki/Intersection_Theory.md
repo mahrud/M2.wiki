@@ -73,3 +73,22 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
+
+Chern polynomials of projective varieties
+=========================================
+
+Kaisa is working on a chern polynomial functions. It looks like I have
+accurate algorithms for chern polynomials of ideals and modules, and
+something that works for many coherent sheaves. I also have a function
+that seems to work for calculating the Chern polynomial of a projective
+variety using the short exact sequence that involves tangent sheaves.
+
+### To Do List
+
+-   test more rigorously!
+    -   works for degree d hypersurfaces for sure
+    -   test against Christine's examples and functions
+-   merge with Christine's work?
+-   document
+    -   all the basics
+    -   include examples
