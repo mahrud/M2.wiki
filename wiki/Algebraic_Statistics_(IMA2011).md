@@ -185,6 +185,9 @@ to the following methods:
         stores all previously created gaussianRings, indexed by the
         coefficient rings, variable names, and number of nodes (or
         vertices of digraph or graph).
+    -   Fixed covarianceMatrix to be streamlined (only accepts ring as
+        input. gaussian ring.) EXCEPT when input is mixedGraph - we did
+        not touch this!
     -   TO DO: document these changes: ~~markovMatrices~~,
         conditionalIdndependenceIdeal.
 
