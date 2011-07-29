@@ -69,5 +69,10 @@ hilbert polynomial when computed via grevlex.
     (package). Instead, you can access generators as "gens R" or "vars
     R".
 
+### Christine
+
+-   Simple but helpful: {\* \*} turns larger chunks of text into a
+    comment
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
