@@ -14,7 +14,7 @@
 * <strike> adjoinMin, adjoinMax </strike>
 * <strike> isDistributive lattice code</strike>
 * <strike> antichains(P) </strike>
-* isAtomicLattice
+* <strike>isAtomicLattice</strike>
 * autGraph(P) <--Call Nauty?
 * charPoly(P)
 * <strike>isConnected(P)</strike>

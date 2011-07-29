@@ -24,7 +24,7 @@ layout: wiki
 -   ~~adjoinMin, adjoinMax~~
 -   ~~isDistributive lattice code~~
 -   ~~antichains(P)~~
--   isAtomicLattice
+-   ~~isAtomicLattice~~
 -   autGraph(P) \<--Call Nauty?
 -   charPoly(P)
 -   ~~isConnected(P)~~
