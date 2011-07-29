@@ -30,6 +30,7 @@
 * Zeta polynomial
 * enumerate <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice (Gwyn)
 * (28. July 2011) Zach Teitler asked for the <strike> intersection lattice of a hyperplane arrangement.</strike> clean-up, tests, document, subspace arrangement lattice (Gwyn)
+* (29. July 2011) Zach Teitler asked for the minimal building sets of an intersection lattice (indecomposible elements) and tests for isIndecomposible.
 * (28. July 2011) Dumitru Stamate asked for a GAP<->M2 conversion for posets.
 * (28. July 2011) Dumitru Stamate asked for the <strike> divisor poset between x^alpha and x^beta.</strike> clean-up, tests, document, add method for lists of exponents. (Gwyn)
 

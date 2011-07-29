@@ -43,6 +43,9 @@ layout: wiki
 -   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
     a hyperplane arrangement.~~ clean-up, tests, document, subspace
     arrangement lattice (Gwyn)
+-   (29. July 2011) Zach Teitler asked for the minimal building sets of
+    an intersection lattice (indecomposible elements) and tests for
+    isIndecomposible.
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
 -   (28. July 2011) Dumitru Stamate asked for the ~~divisor poset
