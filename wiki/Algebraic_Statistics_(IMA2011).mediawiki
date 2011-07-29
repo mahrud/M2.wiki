@@ -4,7 +4,7 @@ In the time before the workshop this group should discuss their goals and projec
 
 *[20Jul2011]  I think that there are some issues with the graphical models package to work on:  for example, making sure that the all the functions involving directed/ mixed graphs are compatible (some functions only take mixed graphs as input, but they should be able to handle both mixed graphs and digraphs, or vice versa).  Also, I would like to see the addition of undirected graphical models to the graphical models package.  --Seth
 
-*[21Jul2011] FYI: Vishesh will present his [http:/personal.psu.edu/vkk106/R4ti2 R4ti2] interface during the workshop. 
+*[21Jul2011] FYI: Vishesh will present his  [http://personal.psu.edu/vkk106/R4ti2 R4ti2] interface during the workshop. 
 
 *[23Jul2011] In regards to possible functionality that would be useful from R, it would be nice if a user could run the Metropolis-Hastings algorithm in M2 using a Markov basis.  Maybe we can discuss which functions in R are available for this and what we can already do in M2. --Elizabeth
 
