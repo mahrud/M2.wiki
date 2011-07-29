@@ -56,6 +56,10 @@ PrimaryDecomposition directory.
 
 <!-- -->
 
+-   Carry around the independent set after splitting the ideal?
+
+<!-- -->
+
 -   Look at the saturation code to see if that may be improved.
 
 <!-- -->

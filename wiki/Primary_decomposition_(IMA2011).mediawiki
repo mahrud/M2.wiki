@@ -25,6 +25,8 @@ All code is found in the repository for this workshop, in the PrimaryDecompositi
 
 *Generalized quick GB command
 
+*Carry around the independent set after splitting the ideal?
+
 *Look at the saturation code to see if that may be improved.
 
 *Look at the code that finds the separators to see if that may be improved.
