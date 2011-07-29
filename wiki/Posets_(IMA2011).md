@@ -33,6 +33,7 @@ layout: wiki
 -   ~~flagPoset(Poset,List)~~-subPoset given by grade list
 -   ~~flagChains (Poset,List)~~-maximal chains in flagPoset
 -   ~~fvector(Poset)~~
+-   ~~fpoly~~
 -   ~~flag f-poly~~
 -   flag h-poly
 -   strongConnComps(P)
