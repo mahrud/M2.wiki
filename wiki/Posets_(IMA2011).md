@@ -9,7 +9,7 @@ layout: wiki
 -   Integral Homology of simplicial complexes (via GAP interface?)
 -   Poset Isomorphism
 -   ~~Grading Posets~~: clean-up, tests, document
--   ~~Poset of Lower Order Ideals (Stephen)~~
+-   ~~Poset of Lower Order Ideals~~
 -   cellularResolution - up to sign function
 -   ~~Dual Poset~~: clean-up, tests, document
 -   ~~Hasse Diagram Graph~~: clean-up, tests, document
@@ -17,11 +17,11 @@ layout: wiki
 -   ~~Non-Comparability Graph~~: clean-up, tests, document
 -   Check [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
--   Cache values of ~~isLattice, isGraded, posetGrading~~,
-    isDistributiveLattice, various invariants
+-   Cache values of ~~isLattice, isGraded, posetGrading,
+    isDistributiveLattice~~, various invariants
 -   ~~tikz Poset, drawPoset, scaling tikz etc.~~: clean-up, tests,
     document (Gwyn)
--   ~~adjoinMin, adjoinMax~~
+-   ~~adjoinMin, adjoinMax, augmentPost~~
 -   ~~isDistributive lattice code~~
 -   ~~antichains(P)~~
 -   ~~isAtomicLattice~~
@@ -48,7 +48,6 @@ layout: wiki
 -   (28. July 2011) Dumitru Stamate asked for the ~~divisor poset
     between x^alpha and x^beta.~~ clean-up, tests, document, add method
     for lists of exponents. (Gwyn)
--   Augmented poset from poset
 
 ### Suggestions
 
