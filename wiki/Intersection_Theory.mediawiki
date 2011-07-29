@@ -17,14 +17,16 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 
 * Implement the symbolic version properly
 **      <s>turn the test implementation into a package</s>
-**      write proper documentation for segreClass and <s>CFClass (rename to </s>chernClass<s>?)</s>
-***         find nice examples
-***         explain degree
+**      <s>write proper documentation for segreClass and CFClass (rename to chernClass?)</s>
+***         <s>find nice examples</s>
+***         <s>explain degree</s>
 **      <s>output as polynomial in the hyperplane class?</s>
 **      <s>Let user provide Chow ring</s>
 **	<s>check user input for correctness</s>
 **      <s>allow different kinds of user input (ideal, variety)</s>
-**	testing
+**      internal commenting
+**      write tests
+**	test and proofread everything
 **      Find name for package: CharacteristicClasses, ChernSegre? Find names for functions: chernClass vs chern vs ?
 *Implement a numerical version using the regenerative cascade from [http://www.nd.edu/~sommese/bertini/ Bertini]
 **      --> NAG group
