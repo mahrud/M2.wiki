@@ -36,8 +36,9 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
         chernClass?)
         -   find nice examples
         -   explain degree
-    -   output as polynomial in the hyperplane class?
-    -   check user input for correctness
+    -   <s>output as polynomial in the hyperplane class?</s>
+    -   Let user provide Chow ring
+    -   <s>check user input for correctness</s>
     -   allow different kinds of user input (ideal, variety)
     -   testing
 -   Implement a numerical version using the regenerative cascade from
