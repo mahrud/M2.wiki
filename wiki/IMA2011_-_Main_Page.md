@@ -60,7 +60,7 @@ Progress report: on Thursday, we are feeling like
 -   [Anders Jensen](http://home.imf.au.dk/jensen/)
 -   [Christine Jost](http://www.math.su.se/~jost/), Stockholm
     University, Sweden
--   Vishesh Karwa
+-   [Vishesh Karwa](http://personal.psu.edu/vkk106/), Penn State
 -   Changho Keem
 -   [Robert Krone](http://www.math.gatech.edu/users/rkrone3), Georgia
     Institute of Technology

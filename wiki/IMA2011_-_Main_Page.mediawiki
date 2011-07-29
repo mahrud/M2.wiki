@@ -33,7 +33,7 @@ Progress report: on Thursday, we are feeling like [http://xkcd.com/844/ this].
 * [http://www.math.vt.edu/people/fhinkel/ Franziska B Hinkelmann]
 * [http://home.imf.au.dk/jensen/ Anders Jensen]
 * [http://www.math.su.se/~jost/ Christine Jost], Stockholm University, Sweden
-* Vishesh Karwa
+* [http://personal.psu.edu/vkk106/ Vishesh Karwa], Penn State
 * Changho Keem
 * [http://www.math.gatech.edu/users/rkrone3 Robert Krone], Georgia Institute of Technology
 * [http://people.math.gatech.edu/~aleykin3/ Anton Leykin] (Organizer)
