@@ -48,6 +48,8 @@ but these do not:
 
 Can someone test this on the compiled trunk?
 
+DRG: I have fixed the three above on the trunk.
+
 \[Jan Verschelde\] Entering a polynomial like "+1\*x" fails in M2.
 
     R = CC[x]; p = +1*x
