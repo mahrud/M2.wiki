@@ -40,6 +40,8 @@ layout: wiki
     hyperplane arrangement.
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
+-   (28. July 2011) Dumitru Stamate asked for the divisor poset between
+    x^alpha and x^beta.
 
 ### Suggestions
 
