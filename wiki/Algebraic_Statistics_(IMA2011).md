@@ -49,6 +49,16 @@ We are starting with decomposable hierarchical models.
 July 29th - The basic package is ready and we need to test and document
 the package.
 
+Too List:
+
+-   -   Add a lot of documentation and testing
+    -   Test the package on larger graphs and see how fast it is (a
+        starting point can be n larger than 7)
+    -   Include MCMC functionality in M2 or have a way to access this
+        package in R
+    -   Add markov moves for more models for which a closed form
+        solution is known
+
 ### Redoing the Gaussian Graphical Models part of GraphicalModels.m2 Package
 
 -   Separate the computation of graphical models vanishing ideal from
