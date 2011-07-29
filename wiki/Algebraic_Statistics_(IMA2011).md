@@ -148,6 +148,8 @@ to the following methods:
         vertices
     -   separators--returns a list of one or two element minimal vertex
         separators
+    -   markovMove-- returns a uniformly random markov move for a
+        decomposable graphical model
 
 <!-- -->
 

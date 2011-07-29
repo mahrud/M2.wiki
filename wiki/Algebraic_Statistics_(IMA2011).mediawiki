@@ -66,6 +66,7 @@ entries S3===entries S2
 **peo--returns a perfect elimination ordering given a graph
 **baseSets--returns base sets and their corresponding dependent vertices
 **separators--returns a list of one or two element minimal vertex separators
+**markovMove-- returns a uniformly random markov move for a decomposable graphical model
 
 * Seth and Sonja added methods to GraphicalModels.m2 to take care of undirected Gaussian case: 
 ** gaussianRing, 
@@ -87,7 +88,6 @@ entries S3===entries S2
 *Sonja added documentation nodes for
 **conditionalIndependenceIdeal
 **sVariableName and 3 other similar crappy names.
-
 
 === Status report (Fdiday): ===
 * GraphicalModels.m2:
