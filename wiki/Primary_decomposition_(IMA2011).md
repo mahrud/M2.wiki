@@ -69,13 +69,18 @@ PrimaryDecomposition directory.
 
 <!-- -->
 
--   Trace through an example in M2 and Singular in parallel to see where
-    optimizations can be made.
+-   <s>Trace through an example in M2 and Singular in parallel to see
+    where optimizations can be made.</s> (factorizable gb might be one
+    option)
 
 <!-- -->
 
 -   Find a way around computing a GB or independent sets at the
     beginning so that we can handle Franzi's example in M2
+
+<!-- -->
+
+-   Construct reasonable examples (in the minute range) for testing
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
