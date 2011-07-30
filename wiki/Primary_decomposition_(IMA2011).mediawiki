@@ -23,9 +23,9 @@ All code is found in the repository for this workshop, in the PrimaryDecompositi
 
 *New isPrimary command using isPrimaryZeroDim, and rename isPrimaryZeroDim to actually describe the behavior.
 
-*Generalized quick GB command
+*<s>Generalized quick GB command</s>
 
-*Carry around the independent set after splitting the ideal?
+*<s>Carry around the independent set after splitting the ideal?</s>
 
 *Look at the saturation code to see if that may be improved.
 

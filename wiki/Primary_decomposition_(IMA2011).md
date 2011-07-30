@@ -52,11 +52,11 @@ PrimaryDecomposition directory.
 
 <!-- -->
 
--   Generalized quick GB command
+-   <s>Generalized quick GB command</s>
 
 <!-- -->
 
--   Carry around the independent set after splitting the ideal?
+-   <s>Carry around the independent set after splitting the ideal?</s>
 
 <!-- -->
 
