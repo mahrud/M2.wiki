@@ -19,10 +19,8 @@ layout: wiki
 -   Check [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
 -   autGraph(P) \<--Call Nauty?
--   charPoly(P)
--   flag h-poly
--   W-polynomial
--   Zeta polynomial
+-   charPoly, f-poly, flag f-poly, flag h-poly, fVector
+-   W-polynomial, Zeta polynomial
 -   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
 -   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
