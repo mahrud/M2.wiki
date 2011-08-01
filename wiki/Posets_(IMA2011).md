@@ -46,14 +46,11 @@ layout: wiki
 -   adjoinMin, adjoinMax, augmentPost
 -   isDistributive lattice code
 -   antichains(P)
--   isAtomicLattice
+-   isAtomic
 -   isConnected(P)
 -   isEulerian(P)
 -   flagPoset(Poset,List)
 -   flagChains (Poset,List)
--   fvector(Poset)
--   fpoly
--   flag f-poly
 -   (28. July 2011) Dumitru Stamate asked for the divisor poset between
     x^alpha and x^beta.
 -   J(P) = distributive lattice or order ideals
