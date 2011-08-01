@@ -36,7 +36,6 @@ layout: wiki
 ### Improve code
 
 -   lcmLattice
--   isEulerian
 
 ### To Clean, test, and document
 

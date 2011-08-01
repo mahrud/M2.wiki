@@ -17,7 +17,6 @@
 
 ===Improve code===
 * lcmLattice
-* isEulerian
 
 ===To Clean, test, and document===
 * Grading Posets
