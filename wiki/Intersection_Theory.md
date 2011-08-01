@@ -46,14 +46,20 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   <s>Let user provide Chow ring</s>
     -   <s>check user input for correctness</s>
     -   <s>allow different kinds of user input (ideal, variety)</s>
-    -   internal commenting
+    -   <s>internal commenting</s>
     -   <s>write tests</s>
     -   test and proofread everything
-    -   Find name for package: CharacteristicClasses, ChernSegre? Find
-        names for functions: chernClass vs chern vs ?
+    -   <s>Find name for package: CharacteristicClasses, ChernSegre?
+        Find names for functions: chernClass vs chern vs ?</s>
+    -   Rename package to characteristicClasses
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
-    -   --\> NAG group
+    -   <s> --\> NAG group </s>
+    -   write a version of internalSegre that uses bertini's
+        regenerative cascade
+        -   write bertini-input file and call bertini
+        -   parse bertini-output file
+        -   handle special cases
 -   Ideas for future work
     -   Segre classes s(X,Y) for more general Y
     -   CSM classes
