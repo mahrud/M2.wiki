@@ -21,6 +21,7 @@ layout: wiki
 -   autGraph(P) \<--Call Nauty?
 -   charPoly, f-poly, flag f-poly, flag h-poly, fVector
 -   W-polynomial, Zeta polynomial
+-   connected components
 -   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
 -   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
