@@ -35,10 +35,8 @@ layout: wiki
 
 ### Improve code
 
--   divisorPoset from x^a to x^b
 -   lcmLattice
 -   gradePoset
--   antichains
 -   isEulerian
 
 ### To Clean, test, and document
