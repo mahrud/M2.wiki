@@ -33,6 +33,14 @@ layout: wiki
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
 
+### Improve code
+
+-   divisorPoset from x^a to x^b
+-   lcmLattice
+-   gradePoset
+-   antichains
+-   isEulerian
+
 ### To Clean, test, and document
 
 -   Grading Posets
