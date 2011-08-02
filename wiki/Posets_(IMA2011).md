@@ -4,6 +4,15 @@ permalink: wiki/Posets_(IMA2011)/
 layout: wiki
 ---
 
+### Useful links
+
+-   [Function list for Stembridge's Posets
+    Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
+-   [Curtis-Green
+    package](http://www.haverford.edu/math/cgreene/posets.html)
+-   [Stanley's Enumerative Combinatorics, Volume
+    1](http://www-math.mit.edu/~rstan/ec/ec1/)
+
 ### To do list
 
 -   Poset Isomorphism. Let P and P' be posets. A few ideas are:

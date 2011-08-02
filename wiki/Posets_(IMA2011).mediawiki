@@ -1,3 +1,8 @@
+===Useful links===
+* [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
+* [http://www.haverford.edu/math/cgreene/posets.html Curtis-Green package] 
+* [http://www-math.mit.edu/~rstan/ec/ec1/ Stanley's Enumerative Combinatorics, Volume 1]
+
 ===To do list===
 * Poset Isomorphism.  Let P and P' be posets.  A few ideas are:
 ** Look at how Stembridge does it (very similar to Nauty)
