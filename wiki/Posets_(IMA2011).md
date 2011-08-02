@@ -45,7 +45,8 @@ layout: wiki
 
 From Vic Reiner on 26. July 2011 for Posets package:
 
--   all linear extensions of P
+-   all linear extensions of P (topologically sorting the Hasse Diagram
+    will generate \*a\* linear extension...)
 -   the Greene-Kleitman partition \\lambda(P)
 -   compute the rank-generating-function if ranked
 -   implement simplicial maps
