@@ -17,9 +17,6 @@ workshop; check it out for maps and other relevant information.
 [Daily Schedule IMA2011](/wiki/Daily_Schedule_IMA2011 "wikilink")
 -----------------------------------------------------------
 
-Progress report: on Thursday, we are feeling like
-[this](http://xkcd.com/844/).
-
 [Projects IMA2011](/wiki/Projects_IMA2011 "wikilink")
 -----------------------------------------------
 
@@ -89,3 +86,5 @@ Progress report: on Thursday, we are feeling like
     Whieldon](http://www.math.cornell.edu/~whieldon/Main_Details.html)
 -   [Josephine Yu](http://people.math.gatech.edu/~jyu67)
 -   [Yi Zhang](http://math.umn.edu/~zhang397/), University of Minnesota
+
+A comic: on Thursday, we are feeling like [this](http://xkcd.com/844/).

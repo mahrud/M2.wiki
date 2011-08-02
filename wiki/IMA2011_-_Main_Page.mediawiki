@@ -5,8 +5,6 @@ We are grateful to the IMA for creating an official [http://www.ima.umn.edu/2010
 
 ==[[Daily Schedule IMA2011]]==
 
-Progress report: on Thursday, we are feeling like [http://xkcd.com/844/ this].
-
 ==[[Projects IMA2011]]==
 
 ==[[Food and Things to do/see in Twin Cities]]==
@@ -53,3 +51,5 @@ Progress report: on Thursday, we are feeling like [http://xkcd.com/844/ this].
 * [http://www.math.cornell.edu/~whieldon/Main_Details.html Gwyneth Whieldon]
 * [http://people.math.gatech.edu/~jyu67 Josephine Yu]
 * [http://math.umn.edu/~zhang397/ Yi Zhang], University of Minnesota
+
+A comic: on Thursday, we are feeling like [http://xkcd.com/844/ this].
