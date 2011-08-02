@@ -343,6 +343,9 @@ Dinner on your own
 [1](http://www.ima.umn.edu/videos/) \>\> IMA Hot Topics workshops and
 special events \>\> Macaulay2 )
 
+NOTE: talks are scheduled for 20-30 minutes each (each presentation
+session is one hour long).
+
 -   Monday AM
     -   Intro to SVN and packages (Dan Grayson: svn, Sonja Petrovic:
         packages)
