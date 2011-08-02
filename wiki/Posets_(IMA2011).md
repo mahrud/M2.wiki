@@ -18,8 +18,7 @@ layout: wiki
         considered if H\#p===H'\#p'.
 -   Check [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
-    -   autgroup, isSemilattic
--   connected components
+    -   autgroup, strongConnComp
 -   cellularResolution - up to sign function
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
