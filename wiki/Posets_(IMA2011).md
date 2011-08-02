@@ -17,9 +17,7 @@ layout: wiki
         considered if H\#p===H'\#p'.
 -   Check [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
-    -   autgroup, char-poly, flag-f-poly, flag-h-poly, f-poly, h-poly
-    -   isModular, isSemilattice, random-poset, strongConnComp, W-poly,
-        Zeta-poly
+    -   autgroup, isModular, isSemilattice, strongConnComp, W-poly
 -   connected components
 -   cellularResolution - up to sign function
 -   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,

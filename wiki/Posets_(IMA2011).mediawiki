@@ -5,8 +5,7 @@
 ** using chains, create hash tables H,H' for p in P and p' in P' with {p=>position of p in chains)} and {p'=>position of p' in chains)}, throw out if size/content not equal.
 ** test isomorphism of graphs with conditions that p->p' only considered if H#p===H'#p'.
 * Check [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
-** autgroup, char-poly, flag-f-poly, flag-h-poly, f-poly, h-poly
-** isModular, isSemilattice, random-poset, strongConnComp, W-poly, Zeta-poly
+** autgroup, isModular, isSemilattice, strongConnComp, W-poly
 * connected components
 * cellularResolution - up to sign function
 * enumerate <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice (Gwyn)
