@@ -15,7 +15,7 @@ layout: wiki
 
 ### To do list
 
--   Poset Isomorphism. Let P and P' be posets. A few ideas are:
+-   Poset Isomorphism: Let P and P' be posets. A few ideas are:
     -   Look at how Stembridge does it (very similar to Nauty)
     -   run Nauty isomorphism on Hasse diagrams P,P' to test possibility
     -   find chains of P,P', throw out if \# and sizes of chains not
@@ -25,9 +25,6 @@ layout: wiki
         chains)}, throw out if size/content not equal.
     -   test isomorphism of graphs with conditions that p-\>p' only
         considered if H\#p===H'\#p'.
--   Check [Function list for Stembridge's Posets
-    Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
-    -   autgroup, strongConnComp
 -   cellularResolution - up to sign function
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
