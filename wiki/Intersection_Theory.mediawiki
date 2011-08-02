@@ -28,7 +28,7 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 **      <s>write tests</s>
 **	test and proofread everything
 **      <s>Find name for package: CharacteristicClasses, ChernSegre? Find names for functions: chernClass vs chern vs ?</s>
-**      Rename package to characteristicClasses
+**      <s>Rename package to characteristicClasses </s>
 *Implement a numerical version using the regenerative cascade from [http://www.nd.edu/~sommese/bertini/ Bertini]
 **      <s> --> NAG group </s>
 **      write a version of internalSegre that uses bertini's regenerative cascade
@@ -52,8 +52,6 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 * [http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf Regenerative cascade homotopies for solving polynomial systems] (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
 
 
-[http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
-
 = Chern polynomials of projective varieties =
 
 Chern polynomials are useful for compactly representing Chern classes of varieties. The file I added to svn has functions for chern polynomials of ideals/modules/coherent sheaves, chern polynomials for the tangent sheaf of a projective variety, and a little function that combinatorially takes a hilbert series to a chern polynomial. CAVEAT: taking the chern polynomial of (tangentSheaf ProjectiveVariety) will *not* give the correct output!! This is still a mystery to me.
@@ -66,3 +64,6 @@ Chern polynomials are useful for compactly representing Chern classes of varieti
 * document
 ** all the basics
 ** include examples
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

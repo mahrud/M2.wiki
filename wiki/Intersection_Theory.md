@@ -51,7 +51,7 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     -   test and proofread everything
     -   <s>Find name for package: CharacteristicClasses, ChernSegre?
         Find names for functions: chernClass vs chern vs ?</s>
-    -   Rename package to characteristicClasses
+    -   <s>Rename package to characteristicClasses </s>
 -   Implement a numerical version using the regenerative cascade from
     [Bertini](http://www.nd.edu/~sommese/bertini/)
     -   <s> --\> NAG group </s>
@@ -83,9 +83,6 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
     systems](http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf)
     (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
 
-[Return to the Main IMA2011
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
-
 Chern polynomials of projective varieties
 =========================================
 
@@ -106,3 +103,6 @@ taking the chern polynomial of (tangentSheaf ProjectiveVariety) will
 -   document
     -   all the basics
     -   include examples
+
+[Return to the Main IMA2011
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
