@@ -45,7 +45,7 @@ From Vic Reiner on 26. July 2011 for Posets package:
 
 -   ~~all linear extensions of P~~
 -   the Greene-Kleitman partition \\lambda(P)
--   compute the rank-generating-function if ranked
+-   ~~compute the rank-generating-function if ranked~~
 -   implement simplicial maps
 -   cup products, cohomology operations (Posets or simplicial complexes)
 -   better algorithms for clique complexes of graphs
