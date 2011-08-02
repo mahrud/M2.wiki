@@ -6,7 +6,7 @@
 ** using chains, create hash tables H,H' for p in P and p' in P' with {p=>position of p in chains)} and {p'=>position of p' in chains)}, throw out if size/content not equal.
 ** test isomorphism of graphs with conditions that p->p' only considered if H#p===H'#p'.
 * Check [http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html Function list for Stembridge's Posets Package]
-** autgroup, isSemilattice, strongConnComp
+** autgroup, isSemilattic
 * connected components
 * cellularResolution - up to sign function
 * (28. July 2011) Dumitru Stamate asked for a GAP<->M2 conversion for posets.
