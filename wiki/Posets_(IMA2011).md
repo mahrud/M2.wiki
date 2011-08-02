@@ -7,6 +7,7 @@ layout: wiki
 ### To do list
 
 -   Poset Isomorphism. Let P and P' be posets. A few ideas are:
+    -   Look at how Stembridge does it (very similar to Nauty)
     -   run Nauty isomorphism on Hasse diagrams P,P' to test possibility
     -   find chains of P,P', throw out if \# and sizes of chains not
         equal.
@@ -17,10 +18,15 @@ layout: wiki
         considered if H\#p===H'\#p'.
 -   Check [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
-    -   autgroup, isModular, isSemilattice, strongConnComp, W-poly
+    -   autgroup, isModular, isSemilattice, strongConnComp
 -   connected components
 -   cellularResolution - up to sign function
--   enumerate ~~partitionLattice~~, nonCrossingPartitionLattice,
+-   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
+    for posets.
+
+### Enumerations
+
+-   ~~partitionLattice~~, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
 -   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
     a hyperplane arrangement.~~ clean-up, tests, document, subspace
@@ -28,8 +34,6 @@ layout: wiki
 -   (29. July 2011) Zach Teitler asked for the minimal building sets of
     an intersection lattice (indecomposible elements) and tests for
     isIndecomposible.
--   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
-    for posets.
 
 ### Improve code
 
