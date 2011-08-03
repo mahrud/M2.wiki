@@ -8,7 +8,7 @@ layout: wiki
 
 -   [Function list for Stembridge's Posets
     Package](http://www.math.lsa.umich.edu/~jrs/software/posetshelp.html)
--   [Curtis-Green
+-   [Curtis Greene
     package](http://www.haverford.edu/math/cgreene/posets.html)
 -   [Stanley's Enumerative Combinatorics, Volume
     1](http://www-math.mit.edu/~rstan/ec/ec1/)
@@ -49,19 +49,22 @@ layout: wiki
 
 ### Suggestions
 
-From Vic Reiner on 26. July 2011 for Posets package:
+From Vic Reiner on 26. July 2011 for:
 
--   ~~all linear extensions of P~~
--   the Greene-Kleitman partition \\lambda(P)
--   ~~compute the rank-generating-function if ranked~~
--   implement simplicial maps
--   cup products, cohomology operations (Posets or simplicial complexes)
--   better algorithms for clique complexes of graphs
--   Hibi ring and P-partition ring
--   given a graph, identify if it is a comparability graph
--   examine [Curtis-Green
-    package](http://www.haverford.edu/math/cgreene/posets.html) for
-    additional Poset libraries
+-   Posets:
+    -   ~~all linear extensions of P~~
+    -   ~~compute the rank-generating-function if ranked~~
+    -   the Greene-Kleitman partition \\lambda(P)
+    -   Hibi ring and P-partition ring
+    -   given a graph, identify if it is a comparability graph
+    -   examine [Curtis Greene
+        package](http://www.haverford.edu/math/cgreene/posets.html) for
+        additional Poset libraries
+-   SimplicialComplexesPlus:
+    -   implement simplicial maps
+    -   cup products, cohomology operations (Posets or simplicial
+        complexes)
+    -   better algorithms for clique complexes of graphs
 
 ### Simplicial Complexes Plus
 
