@@ -34,8 +34,7 @@ layout: wiki
 -   ~~partitionLattice~~, nonCrossingPartitionLattice,
     nonCrossingPairingLattice (Gwyn)
 -   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
-    a hyperplane arrangement.~~ clean-up, tests, document, subspace
-    arrangement lattice (Gwyn)
+    a hyperplane arrangement~~ and subspace arrangement lattice (Gwyn)
 -   (29. July 2011) Zach Teitler asked for the minimal building sets of
     an intersection lattice (indecomposible elements) and tests for
     isIndecomposible.
