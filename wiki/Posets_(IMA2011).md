@@ -39,14 +39,6 @@ layout: wiki
     an intersection lattice (indecomposible elements) and tests for
     isIndecomposible.
 
-### Improve code
-
--   lcmLattice
-
-### To Clean, test, and document
-
--   everything!
-
 ### Suggestions
 
 From Vic Reiner on 26. July 2011 for:

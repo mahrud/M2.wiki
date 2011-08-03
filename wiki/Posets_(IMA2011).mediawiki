@@ -18,12 +18,6 @@
 * (28. July 2011) Zach Teitler asked for the <strike> intersection lattice of a hyperplane arrangement</strike> and subspace arrangement lattice (Gwyn)
 * (29. July 2011) Zach Teitler asked for the minimal building sets of an intersection lattice (indecomposible elements) and tests for isIndecomposible.
 
-===Improve code===
-* lcmLattice
-
-===To Clean, test, and document===
-* everything!
-
 ===Suggestions===
 From Vic Reiner on 26. July 2011 for:
 * Posets:
