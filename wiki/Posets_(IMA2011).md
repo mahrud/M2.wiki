@@ -27,7 +27,7 @@ layout: wiki
         considered if H\#p===H'\#p'.
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
--   naturalLabeling of a poset
+-   naturalLabeling of a poset (allow a specified StartIndex)
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
