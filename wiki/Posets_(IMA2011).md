@@ -46,6 +46,7 @@ layout: wiki
 -   (29. July 2011) Zach Teitler asked for the minimal building sets of
     an intersection lattice (indecomposible elements) and tests for
     isIndecomposible.
+-   Write tests and documentation
 
 ### Suggestions
 
