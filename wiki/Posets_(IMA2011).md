@@ -13,9 +13,9 @@ layout: wiki
 -   [Stanley's Enumerative Combinatorics, Volume
     1](http://www-math.mit.edu/~rstan/ec/ec1/)
 
-### To do list
+### David's to do list
 
--   Poset Isomorphism: Let P and P' be posets. A few ideas are:
+-   <b>Poset Isomorphism </b>: Let P and P' be posets. A few ideas are:
     -   Look at how Stembridge does it (very similar to Nauty)
     -   run Nauty isomorphism on Hasse diagrams P,P' to test possibility
     -   find chains of P,P', throw out if \# and sizes of chains not
@@ -25,9 +25,17 @@ layout: wiki
         chains)}, throw out if size/content not equal.
     -   test isomorphism of graphs with conditions that p-\>p' only
         considered if H\#p===H'\#p'.
--   cellularResolution - up to sign function
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
+-   naturalLabeling of a poset
+-   For all enumerated/derived posets, add precomputed easy properties.
+    (E.g., chain's are graded and ranked with an easy ranking
+    functions.)
+-   Look for any functions which need renaming (e.g., dualPoset should
+    just be dual)
+-   Add nice operators (e.g., == should check isomorphism)
+-   booleanLattice and distributiveLattice
+-   Write tests and documentation
 
 ### Enumerations
 
