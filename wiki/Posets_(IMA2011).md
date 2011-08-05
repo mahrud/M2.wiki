@@ -15,9 +15,10 @@ layout: wiki
 
 ### David's to do list
 
+-   Natural labeling isn't a very good labeling. Perhaps use Gwyn's code
+    from the texPoset method.
 -   Can I make booleanLattice faster? It certainly has nice enough
     structure.
--   Rename mergePoset -\> merge
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
