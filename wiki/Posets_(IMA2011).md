@@ -15,6 +15,15 @@ layout: wiki
 
 ### David's to do list
 
+-   Can I make booleanLattice faster? It certainly has nice enough
+    structure.
+-   Rename mergePoset -\> merge
+-   For all enumerated/derived posets, add precomputed easy properties.
+    (E.g., chain's are graded and ranked with an easy ranking
+    functions.)
+-   Add nice operators (e.g., == should check isomorphism; \* should be
+    product)
+-   Write tests and documentation
 -   <b>Poset Isomorphism </b>: Let P and P' be posets. A few ideas are:
     -   Look at how Stembridge does it (very similar to Nauty)
     -   run Nauty isomorphism on Hasse diagrams P,P' to test possibility
@@ -27,15 +36,6 @@ layout: wiki
         considered if H\#p===H'\#p'.
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
--   naturalLabeling of a poset (allow a specified StartIndex)
--   For all enumerated/derived posets, add precomputed easy properties.
-    (E.g., chain's are graded and ranked with an easy ranking
-    functions.)
--   Look for any functions which need renaming (e.g., dualPoset should
-    just be dual)
--   Add nice operators (e.g., == should check isomorphism)
--   booleanLattice and distributiveLattice
--   Write tests and documentation
 
 ### Gwyn's to do list
 
