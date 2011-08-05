@@ -23,7 +23,8 @@ layout: wiki
     functions.)
 -   Add nice operators (e.g., == should check isomorphism; \* should be
     product)
--   Write tests and documentation
+-   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
+    for posets.
 -   <b>Poset Isomorphism </b>: Let P and P' be posets. A few ideas are:
     -   Look at how Stembridge does it (very similar to Nauty)
     -   run Nauty isomorphism on Hasse diagrams P,P' to test possibility
@@ -34,8 +35,7 @@ layout: wiki
         chains)}, throw out if size/content not equal.
     -   test isomorphism of graphs with conditions that p-\>p' only
         considered if H\#p===H'\#p'.
--   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
-    for posets.
+-   Write tests and documentation
 
 ### Gwyn's to do list
 
