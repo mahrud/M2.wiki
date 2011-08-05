@@ -37,12 +37,12 @@ layout: wiki
 -   booleanLattice and distributiveLattice
 -   Write tests and documentation
 
-### Enumerations
+### Gwyn's to do list
 
 -   ~~partitionLattice~~, nonCrossingPartitionLattice,
-    nonCrossingPairingLattice (Gwyn)
+    nonCrossingPairingLattice
 -   (28. July 2011) Zach Teitler asked for the ~~intersection lattice of
-    a hyperplane arrangement~~ and subspace arrangement lattice (Gwyn)
+    a hyperplane arrangement~~ and subspace arrangement lattice
 -   (29. July 2011) Zach Teitler asked for the minimal building sets of
     an intersection lattice (indecomposible elements) and tests for
     isIndecomposible.

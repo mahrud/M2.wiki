@@ -18,9 +18,9 @@
 * booleanLattice and distributiveLattice
 * Write tests and documentation
 
-===Enumerations===
-* <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice (Gwyn)
-* (28. July 2011) Zach Teitler asked for the <strike> intersection lattice of a hyperplane arrangement</strike> and subspace arrangement lattice (Gwyn)
+===Gwyn's to do list===
+* <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice
+* (28. July 2011) Zach Teitler asked for the <strike> intersection lattice of a hyperplane arrangement</strike> and subspace arrangement lattice
 * (29. July 2011) Zach Teitler asked for the minimal building sets of an intersection lattice (indecomposible elements) and tests for isIndecomposible.
 
 ===Suggestions===
