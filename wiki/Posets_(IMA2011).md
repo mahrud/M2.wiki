@@ -15,8 +15,6 @@ layout: wiki
 
 ### David's to do list
 
--   Can I make booleanLattice faster? It certainly has nice enough
-    structure.
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
