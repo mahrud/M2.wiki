@@ -15,7 +15,6 @@ layout: wiki
 
 ### David's to do list
 
--   filtration; update texPoset and naturalLabeling to use it.
 -   linearExtensions can be made faster, so do it.
 -   Can I make booleanLattice faster? It certainly has nice enough
     structure.
