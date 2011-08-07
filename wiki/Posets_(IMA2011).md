@@ -15,7 +15,6 @@ layout: wiki
 
 ### David's to do list
 
--   linearExtensions can be made faster, so do it.
 -   Can I make booleanLattice faster? It certainly has nice enough
     structure.
 -   For all enumerated/derived posets, add precomputed easy properties.
