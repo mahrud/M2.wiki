@@ -54,7 +54,8 @@ From Vic Reiner on 26. July 2011 for:
     -   ~~compute the rank-generating-function if ranked~~
     -   the Greene-Kleitman partition \\lambda(P)
     -   Hibi ring and P-partition ring
-    -   given a graph, identify if it is a comparability graph
+    -   given a graph, identify if it is a comparability graph (see
+        [GoogleBooks](http://books.google.com/books?id=RrtXSKMAmWgC&lpg=PA157&ots=yHhWBa9AIY&dq=transitive%20orientation%20of%20a%20graph&pg=PA152#v=onepage&q&f=false))
     -   examine [Curtis Greene
         package](http://www.haverford.edu/math/cgreene/posets.html) for
         additional Poset libraries
