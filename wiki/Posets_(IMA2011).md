@@ -18,8 +18,6 @@ layout: wiki
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
--   Add nice operators (e.g., == should check isomorphism; \* should be
-    product)
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
 -   <b>Poset Isomorphism </b>: Let P and P' be posets. A few ideas are:
@@ -32,6 +30,7 @@ layout: wiki
         chains)}, throw out if size/content not equal.
     -   test isomorphism of graphs with conditions that p-\>p' only
         considered if H\#p===H'\#p'.
+-   Add operator == for areIsomorphic
 -   Write tests and documentation
 
 ### Gwyn's to do list
