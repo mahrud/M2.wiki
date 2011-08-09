@@ -15,6 +15,7 @@ layout: wiki
 
 ### David's to do list
 
+-   chains: list of all chains in a poset
 -   isSperner for ranked posets
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
