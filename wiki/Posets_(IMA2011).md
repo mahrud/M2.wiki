@@ -15,7 +15,6 @@ layout: wiki
 
 ### David's to do list
 
--   isSperner for ranked posets
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
