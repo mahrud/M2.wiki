@@ -21,6 +21,7 @@ layout: wiki
 -   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
     for posets.
 -   Thoroughly test the routine <b>isomorphism</b>.
+-   removeIsomorphs to make a list only have non-isomorphic posets.
 -   Write tests and documentation
 
 ### Gwyn's to do list
