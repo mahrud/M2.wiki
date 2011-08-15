@@ -15,6 +15,8 @@ layout: wiki
 
 ### David's to do list
 
+-   dilworthLattice of a poset P is the lattice of antichains with
+    maximum size, i.e., \#a == dilworthNumber P
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
