@@ -61,7 +61,7 @@ hilbert polynomial when computed via grevlex.
         Singular, or..) from C++ via **'psstream**'
         (http://pstreams.sourceforge.net/) and then parse the result,
         for example using 'boost.spirit'. But this approach does not
-        scale.
+        scale. (Jakob Kroeker).
     -   Vice versa: it is possible to call an arbitrary process from M2
         via **openInOut**, passing input to pIO := openInOut( ...)
         object, get and parse pIO output. More detailed advice will
