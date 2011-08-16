@@ -13,6 +13,17 @@ layout: wiki
 -   [Stanley's Enumerative Combinatorics, Volume
     1](http://www-math.mit.edu/~rstan/ec/ec1/)
 
+### Proposed test structure
+
+I (David) think the test structure should be systematic. That is, I
+think a more rigorous style should be in place. I propose the following
+two styles. Opinions?
+
+-   Proposed test styles:
+    -   Each test would generate one or more posets and then run most if
+        not all methods on the given poset(s).
+    -   Each test only tests one method on a variety of posets.
+
 ### David's to do list
 
 -   For all enumerated/derived posets, add precomputed easy properties.
