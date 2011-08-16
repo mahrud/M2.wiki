@@ -3,12 +3,6 @@
 * [http://www.haverford.edu/math/cgreene/posets.html Curtis Greene package] 
 * [http://www-math.mit.edu/~rstan/ec/ec1/ Stanley's Enumerative Combinatorics, Volume 1]
 
-===Proposed test structure===
-I (David) think the test structure should be systematic.  That is, I think a more rigorous style should be in place.  I propose the following two styles.  Opinions?  
-* Proposed test styles:
-** Each test would generate one or more posets and then run most if not all methods on the given poset(s). 
-** Each test only tests one method but on a variety of posets.
-
 ===David's to do list===
 * For all enumerated/derived posets, add precomputed easy properties.  (E.g., chain's are graded and ranked with an easy ranking functions.)
 * (28. July 2011) Dumitru Stamate asked for a GAP<->M2 conversion for posets.
