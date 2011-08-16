@@ -57,6 +57,12 @@ hilbert polynomial when computed via grevlex.
 -   can we use M2 from C and vice versa? -there is no way to treat M2 as
     a subroutine from C; but a lot of M2 is written in C or C++. **there
     should be a help page on this!**
+
+\- Jakob Kroeker: well, for special tasks it is sufficient to call M2
+(or Singular, or..) from C++ via 'psstream'
+(http://pstreams.sourceforge.net/) and then parse the result, for
+example using 'boost.spirit'. But this approach does not scale.
+
 -   To find out what methods there are for something, say ideal, ask:
     methods ideal. You can also ask for code for a particular method,
     e.g.: code tangentSheaf. If this is not illuminating, try code
