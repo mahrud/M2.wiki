@@ -22,7 +22,7 @@ two styles. Opinions?
 -   Proposed test styles:
     -   Each test would generate one or more posets and then run most if
         not all methods on the given poset(s).
-    -   Each test only tests one method on a variety of posets.
+    -   Each test only tests one method but on a variety of posets.
 
 ### David's to do list
 
