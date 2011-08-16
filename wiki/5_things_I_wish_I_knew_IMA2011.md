@@ -58,7 +58,7 @@ hilbert polynomial when computed via grevlex.
     a subroutine from C; but a lot of M2 is written in C or C++. **there
     should be a help page on this!**
     -   Well, for special tasks it is sufficient to call M2 (or
-        Singular, or..) from C++ via **'psstream**'
+        Singular, or..) from C++ via **'pstream**'
         (http://pstreams.sourceforge.net/) and then parse the result,
         for example using 'boost.spirit'. But this approach does not
         scale. (Jakob Kroeker).
