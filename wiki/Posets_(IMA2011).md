@@ -23,6 +23,12 @@ layout: wiki
 -   Thoroughly test the routine <b>isomorphism</b>.
 -   Write tests and documentation
 
+### Sonja's to do list
+
+-   Write tests and documentation
+-   \[Sonja: Do you have any methods you would like to implement (or see
+    implemented--I'm happy to help)?\]
+
 ### Gwyn's to do list
 
 -   ~~partitionLattice~~, nonCrossingPartitionLattice,

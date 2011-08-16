@@ -9,6 +9,10 @@
 * Thoroughly test the routine <b>isomorphism</b>.
 * Write tests and documentation
 
+===Sonja's to do list===
+* Write tests and documentation
+* [Sonja: Do you have any methods you would like to implement (or see implemented--I'm happy to help)?]
+
 ===Gwyn's to do list===
 * <strike> partitionLattice</strike>, nonCrossingPartitionLattice, nonCrossingPairingLattice
 * (28. July 2011) Zach Teitler asked for the <strike> intersection lattice of a hyperplane arrangement</strike> and subspace arrangement lattice
