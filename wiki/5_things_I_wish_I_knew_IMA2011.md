@@ -62,7 +62,7 @@ hilbert polynomial when computed via grevlex.
         (http://pstreams.sourceforge.net/) and then parse the result,
         for example using 'boost.spirit'. But this approach does not
         scale.
-    -   Vize Versa: it is possible to call an arbitrary process from M2
+    -   Vice versa: it is possible to call an arbitrary process from M2
         via **openInOut**, passing input to pIO := openInOut( ...)
         object, get and parse pIO output. More detailed advice will
         follow soon - (Jakob Kroeker).
