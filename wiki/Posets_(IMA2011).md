@@ -48,7 +48,10 @@ From Vic Reiner on 26. July 2011 for:
     -   ~~all linear extensions of P~~
     -   ~~compute the rank-generating-function if ranked~~
     -   ~~the Greene-Kleitman partition \\lambda(P)~~
-    -   Hibi ring and P-partition ring
+    -   ~~Hibi ring~~ [Hibi ring
+        presentation](http://monica.unirioja.es/conference/slides/Herzog2.pdf)
+    -   ~~P-partition ring~~ [p-Partition
+        presentation](http://www.math.ncsu.edu/TLC/Ppartitions.pdf)
     -   given a graph, identify if it is a comparability graph (see
         [GoogleBooks](http://books.google.com/books?id=RrtXSKMAmWgC&lpg=PA157&ots=yHhWBa9AIY&dq=transitive%20orientation%20of%20a%20graph&pg=PA152#v=onepage&q&f=false))
     -   examine [Curtis Greene
