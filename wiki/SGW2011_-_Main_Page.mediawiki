@@ -38,7 +38,7 @@ Please include either a mailto or a link to a web page to help us communicate wi
 
 * [mailto:johnash@math.unm.edu John Ash], University of New Mexico
 * [http://www.math.su.se/~cberkesc/ Christine Berkesch], Stockholm University
-* [mailto:abourdon@wesleyan.edu Abbey Bourdon], Wesleyan University
+* [http://abourdon.web.wesleyan.edu/ Abbey Bourdon], Wesleyan University
 * [mailto:jcapave@clemson.edu Juliane Capaverde], Clemson University
 * [mailto:s-ecelikb1@math.unl.edu Ela Celikbas], University of Nebraska-Lincoln
 * [mailto:sic5ag@virginia.edu Sean Clark], University of Virginia

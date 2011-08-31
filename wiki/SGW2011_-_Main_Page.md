@@ -71,7 +71,8 @@ communicate with each other through this page and this larger project.
 -   [John Ash](mailto:johnash@math.unm.edu), University of New Mexico
 -   [Christine Berkesch](http://www.math.su.se/~cberkesc/), Stockholm
     University
--   [Abbey Bourdon](mailto:abourdon@wesleyan.edu), Wesleyan University
+-   [Abbey Bourdon](http://abourdon.web.wesleyan.edu/), Wesleyan
+    University
 -   [Juliane Capaverde](mailto:jcapave@clemson.edu), Clemson University
 -   [Ela Celikbas](mailto:s-ecelikb1@math.unl.edu), University of
     Nebraska-Lincoln
