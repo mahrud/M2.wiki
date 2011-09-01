@@ -1,7 +1,7 @@
 Givaro GFqDom<> example:<br>
 (usage may possible if 
  NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) 
-is zero, otherwise Extension<> field has to be used, which has a slightly different constructor interface 
+is zero, otherwise Extension<> field has to be used, which has a slightly different constructor interface <br>
 Problem with NEED_POLYNOMIAL_REPRESENTATION: does not depend on FieldElementType  ->not always correct; this issue is solved in LinBox, see LinBox::GivaroGfq
 )
 
