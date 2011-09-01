@@ -5,12 +5,15 @@ layout: wiki
 ---
 
 Givaro GFqDom\<\> example:  
-(usage is possible if
+(usage may possible if
 
 `NEED_POLYNOMIAL_REPRESENTATION(prime,exponent) `
 
 is zero, otherwise Extension\<\> field has to be used, which has a
-slightly different constructor interface )
+slightly different constructor interface Problem with
+NEED\_POLYNOMIAL\_REPRESENTATION: does not depend on FieldElementType
+-\>not always correct; this issue is solved in LinBox, see
+LinBox::GivaroGfq )
 
 `GFqDom`<long>`::Residu_t prime,exponent;`  
   
