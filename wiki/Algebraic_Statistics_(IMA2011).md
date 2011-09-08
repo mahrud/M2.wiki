@@ -122,7 +122,7 @@ gaussianRing";*' to the following methods:
 -   TO DO: ~~make the declaration of all Gaussian rings include the
     graph.~~ The **undirected** ring now carries with it the graph:
     R.graph. Also, the **directed** ring now carries with it the graph:
-    R.graph.
+    R.graph. **SEE SEP 8 NOTES number 4.**
 
 <!-- -->
 
@@ -198,6 +198,51 @@ gaussianRing";*' to the following methods:
         -   covarianceMatrix .
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
+
+### Active to-do list (created 8 Sep 2011):
+
+-   1\. Delete gaussianIdeal method and its documentation node. Make sure the
+    method is not called from any other method in the package. (If it is,
+    note that it is replaced by conditionalIndependenceIdeal, so change the
+    package as necessary.)
+-   2\. Finish documenting conditionalIndependenceIdeal (see line number 2162
+    in the package!). In particular, show how to use the method with (Ring,
+    List, List) to explain why and how you'd wanna input VarNames: it is
+    only there for the discrete case. The point is that there are no
+    variable names in markovRing.
+-   3\. Sonja has changed line 601 to say R.digraph =G (it used to say
+    R.graph = G). Check to see if this broke other parts of the package.
+    -   (idea: the graph/digraph is carried around with the ring so the
+        user doesn't have to input the graph/digraph over and over...
+        for the purpose of the IMA workshop, there was no need to
+        distinguish between R.graph and R.digraph case. But now suddenly
+        there is a need. Test all methods that use R.graph for directed
+        case).
+-   4\. consolidate covarianceMatrix and covarianceMatrixUndirected into 1
+    method (the 2nd one is only called from the 1st one which is a waste).
+    (see 2nd to do item above...)
+-   5\. This is a copy of an older item. Not sure if we need to do it, but we
+    have to check:
+    -   *for every method where a graph/digraph and a ring are inputs,
+        check that the variable names match so that the method can
+        actually be executed.(think: the ring R may not always be
+        obtained by R=gaussianRing G; it could also be a bigger graph's
+        ring.) Methods needing this change:*
+    -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
+    -   *any method that uses graph as input?*
+
+<!-- -->
+
+-   6\. Make sure that we do not force the user to input the graph or digraph
+    if it's already been stored in gaussian ring.
+
+In fact this is also an older item: *Change all methodss that take as
+input a Gaussian ring and a graph, just the input of the Gaussian ring
+should be needed. (Currently, an input that requires both R and G in
+most functions is just using G to recover the names of the vertices.) we
+will use the functionality of the bullet above.*
+
+-   7\. one day in the coming weeks, we will talk about mixed graphs.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
