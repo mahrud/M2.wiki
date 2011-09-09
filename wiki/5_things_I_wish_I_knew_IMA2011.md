@@ -4,11 +4,6 @@ permalink: wiki/5_things_I_wish_I_knew_IMA2011/
 layout: wiki
 ---
 
-### see the files that have loaded
-
--   If you want to see the files that have loaded:
-         peek loadedFiles  
-
 ### Brett
 
 -   If given a rational function field S = frac(R) for some polynomial
@@ -98,3 +93,8 @@ Here is a simple out-of-the-box example without the parsing part:
  The header
 [pstream.h](http://wiki.macaulay2.com/Macaulay2/images/0/04/Pstream.h.txt)
   is also required to compile the example.
+
+### see the files that have loaded
+
+-   If you want to see the files that have loaded:
+         peek loadedFiles  
