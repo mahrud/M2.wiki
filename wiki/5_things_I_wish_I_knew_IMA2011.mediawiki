@@ -40,4 +40,4 @@ and then parse the result, for example using 'boost.spirit':<br>
 
 Here is a simple out-of-the-box example without the parsing part:
 [http://wiki.macaulay2.com/Macaulay2/images/a/a8/Macaulay2CallExampe.cpp.txt Macaulay2CallExampe.cpp ]<br>
-&nbsp;The header [http://wiki.macaulay2.com/Macaulay2/images/a/a8/pstream.h.txt pstream.h ] &nbsp; is also required to compile the example.
+&nbsp;The header [http://wiki.macaulay2.com/Macaulay2/images/0/04/Pstream.h.txt pstream.h ] &nbsp; is also required to compile the example.

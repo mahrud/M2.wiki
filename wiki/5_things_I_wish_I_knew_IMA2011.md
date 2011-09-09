@@ -94,5 +94,5 @@ and then parse the result, for example using 'boost.spirit':
 Here is a simple out-of-the-box example without the parsing part:
 [Macaulay2CallExampe.cpp](http://wiki.macaulay2.com/Macaulay2/images/a/a8/Macaulay2CallExampe.cpp.txt)  
  The header
-[pstream.h](http://wiki.macaulay2.com/Macaulay2/images/a/a8/pstream.h.txt)
+[pstream.h](http://wiki.macaulay2.com/Macaulay2/images/0/04/Pstream.h.txt)
   is also required to compile the example.
