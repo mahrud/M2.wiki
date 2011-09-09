@@ -4,6 +4,8 @@ permalink: wiki/5_things_I_wish_I_knew_IMA2011/
 layout: wiki
 ---
 
+### see the files that have loaded
+
 -   If you want to see the files that have loaded:
          peek loadedFiles  
 
