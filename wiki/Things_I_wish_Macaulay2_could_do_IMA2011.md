@@ -7,7 +7,9 @@ layout: wiki
 ### Vishesh
 
 To be able to call Macaulay2 from inside C or C++. Easily. (Ultimately,
-the goal is to call M2 from inside R, but R can call C++...)
+the goal is to call M2 from inside R, but R can call C++...)  
+-\> see
+<http://wiki.macaulay2.com/Macaulay2/index.php?title=5_things_I_wish_I_knew_IMA2011#Call_Macaulay2_from_C.2B.2B>
 
 ### Seth
 
