@@ -38,6 +38,6 @@ Computing grobner bases in lex order often gets faster when providing a hilbert 
 For special tasks it is sufficient to call M2 (or Singular, or..) from C++ via ''''pstream'''' (http://pstreams.sourceforge.net/) <br> 
 and then parse the result, for example using 'boost.spirit':<br>
 
-Here is a simple out-of-the-box example without the parsing part:<br>
-[http://wiki.macaulay2.com/Macaulay2/images/a/a8/Macaulay2CallExampe.cpp.txt Macaulay2CallExampe.cpp ]
+Here is a simple out-of-the-box example without the parsing part:
+[http://wiki.macaulay2.com/Macaulay2/images/a/a8/Macaulay2CallExampe.cpp.txt Macaulay2CallExampe.cpp ]<br>
 &nbsp;The header [http://wiki.macaulay2.com/Macaulay2/images/a/a8/pstream.h.txt pstream.h ] &nbsp; is also required to compile the example.
