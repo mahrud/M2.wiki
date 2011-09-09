@@ -85,3 +85,15 @@ hilbert polynomial when computed via grevlex.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
+
+### Call Macaulay2 from C++
+
+For special tasks it is sufficient to call M2 (or Singular, or..) from
+C++ via **'pstream**' (http://pstreams.sourceforge.net/)  
+and then parse the result, for example using 'boost.spirit'.  
+  
+Here is a simple out-of-the-box example without the parsing part:  
+[Macaulay2CallExampe.cpp](http://wiki.macaulay2.com/Macaulay2/images/a/a8/Macaulay2CallExampe.cpp.txt)
+ The header
+[pstream.h](http://wiki.macaulay2.com/Macaulay2/images/a/a8/pstream.h.txt)
+  is also required to compile the example.
