@@ -1,0 +1,182 @@
+
+
+#include <assert.h>
+#include <string>
+#include <iostream>
+#include <sstream>
+#include "pstream.h"
+
+
+
+/// return substring of string \c src, a string between \c start and \c end
+/// If the end string is empty, everything following the first \c start occurrence is returned.
+///
+/// not the best way of doing this, but it works
+    std::string     getStringBetween(const std::string  src ,std::string start, std::string end = std::string("") ) 
+{
+    size_t posStart=src.find(start);
+    
+    if (end.size()>0)
+    {
+        size_t posEnd=src.find(end);
+        if (posStart!=src.npos && posEnd!=src.npos)
+        {
+            assert(posEnd>posStart);
+            posStart+=start.size();
+            return src.substr(posStart,posEnd-posStart);
+        }
+
+    }
+    else
+    {
+        if ( posStart!=src.npos )
+            return src.substr(posStart );
+    }
+    return  std::string("");
+}
+
+
+bool   resultIsInvalid(const std::string & result, std::string startToken="",std::string endToken ="") 
+{
+   //    VariableParser variableParser;
+   // std::string strdata=getStringBetween(result, startToken, endToken );
+   // variableParser.parse(strdata);
+
+    bool bIsInvalid= (  result.find("assert") != result.npos ||
+            result.find("failed") != result.npos ||
+            result.find("Killed") != result.npos ||
+            result.find("killed") != result.npos ||
+            result.find("fault") != result.npos ||
+            result.find("Error") != result.npos || 
+            result.find("error") != result.npos ||
+            result.size()==0 //||
+            //strdata.size()==0 ||
+           // !variableParser.hasVariable("result")
+        );
+    return bIsInvalid ;
+}
+
+/// read output data from pstream pstrm until ( the \c endToken is reached AND  no further output is available )  or pstream.out().failbit is set.
+///
+/// the second condition ('no further output available') is necessary fore some programs , e.g. Magma :
+///               passing further input (to Magma) is only possible, if there is no output left.
+std::string     readSomeOutput(    redi::pstream  & pstrm, std::string  endToken)
+{
+    char buf_m[2]; ///< buffer to read input stream char by char from a external process 'pstrm'
+
+    int availed_char_num;
+
+    std::stringstream res;
+
+    std::streambuf * pbuf;
+    pbuf = pstrm.rdbuf();
+
+    int elapsedTime=0;
+
+    int timeSlice=10000;// in microseconds
+
+    // solange endToken nicht in der gelesenen Ausgabe 'res' enthalten ist, versuche die Ausgabe zu lesen.
+    while  (res.str().find(endToken)==std::string::npos  && !(pstrm.out().fail())  && !(pbuf->in_avail()<0)   )
+    {
+        while (pbuf->in_avail()==0 )
+        {
+            usleep(timeSlice);
+        }
+        while (pbuf->in_avail()>0 && !(pstrm.out().eof()) && !(pstrm.out().fail())  && (availed_char_num = pstrm.out().readsome(buf_m, 1)) > 0 )
+        {
+            res << (char)buf_m[0];
+        }
+    }
+
+    ///@todo avail<0 tritt regulear auf - das muss man sich man genauer anschauen
+    if (pbuf->in_avail()<0 && ! (pstrm.out().eof())   )
+        res << " --  pbuf->in_avail()<0  && !pstrm.out().eof()" << std::endl;
+
+    return res.str();
+}
+
+
+
+void CallMacaulay()
+{
+        // 1. start an external Macaulay2 process
+        // 2.  send some input to Macaulay2 :
+        //     a) solve a problem
+        //     b) and print the result in appropriate manner
+        //
+        // 3.  get the output of the Macaulay2 process
+        // 4.  detect for occured errors
+        // 5.  extract the result string from output
+        // 6.  parse the result and do something with it
+
+//1.start Macaulay2
+        std::string programName("M2");
+        int timeoutInSec = 100; // timeout for the called process
+
+       // define pstream mode
+        const redi::pstreams::pmode     mode = redi::pstreams::pstdout|redi::pstreams::pstdin|redi::pstreams::pstderr;
+
+        std::stringstream   sstr;
+
+        // 1.a create the call string, programName  is here 'M2'. 
+        //    optionally use a timeout and set the memorylimit , e.g. with 'timeout' and/or 'ulimit' commands on linux OS
+             // sstr << " timeout " << timeoutInSec << " " ; 
+             sstr  <<  programName << " 2>&1 " << std::endl;
+
+        // 1.b  create the process stream object
+        redi::pstream MacaulayProcess ( sstr.str(), mode);
+
+//2.send input to Macaulay
+        // start and end tokens are divided in two parts so that they are not detected in the print command , see code below
+        std::string     startTokenFirstPart("--begin");      
+        std::string     startTokenSecondPart("Output");
+        std::string     startToken( startTokenFirstPart + startTokenSecondPart );
+
+        std::string     endTokenFirstPart("--end");
+        std::string     endTokenSecondPart("Output");
+        std::string     endToken  ( endTokenFirstPart   + endTokenSecondPart );
+
+        // send input to Macaulay2: compute 5+3. 
+        // It is obviously possible perform some complex computations,  load an  M2 package, etc.
+        MacaulayProcess << "result = 5 + 3; " << std::endl;
+
+        //  print the result and  mark the result with unique begin and end tokens;
+            MacaulayProcess << "print(\"" << startTokenFirstPart << "\" | \"" << startTokenSecondPart << "\\n\");";
+            MacaulayProcess << "print (\"result=\"| toString(result) |\";\");" ;
+            MacaulayProcess << "print(\"" << endTokenFirstPart << "\" | \"" << endTokenSecondPart << "\\n\");";
+            MacaulayProcess << std::endl;
+
+// 3. get the output of the Macaulay2 process
+       /// read output data until endToken is reached  or something failed.
+        std::string Macaulay2Output = readSomeOutput(MacaulayProcess, endToken);
+
+       // debug output:
+        std::cerr << "**** last Macaulay input and output: \n\n " << Macaulay2Output << std::endl;
+
+// 4.   try to detect and handle occured errors 
+
+        // if resultIsInvalid(macaulayResult,startToken, endToken) std::cerr << "something failed" << std::endl;
+
+// 5.   extract the result string from output
+
+        std::string  relevantOutputStr = getStringBetween(Macaulay2Output, startToken, endToken);
+
+        // debug output:
+        std::cerr << "**** string to parse: \n " << relevantOutputStr << std::endl;
+
+        MacaulayProcess << " quit; " << std::endl;
+// 6.:   parse the result and do something with it
+       // omitted here for simplicity
+}
+
+
+
+int main(int argc, char* argv[])
+{
+    CallMacaulay();
+
+    return 0;
+
+}
+
+
