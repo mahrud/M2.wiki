@@ -199,7 +199,7 @@ gaussianRing";*' to the following methods:
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
 
-### Active to-do list (created 8 Sep 2011):
+### Active to-do list (created 8 Sep 2011. updated 15sep2011.):
 
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
@@ -246,6 +246,7 @@ most functions is just using G to recover the names of the vertices.) we
 will use the functionality of the bullet above.*
 
 -   7\. one day in the coming weeks, we will talk about mixed graphs.
+-   8\. delete method markovIdeal
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
