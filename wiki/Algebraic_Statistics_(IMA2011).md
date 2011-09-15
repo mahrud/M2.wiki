@@ -212,12 +212,12 @@ gaussianRing";*' to the following methods:
     variable names in markovRing.
 -   3\. <del> Sonja has changed line 601 to say R.digraph =G (it used to say
     R.graph = G). Check to see if this broke other parts of the package.
-    -   (idea: the graph/digraph is carried around with the ring so the
-        user doesn't have to input the graph/digraph over and over...
-        for the purpose of the IMA workshop, there was no need to
-        distinguish between R.graph and R.digraph case. But now suddenly
-        there is a need. Test all methods that use R.graph for directed
-        case). </del>
+    -   <del>(idea: the graph/digraph is carried around with the ring so
+        the user doesn't have to input the graph/digraph over and
+        over... for the purpose of the IMA workshop, there was no need
+        to distinguish between R.graph and R.digraph case. But now
+        suddenly there is a need. Test all methods that use R.graph for
+        directed case).
     -   ~~update conditionalIndependenceIdeal(R,Digraph)~~ and
         ~~conditionalIndependenceIdeal(Ring,List)~~
     -   document CI ideal for digraph
