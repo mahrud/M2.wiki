@@ -209,7 +209,8 @@ gaussianRing";*' to the following methods:
     in the package!). In particular, show how to use the method with (Ring,
     List, List) to explain why and how you'd wanna input VarNames: it is
     only there for the discrete case. The point is that there are no
-    variable names in markovRing.
+    variable names in markovRing. (this is a "to-do" item in the
+    documentation now.)
 -   3\. ~~Sonja has changed line 601 to say R.digraph =G (it used to say
     R.graph = G). Check to see if this broke other parts of the package.~~
     -   ~~(idea: the graph/digraph is carried around with the ring so
