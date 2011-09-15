@@ -204,7 +204,7 @@ gaussianRing";*' to the following methods:
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
     is, note that it is replaced by conditionalIndependenceIdeal, so change
-    the package as necessary.)~~
+    the package as necessary.)~~ (also deleted gaussianMinors) -15sep2011
 -   2\. Finish documenting conditionalIndependenceIdeal (see line number 2162
     in the package!). In particular, show how to use the method with (Ring,
     List, List) to explain why and how you'd wanna input VarNames: it is
