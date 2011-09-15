@@ -218,6 +218,8 @@ gaussianRing";*' to the following methods:
         distinguish between R.graph and R.digraph case. But now suddenly
         there is a need. Test all methods that use R.graph for directed
         case).
+    -   ~~update conditionalIndependenceIdeal(R,Digraph)~~
+    -   document CI ideal for digraph
 -   4\. consolidate covarianceMatrix and covarianceMatrixUndirected into 1
     method (the 2nd one is only called from the 1st one which is a waste).
     (see 2nd to do item above...)
