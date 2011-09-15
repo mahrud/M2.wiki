@@ -221,7 +221,7 @@ gaussianRing";*' to the following methods:
         directed case).~~
     -   ~~update conditionalIndependenceIdeal(R,Digraph)~~ and
         ~~conditionalIndependenceIdeal(Ring,List)~~
-    -   document CI ideal for digraph
+    -   ~~document CI ideal for digraph~~
 -   4\. consolidate covarianceMatrix and covarianceMatrixUndirected into 1
     method (the 2nd one is only called from the 1st one which is a waste).
     (see 2nd to do item above...)
