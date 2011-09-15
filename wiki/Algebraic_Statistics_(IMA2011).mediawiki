@@ -109,7 +109,7 @@ to the following methods:
 *4. consolidate covarianceMatrix and covarianceMatrixUndirected into 1 method (the 2nd one is only called from the 1st one which is a waste). (see 2nd to do item above...)
 *5. This is a copy of an older item. Not sure if we need to do it, but we have to check:
 ** ''for every method where a graph/digraph and a ring are inputs, check that the variable names match so that the method can actually be executed.(think: the ring R may not always be obtained by R=gaussianRing G; it could also be a bigger graph's ring.) Methods needing this change:''
-** <del> conditionalIndependenceIdeal(Ring,Graph) </del>
+** <del> conditionalIndependenceIdeal(Ring,Graph) </del> and <del> conditionalIndependenceIdeal(Ring,List) </del>
 ** ''any method that uses graph as input?''
 
 * 6. Make sure that we do not force the user to input the graph or digraph if it's already been stored in gaussian ring. 

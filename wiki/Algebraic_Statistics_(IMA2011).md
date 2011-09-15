@@ -230,7 +230,8 @@ gaussianRing";*' to the following methods:
         actually be executed.(think: the ring R may not always be
         obtained by R=gaussianRing G; it could also be a bigger graph's
         ring.) Methods needing this change:*
-    -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
+    -   ~~conditionalIndependenceIdeal(Ring,Graph)~~ and
+        ~~conditionalIndependenceIdeal(Ring,List)~~
     -   *any method that uses graph as input?*
 
 <!-- -->
