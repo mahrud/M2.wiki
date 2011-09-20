@@ -115,6 +115,6 @@ to the following methods:
 * 6. Make sure that we do not force the user to input the graph or digraph if it's already been stored in gaussian ring. 
 In fact this is also an older item: ''Change all methodss that take as input a Gaussian ring and a graph, just the input of the Gaussian ring should be needed.  (Currently, an input that requires both R and G in most functions is just using G to recover the names of the vertices.) we will use the functionality of the bullet above.''
 *7. one day in the coming weeks, we will talk about mixed graphs.
-*8. delete method markovIdeal
+*8. <del>delete method markovIdeal</del>
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

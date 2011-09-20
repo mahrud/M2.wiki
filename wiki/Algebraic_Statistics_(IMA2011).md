@@ -247,7 +247,7 @@ most functions is just using G to recover the names of the vertices.) we
 will use the functionality of the bullet above.*
 
 -   7\. one day in the coming weeks, we will talk about mixed graphs.
--   8\. delete method markovIdeal
+-   8\. ~~delete method markovIdeal~~
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
