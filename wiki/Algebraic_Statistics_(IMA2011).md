@@ -248,7 +248,10 @@ will use the functionality of the bullet above.*
 
 -   7\. one day in the coming weeks, we will talk about mixed graphs.
 -   8\. ~~delete method markovIdeal~~
--   9\. Make conditionalIndependenceIdeal for discrete case!!!
+-   9\. ~~Make conditionalIndependenceIdeal for discrete case!!!~~
+-   10\. I do not understand the use of VarNames in
+    conditionalIndependenceIdeal, after all :( just looking at the examples
+    from the documentation, I'm not sure what VarNames does.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
