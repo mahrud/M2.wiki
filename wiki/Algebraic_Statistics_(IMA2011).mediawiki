@@ -106,7 +106,7 @@ to the following methods:
 ** <del> (idea: the graph/digraph is carried around with the ring so the user doesn't have to input the graph/digraph over and over... for the purpose of the IMA workshop, there was no need to distinguish between R.graph and R.digraph case. But now suddenly there is a need. Test all methods that use R.graph for directed case). </del>
 ** <del> update conditionalIndependenceIdeal(R,Digraph) </del> and <del> conditionalIndependenceIdeal(Ring,List) </del>
 ** <del>document CI ideal for digraph</del>
-*4. consolidate covarianceMatrix and covarianceMatrixUndirected into 1 method (the 2nd one is only called from the 1st one which is a waste). (see 2nd to do item above...)
+*4. <del> consolidate covarianceMatrix and covarianceMatrixUndirected into 1 method </del>
 *5. This is a copy of an older item. Not sure if we need to do it, but we have to check:
 ** ''for every method where a graph/digraph and a ring are inputs, check that the variable names match so that the method can actually be executed.(think: the ring R may not always be obtained by R=gaussianRing G; it could also be a bigger graph's ring.) Methods needing this change:''
 ** <del> conditionalIndependenceIdeal(Ring,Graph) </del> 
