@@ -224,33 +224,25 @@ gaussianRing";*' to the following methods:
     -   ~~document CI ideal for digraph~~
 -   4\. ~~consolidate covarianceMatrix and covarianceMatrixUndirected into 1
     method~~
--   5\. This is a copy of an older item. Not sure if we need to do it, but we
-    have to check:
+-   5\. ~~delete method markovIdeal~~
+-   6\. ~~Make conditionalIndependenceIdeal for discrete case!!!~~
+-   7\. I do not understand the use of VarNames in
+    conditionalIndependenceIdeal, after all :( just looking at the examples
+    from the documentation, I'm not sure what VarNames does.
+-   8\. var names check:
     -   *for every method where a graph/digraph and a ring are inputs,
         check that the variable names match so that the method can
         actually be executed.(think: the ring R may not always be
         obtained by R=gaussianRing G; it could also be a bigger graph's
         ring.) Methods needing this change:*
     -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
-    -   *any method that uses graph as input?*
-
-<!-- -->
-
--   6\. Make sure that we do not force the user to input the graph or digraph
-    if it's already been stored in gaussian ring.
-
-In fact this is also an older item: *Change all methodss that take as
-input a Gaussian ring and a graph, just the input of the Gaussian ring
-should be needed. (Currently, an input that requires both R and G in
-most functions is just using G to recover the names of the vertices.) we
-will use the functionality of the bullet above.*
-
--   7\. one day in the coming weeks, we will talk about mixed graphs.
--   8\. ~~delete method markovIdeal~~
--   9\. ~~Make conditionalIndependenceIdeal for discrete case!!!~~
--   10\. I do not understand the use of VarNames in
-    conditionalIndependenceIdeal, after all :( just looking at the examples
-    from the documentation, I'm not sure what VarNames does.
+-   9\. Make sure that we do not force the user to input ~~the graph or~~
+    digraph if it's already been stored in gaussian ring. (DONE for all
+    relevant instances of (Ring, Graph).)
+-   9(a). fix gaussianMatrices - the old method is crap and should be
+    deleted; use the code from conditionalIndependenceIdeal to do this
+    in a smarter way.
+-   10\. one day in the coming weeks, we will talk about mixed graphs.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
