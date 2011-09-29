@@ -229,12 +229,11 @@ gaussianRing";*' to the following methods:
 -   7\. I do not understand the use of VarNames in
     conditionalIndependenceIdeal, after all :( just looking at the examples
     from the documentation, I'm not sure what VarNames does.
--   8\. var names check:
-    -   *for every method where a graph/digraph and a ring are inputs,
-        check that the variable names match so that the method can
-        actually be executed.(think: the ring R may not always be
-        obtained by R=gaussianRing G; it could also be a bigger graph's
-        ring.) Methods needing this change:*
+-   8\. ~~*for every method where a graph/digraph and a ring are inputs,
+    check that the variable names match so that the method can actually be
+    executed.(think: the ring R may not always be obtained by R=gaussianRing
+    G; it could also be a bigger graph's ring.) Methods needing this
+    change:*~~
     -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
 -   9\. Make sure that we do not force the user to input ~~the graph or~~
     digraph if it's already been stored in gaussian ring. -----DONE for all
@@ -247,7 +246,15 @@ gaussianRing";*' to the following methods:
 -   10\. I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
     and (Ring, Digraph), since there are so many "if-else's" in the method
     itself - overload? CHECK THIS.
--   11\. one day in the coming weeks, we will talk about mixed graphs.
+-   11\. When Stmts are used, check if variable names match those in the ring
+    and print error message "variables names in statements do not match list
+    of random variable names". WE MAY NEED TO make a change in the following
+    methods (check each!):
+    -   gaussianMatrices
+    -   conditionalIndependenceIdeal(Ring,List) -- what if the vars in
+        ring do not match the vars in Stmts??
+    -   trekIdeal
+-   12\. one day in the coming weeks, we will talk about mixed graphs.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
