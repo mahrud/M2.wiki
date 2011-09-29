@@ -237,12 +237,17 @@ gaussianRing";*' to the following methods:
         ring.) Methods needing this change:*
     -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
 -   9\. Make sure that we do not force the user to input ~~the graph or~~
-    digraph if it's already been stored in gaussian ring. (DONE for all
-    relevant instances of (Ring, Graph).)
+    digraph if it's already been stored in gaussian ring. -----DONE for all
+    relevant instances of (Ring, Graph). For input of the form (Ring,
+    Digraph), see the following:
 -   9(a). fix gaussianMatrices - the old method is crap and should be
     deleted; use the code from conditionalIndependenceIdeal to do this
     in a smarter way.
--   10\. one day in the coming weeks, we will talk about mixed graphs.
+-   9(b). trekIdeal
+-   10\. I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
+    and (Ring, Digraph), since there are so many "if-else's" in the method
+    itself - overload? CHECK THIS.
+-   11\. one day in the coming weeks, we will talk about mixed graphs.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
