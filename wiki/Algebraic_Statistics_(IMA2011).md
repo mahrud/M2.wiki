@@ -199,7 +199,7 @@ gaussianRing";*' to the following methods:
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
 
-### Active to-do list (created 8 Sep 2011. updated 15sep2011.):
+### Active to-do list (created 8 Sep 2011. updated 29Oct2011.):
 
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
