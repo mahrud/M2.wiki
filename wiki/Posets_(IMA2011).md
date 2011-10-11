@@ -15,6 +15,8 @@ layout: wiki
 
 ### David's to do list
 
+-   From Stembridge's package: Add isAtomic (for lattices) and
+    isGeometric
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
