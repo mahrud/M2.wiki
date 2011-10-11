@@ -18,9 +18,6 @@ layout: wiki
 -   For all enumerated/derived posets, add precomputed easy properties.
     (E.g., chain's are graded and ranked with an easy ranking
     functions.)
--   (28. July 2011) Dumitru Stamate asked for a GAP\<-\>M2 conversion
-    for posets.
--   Thoroughly test the routine <b>isomorphism</b>.
 -   Write tests and documentation
 
 ### Sonja's to do list
