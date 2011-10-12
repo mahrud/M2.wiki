@@ -73,8 +73,8 @@ implementation](http://www2.math.su.se/~jost/segreimplementation.htm).
 -   [Chern Numbers of Smooth Varieties via Homotopy Continuation and
     Intersection Theory](http://arxiv.org/abs/0909.2111) (Sandra Di
     Rocco, David Eklund, Chris Peterson, Andrew J. Sommese)
--   A method to compute Segre classes (David Eklund, Christine Jost,
-    Chris Peterson), unfortunately not on the arxiv yet
+-   [A method to compute Segre classes](http://arxiv.org/abs/1109.5895)
+    (David Eklund, Christine Jost, Chris Peterson)
     -   [slides for talk by
         David](http://www.math.kth.se/~dirocco/ML2011/CIAMWORKSHOP/25/segretalk.pdf)
     -   [poster by

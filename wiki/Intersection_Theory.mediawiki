@@ -46,11 +46,10 @@ There exists a [http://www2.math.su.se/~jost/segreimplementation.htm test implem
 === Relevant papers ===
 
 * [http://arxiv.org/abs/0909.2111	 Chern Numbers of Smooth Varieties via Homotopy Continuation and Intersection Theory] (Sandra Di Rocco, David Eklund, Chris Peterson, Andrew J. Sommese) 
-* A method to compute Segre classes (David Eklund, Christine Jost, Chris Peterson), unfortunately not on the arxiv yet
+* [http://arxiv.org/abs/1109.5895 A method to compute Segre classes] (David Eklund, Christine Jost, Chris Peterson)
 ** [http://www.math.kth.se/~dirocco/ML2011/CIAMWORKSHOP/25/segretalk.pdf slides for talk by David]
 ** [http://www2.math.su.se/~jost/posterGAeL.pdf poster by Christine]
 * [http://www.math.tamu.edu/~jhauenst/preprints/hswRegenCascade.pdf Regenerative cascade homotopies for solving polynomial systems] (Jonathan D. Hauenstein, Andrew J. Sommese, and Charles W. Wampler)
-
 
 = Chern polynomials of projective varieties =
 
