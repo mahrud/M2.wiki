@@ -239,9 +239,9 @@ gaussianRing";*' to the following methods:
     digraph if it's already been stored in gaussian ring. -----DONE for all
     relevant instances of (Ring, Graph). For input of the form (Ring,
     Digraph), see the following:
--   9(a). fix gaussianMatrices - the old method is crap and should be
+-   9(a). ~~fix gaussianMatrices - the old method is crap and should be
     deleted; use the code from conditionalIndependenceIdeal to do this
-    in a smarter way.
+    in a smarter way.~~
 -   9(b). trekIdeal
 -   10\. I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
     and (Ring, Digraph), since there are so many "if-else's" in the method
