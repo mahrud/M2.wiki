@@ -99,7 +99,7 @@ to the following methods:
 **TO DO: nothing has been done for '''mixedGraphs''' in terms of streamlining, fixing silly input, etc etc.
 
 
-=== Active to-do list (created 8 Sep 2011. updated 29Oct2011.): ===
+=== Active to-do list (created 8 Sep 2011. updated 29Sep2011.): ===
 *1. <del> Delete gaussianIdeal method and its documentation node. Make sure the method is not called from any other method in the package. (If it is, note that it is replaced by conditionalIndependenceIdeal, so change the package as necessary.)  </del>  (also deleted gaussianMinors) -15sep2011
 *2.  <del> Finish documenting conditionalIndependenceIdeal (see line number 2162 in the package!). In particular, show how to use the method with (Ring, List, List) to explain why and how you'd wanna input VarNames: it is only there for the discrete case. The point is that there are no variable names in markovRing. (this is a "to-do" item in the documentation now.)</del>
 *3. <del> Sonja has changed line 601 to say R.digraph =G (it used to say R.graph = G). Check to see if this broke other parts of the package.</del>
