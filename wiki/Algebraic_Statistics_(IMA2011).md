@@ -256,6 +256,8 @@ gaussianRing";*' to the following methods:
         ring do not match the vars in Stmts??
     -   trekIdeal
 -   12\. one day in the coming weeks, we will talk about mixed graphs.
+-   13\. gaussianRing of mixedGraph needs to be smarter (hashtables!);
+    ~~insert R.mixedgraph as placeholder~~
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
