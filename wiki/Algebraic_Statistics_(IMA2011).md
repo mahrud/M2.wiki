@@ -258,6 +258,10 @@ gaussianRing";*' to the following methods:
 -   12\. one day in the coming weeks, we will talk about mixed graphs.
 -   13\. gaussianRing of mixedGraph needs to be smarter (hashtables!);
     ~~insert R.mixedgraph as placeholder~~
+-   14\. trekIdeal works for mixedGraph; needs to work for Graph and Digraph
+-   15\. bug from Luis/Thomas: G = digraph { {1, {2}} }; R=gaussianRing G;
+    conditionalIndependenceIdeal(R,G) --returns integer instead of the zero
+    ideal.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
