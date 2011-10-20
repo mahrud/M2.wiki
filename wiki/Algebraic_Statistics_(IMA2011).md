@@ -242,7 +242,8 @@ gaussianRing";*' to the following methods:
 -   9(a). ~~fix gaussianMatrices - the old method is crap and should be
     deleted; use the code from conditionalIndependenceIdeal to do this
     in a smarter way.~~
--   9(b). trekIdeal
+-   9(b). ~~trekIdeal~~ Note: we also moved the Digraph part of this to
+    gaussianVanishingIdeal.
 -   10\. I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
     and (Ring, Digraph), since there are so many "if-else's" in the method
     itself - overload? CHECK THIS.
