@@ -122,7 +122,7 @@ to the following methods:
 ** trekIdeal
 *12. one day in the coming weeks, we will talk about mixed graphs.
 *13. gaussianRing of mixedGraph needs to be smarter (hashtables!); <del> insert R.mixedgraph as placeholder </del>
-*14. trekIdeal works for mixedGraph; needs to work for Graph and Digraph
+*14. <del> trekIdeal works for mixedGraph; needs to work for Graph and Digraph </del>  This works now, but still need to add one last error check in the case that the gaussianRing was declared as gaussianRing n.  Need to check vertex labels of the graph match this.  --Seth
 *15. bug from Luis/Mike Benfield: G = digraph { {1, {2}} }; R=gaussianRing G;  conditionalIndependenceIdeal(R,G) --returns integer instead of the zero ideal.
 *16. While working on trekIdeal, discovered that many functions related to mixed graphs require input of ring and graph, when should require only input of ring (e.g. covarianceMatrix, directedEdgesMatrix, bidirectedEdgesMatrix).  I have fixed this for covarianceMatrix, but it is still needed for other functions. --Seth 
 *17. Another thing I noticed:  conditionalIndependenceIdeal doesn't work at the moment when you have a gaussianRing declared with a mixed graph
