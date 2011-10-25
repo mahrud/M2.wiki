@@ -267,6 +267,8 @@ gaussianRing";*' to the following methods:
     only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
     bidirectedEdgesMatrix). I have fixed this for covarianceMatrix, but it
     is still needed for other functions. --Seth
+-   17\. Another thing I noticed: conditionalIndependenceIdeal doesn't work
+    at the moment when you have a gaussianRing declared with a mixed graph
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
