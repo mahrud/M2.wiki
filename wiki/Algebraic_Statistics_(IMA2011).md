@@ -262,9 +262,12 @@ gaussianRing";*' to the following methods:
     Digraph~~ This works now, but still need to add one last error check in
     the case that the gaussianRing was declared as gaussianRing n. Need to
     check vertex labels of the graph match this. --Seth
--   15\. bug from Luis/Mike Benfield: G = digraph { {1, {2}} };
+-   15\. ~~bug from Luis/Mike Benfield: G = digraph { {1, {2}} };
     R=gaussianRing G; conditionalIndependenceIdeal(R,G) --returns integer
-    instead of the zero ideal.
+    instead of the zero ideal.~~ Luis has fixed this bug on 10/25/11. It
+    still needs to be checked against a graph that generates a non-empty
+    list of independent statements none of them generating nonzero minors. I
+    think my fix will handle this case, but it needs to be tested. --Luis
 -   16\. While working on trekIdeal, discovered that many functions related
     to mixed graphs require input of ring and graph, when should require
     only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
