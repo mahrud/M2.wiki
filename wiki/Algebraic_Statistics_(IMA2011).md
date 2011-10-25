@@ -262,6 +262,11 @@ gaussianRing";*' to the following methods:
 -   15\. bug from Luis/Mike Benfield: G = digraph { {1, {2}} };
     R=gaussianRing G; conditionalIndependenceIdeal(R,G) --returns integer
     instead of the zero ideal.
+-   16\. While working on trekIdeal, discovered that many functions related
+    to mixed graphs require input of ring and graph, when should require
+    only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
+    bidirectedEdgesMatrix). I have fixed this for covarianceMatrix, but it
+    is still needed for other functions. --Seth
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
