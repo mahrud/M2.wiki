@@ -273,8 +273,14 @@ gaussianRing";*' to the following methods:
     only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
     bidirectedEdgesMatrix). I have fixed this for covarianceMatrix, but it
     is still needed for other functions. --Seth
--   17\. Another thing I noticed: conditionalIndependenceIdeal doesn't work
-    at the moment when you have a gaussianRing declared with a mixed graph
+-   17\. ~~Another thing I noticed: conditionalIndependenceIdeal doesn't work
+    at the moment when you have a gaussianRing declared with a mixed graph~~
+    Luis fixed this.
+-   18\. Currently conditionalIndependenceIdeal(R,G) where G is a graph or
+    digraph doesn't work properly. We should think about deleting those
+    functionalities, since you could just do conditionalIndependenceIdeal(R,
+    globalMarkov(G)) instead. Might need to add some checks to
+    conditionalIndependenceIdeal to check things? --Seth
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
