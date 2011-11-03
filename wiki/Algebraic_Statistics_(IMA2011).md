@@ -282,7 +282,7 @@ gaussianRing";*' to the following methods:
     globalMarkov(G)) instead. --agree with this; documentation should be
     updated to reflect this and just tell people what to do. -- Might need
     to add some checks to conditionalIndependenceIdeal to check things?
-    --Seth
+    --Seth (see point number 11 !!! --Sonja)
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
