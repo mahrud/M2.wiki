@@ -199,7 +199,7 @@ gaussianRing";*' to the following methods:
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
 
-### Active to-do list (created 8 Sep 2011. updated 3Nov2011.):
+### Active to-do list (created 8 Sep 2011. updated 6Nov2011.):
 
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
@@ -235,10 +235,10 @@ gaussianRing";*' to the following methods:
     G; it could also be a bigger graph's ring.) Methods needing this
     change:*~~
     -   ~~conditionalIndependenceIdeal(Ring,Graph)~~
--   9\. Make sure that we do not force the user to input ~~the graph or~~
-    digraph if it's already been stored in gaussian ring. -----DONE for all
-    relevant instances of (Ring, Graph). For input of the form (Ring,
-    Digraph), see the following:
+-   9\. ~~DONE!~~ Make sure that we do not force the user to input ~~the
+    graph or~~ digraph if it's already been stored in gaussian ring.
+    -----DONE for all relevant instances of (Ring, Graph). For input of the
+    form (Ring, Digraph), see the following:
 -   9(a). ~~fix gaussianMatrices - the old method is crap and should be
     deleted; use the code from conditionalIndependenceIdeal to do this
     in a smarter way.~~
@@ -255,8 +255,8 @@ gaussianRing";*' to the following methods:
     -   conditionalIndependenceIdeal(Ring,List) -- what if the vars in
         ring do not match the vars in Stmts??
     -   trekIdeal
--   12\. one day in the coming weeks, we will talk about mixed graphs.
--   13\. gaussianRing of mixedGraph needs to be smarter (hashtables!);
+-   12\. obsolete!
+-   13\. ~~gaussianRing of mixedGraph needs to be smarter (hashtables!)~~;
     ~~insert R.mixedgraph as placeholder~~
 -   14\. ~~trekIdeal works for mixedGraph; needs to work for Graph and
     Digraph~~ This works now, but still need to add one last error check in
