@@ -4,7 +4,7 @@ permalink: wiki/Intersection_Theory/
 layout: wiki
 ---
 
-Package characteristicClasses
+Package CharacteristicClasses
 =============================
 
 We decided to put different ways of computing characteristic classes

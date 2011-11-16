@@ -1,4 +1,4 @@
-= Package characteristicClasses =
+= Package CharacteristicClasses =
 
 We decided to put different ways of computing characteristic classes into one package. Things the package should be able to do:
 # compute Chern classes of coherent sheaves on projective space, compute something for coherent sheaves on subschemes of projective space
