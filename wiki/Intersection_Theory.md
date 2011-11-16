@@ -4,6 +4,56 @@ permalink: wiki/Intersection_Theory/
 layout: wiki
 ---
 
+Package characteristicClasses
+=============================
+
+We decided to put different ways of computing characteristic classes
+into one package. Things the package should be able to do:
+
+1.  compute Chern classes of coherent sheaves on projective space,
+    compute something for coherent sheaves on subschemes of projective
+    space
+2.  compute Chern classes and Segre classes of subschemes of projective
+    space, i.e. Chern classes of the tangent bundle of a smooth
+    subscheme, and Segre classes of the normal cone of a general
+    subscheme of projective space.
+    1.  symbolically
+    2.  numerically using Bertini
+
+### To Do List
+
+-   start with a new empty file CharacteristicClasses.m2
+
+1.  Chern classes of coherent sheaves
+    -   decide which methods and functions the final package should
+        contain, find a good name, rewrite each of them
+        -   a function that computes the total Chern class from a Betti
+            table, used by all other functions
+        -   Chern classes of coherent sheaves on P^n
+        -   ...
+    -   document
+2.  Chern and Segre classes of varieties
+    -   find names for all functions that do not collide with the names
+        of functions for coherent sheaves
+
+    1.  symbolically
+        -   proofread everything
+            -   code
+            -   documentation
+        -   understand if more tests are needed. If yes, write more
+            tests.
+    2.  numerically
+        -   needed: a version of Bertini that contains the right version
+            of the regenerative cascade
+        -   understand how interfaces to Bertini and other programs
+            (e.g. 4ti2) are written
+        -   apply that in doing the following
+            -   general handling of Bertini and Bertini files
+            -   writing Bertini input file
+            -   reading Bertini output
+        -   document
+        -   test
+
 Discussion
 ==========
 
