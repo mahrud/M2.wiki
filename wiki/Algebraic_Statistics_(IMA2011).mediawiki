@@ -119,10 +119,10 @@ to the following methods:
 *11. When Stmts are used, check if variable names match those in the ring and print error message "variables names in statements do not match list of random variable names".   WE MAY NEED TO make a change in the following methods (check each!):
 ** gaussianMatrices
 ** <del> conditionalIndependenceIdeal(Ring,List) -- what if the vars in ring do not match the vars in Stmts??</del>
-** trekIdeal
+** <del>trekIdeal</del>
 *12. obsolete!
 *13. <del>gaussianRing of mixedGraph needs to be smarter (hashtables!)</del>; <del> insert R.mixedgraph as placeholder </del>
-*14. <del> trekIdeal works for mixedGraph; needs to work for Graph and Digraph </del>  This works now, but still need to add one last error check in the case that the gaussianRing was declared as gaussianRing n.  Need to check vertex labels of the graph match this.  --Seth
+*14. <del> trekIdeal works for mixedGraph; needs to work for Graph and Digraph </del>  <del> This works now, but still need to add one last error check in the case that the gaussianRing was declared as gaussianRing n.  Need to check vertex labels of the graph match this.  --Seth</del>
 *15. <del> bug from Luis/Mike Benfield: G = digraph { {1, {2}} }; R=gaussianRing G;  conditionalIndependenceIdeal(R,G) --returns integer instead of the zero ideal. </del> Luis has fixed this bug on 10/25/11. It still needs to be checked against a graph that generates a non-empty list of independent statements none of them generating nonzero minors. I think my fix will handle this case, but it needs to be tested. --Luis
 *16. While working on trekIdeal, discovered that many functions related to mixed graphs require input of ring and graph, when should require only input of ring (e.g. covarianceMatrix, directedEdgesMatrix, bidirectedEdgesMatrix).  I have fixed this for covarianceMatrix, but it is still needed for other functions. --Seth 
 *17. <del> Another thing I noticed:  conditionalIndependenceIdeal doesn't work at the moment when you have a gaussianRing declared with a mixed graph </del>  Luis fixed this.

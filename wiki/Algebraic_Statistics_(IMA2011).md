@@ -254,14 +254,14 @@ gaussianRing";*' to the following methods:
     -   gaussianMatrices
     -   ~~conditionalIndependenceIdeal(Ring,List) -- what if the vars in
         ring do not match the vars in Stmts??~~
-    -   trekIdeal
+    -   ~~trekIdeal~~
 -   12\. obsolete!
 -   13\. ~~gaussianRing of mixedGraph needs to be smarter (hashtables!)~~;
     ~~insert R.mixedgraph as placeholder~~
 -   14\. ~~trekIdeal works for mixedGraph; needs to work for Graph and
-    Digraph~~ This works now, but still need to add one last error check in
-    the case that the gaussianRing was declared as gaussianRing n. Need to
-    check vertex labels of the graph match this. --Seth
+    Digraph~~ ~~This works now, but still need to add one last error check
+    in the case that the gaussianRing was declared as gaussianRing n. Need
+    to check vertex labels of the graph match this. --Seth~~
 -   15\. ~~bug from Luis/Mike Benfield: G = digraph { {1, {2}} };
     R=gaussianRing G; conditionalIndependenceIdeal(R,G) --returns integer
     instead of the zero ideal.~~ Luis has fixed this bug on 10/25/11. It
