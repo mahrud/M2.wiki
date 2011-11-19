@@ -99,7 +99,7 @@ to the following methods:
 **TO DO: nothing has been done for '''mixedGraphs''' in terms of streamlining, fixing silly input, etc etc.
 
 
-=== Active to-do list (created 8 Sep 2011. updated 6Nov2011.): ===
+=== Active to-do list (created 8 Sep 2011. updated 19Nov2011.): ===
 *1. <del> Delete gaussianIdeal method and its documentation node. Make sure the method is not called from any other method in the package. (If it is, note that it is replaced by conditionalIndependenceIdeal, so change the package as necessary.)  </del>  (also deleted gaussianMinors) -15sep2011
 *2.  <del> Finish documenting conditionalIndependenceIdeal (see line number 2162 in the package!). In particular, show how to use the method with (Ring, List, List) to explain why and how you'd wanna input VarNames: it is only there for the discrete case. The point is that there are no variable names in markovRing. (this is a "to-do" item in the documentation now.)</del>
 *3. <del> Sonja has changed line 601 to say R.digraph =G (it used to say R.graph = G). Check to see if this broke other parts of the package.</del>
@@ -118,7 +118,7 @@ to the following methods:
 *10. <del>I wonder if we still need conditionalIndependenceIdeal(Ring,Graph) and (Ring, Digraph), since there are so many "if-else's" in the method itself  - overload? CHECK THIS. </del>
 *11. When Stmts are used, check if variable names match those in the ring and print error message "variables names in statements do not match list of random variable names".   WE MAY NEED TO make a change in the following methods (check each!):
 ** gaussianMatrices
-** conditionalIndependenceIdeal(Ring,List) -- what if the vars in ring do not match the vars in Stmts??
+** <del> conditionalIndependenceIdeal(Ring,List) -- what if the vars in ring do not match the vars in Stmts??</del>
 ** trekIdeal
 *12. obsolete!
 *13. <del>gaussianRing of mixedGraph needs to be smarter (hashtables!)</del>; <del> insert R.mixedgraph as placeholder </del>
@@ -126,7 +126,6 @@ to the following methods:
 *15. <del> bug from Luis/Mike Benfield: G = digraph { {1, {2}} }; R=gaussianRing G;  conditionalIndependenceIdeal(R,G) --returns integer instead of the zero ideal. </del> Luis has fixed this bug on 10/25/11. It still needs to be checked against a graph that generates a non-empty list of independent statements none of them generating nonzero minors. I think my fix will handle this case, but it needs to be tested. --Luis
 *16. While working on trekIdeal, discovered that many functions related to mixed graphs require input of ring and graph, when should require only input of ring (e.g. covarianceMatrix, directedEdgesMatrix, bidirectedEdgesMatrix).  I have fixed this for covarianceMatrix, but it is still needed for other functions. --Seth 
 *17. <del> Another thing I noticed:  conditionalIndependenceIdeal doesn't work at the moment when you have a gaussianRing declared with a mixed graph </del>  Luis fixed this.
-*18. <del>Currently conditionalIndependenceIdeal(R,G) where G is a graph or digraph doesn't work properly.  We should think about deleting those functionalities, since you could just do conditionalIndependenceIdeal(R, globalMarkov(G)) instead. --agree with this; documentation should be updated to reflect this and just tell people what to do. -- </del> 
-Might need to add some checks to conditionalIndependenceIdeal to check things? --Seth (see point number 11 !!!  --Sonja)
+*18. <del>Currently conditionalIndependenceIdeal(R,G) where G is a graph or digraph doesn't work properly.  We should think about deleting those functionalities, since you could just do conditionalIndependenceIdeal(R, globalMarkov(G)) instead. --agree with this; documentation should be updated to reflect this and just tell people what to do. -- </del>  <del>Might need to add some checks to conditionalIndependenceIdeal to check things? --Seth (see point number 11 !!!  --Sonja)</del>
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

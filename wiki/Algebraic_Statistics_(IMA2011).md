@@ -199,7 +199,7 @@ gaussianRing";*' to the following methods:
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
 
-### Active to-do list (created 8 Sep 2011. updated 6Nov2011.):
+### Active to-do list (created 8 Sep 2011. updated 19Nov2011.):
 
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
@@ -252,8 +252,8 @@ gaussianRing";*' to the following methods:
     of random variable names". WE MAY NEED TO make a change in the following
     methods (check each!):
     -   gaussianMatrices
-    -   conditionalIndependenceIdeal(Ring,List) -- what if the vars in
-        ring do not match the vars in Stmts??
+    -   ~~conditionalIndependenceIdeal(Ring,List) -- what if the vars in
+        ring do not match the vars in Stmts??~~
     -   trekIdeal
 -   12\. obsolete!
 -   13\. ~~gaussianRing of mixedGraph needs to be smarter (hashtables!)~~;
@@ -280,10 +280,9 @@ gaussianRing";*' to the following methods:
     digraph doesn't work properly. We should think about deleting those
     functionalities, since you could just do conditionalIndependenceIdeal(R,
     globalMarkov(G)) instead. --agree with this; documentation should be
-    updated to reflect this and just tell people what to do. --~~
-
-Might need to add some checks to conditionalIndependenceIdeal to check
-things? --Seth (see point number 11 !!! --Sonja)
+    updated to reflect this and just tell people what to do. --~~ ~~Might
+    need to add some checks to conditionalIndependenceIdeal to check things?
+    --Seth (see point number 11 !!! --Sonja)~~
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
