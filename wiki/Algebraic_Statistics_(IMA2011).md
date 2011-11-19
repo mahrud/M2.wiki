@@ -283,6 +283,9 @@ gaussianRing";*' to the following methods:
     updated to reflect this and just tell people what to do. --~~ ~~Might
     need to add some checks to conditionalIndependenceIdeal to check things?
     --Seth (see point number 11 !!! --Sonja)~~
+-   19\. About 7 tests fail; some of them due to crazy ordering of output
+    from localMarkov etc. Need to find a clever way to run tests (check
+    containment of statements quickly up to reordering)...
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
