@@ -244,9 +244,9 @@ gaussianRing";*' to the following methods:
     in a smarter way.~~
 -   9(b). ~~trekIdeal~~ Note: we also moved the Digraph part of this to
     gaussianVanishingIdeal.
--   10\. I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
+-   10\. ~~I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
     and (Ring, Digraph), since there are so many "if-else's" in the method
-    itself - overload? CHECK THIS.
+    itself - overload? CHECK THIS.~~
 -   11\. When Stmts are used, check if variable names match those in the ring
     and print error message "variables names in statements do not match list
     of random variable names". WE MAY NEED TO make a change in the following
@@ -276,13 +276,14 @@ gaussianRing";*' to the following methods:
 -   17\. ~~Another thing I noticed: conditionalIndependenceIdeal doesn't work
     at the moment when you have a gaussianRing declared with a mixed graph~~
     Luis fixed this.
--   18\. Currently conditionalIndependenceIdeal(R,G) where G is a graph or
+-   18\. ~~Currently conditionalIndependenceIdeal(R,G) where G is a graph or
     digraph doesn't work properly. We should think about deleting those
     functionalities, since you could just do conditionalIndependenceIdeal(R,
     globalMarkov(G)) instead. --agree with this; documentation should be
-    updated to reflect this and just tell people what to do. -- Might need
-    to add some checks to conditionalIndependenceIdeal to check things?
-    --Seth (see point number 11 !!! --Sonja)
+    updated to reflect this and just tell people what to do. --~~
+
+Might need to add some checks to conditionalIndependenceIdeal to check
+things? --Seth (see point number 11 !!! --Sonja)
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
