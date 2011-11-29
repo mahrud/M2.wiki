@@ -268,10 +268,10 @@ gaussianRing";*' to the following methods:
     still needs to be checked against a graph that generates a non-empty
     list of independent statements none of them generating nonzero minors. I
     think my fix will handle this case, but it needs to be tested. --Luis
--   16\. While working on trekIdeal, discovered that many functions related
+-   16\. ~~While working on trekIdeal, discovered that many functions related
     to mixed graphs require input of ring and graph, when should require
     only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
-    bidirectedEdgesMatrix). I have fixed this for covarianceMatrix, but it
+    bidirectedEdgesMatrix).~~ I have fixed this for covarianceMatrix, but it
     is still needed for other functions. --Seth. -- Changed the three
     methods so they don't require MixedGraph. Fixed the rest of the code to
     reflect changes. --Sonja --Updated documentation to reflect changes.
@@ -286,11 +286,16 @@ gaussianRing";*' to the following methods:
     updated to reflect this and just tell people what to do. --~~ ~~Might
     need to add some checks to conditionalIndependenceIdeal to check things?
     --Seth (see point number 11 !!! --Sonja)~~
+
+<!-- -->
+
 -   19\. ~~About 7~~ FOUR TESTS FAIL DUE TO ORDERING; some because of
     unordered output of localMarkov for example. Need to find a clever way
     to run tests (check containment of statements quickly up to reordering).
-    -- we will fix this by testing each statement: i.e. check if minors
-    vanish.
+    -- we will fix this by making semi-test; i.e. instead of testing whether
+    the entire list of statements is correct up to reordering (!), we will
+    just check whether each statement makes sense (whether appropriate
+    minors vanish).
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
