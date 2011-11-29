@@ -303,5 +303,10 @@ gaussianRing";*' to the following methods:
     R: R.graph, R.digraph, R.mixedgraph. Other then for programming, being
     able to access these might be useful? (Sonja)
 
+<!-- -->
+
+-   21\. Decide if we want to document or to hide (make local) the field
+    numberOfEliminationVariables !
+
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
