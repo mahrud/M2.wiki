@@ -199,7 +199,7 @@ gaussianRing";*' to the following methods:
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
 
-### Active to-do list (created 8 Sep 2011. updated 19Nov2011.):
+### Active to-do list (created 8 Sep 2011. updated 29Nov2011.):
 
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
@@ -296,6 +296,12 @@ gaussianRing";*' to the following methods:
     the entire list of statements is correct up to reordering (!), we will
     just check whether each statement makes sense (whether appropriate
     minors vanish).
+
+<!-- -->
+
+-   20\. Perhaps we should "unhide" the following fields for a gaussianRing
+    R: R.graph, R.digraph, R.mixedgraph. Other then for programming, being
+    able to access these might be useful? (Sonja)
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)

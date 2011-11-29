@@ -99,7 +99,7 @@ to the following methods:
 **TO DO: nothing has been done for '''mixedGraphs''' in terms of streamlining, fixing silly input, etc etc.
 
 
-=== Active to-do list (created 8 Sep 2011. updated 19Nov2011.): ===
+=== Active to-do list (created 8 Sep 2011. updated 29Nov2011.): ===
 *1. <del> Delete gaussianIdeal method and its documentation node. Make sure the method is not called from any other method in the package. (If it is, note that it is replaced by conditionalIndependenceIdeal, so change the package as necessary.)  </del>  (also deleted gaussianMinors) -15sep2011
 *2.  <del> Finish documenting conditionalIndependenceIdeal (see line number 2162 in the package!). In particular, show how to use the method with (Ring, List, List) to explain why and how you'd wanna input VarNames: it is only there for the discrete case. The point is that there are no variable names in markovRing. (this is a "to-do" item in the documentation now.)</del>
 *3. <del> Sonja has changed line 601 to say R.digraph =G (it used to say R.graph = G). Check to see if this broke other parts of the package.</del>
@@ -129,5 +129,8 @@ to the following methods:
 *18. <del>Currently conditionalIndependenceIdeal(R,G) where G is a graph or digraph doesn't work properly.  We should think about deleting those functionalities, since you could just do conditionalIndependenceIdeal(R, globalMarkov(G)) instead. --agree with this; documentation should be updated to reflect this and just tell people what to do. -- </del>  <del>Might need to add some checks to conditionalIndependenceIdeal to check things? --Seth (see point number 11 !!!  --Sonja)</del>
 
 * 19. <del>About 7</del> FOUR TESTS FAIL DUE TO ORDERING; some because of unordered output of localMarkov for example. Need to find a clever way to run tests (check containment of statements quickly up to reordering).  -- we will fix this by making semi-test; i.e. instead of testing whether the entire list of statements is correct up to reordering (!), we will just check whether each statement makes sense (whether appropriate minors vanish). 
+
+* 20. Perhaps we should "unhide" the following fields for a gaussianRing R:  R.graph, R.digraph, R.mixedgraph. Other then for programming, being able to access these might be useful?  (Sonja)
+
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
