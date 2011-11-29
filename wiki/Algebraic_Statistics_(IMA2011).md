@@ -247,11 +247,11 @@ gaussianRing";*' to the following methods:
 -   10\. ~~I wonder if we still need conditionalIndependenceIdeal(Ring,Graph)
     and (Ring, Digraph), since there are so many "if-else's" in the method
     itself - overload? CHECK THIS.~~
--   11\. When Stmts are used, check if variable names match those in the ring
-    and print error message "variables names in statements do not match list
-    of random variable names". WE MAY NEED TO make a change in the following
-    methods (check each!):
-    -   gaussianMatrices
+-   11.DONE!! When Stmts are used, check if variable names match those
+    in the ring and print error message "variables names in statements
+    do not match list of random variable names". WE MAY NEED TO make a
+    change in the following methods (check each!):
+    -   ~~gaussianMatrices~~
     -   ~~conditionalIndependenceIdeal(Ring,List) -- what if the vars in
         ring do not match the vars in Stmts??~~
     -   ~~trekIdeal~~
@@ -268,9 +268,9 @@ gaussianRing";*' to the following methods:
     still needs to be checked against a graph that generates a non-empty
     list of independent statements none of them generating nonzero minors. I
     think my fix will handle this case, but it needs to be tested. --Luis
--   16\. ~~While working on trekIdeal, discovered that many functions related
-    to mixed graphs require input of ring and graph, when should require
-    only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
+-   16\. DONE!! ~~While working on trekIdeal, discovered that many functions
+    related to mixed graphs require input of ring and graph, when should
+    require only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
     bidirectedEdgesMatrix).~~ I have fixed this for covarianceMatrix, but it
     is still needed for other functions. --Seth. -- Changed the three
     methods so they don't require MixedGraph. Fixed the rest of the code to
@@ -279,13 +279,14 @@ gaussianRing";*' to the following methods:
 -   17\. ~~Another thing I noticed: conditionalIndependenceIdeal doesn't work
     at the moment when you have a gaussianRing declared with a mixed graph~~
     Luis fixed this.
--   18\. ~~Currently conditionalIndependenceIdeal(R,G) where G is a graph or
-    digraph doesn't work properly. We should think about deleting those
-    functionalities, since you could just do conditionalIndependenceIdeal(R,
-    globalMarkov(G)) instead. --agree with this; documentation should be
-    updated to reflect this and just tell people what to do. --~~ ~~Might
-    need to add some checks to conditionalIndependenceIdeal to check things?
-    --Seth (see point number 11 !!! --Sonja)~~
+-   18\. DONE! ~~Currently conditionalIndependenceIdeal(R,G) where G is a
+    graph or digraph doesn't work properly. We should think about deleting
+    those functionalities, since you could just do
+    conditionalIndependenceIdeal(R, globalMarkov(G)) instead. --agree with
+    this; documentation should be updated to reflect this and just tell
+    people what to do. --~~ ~~Might need to add some checks to
+    conditionalIndependenceIdeal to check things? --Seth (see point number
+    11 !!! --Sonja)~~
 
 <!-- -->
 
