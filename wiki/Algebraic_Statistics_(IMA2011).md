@@ -272,7 +272,9 @@ gaussianRing";*' to the following methods:
     to mixed graphs require input of ring and graph, when should require
     only input of ring (e.g. covarianceMatrix, directedEdgesMatrix,
     bidirectedEdgesMatrix). I have fixed this for covarianceMatrix, but it
-    is still needed for other functions. --Seth
+    is still needed for other functions. --Seth. -- Changed the three
+    methods so they don't require MixedGraph. Fixed the rest of the code to
+    reflect changes. --Sonja
 -   17\. ~~Another thing I noticed: conditionalIndependenceIdeal doesn't work
     at the moment when you have a gaussianRing declared with a mixed graph~~
     Luis fixed this.
