@@ -66,7 +66,7 @@ workshop; check it out for maps and other relevant information.
     Forest University
 -   [David
     Murrugarra](http://www.math.vt.edu/people/davidmur/About_Me.html)
--   [Sonja Petrović](http://www.math.uic.edu/~petrovic) (Organizer),
+-   [Sonja Petrović](http://www.personal.psu.edu/sxp61) (Organizer),
     Penn State - Statistics
 -   [Claudiu Raicu](http://www.math.berkeley.edu/~claudiu)
 -   [Gregory G. Smith](http://www.mast.queensu.ca/~ggsmith/), Queen's
