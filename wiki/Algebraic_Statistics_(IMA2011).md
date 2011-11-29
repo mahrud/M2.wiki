@@ -286,6 +286,8 @@ gaussianRing";*' to the following methods:
 -   19\. ~~About 7~~ FOUR TESTS FAIL DUE TO ORDERING; some because of
     unordered output of localMarkov for example. Need to find a clever way
     to run tests (check containment of statements quickly up to reordering).
+    -- we will fix this by testing each statement: i.e. check if minors
+    vanish.
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
