@@ -274,7 +274,8 @@ gaussianRing";*' to the following methods:
     bidirectedEdgesMatrix). I have fixed this for covarianceMatrix, but it
     is still needed for other functions. --Seth. -- Changed the three
     methods so they don't require MixedGraph. Fixed the rest of the code to
-    reflect changes. --Sonja
+    reflect changes. --Sonja --Updated documentation to reflect changes.
+    --Luis
 -   17\. ~~Another thing I noticed: conditionalIndependenceIdeal doesn't work
     at the moment when you have a gaussianRing declared with a mixed graph~~
     Luis fixed this.
