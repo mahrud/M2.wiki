@@ -130,8 +130,10 @@ to the following methods:
 
 * 19. <del>About 7</del> FOUR TESTS FAIL DUE TO ORDERING; some because of unordered output of localMarkov for example. Need to find a clever way to run tests (check containment of statements quickly up to reordering).  -- we will fix this by making semi-test; i.e. instead of testing whether the entire list of statements is correct up to reordering (!), we will just check whether each statement makes sense (whether appropriate minors vanish). 
 
-* 20. Perhaps we should "unhide" the following fields for a gaussianRing R:  R.graph, R.digraph, R.mixedgraph. Other then for programming, being able to access these might be useful?  (Sonja)
+* 20. <del>Perhaps we should "unhide" the following fields for a gaussianRing R:  R.graph, R.digraph, R.mixedgraph. Other then for programming, being able to access these might be useful?  (Sonja)</del>
 
-* 21. Decide if we want to document or to hide (make local) the field numberOfEliminationVariables !
+* 21. <del>Decide if we want to document or to hide (make local) the field numberOfEliminationVariables !</del>
+
+*22. Seth's example :)
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]

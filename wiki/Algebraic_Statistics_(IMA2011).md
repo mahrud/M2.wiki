@@ -300,14 +300,18 @@ gaussianRing";*' to the following methods:
 
 <!-- -->
 
--   20\. Perhaps we should "unhide" the following fields for a gaussianRing
+-   20\. ~~Perhaps we should "unhide" the following fields for a gaussianRing
     R: R.graph, R.digraph, R.mixedgraph. Other then for programming, being
-    able to access these might be useful? (Sonja)
+    able to access these might be useful? (Sonja)~~
 
 <!-- -->
 
--   21\. Decide if we want to document or to hide (make local) the field
-    numberOfEliminationVariables !
+-   21\. ~~Decide if we want to document or to hide (make local) the field
+    numberOfEliminationVariables !~~
+
+<!-- -->
+
+-   22\. Seth's example :)
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
