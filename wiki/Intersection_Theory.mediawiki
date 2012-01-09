@@ -18,10 +18,10 @@ We decided to put different ways of computing characteristic classes into one pa
 # Chern and Segre classes of varieties
 #* find names for all functions that do not collide with the names of functions for coherent sheaves
 ## symbolically
-##* proofread everything
-##** code
-##** documentation
-##* understand if more tests are needed. If yes, write more tests.
+##* <s> proofread everything</s>
+##** <s>code</s>
+##** <s>documentation</s>
+##* <s>understand if more tests are needed. If yes, write more tests.</s>
 ## numerically
 ##* needed: a version of Bertini that contains the right version of the regenerative cascade
 ##* understand how interfaces to Bertini and other programs (e.g. 4ti2) are written
@@ -30,8 +30,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ##** writing Bertini input file
 ##** reading Bertini output
 ##* document
-##* test 
- 
+##* test
 
 = Discussion =
 

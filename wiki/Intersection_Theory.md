@@ -37,11 +37,11 @@ into one package. Things the package should be able to do:
         of functions for coherent sheaves
 
     1.  symbolically
-        -   proofread everything
-            -   code
-            -   documentation
-        -   understand if more tests are needed. If yes, write more
-            tests.
+        -   <s> proofread everything</s>
+            -   <s>code</s>
+            -   <s>documentation</s>
+        -   <s>understand if more tests are needed. If yes, write more
+            tests.</s>
     2.  numerically
         -   needed: a version of Bertini that contains the right version
             of the regenerative cascade
