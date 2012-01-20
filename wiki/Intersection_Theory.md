@@ -43,8 +43,8 @@ into one package. Things the package should be able to do:
         -   <s>understand if more tests are needed. If yes, write more
             tests.</s>
     2.  numerically
-        -   needed: a version of Bertini that contains the right version
-            of the regenerative cascade
+        -   <s> needed: a version of Bertini that contains the right
+            version of the regenerative cascade </s>
         -   understand how interfaces to Bertini and other programs
             (e.g. 4ti2) are written
         -   apply that in doing the following

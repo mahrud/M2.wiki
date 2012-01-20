@@ -23,7 +23,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ##** <s>documentation</s>
 ##* <s>understand if more tests are needed. If yes, write more tests.</s>
 ## numerically
-##* needed: a version of Bertini that contains the right version of the regenerative cascade
+##* <s> needed: a version of Bertini that contains the right version of the regenerative cascade </s>
 ##* understand how interfaces to Bertini and other programs (e.g. 4ti2) are written
 ##* apply that in doing the following
 ##** general handling of Bertini and Bertini files
