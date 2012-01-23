@@ -25,6 +25,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ## numerically
 ##* <s> needed: a version of Bertini that contains the right version of the regenerative cascade </s>
 ##* understand how interfaces to Bertini and other programs (e.g. 4ti2) are written
+##** [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/FourTiTwo/html/index.html 4ti2] [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/gfanInterface/html/index.html gfan][http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/MapleInterface/html/index.html Maple][http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Nauty/html/index.html Nauty][http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/PHCpack/html/index.html PHCpack][http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Polymake/html/index.html Polymake][http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/ConvexInterface/html/index.html Convex]
 ##* apply that in doing the following
 ##** general handling of Bertini and Bertini files
 ##** writing Bertini input file
