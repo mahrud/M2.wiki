@@ -45,8 +45,8 @@ into one package. Things the package should be able to do:
     2.  numerically
         -   <s> needed: a version of Bertini that contains the right
             version of the regenerative cascade </s>
-        -   understand how interfaces to Bertini and other programs
-            (e.g. 4ti2) are written
+        -   understand how interfaces to Bertini and other programs are
+            written
             -   [4ti2](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/FourTiTwo/html/index.html)
                 [gfan](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/gfanInterface/html/index.html)[Maple](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/MapleInterface/html/index.html)[Nauty](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Nauty/html/index.html)[PHCpack](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/PHCpack/html/index.html)[Polymake](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Polymake/html/index.html)[Convex](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/ConvexInterface/html/index.html)
         -   apply that in doing the following
