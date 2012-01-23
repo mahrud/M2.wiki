@@ -49,7 +49,7 @@ into one package. Things the package should be able to do:
             are written</s>
             -   <s>[4ti2](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/FourTiTwo/html/index.html)
                 [gfan](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/gfanInterface/html/index.html)[Maple](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/MapleInterface/html/index.html)[Nauty](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Nauty/html/index.html)[PHCpack](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/PHCpack/html/index.html)[Polymake](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Polymake/html/index.html)[Convex](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/ConvexInterface/html/index.html)</s>
-        -   apply that in doing the following
+        -   <s>apply that in doing the following</s>
             -   <s>general handling of Bertini and Bertini files</s>
             -   <s>writing Bertini input file </s>
             -   <s>reading Bertini output</s>
