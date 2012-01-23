@@ -36,7 +36,7 @@ into one package. Things the package should be able to do:
     -   find names for all functions that do not collide with the names
         of functions for coherent sheaves
 
-    1.  symbolically
+    1.  <s>symbolically</s>
         -   <s> proofread everything</s>
             -   <s>code</s>
             -   <s>documentation</s>

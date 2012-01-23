@@ -17,7 +17,7 @@ We decided to put different ways of computing characteristic classes into one pa
 #* document
 # Chern and Segre classes of varieties
 #* find names for all functions that do not collide with the names of functions for coherent sheaves
-## symbolically
+## <s>symbolically</s>
 ##* <s> proofread everything</s>
 ##** <s>code</s>
 ##** <s>documentation</s>
