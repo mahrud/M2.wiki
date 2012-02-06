@@ -53,9 +53,12 @@ into one package. Things the package should be able to do:
             -   <s>general handling of Bertini and Bertini files</s>
             -   <s>writing Bertini input file </s>
             -   <s>reading Bertini output</s>
-        -   proofread
-        -   document
-        -   test
+        -   <s>proofread code</s>
+        -   <s>document</s>
+        -   proofread documentation
+        -   write tests for the Bertini option
+        -   test whether the handling of Bertini works on other
+            platforms
 
 Discussion
 ==========
