@@ -55,8 +55,9 @@ into one package. Things the package should be able to do:
             -   <s>reading Bertini output</s>
         -   <s>proofread code</s>
         -   <s>document</s>
-        -   proofread documentation
-        -   write tests for the Bertini option
+        -   <s>proofread documentation</s>
+        -   <s>write tests for the Bertini option</s>
+        -   test examples from the article
         -   test whether the handling of Bertini works on other
             platforms
 
