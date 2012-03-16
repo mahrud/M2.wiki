@@ -57,7 +57,11 @@ into one package. Things the package should be able to do:
         -   <s>document</s>
         -   <s>proofread documentation</s>
         -   <s>write tests for the Bertini option</s>
-        -   test examples from the article
+        -   <s>test examples from the article</s>
+        -   fix bug in Bertini version
+        -   use examples from article to write tests
+        -   documentation of chernClass: write that it computes the
+            Chern-Fulton class for singular schemes
         -   test whether the handling of Bertini works on other
             platforms
 
