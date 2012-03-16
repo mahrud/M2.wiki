@@ -64,6 +64,7 @@ into one package. Things the package should be able to do:
             Chern-Fulton class for singular schemes
         -   test whether the handling of Bertini works on other
             platforms
+        -   (write installation instructions)
 
 Discussion
 ==========

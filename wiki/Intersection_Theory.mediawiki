@@ -39,6 +39,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ##* use examples from article to write tests
 ##* documentation of chernClass: write that it computes the Chern-Fulton class for singular schemes
 ##* test whether the handling of Bertini works on other platforms
+##* (write installation instructions)
 
 = Discussion =
 
