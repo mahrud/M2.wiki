@@ -60,8 +60,8 @@ into one package. Things the package should be able to do:
         -   <s>test examples from the article</s>
         -   <s>fix bug in Bertini version</s>
         -   <s>use examples from article to write tests</s>
-        -   documentation of chernClass: write that it computes the
-            Chern-Fulton class for singular schemes
+        -   <s>documentation of chernClass: write that it computes the
+            Chern-Fulton class for singular schemes</s>
         -   test whether the handling of Bertini works on other
             platforms
         -   (write installation instructions)
