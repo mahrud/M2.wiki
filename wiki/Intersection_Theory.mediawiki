@@ -40,7 +40,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ##* <s>documentation of chernClass: write that it computes the Chern-Fulton class for singular schemes</s>
 ##* <s>test whether the handling of Bertini works on other platforms</s>
 ##* <s>(write installation instructions)</s>
-##* give error message if one tries to use Bertini on finite fields
+##* <s> give error message if one tries to use Bertini on finite fields </s>
 ##* write warning page, this is a probabilistic algorithm
 ##* ResidualStrategy should be a string
 ##* change option path to BertiniPath or similar

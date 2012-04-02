@@ -65,8 +65,8 @@ into one package. Things the package should be able to do:
         -   <s>test whether the handling of Bertini works on other
             platforms</s>
         -   <s>(write installation instructions)</s>
-        -   give error message if one tries to use Bertini on finite
-            fields
+        -   <s> give error message if one tries to use Bertini on finite
+            fields </s>
         -   write warning page, this is a probabilistic algorithm
         -   ResidualStrategy should be a string
         -   change option path to BertiniPath or similar
