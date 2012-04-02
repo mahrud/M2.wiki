@@ -68,7 +68,7 @@ into one package. Things the package should be able to do:
         -   <s> give error message if one tries to use Bertini on finite
             fields </s>
         -   write warning page, this is a probabilistic algorithm
-        -   ResidualStrategy should be a string
+        -   <s>ResidualStrategy should be a string</s>
         -   <s> change option path to BertiniPath or similar </s>
         -   and a final round of proofeading (e.g. references) and it
             should be done.
