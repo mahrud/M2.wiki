@@ -69,7 +69,7 @@ into one package. Things the package should be able to do:
             fields </s>
         -   write warning page, this is a probabilistic algorithm
         -   ResidualStrategy should be a string
-        -   change option path to BertiniPath or similar
+        -   <s> change option path to BertiniPath or similar </s>
         -   and a final round of proofeading (e.g. references) and it
             should be done.
 

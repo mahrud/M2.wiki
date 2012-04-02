@@ -43,7 +43,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ##* <s> give error message if one tries to use Bertini on finite fields </s>
 ##* write warning page, this is a probabilistic algorithm
 ##* ResidualStrategy should be a string
-##* change option path to BertiniPath or similar
+##* <s> change option path to BertiniPath or similar </s>
 ##* and a final round of proofeading (e.g. references) and it should be done.
 
 = Discussion =
