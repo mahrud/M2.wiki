@@ -62,9 +62,14 @@ into one package. Things the package should be able to do:
         -   <s>use examples from article to write tests</s>
         -   <s>documentation of chernClass: write that it computes the
             Chern-Fulton class for singular schemes</s>
-        -   test whether the handling of Bertini works on other
-            platforms
+        -   <s>test whether the handling of Bertini works on other
+            platforms</s>
         -   <s>(write installation instructions)</s>
+        -   give error message if one tries to use Bertini on finite
+            fields
+        -   write warning page, this is a probabilistic algorithm
+        -   ResidualStrategy should be a string
+        -   change option path to BertiniPath or similar
         -   and a final round of proofeading (e.g. references) and it
             should be done.
 
