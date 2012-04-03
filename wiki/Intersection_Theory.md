@@ -32,7 +32,7 @@ into one package. Things the package should be able to do:
         -   Chern classes of coherent sheaves on P^n
         -   ...
     -   document
-2.  Chern and Segre classes of varieties
+2.  <s>Chern and Segre classes of varieties</s>
     -   find names for all functions that do not collide with the names
         of functions for coherent sheaves
 
@@ -42,7 +42,7 @@ into one package. Things the package should be able to do:
             -   <s>documentation</s>
         -   <s>understand if more tests are needed. If yes, write more
             tests.</s>
-    2.  numerically
+    2.  <s>numerically</s>
         -   <s> needed: a version of Bertini that contains the right
             version of the regenerative cascade </s>
         -   <s>understand how interfaces to Bertini and other programs
