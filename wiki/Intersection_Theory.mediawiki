@@ -44,7 +44,7 @@ We decided to put different ways of computing characteristic classes into one pa
 ##* <s>write warning page, this is a probabilistic algorithm</s>
 ##* <s>ResidualStrategy should be a string</s>
 ##* <s> change option path to BertiniPath or similar </s>
-##* and a final round of proofeading (e.g. references) and it should be done.
+##* <s>and a final round of proofeading (e.g. references) and it should be done.</s>
 
 = Discussion =
 
