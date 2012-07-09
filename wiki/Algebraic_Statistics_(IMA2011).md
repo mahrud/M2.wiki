@@ -199,7 +199,7 @@ gaussianRing";*' to the following methods:
     -   TO DO: nothing has been done for **mixedGraphs** in terms of
         streamlining, fixing silly input, etc etc.
 
-### Active to-do list (created 8 Sep 2011. updated 29Nov2011.):
+### Active to-do list (created 8 Sep 2011. updated 29Nov2011. Update July 2012 !! ):
 
 -   1\. ~~Delete gaussianIdeal method and its documentation node. Make sure
     the method is not called from any other method in the package. (If it
@@ -312,6 +312,10 @@ gaussianRing";*' to the following methods:
 <!-- -->
 
 -   22\. Seth's example :)
+
+<!-- -->
+
+-   23\. -- This package will be finalized in August 2012. Stay tuned! --
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
