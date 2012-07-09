@@ -17,6 +17,11 @@ Projects
 
 ### In progress
 
+-   Algebraic Statistics group from IMA 2011 is finishing the
+    GraphicalModels.m2 package in August 2012. Stay tuned.
+
+<!-- -->
+
 -   [Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink") at AIM 2009
 
 <!-- -->

@@ -4,11 +4,14 @@ This page is intended to coordinate efforts for Algebraic Statistics and Macaula
 === Finished ===
 * [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.2/share/doc/Macaulay2/Markov/html/ Markov -- Markov ideals, arising from Bayesian networks in statistics]
 === In progress ===
+* Algebraic Statistics group from IMA 2011 is finishing the GraphicalModels.m2 package in August 2012. Stay tuned.
+
 * [[Algebraic Statistics]] at AIM 2009
 
 * [[Graphs and Graphical Models]] at MSRI 2010
 
 * CAVEAT:  The package linked under "Finished" is being replaced by the package GraphicalModels in the very near future. (Amelia 21.7.2010)
+
 === Planned ===
 
 Likelihood Inference (Franziska)
