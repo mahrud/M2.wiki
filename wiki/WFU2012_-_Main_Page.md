@@ -15,8 +15,8 @@ first).
 [Projects WF2012](/wiki/Projects_WF2012 "wikilink")
 ---------------------------------------------
 
-[Food and Things to do/see in Twin Cities](/wiki/Food_and_Things_to_do/see_in_Twin_Cities "wikilink")
------------------------------------------------------------------------------------------------
+[Food and Things to do/see in Winston-Salem](/wiki/Food_and_Things_to_do/see_in_Winston-Salem "wikilink")
+---------------------------------------------------------------------------------------------------
 
 [Bugs WF2012](/wiki/Bugs_WF2012 "wikilink")
 -------------------------------------
