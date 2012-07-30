@@ -351,12 +351,12 @@ Dinner on your own
 ### Presentation Speakers
 
 -   Sunday
+    -   Frank Moore & Amelia Taylor & Dan Grayson --- Introduction to
+        SVN and Packages.
 
 <!-- -->
 
 -   Monday
-    -   Amelia Taylor & Dan Grayson --- Introduction to SVN and
-        Packages.
 
 <!-- -->
 
