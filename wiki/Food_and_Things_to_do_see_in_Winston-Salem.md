@@ -49,7 +49,7 @@ Diamonback Grill
 </td>
 <td>
 
-Mostly Surf, some turf: $$-$$$
+Mostly surf, some turf: $$-$$$
 
 </td>
 <td>
