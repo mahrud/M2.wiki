@@ -12,7 +12,7 @@ be staying, but the options are quite good.
 <tr>
 <td>
 
-Village Tavern
+[Village Tavern](http://www.villagetavern.com)
 
 </td>
 <td>
@@ -46,7 +46,7 @@ Mexican: $-$$
 <tr>
 <td>
 
-Diamonback Grill
+[Diamonback Grill](http://www.diamondbackgrill.com)
 
 </td>
 <td>
@@ -63,7 +63,7 @@ Mostly surf, some turf: $$-$$$
 <tr>
 <td>
 
-Red, Hot and Blue
+[Red, Hot and Blue](http://www.redhotandblue.com)
 
 </td>
 <td>
@@ -115,7 +115,7 @@ Italian/Pizza:$-$$
 <tr>
 <td>
 
-Putter's Patio and Grill
+[Putter's Patio and Grill](http://putterspatioandgrill.com)
 
 </td>
 <td>
