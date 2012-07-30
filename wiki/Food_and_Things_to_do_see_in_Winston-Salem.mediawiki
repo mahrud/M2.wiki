@@ -26,6 +26,10 @@ Dinner options within 15 minute walk of Graylyn/Campus:
 <td>American/Pub:$-$$</td>
 <td>2000 Reynolda Road (Right next to Graylyn</td>
 </tr>
+<tr>
+<td>Elizabeth's</td>
+<td>Italian/Pizza:$-$$</td>
+<td>2824 University Parkway</td>
 </table>
 
 Other great places to eat, but that are easier to drive to, would be the following.  A star indicates that we will be having lunch/dinner catered from that place one of the days of the workshop:

@@ -93,6 +93,22 @@ American/Pub:$-$$
 
 </td>
 </tr>
+<tr>
+<td>
+
+Elizabeth's
+
+</td>
+<td>
+
+Italian/Pizza:$-$$
+
+</td>
+<td>
+
+2824 University Parkway
+
+</td>
 </table>
 
 Other great places to eat, but that are easier to drive to, would be the
