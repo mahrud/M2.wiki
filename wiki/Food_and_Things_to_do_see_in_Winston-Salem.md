@@ -4,7 +4,7 @@ permalink: wiki/Food_and_Things_to_do/see_in_Winston-Salem/
 layout: wiki
 ---
 
-Dinner options within 15 minute walk of Graylyn/Campus:
+Recommended dinner options within 15 minute walk of Graylyn/Campus:
 
 <table border="1">
 <tr>

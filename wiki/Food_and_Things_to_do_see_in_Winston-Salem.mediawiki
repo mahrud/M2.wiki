@@ -1,4 +1,4 @@
-Dinner options within 15 minute walk of Graylyn/Campus:
+Recommended dinner options within 15 minute walk of Graylyn/Campus:
 
 <table border="1">
 <tr>
