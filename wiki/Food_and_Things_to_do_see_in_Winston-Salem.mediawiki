@@ -22,7 +22,7 @@ Recommended dinner options within 15 minute walk of Graylyn/Campus.  Sadly, ther
 <td>613 Deacon Boulevard</td>
 </tr>
 <tr>
-<td>Old Staley's</td>
+<td>[http://www.oldstaleys.com Old Staley's]</td>
 <td>American/Pub:$-$$</td>
 <td>2000 Reynolda Road (Right next to Graylyn</td>
 </tr>
@@ -37,7 +37,7 @@ Recommended dinner options within 15 minute walk of Graylyn/Campus.  Sadly, ther
 <td>3005 Bonhurst Drive</td>
 </tr>
 <tr>
-<td>Ryan's</td>
+<td>[http://www.ryansrestaurant.com Ryan's]</td>
 <td>Steak and seafood:$$$</td>
 <td>719 Coliseum Drive</td>
 </tr>

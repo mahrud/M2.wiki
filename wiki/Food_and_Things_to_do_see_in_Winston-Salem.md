@@ -81,7 +81,7 @@ bbq): $-$$
 <tr>
 <td>
 
-Old Staley's
+[Old Staley's](http://www.oldstaleys.com)
 
 </td>
 <td>
@@ -132,7 +132,7 @@ Steakhouse and pub:$$-$$$
 <tr>
 <td>
 
-Ryan's
+[Ryan's](http://www.ryansrestaurant.com)
 
 </td>
 <td>
