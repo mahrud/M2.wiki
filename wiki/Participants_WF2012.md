@@ -25,91 +25,6 @@ email
 <tr>
 <td>
 
-Dan Grayson
-
-</td>
-<td>
-
-UIUC
-
-</td>
-<td>
-
-dan-at-math.uiuc.edu
-
-</td>
-</tr>
-<tr>
-<td>
-
-Mike Stillman
-
-</td>
-<td>
-
-Cornell
-
-</td>
-<td>
-
-mike.stillman-at-mac.com
-
-</td>
-</tr>
-<tr>
-<td>
-
-Frank Moore
-
-</td>
-<td>
-
-Wake Forest University
-
-</td>
-<td>
-
-moorewf-at-math.wfu.edu
-
-</td>
-</tr>
-<tr>
-<td>
-
-Amelia Taylor
-
-</td>
-<td>
-
-Colorado College
-
-</td>
-<td>
-
-originalbrickhouse-at-gmail.com
-
-</td>
-</tr>
-<tr>
-<td>
-
-Gregory Smith
-
-</td>
-<td>
-
-Queen's University
-
-</td>
-<td>
-
-ggsmith-at-mast.queensu.ca
-
-</td>
-</tr>
-<tr>
-<td>
-
 Maxim Arap
 
 </td>
@@ -206,6 +121,23 @@ Northeastern
 <td>
 
 galetto.f-at-husky.neu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Dan Grayson
+
+</td>
+<td>
+
+UIUC
+
+</td>
+<td>
+
+dan-at-math.uiuc.edu
 
 </td>
 </tr>
@@ -314,6 +246,23 @@ smapes1-at-nd.edu
 <tr>
 <td>
 
+Frank Moore
+
+</td>
+<td>
+
+Wake Forest University
+
+</td>
+<td>
+
+moorewf-at-math.wfu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
 Luke Oeding
 
 </td>
@@ -399,6 +348,40 @@ alexandra.seceleanu-at-gmail.com
 <tr>
 <td>
 
+Gregory Smith
+
+</td>
+<td>
+
+Queen's
+
+</td>
+<td>
+
+ggsmith-at-mast.queensu.ca
+
+</td>
+</tr>
+<tr>
+<td>
+
+Mike Stillman
+
+</td>
+<td>
+
+Cornell
+
+</td>
+<td>
+
+mike.stillman-at-mac.com
+
+</td>
+</tr>
+<tr>
+<td>
+
 David Swinarski
 
 </td>
@@ -427,6 +410,23 @@ Notre Dame
 <td>
 
 gszekely-at-nd.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Amelia Taylor
+
+</td>
+<td>
+
+Colorado College
+
+</td>
+<td>
+
+originalbrickhouse-at-gmail.com
 
 </td>
 </tr>
