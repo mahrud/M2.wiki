@@ -24,7 +24,7 @@
 <tr><td>David Swinarski	</td><td>	Fordham	</td><td>	dswinarski-at-fordham.edu	</td></tr>
 <tr><td>Gabor Szekelyhidi</td><td>	Notre Dame	</td><td>	gszekely-at-nd.edu	</td></tr>
 <tr><td>Amelia Taylor</td><td>	Colorado College	</td><td>	originalbrickhouse-at-gmail.com	</td></tr>
-<tr><td>Zach	Teitler</td><td>	Boise State	</td><td>	zteitler-at-boisestate.edu	</td></tr>
+<tr><td>[http://math.boisestate.edu/~zteitler/ Zach	Teitler]</td><td>	Boise State	</td><td>	zteitler-at-boisestate.edu	</td></tr>
 <tr><td>Thanh Vu</td><td>	UC Berkeley	</td><td>	vqthanh-at-math.berkeley.edu	</td></tr>
 <tr><td>Gwyn Whieldon</td><td>	Hood College	</td><td>	whieldon-at-math.cornell.edu	</td></tr>
 <tr><td>Emily  Witt	</td><td>	Minnesota	</td><td>	ewitt-at-umn.edu	</td></tr>

@@ -433,7 +433,7 @@ originalbrickhouse-at-gmail.com
 <tr>
 <td>
 
-Zach Teitler
+[Zach Teitler](http://math.boisestate.edu/~zteitler/)
 
 </td>
 <td>
