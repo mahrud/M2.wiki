@@ -137,7 +137,7 @@ UIUC
 </td>
 <td>
 
-dan-at-math.uiuc.edu
+<dan@math.uiuc.edu>
 
 </td>
 </tr>
