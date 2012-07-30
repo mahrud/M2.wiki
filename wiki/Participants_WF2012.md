@@ -4,7 +4,7 @@ permalink: wiki/Participants_WF2012/
 layout: wiki
 ---
 
-<table>
+<table border="1">
 <tr>
 <td>
 
