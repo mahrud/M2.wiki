@@ -109,6 +109,24 @@ Italian/Pizza:$-$$
 2824 University Parkway
 
 </td>
+</tr>
+<tr>
+<td>
+
+Putter's Patio and Grill
+
+</td>
+<td>
+
+Steakhouse and pub$$-$$$
+
+</td>
+<td>
+
+3005 Bonhurst Drive
+
+</td>
+</tr>
 </table>
 
 Other great places to eat, but that are easier to drive to, would be the
