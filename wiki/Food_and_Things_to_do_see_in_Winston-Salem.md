@@ -100,8 +100,9 @@ following. A star indicates that we will be having lunch/dinner catered
 from that place one of the days of the workshop:
 
 Ted's Kickin' Chicken, Nawab Indian Cuisine\*, Thai Sawatdee\*,
-Mooney's\*, Bib's, Little Richard's BBQ, Burke Street Pizza, Bob's Big
-Gas Sub and Pub, King's Crab Shack and Oyster Bar, Mellow Mushroom Pizza
+Mooney's\*, Bib's BBQ, Little Richard's BBQ, Burke Street Pizza, Bob's
+Big Gas Sub and Pub, King's Crab Shack and Oyster Bar, Mellow Mushroom
+Pizza
 
 As for things to do in the city, downtown is a fun place to walk around.
 Trade street has many art shops and the like.
