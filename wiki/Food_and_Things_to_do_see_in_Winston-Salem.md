@@ -105,4 +105,7 @@ Big Gas Sub and Pub, King's Crab Shack and Oyster Bar, Mellow Mushroom
 Pizza
 
 As for things to do in the city, downtown is a fun place to walk around.
-Trade street has many art shops and the like.
+Trade street has many art shops and the like. There is also Reynolda
+House, which is an America art museum with a very nice garden across the
+street from Graylyn. Behind Graylyn there is the Southeastern Center for
+Contemporary Art (SECCA).
