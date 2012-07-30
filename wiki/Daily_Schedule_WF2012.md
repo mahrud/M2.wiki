@@ -212,9 +212,9 @@ Projects
 Presentations
 
 </td>
-<td rowspan = 4>
+<td>
 
-Free afternoon/outdoor activity
+Presentations
 
 </td>
 <td>
@@ -242,6 +242,11 @@ Projects
 <td>
 
 Projects
+
+</td>
+<td rowspan = 3>
+
+Free afternoon/outdoor activity
 
 </td>
 </tr>
