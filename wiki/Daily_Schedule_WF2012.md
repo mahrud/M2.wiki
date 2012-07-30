@@ -239,14 +239,14 @@ Projects
 Projects
 
 </td>
-<td>
-
-Projects
-
-</td>
 <td rowspan = 3>
 
 Free afternoon/outdoor activity
+
+</td>
+<td>
+
+Projects
 
 </td>
 </tr>
