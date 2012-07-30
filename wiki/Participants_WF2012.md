@@ -4,7 +4,7 @@ permalink: wiki/Participants_WF2012/
 layout: wiki
 ---
 
-<table border="1">
+<table>
 <tr>
 <td>
 
@@ -19,6 +19,499 @@ Affiliation
 <td>
 
 email
+
+</td>
+</tr>
+<tr>
+<td>
+
+Dan Grayson
+
+</td>
+<td>
+
+UIUC
+
+</td>
+<td>
+
+dan-at-math.uiuc.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Mike Stillman
+
+</td>
+<td>
+
+Cornell
+
+</td>
+<td>
+
+mike.stillman-at-mac.com
+
+</td>
+</tr>
+<tr>
+<td>
+
+Amelia Taylor
+
+</td>
+<td>
+
+Colorado College
+
+</td>
+<td>
+
+originalbrickhouse-at-gmail.com
+
+</td>
+</tr>
+<tr>
+<td>
+
+Gregory Smith
+
+</td>
+<td>
+
+Queen's University
+
+</td>
+<td>
+
+ggsmith-at-mast.queensu.ca
+
+</td>
+</tr>
+<tr>
+<td>
+
+Maxim Arap
+
+</td>
+<td>
+
+Johns Hopkins
+
+</td>
+<td>
+
+marap-at-math.jhu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Brett Barwick
+
+</td>
+<td>
+
+South Carolina
+
+</td>
+<td>
+
+barwicjb-at-mailbox.sc.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+David Berlekamp
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+daffyd-at-math.berkeley.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Adam Boocher
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+aboocher-at-gmail.com
+
+</td>
+</tr>
+<tr>
+<td>
+
+Andrew Critch
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+critch-at-math.berkeley.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Federico Galetto
+
+</td>
+<td>
+
+Northeastern
+
+</td>
+<td>
+
+galetto.f-at-husky.neu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Elizabeth Gross
+
+</td>
+<td>
+
+Illinois - Chicago
+
+</td>
+<td>
+
+egross7-at-uic.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Nathan Ilten
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+nilten-at-math.berkeley.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Anton Leykin
+
+</td>
+<td>
+
+Georgia Tech
+
+</td>
+<td>
+
+anton.leykin-at-gmail.com
+
+</td>
+</tr>
+<tr>
+<td>
+
+Jason Lutz
+
+</td>
+<td>
+
+Nebraska - Lincoln
+
+</td>
+<td>
+
+jlutz3-at-math.unl.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Sarah Malec
+
+</td>
+<td>
+
+Georgia State
+
+</td>
+<td>
+
+smalec-at-gsu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Sonja Mapes
+
+</td>
+<td>
+
+Notre Dame
+
+</td>
+<td>
+
+smapes1-at-nd.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Luke Oeding
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+oeding-at-math.berkeley.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Claudiu Raicu
+
+</td>
+<td>
+
+Princeton
+
+</td>
+<td>
+
+craicu-at-math.princeton.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Qingchun Ren
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+qingchun-at-berkeley.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Karl Schwede
+
+</td>
+<td>
+
+Penn State
+
+</td>
+<td>
+
+schwede-at-math.psu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Alexandra Seceleanu
+
+</td>
+<td>
+
+Nebraska - Lincoln
+
+</td>
+<td>
+
+alexandra.seceleanu-at-gmail.com
+
+</td>
+</tr>
+<tr>
+<td>
+
+David Swinarski
+
+</td>
+<td>
+
+Fordham
+
+</td>
+<td>
+
+dswinarski-at-fordham.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Gabor Szekelyhidi
+
+</td>
+<td>
+
+Notre Dame
+
+</td>
+<td>
+
+gszekely-at-nd.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Zach Teitler
+
+</td>
+<td>
+
+Boise State
+
+</td>
+<td>
+
+zteitler-at-boisestate.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Thanh Vu
+
+</td>
+<td>
+
+UC Berkeley
+
+</td>
+<td>
+
+vqthanh-at-math.berkeley.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Gwyn Whieldon
+
+</td>
+<td>
+
+Hood College
+
+</td>
+<td>
+
+whieldon-at-math.cornell.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Emily Witt
+
+</td>
+<td>
+
+Minnesota
+
+</td>
+<td>
+
+ewitt-at-umn.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Josephine Yu
+
+</td>
+<td>
+
+Georgia Tech
+
+</td>
+<td>
+
+josephine.yu-at-math.gatech.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
+Yang Zheng
+
+</td>
+<td>
+
+Nebraska - Lincoln
+
+</td>
+<td>
+
+s-zyang8-at-math.unl.edu
 
 </td>
 </tr>
