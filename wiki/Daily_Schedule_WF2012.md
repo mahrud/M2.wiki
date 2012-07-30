@@ -81,7 +81,7 @@ Breakfast at Hotel
 </td>
 <td rowspan = 2>
 
-Intro to the workshop
+Coffee, registration, and intro to the workshop
 
 </td>
 <td>
@@ -214,7 +214,7 @@ Presentations
 </td>
 <td rowspan = 4>
 
-Hike, Meet at 1 pm at the institute
+Free afternoon/outdoor activity
 
 </td>
 <td>
