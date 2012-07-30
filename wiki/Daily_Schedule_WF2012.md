@@ -350,6 +350,10 @@ Dinner on your own
 
 ### Presentation Speakers
 
+-   Sunday
+
+<!-- -->
+
 -   Monday
     -   Amelia Taylor & Dan Grayson --- Introduction to SVN and
         Packages.
@@ -369,10 +373,6 @@ Dinner on your own
 <!-- -->
 
 -   Thursday PM
-
-<!-- -->
-
--   Friday AM
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
