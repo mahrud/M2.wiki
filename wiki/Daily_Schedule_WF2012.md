@@ -356,7 +356,11 @@ Dinner on your own
 
 <!-- -->
 
--   Monday
+-   Monday AM
+
+<!-- -->
+
+-   Monday PM
 
 <!-- -->
 
@@ -368,11 +372,11 @@ Dinner on your own
 
 <!-- -->
 
--   Wednesday AM
+-   Wednesday PM
 
 <!-- -->
 
--   Thursday PM
+-   Thursday AM
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
