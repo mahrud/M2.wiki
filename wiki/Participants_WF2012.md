@@ -127,7 +127,7 @@ galetto.f-at-husky.neu.edu
 <tr>
 <td>
 
-Dan Grayson
+[Dan Grayson](http://dangrayson.com/)
 
 </td>
 <td>
