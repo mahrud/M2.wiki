@@ -10,6 +10,11 @@ layout: wiki
 </td>
 <td>
 
+Saturday
+
+</td>
+<td>
+
 Sunday
 
 </td>
@@ -31,11 +36,6 @@ Wednesday
 <td>
 
 Thursday
-
-</td>
-<td>
-
-Friday
 
 </td>
 </tr>
