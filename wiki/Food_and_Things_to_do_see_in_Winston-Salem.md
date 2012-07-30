@@ -4,7 +4,9 @@ permalink: wiki/Food_and_Things_to_do/see_in_Winston-Salem/
 layout: wiki
 ---
 
-Recommended dinner options within 15 minute walk of Graylyn/Campus:
+Recommended dinner options within 15 minute walk of Graylyn/Campus.
+Sadly, there are not many exotic places to eat near where everyone will
+be staying, but the options are quite good.
 
 <table border="1">
 <tr>
@@ -146,14 +148,14 @@ Steak and seafood:$$$
 </tr>
 </table>
 
-Other great places to eat, but that are easier to drive to, would be the
-following. A star indicates that we will be having lunch/dinner catered
-from that place one of the days of the workshop:
+Other great (and more interesting) places to eat would the following. A
+star indicates that we will be having lunch/dinner catered from that
+place one of the days of the workshop:
 
 Ted's Kickin' Chicken, Nawab Indian Cuisine\*, Thai Sawatdee\*,
 Mooney's\*, Bib's BBQ, Little Richard's BBQ, Burke Street Pizza, Bob's
 Big Gas Sub and Pub, King's Crab Shack and Oyster Bar, Mellow Mushroom
-Pizza
+Pizza, Milner's, and Noble's.
 
 As for things to do in the city, downtown is a fun place to walk around.
 Trade street has many art shops and the like. There is also Reynolda
