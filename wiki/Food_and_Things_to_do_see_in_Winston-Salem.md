@@ -118,7 +118,7 @@ Putter's Patio and Grill
 </td>
 <td>
 
-Steakhouse and pub$$-$$$
+Steakhouse and pub:$$-$$$
 
 </td>
 <td>
