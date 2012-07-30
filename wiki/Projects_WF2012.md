@@ -4,8 +4,8 @@ permalink: wiki/Projects_WF2012/
 layout: wiki
 ---
 
-[p\>0 Frobenius, F-singularities, local cohomology, etc.](p>0_Frobenius,_F-singularities,_local_cohomology,_etc. "wikilink")
-----------------------------------------------------------------------------------------------------------------------------
+[Positive Characteristic](/wiki/Positive_Characteristic "wikilink")
+-------------------------------------------------------------
 
 -   Sarah Malec
 -   Serena Murru
@@ -55,16 +55,20 @@ layout: wiki
 -   Brett Barwick
 -   Zach Teitler
 
-[Numerical](/wiki/Numerical "wikilink")
----------------------------------
+[Numerical Algebraic Geometry WF2012](/wiki/Numerical_Algebraic_Geometry_WF2012 "wikilink")
+-------------------------------------------------------------------------------------
 
 -   Elizabeth Gross
 -   Anton Leykin
 -   Robert Krone
 
-==[Segre-Veronese](/wiki/Segre-Veronese "wikilink")
+[Segre-Veronese](/wiki/Segre-Veronese "wikilink")
+-------------------------------------------
 
 -   Andrew Critch
 -   Luke Oeding
 -   Cladiu Raicu
 -   Amelia Taylor
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-Main_Page)

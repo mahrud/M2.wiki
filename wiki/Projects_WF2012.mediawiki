@@ -1,4 +1,4 @@
-==[[p>0 Frobenius, F-singularities, local cohomology, etc.]]==	
+==[[Positive Characteristic]]==	
 *Sarah Malec
 *Serena Murru
 *Karl Schwede
@@ -35,13 +35,15 @@
 *Brett Barwick
 *Zach Teitler
 
-==[[Numerical]]==	
+==[[Numerical Algebraic Geometry WF2012]]==	
 *Elizabeth Gross
 *Anton Leykin
 *Robert Krone
 
-==[[Segre-Veronese]]
+==[[Segre-Veronese]]==
 *Andrew Critch
 *Luke Oeding 
 *Cladiu Raicu
 *Amelia Taylor
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-Main_Page Return to the main WF2012 page]
