@@ -241,7 +241,7 @@ Projects
 </td>
 <td rowspan = 3>
 
-Free afternoon/outdoor activity
+Free afternoon
 
 </td>
 <td>
