@@ -59,6 +59,23 @@ mike.stillman-at-mac.com
 <tr>
 <td>
 
+Frank Moore
+
+</td>
+<td>
+
+Wake Forest University
+
+</td>
+<td>
+
+moorewf-at-math.wfu.edu
+
+</td>
+</tr>
+<tr>
+<td>
+
 Amelia Taylor
 
 </td>
