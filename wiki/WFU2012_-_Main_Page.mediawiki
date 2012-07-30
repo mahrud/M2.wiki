@@ -7,6 +7,25 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 ==[[Food and Things to do/see in Winston-Salem]]==
 
+Dinner options within 15 minute walk of Graylyn/Campus:
+
+<table border="1">
+<tr>
+<td>Village Tavern</td>
+<td>Steak, Fish, Burgers, Pizza, Good Taps: $$-$$$</td>
+<td>Reynolda Village</td>
+</tr>
+<tr>
+<td>La Carreta</td>
+<td>Mexican: $-$$</td>
+<td>725 Coliseum Dr</td>
+</tr>
+<tr>
+<td>Diamonback Grill</td>
+<td>Mostly Surf, some turf: $$-$$$ </td>
+<td>751 North Avalon Road</td>
+</tr>
+
 ==[[Bugs WF2012]]==
 
 ==[[Things I wish Macaulay2 could do WF2012]]==
