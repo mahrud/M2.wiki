@@ -36,6 +36,11 @@ Recommended dinner options within 15 minute walk of Graylyn/Campus:
 <td>Steakhouse and pub:$$-$$$</td>
 <td>3005 Bonhurst Drive</td>
 </tr>
+<tr>
+<td>Ryan's</td>
+<td>Steak and seafood:$$$</td>
+<td>719 Coliseum Drive</td>
+</tr>
 </table>
 
 Other great places to eat, but that are easier to drive to, would be the following.  A star indicates that we will be having lunch/dinner catered from that place one of the days of the workshop:

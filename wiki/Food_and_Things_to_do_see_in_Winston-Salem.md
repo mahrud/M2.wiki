@@ -127,6 +127,23 @@ Steakhouse and pub:$$-$$$
 
 </td>
 </tr>
+<tr>
+<td>
+
+Ryan's
+
+</td>
+<td>
+
+Steak and seafood:$$$
+
+</td>
+<td>
+
+719 Coliseum Drive
+
+</td>
+</tr>
 </table>
 
 Other great places to eat, but that are easier to drive to, would be the
