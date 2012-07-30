@@ -4,16 +4,16 @@ permalink: wiki/Projects_WF2012/
 layout: wiki
 ---
 
-==[p\>0 Frobenius, F-singularities, local cohomology,
-etc.](p>0_Frobenius,_F-singularities,_local_cohomology,_etc. "wikilink")
+[p\>0 Frobenius, F-singularities, local cohomology, etc.](p>0_Frobenius,_F-singularities,_local_cohomology,_etc. "wikilink")
+----------------------------------------------------------------------------------------------------------------------------
 
 -   Sarah Malec
 -   Serena Murru
 -   Karl Schwede
 -   Emily Witt
 
-[DG Algebras](/wiki/DG_Algebras "wikilink")
--------------------------------------
+[DG Algebras WF2012](/wiki/DG_Algebras_WF2012 "wikilink")
+---------------------------------------------------
 
 -   Frank Moore
 -   Alexandra Seceleanu
@@ -22,7 +22,6 @@ etc.](p>0_Frobenius,_F-singularities,_local_cohomology,_etc. "wikilink")
 [Posets and Combinatorial CA](/wiki/Posets_and_Combinatorial_CA "wikilink")
 ---------------------------------------------------------------------
 
--   Nathan Ilten
 -   Sonja Mapes
 -   Gwen Whieldon
 
@@ -34,8 +33,38 @@ etc.](p>0_Frobenius,_F-singularities,_local_cohomology,_etc. "wikilink")
 -   Dave Swinarski
 -   Gabor Szekelyhidi
 
-Spectral Sequence, Homological Greg Smith, Adam Boocher, Frank Moore,
-Jason Lutz tropical, polyhedra, toric Josephine, Qingchun Ren, Nathan
-Ilten curve singularities Zach Teitler, Brett Barwick numerical Robert
-Krone, Anton Leykin, Elizabeth Gross Segre-Veronese Luke Oeding, Cladiu
-Raicu, Andrew Critch
+[Spectral Sequence and Homological Algebra](/wiki/Spectral_Sequence_and_Homological_Algebra "wikilink")
+-------------------------------------------------------------------------------------------------
+
+-   David Berlekamp
+-   Adam Boocher
+-   Jason Lutz
+-   Greg Smith
+-   Thanh Vu
+
+[Tropical, polyhedra, toric](/wiki/Tropical,_polyhedra,_toric "wikilink")
+-------------------------------------------------------------------
+
+-   Nathan Ilten
+-   Qingchun Ren
+-   Josephine Yu
+
+[Curve singularities](/wiki/Curve_singularities "wikilink")
+-----------------------------------------------------
+
+-   Brett Barwick
+-   Zach Teitler
+
+[Numerical](/wiki/Numerical "wikilink")
+---------------------------------
+
+-   Elizabeth Gross
+-   Anton Leykin
+-   Robert Krone
+
+==[Segre-Veronese](/wiki/Segre-Veronese "wikilink")
+
+-   Andrew Critch
+-   Luke Oeding
+-   Cladiu Raicu
+-   Amelia Taylor

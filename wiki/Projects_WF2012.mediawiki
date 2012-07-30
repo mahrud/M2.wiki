@@ -1,16 +1,15 @@
-==[[p>0 Frobenius, F-singularities, local cohomology, etc.]] 	
+==[[p>0 Frobenius, F-singularities, local cohomology, etc.]]==	
 *Sarah Malec
 *Serena Murru
 *Karl Schwede
 *Emily Witt
 
-==[[DG Algebras]]==	
+==[[DG Algebras WF2012]]==	
 *Frank Moore
 *Alexandra Seceleanu
 *Zheng Yang
 
 ==[[Posets and Combinatorial CA]]==	
-*Nathan Ilten
 *Sonja Mapes
 *Gwen Whieldon
 
@@ -20,8 +19,29 @@
 *Dave Swinarski
 *Gabor Szekelyhidi
 
-Spectral Sequence, Homological	Greg Smith, Adam Boocher, Frank Moore, Jason Lutz
-tropical, polyhedra, toric	Josephine, Qingchun Ren, Nathan Ilten
-curve singularities	Zach Teitler, Brett Barwick
-numerical	Robert Krone, Anton Leykin, Elizabeth Gross
-Segre-Veronese	Luke Oeding, Cladiu Raicu, Andrew Critch
+==[[Spectral Sequence and Homological Algebra]]==	
+*David Berlekamp
+*Adam Boocher
+*Jason Lutz
+*Greg Smith
+*Thanh Vu  
+
+==[[Tropical, polyhedra, toric]]==	
+*Nathan Ilten
+*Qingchun Ren
+*Josephine Yu
+
+==[[Curve singularities]]==	
+*Brett Barwick
+*Zach Teitler
+
+==[[Numerical]]==	
+*Elizabeth Gross
+*Anton Leykin
+*Robert Krone
+
+==[[Segre-Veronese]]
+*Andrew Critch
+*Luke Oeding 
+*Cladiu Raicu
+*Amelia Taylor
