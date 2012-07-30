@@ -81,8 +81,7 @@
 <td>Reception (19:00 pm!)</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
-<td> Dinner on your own
- </td>
+<td> Party and Dinner at Frank's</td>
 <td> Dinner on your own </td>
 <td> Dinner on your own </td>
 </tr>

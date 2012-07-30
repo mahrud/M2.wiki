@@ -327,7 +327,7 @@ Dinner on your own
 </td>
 <td>
 
-Dinner on your own
+Party and Dinner at Frank's
 
 </td>
 <td>
