@@ -132,7 +132,7 @@ galetto.f-at-husky.neu.edu
 </td>
 <td>
 
-UIUC
+Illinois
 
 </td>
 <td>

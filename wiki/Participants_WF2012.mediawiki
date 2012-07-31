@@ -6,7 +6,7 @@
 <tr><td>Adam Boocher</td><td>	UC Berkeley	</td><td>	aboocher-at-gmail.com	</td></tr>
 <tr><td>Andrew Critch</td><td>	UC Berkeley	</td><td>	critch-at-math.berkeley.edu	</td></tr>
 <tr><td>Federico Galetto</td><td>	Northeastern	</td><td>	galetto.f-at-husky.neu.edu	</td></tr>
-<tr><td>[http://dangrayson.com/ Dan	Grayson]	</td><td>	UIUC	</td><td>	[mailto:dan@math.uiuc.edu dan@math.uiuc.edu]	</td></tr>
+<tr><td>[http://dangrayson.com/ Dan	Grayson]	</td><td>	Illinois	</td><td>	[mailto:dan@math.uiuc.edu dan@math.uiuc.edu]	</td></tr>
 <tr><td>Elizabeth Gross</td><td>	Illinois - Chicago	</td><td>	egross7-at-uic.edu	</td></tr>
 <tr><td>Nathan Ilten</td><td>	UC Berkeley	</td><td>	nilten-at-math.berkeley.edu	</td></tr>
 <tr><td>Anton Leykin</td><td>	Georgia Tech	</td><td>	anton.leykin-at-gmail.com	</td></tr>
