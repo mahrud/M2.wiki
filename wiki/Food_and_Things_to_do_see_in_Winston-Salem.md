@@ -148,8 +148,8 @@ Steak and seafood:$$$
 </tr>
 </table>
 
-Other great (and more interesting) places to eat would the following. A
-star indicates that we will be having lunch/dinner catered from that
+Other great (and more interesting) places to eat include the following.
+A star indicates that we will be having lunch/dinner catered from that
 place one of the days of the workshop:
 
 Ted's Kickin' Chicken, Nawab Indian Cuisine\*, Thai Sawatdee\*,
