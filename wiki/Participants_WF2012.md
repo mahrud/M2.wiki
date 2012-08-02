@@ -501,7 +501,7 @@ ewitt-at-umn.edu
 <tr>
 <td>
 
-\[<http://people.math.gatech.edu/~jyu> Josephine Yu
+[Josephine Yu](http://people.math.gatech.edu/~jyu)
 
 </td>
 <td>
@@ -511,7 +511,7 @@ Georgia Tech
 </td>
 <td>
 
-jyu-at-math.gatech.edu
+<jyu@math.gatech.edu>
 
 </td>
 </tr>
