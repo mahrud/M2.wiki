@@ -416,7 +416,7 @@ gszekely-at-nd.edu
 <tr>
 <td>
 
-Amelia Taylor
+[Amelia Taylor](http://faculty1.edu/)
 
 </td>
 <td>
