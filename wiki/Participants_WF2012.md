@@ -416,7 +416,7 @@ gszekely-at-nd.edu
 <tr>
 <td>
 
-[Amelia Taylor](http://faculty1.edu/)
+[Amelia Taylor](http://faculty1.coloradocollege.edu/~ataylor/)
 
 </td>
 <td>
