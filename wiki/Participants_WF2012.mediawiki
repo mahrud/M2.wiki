@@ -19,7 +19,7 @@
 <tr><td>Qingchun	Ren</td><td>	UC Berkeley	</td><td>	qingchun-at-berkeley.edu	</td></tr>
 <tr><td>Karl	Schwede</td><td>	Penn State	</td><td>	schwede-at-math.psu.edu	</td></tr>
 <tr><td>Alexandra	Seceleanu	</td><td>	Nebraska - Lincoln	</td><td>	aseceleanu2-at-math.unl.edu	</td></tr>
-<tr><td>Gregory Smith</td><td>	Queen's</td><td>	ggsmith-at-mast.queensu.ca	</td></tr>
+<tr><td>[http://www.mast.queensu.ca/~ggsmith/ Gregory Smith]</td><td>	Queen's</td><td>	ggsmith-at-mast.queensu.ca	</td></tr>
 <tr><td>Mike	Stillman</td><td>Cornell</td><td>	mike.stillman-at-mac.com	</td></tr>
 <tr><td>David Swinarski	</td><td>	Fordham	</td><td>	dswinarski-at-fordham.edu	</td></tr>
 <tr><td>Gabor Szekelyhidi</td><td>	Notre Dame	</td><td>	gszekely-at-nd.edu	</td></tr>

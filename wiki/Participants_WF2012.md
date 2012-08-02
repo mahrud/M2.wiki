@@ -348,7 +348,7 @@ aseceleanu2-at-math.unl.edu
 <tr>
 <td>
 
-Gregory Smith
+[Gregory Smith](http://www.mast.queensu.ca/~ggsmith/)
 
 </td>
 <td>
