@@ -162,3 +162,6 @@ Trade street has many art shops and the like. There is also Reynolda
 House, which is an America art museum with a very nice garden across the
 street from Graylyn. Behind Graylyn there is the Southeastern Center for
 Contemporary Art (SECCA).
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
