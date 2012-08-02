@@ -511,7 +511,7 @@ Georgia Tech
 </td>
 <td>
 
-<jyu@math.gatech.edu>
+jyu-at-math.gatech.edu
 
 </td>
 </tr>
