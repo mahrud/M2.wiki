@@ -375,7 +375,7 @@ Cornell
 </td>
 <td>
 
-mike.stillman-at-mac.com
+mike-at-math.cornell.edu
 
 </td>
 </tr>
@@ -426,7 +426,7 @@ Colorado College
 </td>
 <td>
 
-originalbrickhouse-at-gmail.com
+amelia.taylor-at-coloradocollege.edu
 
 </td>
 </tr>
