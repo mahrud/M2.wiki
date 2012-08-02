@@ -341,7 +341,7 @@ Nebraska - Lincoln
 </td>
 <td>
 
-alexandra.seceleanu-at-gmail.com
+aseceleanu2-at-math.unl.edu
 
 </td>
 </tr>
