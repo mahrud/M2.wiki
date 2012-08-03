@@ -1,8 +1,9 @@
 First, I'd like to advance and hopefully complete the MultiplierIdeals package begun at
-the 2011 IMA workshop. Second, I'd like to add some code to deal with singularities of
+the 2011 IMA workshop. Second, I'd like to add some code to compute multiplier ideals of
+generic determinantal ideals. Third, I'd like to add code to deal with singularities of
 plane curves, with the first goal of computing their multiplier ideals (using results of
-Smith, Thompson, Tucker), and the larger goal of introducing useful tools for plane curve
-singularities (e.g., resolution tree, Puiseux pairs).
+Smith, Thompson, Tucker), and the larger goal of introducing/assembling useful tools for
+plane curve singularities (e.g., resolution tree, Puiseux pairs).
 
 Background: code by Christine Berkesch and Anton Leykin in the Dmodules package computes
 multiplier ideals of arbitrary ideals, but is (necessarily) slow; special algorithms for
@@ -31,6 +32,11 @@ multiplier ideals of determinantal ideals, (4) (speculatively) write or at least
 for multiplier ideals of plane curve singularities, possibly leading to new projects to
 handle plane curve singularities.
 
+Once a package exists, I can imagine just adding code to it to handle more cases such as
+plane curves. The part that I don't know how to do is how to integrate everything into
+a single, well-designed package. But hopefully that will be easy for the folks at the
+workshop.
+
 I have started the integration coding on my own, but it's a little tricky. Specifically,
 I'm struggling with things like having a "Strategy" optional argument to tell the
 MultiplierIdeals package whether to use the Monomial algorithm, MonomialCurve,
@@ -41,10 +47,14 @@ hyperplanes with multiplicities.
 
 I haven't been able to figure out how to do all of this programming, but I'm sure the
 workshop participants will be able to tell me what to do (or just help me do it) very
-easily. Optimistically, this might take as little as 1-2 days, leaving time for me to
+easily. Optimistically, this might take as little as 1-2 days, leaving time to
 participate in other projects, or start playing around with plane curve singularities.
 
-My longer term goals include working toward implementation of resolution of singularities
+
+<br />
+
+
+A longer term goal is working toward implementation of resolution of singularities
 in Macaulay2. This is a truly enormous project, not to be seriously addressed during
 short-term workshops; however experience with small cases such as plane curve
 singularities, and Macaulay2 programming in general, is a prerequisite before I can even
