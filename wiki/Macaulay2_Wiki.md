@@ -28,7 +28,7 @@ Workshops
     Graduate Workshop, June 6-17, 2011.
 -   [IMA2011 - Main Page](/wiki/IMA2011_-_Main_Page "wikilink"), IMA workshop,
     July 24-29, 2011.
--   [WF2012 - Main Page](/wiki/WF2012_-_Main_Page "wikilink"), Wake Forest
+-   [WFU2012 - Main Page](/wiki/WFU2012_-_Main_Page "wikilink"), Wake Forest
     Workshop, August 5-9, 2012.
 
 [Projects](/wiki/Projects "wikilink")
