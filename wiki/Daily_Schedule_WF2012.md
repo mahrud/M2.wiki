@@ -317,7 +317,7 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 </td>
 <td>
 
-Reception (19:00 pm!)
+Reception 19:30 pm! - 21:30 pm
 
 </td>
 <td>
