@@ -7,4 +7,5 @@
 Adam Boocher
 
 1.  To help with debugging, if you want to print something to the screen while running, you can do << L  << endl;
-  (The << prints to the screen, and endl is a line break)
+
+(The << prints to the screen, and endl is a line break)
