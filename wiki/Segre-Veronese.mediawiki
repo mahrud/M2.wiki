@@ -9,7 +9,7 @@ Primarily we are going to construct standard operations on generic tensors.
 
 *What do we want to do with the tensors:
 ** parametrizations of models
-** 
+** useful maps
 
 
 
