@@ -8,8 +8,8 @@ Things to do:
 
 -   document DGAlgebra type better (done)
 -   make a DGModule type
--   construct semi-free resolutions
--   construct bar resolutions
 -   DGModuleMap
 -   DGIdeals
+-   construct semi-free resolutions
+-   construct bar resolutions
 -   construct DGModule resolutions over complete intersections

@@ -3,9 +3,9 @@ Things to do:
 <ul>
 <li> document DGAlgebra type better (done) </li>
 <li> make a DGModule type </li>
-<li> construct semi-free resolutions </li>
-<li> construct bar resolutions </li>
 <li> DGModuleMap</li>
 <li> DGIdeals </li>
+<li> construct semi-free resolutions </li>
+<li> construct bar resolutions </li>
 <li> construct DGModule resolutions over complete intersections </li>
 </ul>
