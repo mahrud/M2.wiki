@@ -22,8 +22,10 @@ Implement the following data types:
 Implement the following methods:
 
 1.  FilteredComplex ^ ZZ := ChainComplex
-2.  spots FilteredComplex := List (list of consecutive integers)
-3.  SpectralSequence \_ ZZ := SpectralSeqeuncePage
-4.  SpectralSequence \_ \* := SpectralSequencePage
-5.  minimalPresentation SpectralSequencePage := SpectralSequencePage
-6.  cohomology SpectralSequencePage := SpectralSequencePage
+2.  filteredComplex List := FilteredComplex (given a list of chain
+    complex maps)
+3.  spots FilteredComplex := List (list of consecutive integers)
+4.  SpectralSequence \_ ZZ := SpectralSeqeuncePage
+5.  SpectralSequence \_ \* := SpectralSequencePage
+6.  minimalPresentation SpectralSequencePage := SpectralSequencePage
+7.  cohomology SpectralSequencePage := SpectralSequencePage

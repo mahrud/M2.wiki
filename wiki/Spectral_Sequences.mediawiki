@@ -11,6 +11,7 @@ Implement the following data types:
 
 Implement the following methods:
 #  FilteredComplex ^ ZZ := ChainComplex
+#  filteredComplex List := FilteredComplex  (given a list of chain complex maps)
 #  spots FilteredComplex := List   (list of consecutive integers)
 #  SpectralSequence _ ZZ := SpectralSeqeuncePage
 #  SpectralSequence _ * := SpectralSequencePage
