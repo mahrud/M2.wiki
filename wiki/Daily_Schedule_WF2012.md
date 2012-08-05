@@ -362,6 +362,7 @@ Dinner on your own
 <!-- -->
 
 -   Monday AM
+    -   Dave Swinarski --- ConformalBlocks
 
 <!-- -->
 

@@ -95,6 +95,7 @@
 ** Frank Moore & Amelia Taylor & Dan Grayson --- Introduction to SVN and Packages. 
 
 * Monday AM
+**Dave Swinarski --- ConformalBlocks 
 
 * Monday PM
 
