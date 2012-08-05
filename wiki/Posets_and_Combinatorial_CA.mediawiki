@@ -8,7 +8,7 @@ Functions we'd like to add to MonomialIdealResolutions package:
 *isRigid
 *more resolution constructions that perhaps use the lcm-lattice such as poset resolution or Lyubeznik resolution
 *functions related to splittings (if they are not already in edge ideals)
-*change the current isGenericMonIdeal to isStronglyGeneric, and add a new isGenericMonIdeal that checks the generic condition in the Miller, Sturmfels, Yanagawa paper
+*<s>change the current isGenericMonIdeal to isStronglyGeneric, and add a new isGenericMonIdeal that checks the generic condition in the Miller, Sturmfels, Yanagawa paper</s>
 
 Work to be done on posets package:
 *figure out the status of the graphs package and make sure that the two packages are interacting nicely
