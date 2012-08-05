@@ -13,3 +13,6 @@ Things to do:
 -   construct semi-free resolutions
 -   construct bar resolutions
 -   construct DGModule resolutions over complete intersections
+
+<href a="http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_WF2012">
+Back to projects </a>.
