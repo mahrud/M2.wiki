@@ -27,6 +27,9 @@ first).
 [5 things I wish I knew WF2012](5_things_I_wish_I_knew_WF2012 "wikilink")
 -------------------------------------------------------------------------
 
+[Intro to Packages Documents](/wiki/Intro_to_Packages_Documents "wikilink")
+---------------------------------------------------------------------
+
 [SVN information](/wiki/SVN_information "wikilink")
 ---------------------------------------------
 
