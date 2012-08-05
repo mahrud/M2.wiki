@@ -19,6 +19,9 @@ Functions we'd like to add to MonomialIdealResolutions package:
     as poset resolution or Lyubeznik resolution
 -   functions related to splittings (if they are not already in edge
     ideals)
+-   change the current isGenericMonIdeal to isStronglyGeneric, and add a
+    new isGenericMonIdeal that checks the generic condition in the
+    Miller, Sturmfels, Yanagawa paper
 
 Work to be done on posets package:
 
