@@ -17,7 +17,7 @@ Implement the following data types:
 
 1.  FilteredComplex
 2.  SpectralSequence
-3.  SpectralSequencePage
+3.  SpectralSequenceSheet
 
 Implement the following methods:
 
@@ -25,14 +25,14 @@ Implement the following methods:
 2.  filteredComplex List := FilteredComplex (given a list of chain
     complex maps)
 3.  spectralSequence FilteredComplex := SpectralSequence
-4.  SpectralSequence \_ ZZ := SpectralSequencePage
-5.  SpectralSequence \_ \* := SpectralSequencePage
-6.  SpectralSequencePage . dd := ChainComplexMap
-7.  chainComplex(SpectralSequencePage, List) := ChainComplex
-8.  support SpectralSequencePage := BettiTable ? (which modules or
-    nonzero)
-9.  minimalPresentation SpectralSequencePage := SpectralSequencePage
-10. cohomology SpectralSequencePage := SpectralSequencePage
+4.  SpectralSequence \_ ZZ := SpectralSequenceSheet
+5.  SpectralSequence \_ \* := SpectralSequenceSheet
+6.  SpectralSequenceSheet . dd := ChainComplexMap
+7.  chainComplex(SpectralSequenceSheet, List) := ChainComplex
+8.  support SpectralSequenceSheet := something like BettiTally ? (which
+    modules are nonzero)
+9.  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
+10. cohomology SpectralSequenceSheet := SpectralSequenceSheet
 
 Comments:
 
@@ -41,7 +41,7 @@ Comments:
 
 Examples:
 
-1.  tensors complexes
+1.  tensor complexes
 2.  Hom complexes
 3.  simplicial complex filtered by its skeleton
 4.  Serre spectral sequence for the Hopf filtration

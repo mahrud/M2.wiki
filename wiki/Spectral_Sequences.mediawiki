@@ -7,26 +7,26 @@ Implement the data types and methods for creating and manipulating the spectral 
 Implement the following data types:
 #  FilteredComplex
 #  SpectralSequence
-#  SpectralSequencePage 
+#  SpectralSequenceSheet
 
 Implement the following methods:
 #  FilteredComplex ^ ZZ := ChainComplex
 #  filteredComplex List := FilteredComplex  (given a list of chain complex maps)
 #  spectralSequence FilteredComplex := SpectralSequence
-#  SpectralSequence _ ZZ := SpectralSequencePage
-#  SpectralSequence _ * := SpectralSequencePage
-#  SpectralSequencePage . dd := ChainComplexMap
-#  chainComplex(SpectralSequencePage, List) := ChainComplex
-#  support SpectralSequencePage := BettiTable ? (which modules or nonzero)
-#  minimalPresentation SpectralSequencePage := SpectralSequencePage
-#  cohomology SpectralSequencePage := SpectralSequencePage
+#  SpectralSequence _ ZZ := SpectralSequenceSheet
+#  SpectralSequence _ * := SpectralSequenceSheet
+#  SpectralSequenceSheet . dd := ChainComplexMap
+#  chainComplex(SpectralSequenceSheet, List) := ChainComplex
+#  support SpectralSequenceSheet := something like BettiTally ? (which modules are nonzero)
+#  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
+#  cohomology SpectralSequenceSheet := SpectralSequenceSheet
 
 Comments:
 #  want both cohomological and homological spectral sequences
 #  can we get the associated long exact sequences in special cases
 
 Examples:
-#  tensors complexes
+#  tensor complexes
 #  Hom complexes
 #  simplicial complex filtered by its skeleton
 #  Serre spectral sequence for the Hopf filtration
