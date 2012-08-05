@@ -16,15 +16,15 @@ cd somedir
 
 --Next you'll want to "check out" stuff that everyone has put into the repository. The command is "co" and you use it as follows:
 
-svn co svn://svn.macaulay2.com/Macaulay2/workshops/IMA-2011
+svn co svn://svn.macaulay2.com/Macaulay2/workshops/WFU-2012
 
-This command will download the contents of the IMA-2011 folder, including all the packages we are working on right now.
+This command will download the contents of the WFE-2012 folder, including all the packages we are working on right now.
 
 -- Of course you can use the usual commands to get the contents: 
 
 ls 
 
-cd IMA-2011
+cd WFU-2012
 
 -- In order to add your own file to the repository, you need to do the following: add the file, and then check it in via "ci":
 
@@ -76,4 +76,4 @@ To get version control commands inside emacs: '''C-x v C-h'''
 
 [http://www.gnu.org/software/emacs/manual/html_node/emacs/Diff-Mode.html Emacs Diff mode commands]
 
-[http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page Return to the Main IMA2011 page]
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=WFU2012_-_Main_Page Return to the Main WFU-2012 page]
