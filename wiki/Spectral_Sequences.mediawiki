@@ -7,15 +7,16 @@ Implement the data types and methods for creating and manipulating the spectral 
 Implement the following data types:
 #  FilteredComplex
 #  SpectralSequence
-#  SpectralSequencePage ?
+#  SpectralSequencePage 
 
 Implement the following methods:
 #  FilteredComplex ^ ZZ := ChainComplex
 #  filteredComplex List := FilteredComplex  (given a list of chain complex maps)
-#  spots FilteredComplex := List   (list of consecutive integers)
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequencePage
 #  SpectralSequence _ * := SpectralSequencePage
+#  SpectralSequencePage . dd := ChainComplexMap
+#  chainComplex(SpectralSequencePage, List) := ChainComplex
 #  support SpectralSequencePage := BettiTable ? (which modules or nonzero)
 #  minimalPresentation SpectralSequencePage := SpectralSequencePage
 #  cohomology SpectralSequencePage := SpectralSequencePage

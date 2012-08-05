@@ -17,21 +17,22 @@ Implement the following data types:
 
 1.  FilteredComplex
 2.  SpectralSequence
-3.  SpectralSequencePage ?
+3.  SpectralSequencePage
 
 Implement the following methods:
 
 1.  FilteredComplex ^ ZZ := ChainComplex
 2.  filteredComplex List := FilteredComplex (given a list of chain
     complex maps)
-3.  spots FilteredComplex := List (list of consecutive integers)
-4.  spectralSequence FilteredComplex := SpectralSequence
-5.  SpectralSequence \_ ZZ := SpectralSequencePage
-6.  SpectralSequence \_ \* := SpectralSequencePage
-7.  support SpectralSequencePage := BettiTable ? (which modules or
+3.  spectralSequence FilteredComplex := SpectralSequence
+4.  SpectralSequence \_ ZZ := SpectralSequencePage
+5.  SpectralSequence \_ \* := SpectralSequencePage
+6.  SpectralSequencePage . dd := ChainComplexMap
+7.  chainComplex(SpectralSequencePage, List) := ChainComplex
+8.  support SpectralSequencePage := BettiTable ? (which modules or
     nonzero)
-8.  minimalPresentation SpectralSequencePage := SpectralSequencePage
-9.  cohomology SpectralSequencePage := SpectralSequencePage
+9.  minimalPresentation SpectralSequencePage := SpectralSequencePage
+10. cohomology SpectralSequencePage := SpectralSequencePage
 
 Comments:
 
