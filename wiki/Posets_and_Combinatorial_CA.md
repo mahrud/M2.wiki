@@ -1,0 +1,26 @@
+---
+title: Posets and Combinatorial CA
+permalink: wiki/Posets_and_Combinatorial_CA/
+layout: wiki
+---
+
+Work to be done on MonomialIdealResolutions package:
+
+-   <s>fix scarf function</s>
+-   missing documentation/figure out what exactly the functions missing
+    documentation are doing
+-   missing tests
+
+Functions we'd like to add to MonomialIdealResolutions package:
+
+-   isScarf
+-   isRigid
+-   more resolution constructions that perhaps use the lcm-lattice such
+    as poset resolution or Lyubeznik resolution
+-   functions related to splittings (if they are not already in edge
+    ideals)
+
+Work to be done on posets package:
+
+-   figure out the status of the graphs package and make sure that the
+    two packages are interacting nicely
