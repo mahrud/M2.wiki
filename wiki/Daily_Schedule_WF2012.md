@@ -79,9 +79,14 @@ Breakfast at Hotel
 9:00-10:00
 
 </td>
-<td rowspan = 2>
+<td>
 
-Coffee, registration, and intro to the workshop
+Coffee and registration
+
+</td>
+<td>
+
+Intro to the workshop
 
 </td>
 <td>
