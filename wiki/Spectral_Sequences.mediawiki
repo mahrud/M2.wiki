@@ -13,7 +13,20 @@ Implement the following methods:
 #  FilteredComplex ^ ZZ := ChainComplex
 #  filteredComplex List := FilteredComplex  (given a list of chain complex maps)
 #  spots FilteredComplex := List   (list of consecutive integers)
-#  SpectralSequence _ ZZ := SpectralSeqeuncePage
+#  spectralSequence FilteredComplex := SpectralSequence
+#  SpectralSequence _ ZZ := SpectralSequencePage
 #  SpectralSequence _ * := SpectralSequencePage
+#  support SpectralSequencePage := BettiTable ? (which modules or nonzero)
 #  minimalPresentation SpectralSequencePage := SpectralSequencePage
 #  cohomology SpectralSequencePage := SpectralSequencePage
+
+Comments:
+#  want both cohomological and homological spectral sequences
+#  can we get the associated long exact sequences in special cases
+
+Examples:
+#  tensors complexes
+#  Hom complexes
+#  simplicial complex filtered by its skeleton
+#  Serre spectral sequence for the Hopf filtration
+#
