@@ -1,15 +1,13 @@
 Things to do:
 
-<ul>
-<li> document DGAlgebra type better (done) </li>
-<li> make a DGModule type </li>
-<li> DGModuleMap</li>
-<li> DGIdeals </li>
-<li> construct semi-free resolutions </li>
-<li> construct bar resolutions </li>
-<li> construct DGModule resolutions over complete intersections </li>
-</ul>
 
-<br>
+* document DGAlgebra type better (done) 
+* make a DGModule type 
+* DGModuleMap
+* DGIdeals 
+* construct semi-free resolutions 
+* construct bar resolutions 
+* construct DGModule resolutions over complete intersections 
+
 
  [http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
