@@ -7,5 +7,5 @@ Things to do:
 <li> construct bar resolutions </li>
 <li> DGModuleMap</li>
 <li> DGIdeals </li>
-<li> construct DGModule resolutions over complete intersections <\li>
+<li> construct DGModule resolutions over complete intersections </li>
 </ul>
