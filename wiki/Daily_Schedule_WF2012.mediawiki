@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td>9:00-10:00</td>
-<td rowspan=2>Coffee, registration, and intro to the workshop</td>
+<td> Coffee and registration</td>
 <td> Presentations</td>
 <td> Presentations </td>
 <td> Ask Dan & Mike</td>
@@ -27,6 +27,7 @@
 </tr>
 <tr>
 <td>10:00-10:15</td>
+<td> Intro to the workshop</td>
 <td> Break </td>
 <td> Break </td>
 <td> Break </td>
