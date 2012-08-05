@@ -371,6 +371,7 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday AM
+    -   Maxim Arap --- Tautological rings of Jacobian and Prym varieties
 
 <!-- -->
 
