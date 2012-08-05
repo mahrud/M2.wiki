@@ -1,10 +1,11 @@
 To Do List
 * Polymake interface
 **
-* Polyhedra package.  
-** Make it work with Polymake interface package.
+* Make Polyhedra utilize Polymake if available.
+** Translate types: cones, fans, polyhedra, polyhedral complexes
+** Important commands: convexHull, posHull, dualCone, fVector, vertices, rays, latticePoints, hilbertBasis, intersection, volume, normalFan, dim, etc
 * Polyhedra package
-** Mixed Volume computations 
+** Mixed Volume computations (can do this via Polymake)
 * gfaninterface2
 * Use gfan interface to build polytope from its tropical hypersurface
 * Toric Vector Bundles -- translate between different presentations
