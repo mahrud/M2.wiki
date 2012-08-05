@@ -6,7 +6,7 @@ layout: wiki
 
 To Do:
 
--   Optimize Frobenius pushForward
+-   Optimize frobeniusPushForward
 -   HSL numbers
 -   isF-(Pure, Rational, Regular)
 -   Test ideals in regular rings
