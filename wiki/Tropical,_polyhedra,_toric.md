@@ -16,6 +16,6 @@ To Do List
         volume, normalFan, dim, etc
 -   Polyhedra package
     -   Mixed Volume computations (can do this via Polymake)
--   gfaninterface2
+-   gfanInterface2 (vs. gfanInterface)
 -   Use gfan interface to build polytope from its tropical hypersurface
 -   Toric Vector Bundles -- translate between different presentations
