@@ -19,6 +19,7 @@ tensors.
 <!-- -->
 
 -   What do we want to do with the tensors:
+    -   parametrizations of models
     -   
 
 [Return to the main WF2012
