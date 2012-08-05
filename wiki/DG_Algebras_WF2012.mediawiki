@@ -1,6 +1,8 @@
 Things to do:
 
-- document DGAlgebra type better (done)
-- make a DGModule type
-- construct semi-free resolutions
-- construct bar resolutions
+<ul>
+<li> document DGAlgebra type better (done) </li>
+<li> make a DGModule type </li>
+<li> construct semi-free resolutions </li>
+<li> construct bar resolutions </li>
+</ul>

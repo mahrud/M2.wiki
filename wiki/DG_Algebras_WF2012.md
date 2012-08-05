@@ -6,5 +6,7 @@ layout: wiki
 
 Things to do:
 
-\- document DGAlgebra type better (done) - make a DGModule type -
-construct semi-free resolutions - construct bar resolutions
+-   document DGAlgebra type better (done)
+-   make a DGModule type
+-   construct semi-free resolutions
+-   construct bar resolutions
