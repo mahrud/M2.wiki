@@ -27,3 +27,7 @@ Work to be done on posets package:
 
 -   figure out the status of the graphs package and make sure that the
     two packages are interacting nicely
+-   add functions which test things like order preserving-ness, join
+    preserving-ness, etc for maps on the groundsets of posets
+
+Work to be done on SimplicialComplexesPlus package:
