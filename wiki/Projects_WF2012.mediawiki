@@ -19,7 +19,7 @@
 *Dave Swinarski
 *Gabor Szekelyhidi
 
-==[[Spectral Sequence and Homological Algebra]]==	
+==[[Spectral Sequences]]==	
 *David Berlekamp
 *Adam Boocher
 *Jason Lutz

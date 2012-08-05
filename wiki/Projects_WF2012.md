@@ -33,8 +33,8 @@ layout: wiki
 -   Dave Swinarski
 -   Gabor Szekelyhidi
 
-[Spectral Sequence and Homological Algebra](/wiki/Spectral_Sequence_and_Homological_Algebra "wikilink")
--------------------------------------------------------------------------------------------------
+[Spectral Sequences](/wiki/Spectral_Sequences "wikilink")
+---------------------------------------------------
 
 -   David Berlekamp
 -   Adam Boocher
