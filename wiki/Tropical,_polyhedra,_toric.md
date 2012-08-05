@@ -12,3 +12,4 @@ To Do List
 -   Mixed Volume computations (Polyhedra package doesn't work)
 -   gfaninterface2
 -   Use gfan interface to build polytope from its tropical hypersurface
+-   Toric Vector Bundles -- translate between different presentations
