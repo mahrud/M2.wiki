@@ -212,7 +212,7 @@ jlutz3-at-math.unl.edu
 <tr>
 <td>
 
-Sarah Malec
+Sara Malec
 
 </td>
 <td>
@@ -222,7 +222,7 @@ Georgia State
 </td>
 <td>
 
-smalec-at-gsu.edu
+<smalec@gsu.edu>
 
 </td>
 </tr>

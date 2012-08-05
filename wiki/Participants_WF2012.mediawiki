@@ -11,7 +11,7 @@
 <tr><td>Nathan Ilten</td><td>	UC Berkeley	</td><td>	nilten-at-math.berkeley.edu	</td></tr>
 <tr><td>Anton Leykin</td><td>	Georgia Tech	</td><td>	anton.leykin-at-gmail.com	</td></tr>
 <tr><td>Jason	 Lutz	</td><td>	Nebraska - Lincoln	</td><td>	jlutz3-at-math.unl.edu	</td></tr>
-<tr><td>Sarah Malec</td><td>	Georgia State	</td><td>	smalec-at-gsu.edu	</td></tr>
+<tr><td>Sara Malec</td><td>	Georgia State	</td><td>	[mailto:smalec@gsu.edu smalec@gsu.edu]	</td></tr>
 <tr><td>Sonja Mapes</td><td>	Notre Dame	</td><td>	smapes1-at-nd.edu	</td></tr>
 <tr><td>Frank Moore</td><td>Wake Forest University</td><td>moorewf-at-math.wfu.edu</td></tr>
 <tr><td>Luke	Oeding</td><td>	UC Berkeley	</td><td>	oeding-at-math.berkeley.edu	</td></tr>
