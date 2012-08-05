@@ -21,11 +21,6 @@ first).
 [Packages Style Guide](/wiki/Packages_Style_Guide "wikilink")
 -------------------------------------------------------
 
-Please use this page to post style (and find out and use) conventions
-for writing packages in Macaulay 2. For example, types are capitalized,
-but functions are lower case, and you should never export a single
-letter.
-
 [Bugs WF2012](/wiki/Bugs_WF2012 "wikilink")
 -------------------------------------
 
