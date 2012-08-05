@@ -7,7 +7,7 @@ layout: wiki
 [Positive Characteristic](/wiki/Positive_Characteristic "wikilink")
 -------------------------------------------------------------
 
--   Sarah Malec
+-   Sara Malec
 -   Serena Murru
 -   Karl Schwede
 -   Emily Witt
