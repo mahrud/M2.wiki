@@ -19,3 +19,26 @@ To Do List
 -   gfanInterface2 (vs. gfanInterface)
 -   Use gfan interface to build polytope from its tropical hypersurface
 -   Toric Vector Bundles -- translate between different presentations
+
+Running the Polymake interface on Mac:
+
+The current Polymake interface assumes that you can run the command
+
+polymake \[file\] \[property\]
+
+to run polymake. However, this does not work on my laptop (Mac OS 10.7).
+If you have the same problem, maybe you can try the following:
+
+Copy the following into /Users/\[your Mac user name\]/.bashrc (create a
+new file if it does not exist):
+
+PATH=$PATH:/Applications/polymake.app/Contents/MacOS/ export PATH export
+POLYMAKE\_USER\_DIR="${HOME}/.polymake-macbundle" export
+POLYMAKE\_BASE\_PATH=$ResourcesDir/polymake export
+LD\_LIBRARY\_PATH=$ResourcesDir/lib:$ResourcesDir/include/boost\_1\_47\_0/:$LD\_LIBRARY\_PATH
+export CPLUS\_INCLUDE\_PATH=$ResourcesDir/include/ export
+CFLAGS=-I$ResourcesDir/include/ export CPPFLAGS=-I$ResourcesDir/include/
+export
+PERL5LIB=$ResourcesDir/lib/perl5/site\_perl/$perlversion/darwin-thread-multi-2level/:$ResourcesDir/polymake/lib/polymake/lib/:$ResourcesDir/lib/perl5/:$ResourcesDir/polymake/lib/polymake/perlx/:$ResourcesDir/polymake/share/polymake/perllib/:$PERL5LIB
+
+I hope it helps.
