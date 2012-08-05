@@ -1,0 +1,8 @@
+Primarily we are going to construct standard operations on generic tensors.  
+
+*How do we want to store a "tensor" ---
+** C[z_ijk] -> C[x,y,s]
+** C[z_ijk, x,y,x]
+** nested list 
+
+*Dealing with duality
