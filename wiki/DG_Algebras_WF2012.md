@@ -12,5 +12,4 @@ Things to do:
 -   construct bar resolutions
 -   DGModuleMap
 -   DGIdeals
--   construct DGModule resolutions over complete intersections
--   
+-   construct DGModule resolutions over complete intersections \<\\li\>
