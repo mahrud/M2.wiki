@@ -110,7 +110,7 @@ critch-at-math.berkeley.edu
 <tr>
 <td>
 
-Federico Galetto
+[Federico Galetto](http://www.math.neu.edu/~fgaletto/)
 
 </td>
 <td>
@@ -120,7 +120,7 @@ Northeastern
 </td>
 <td>
 
-galetto.f-at-husky.neu.edu
+galetto.federico-at-gmail.com
 
 </td>
 </tr>
