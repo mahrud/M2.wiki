@@ -8,4 +8,4 @@ layout: wiki
     listLocalSymbols -- display of local symbols and their values is
     very helpful for debugging
 
-`* packageImports and packageExports will replace needsPackage in version 1.5`
+`*packageImports and packageExports will replace needsPackage in version 1.5`
