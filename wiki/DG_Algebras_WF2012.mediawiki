@@ -10,4 +10,4 @@ Things to do:
 <li> construct DGModule resolutions over complete intersections </li>
 </ul>
 
- <a href ="http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_WF2012"> Back to projects </a>.
+ [http://wiki.macaulay2.com/Macaulay2/index.php?title=Projects_WF2012] Back to projects.
