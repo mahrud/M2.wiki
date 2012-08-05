@@ -365,7 +365,7 @@ ggsmith-at-mast.queensu.ca
 <tr>
 <td>
 
-Mike Stillman
+[Mike Stillman](http://www.youtube.com/watch?v=oHg5SJYRHA0)
 
 </td>
 <td>
