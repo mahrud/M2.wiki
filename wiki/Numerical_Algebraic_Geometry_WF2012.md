@@ -6,7 +6,7 @@ layout: wiki
 
 **To Do:**
 
-*Elizabeth* Complete documentation for PHCpack.m2. Make sure all
+*Elizabeth*: Complete documentation for PHCpack.m2. Make sure all
 functions use NAGtypes.
 
 Goal for the week: Make sure all numerical irreducible decomposition
