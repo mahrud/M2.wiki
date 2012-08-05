@@ -12,3 +12,4 @@ To Do:
 -   Test ideals in regular rings
 -   F-pure threshold estimate
 -   Hilbert-Kunz bounds
+-   Efficient exponentiation algorithm
