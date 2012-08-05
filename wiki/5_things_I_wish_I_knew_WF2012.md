@@ -4,6 +4,7 @@ permalink: wiki/5_things_I_wish_I_knew_WF2012/
 layout: wiki
 ---
 
-\[\*<http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Macaulay2Doc/html/_list__Local__Symbols.html>\]
-listLocalSymbols -- display of local symbols and their values is very
-helpful for debugging
+\[\*listLocalSymbols
+<http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Macaulay2Doc/html/_list__Local__Symbols.html>\]
+-- display of local symbols and their values is very helpful for
+debugging
