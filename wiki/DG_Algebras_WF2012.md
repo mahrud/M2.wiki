@@ -10,3 +10,7 @@ Things to do:
 -   make a DGModule type
 -   construct semi-free resolutions
 -   construct bar resolutions
+-   DGModuleMap
+-   DGIdeals
+-   construct DGModule resolutions over complete intersections
+-   

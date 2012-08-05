@@ -5,4 +5,7 @@ Things to do:
 <li> make a DGModule type </li>
 <li> construct semi-free resolutions </li>
 <li> construct bar resolutions </li>
+<li> DGModuleMap</li>
+<li> DGIdeals </li>
+<li> construct DGModule resolutions over complete intersections <li>
 </ul>
