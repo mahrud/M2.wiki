@@ -17,5 +17,9 @@ Work to be done on posets package:
 *add tests
 *crosscut complex
 
+Work to be done on Permutations package:
+
+*Revisit code, check whether various constructors work properly.
+*Examine Bruhat/weak-Bruhat orders, verify correct outputs.
 
 Work to be done on SimplicialComplexesPlus package:
