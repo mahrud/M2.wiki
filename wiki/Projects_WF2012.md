@@ -23,7 +23,7 @@ layout: wiki
 ---------------------------------------------------------------------
 
 -   Sonja Mapes
--   Gwen Whieldon
+-   Gwyn Whieldon
 
 [Invariant Theory](/wiki/Invariant_Theory "wikilink")
 -----------------------------------------------

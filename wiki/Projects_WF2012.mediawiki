@@ -11,7 +11,7 @@
 
 ==[[Posets and Combinatorial CA]]==	
 *Sonja Mapes
-*Gwen Whieldon
+*Gwyn Whieldon
 
 ==[[Invariant Theory]]==	
 *Maxim Arap
