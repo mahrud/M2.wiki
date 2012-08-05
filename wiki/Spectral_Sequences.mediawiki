@@ -1,1 +1,18 @@
-Blah blah blah.
+== General Goal ==
+Implement the data types and methods for creating and manipulating the spectral sequences arising from a filtered chain complex.
+
+
+== Specific Goals ==
+
+Implement the following data types:
+#  FilteredComplex
+#  SpectralSequence
+#  SpectralSequencePage ?
+
+Implement the following methods:
+#  FilteredComplex ^ ZZ := ChainComplex
+#  spots FilteredComplex := List   (list of consecutive integers)
+#  SpectralSequence _ ZZ := SpectralSeqeuncePage
+#  SpectralSequence _ * := SpectralSequencePage
+#  minimalPresentation SpectralSequencePage := SpectralSequencePage
+#  cohomology SpectralSequencePage := SpectralSequencePage
