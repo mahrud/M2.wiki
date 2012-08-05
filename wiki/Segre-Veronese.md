@@ -15,3 +15,11 @@ tensors.
 <!-- -->
 
 -   Dealing with duality
+
+<!-- -->
+
+-   What do we want to do with the tensors:
+    -   
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
