@@ -18,6 +18,14 @@ first).
 [Food and Things to do/see in Winston-Salem](/wiki/Food_and_Things_to_do/see_in_Winston-Salem "wikilink")
 ---------------------------------------------------------------------------------------------------
 
+[Packages Style Guide](/wiki/Packages_Style_Guide "wikilink")
+-------------------------------------------------------
+
+Please use this page to post style (and find out and use) conventions
+for writing packages in Macaulay 2. For example, types are capitalized,
+but functions are lower case, and you should never export a single
+letter.
+
 [Bugs WF2012](/wiki/Bugs_WF2012 "wikilink")
 -------------------------------------
 
