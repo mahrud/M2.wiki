@@ -29,7 +29,7 @@ layout: wiki
 -----------------------------------------------
 
 -   Maxim Arap
--   Frederico Galetto
+-   Federico Galetto
 -   Dave Swinarski
 -   Gabor Szekelyhidi
 
