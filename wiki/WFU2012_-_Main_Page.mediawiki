@@ -1,22 +1,13 @@
 This page is dedicated to the Macaulay2 workshop at Wake Forest University, August 5-9, 2012.
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
 
-==[[Daily Schedule WF2012]]==
-
-==[[Projects WF2012]]==
-
-==[[Food and Things to do/see in Winston-Salem]]==
- 
-==[[Packages Style Guide]]==
-
-==[[Bugs WF2012]]==
-
-==[[Things I wish Macaulay2 could do WF2012]]==
-
-==[[5 things I wish I knew WF2012]]==
-
-==[[Intro to Packages Documents]]==
-
-==[[SVN information]]==
-
-==[[Participants WF2012]]==
+*[[Daily Schedule WF2012]]
+*[[Projects WF2012]]
+*[[Food and Things to do/see in Winston-Salem]]
+*[[Packages Style Guide]]
+*[[Bugs WF2012]]
+*[[Things I wish Macaulay2 could do WF2012]]
+*[[5 things I wish I knew WF2012]]
+*[[Intro to Packages Documents]]
+*[[SVN information]]
+*[[Participants WF2012]]
