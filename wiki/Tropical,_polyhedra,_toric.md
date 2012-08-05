@@ -20,7 +20,8 @@ To Do List
 -   Use gfan interface to build polytope from its tropical hypersurface
 -   Toric Vector Bundles -- translate between different presentations
 
-Running the Polymake interface on Mac:
+Running the Polymake interface on Mac
+-------------------------------------
 
 The current Polymake interface assumes that you can run the command
 
