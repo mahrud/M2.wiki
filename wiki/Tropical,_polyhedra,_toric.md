@@ -17,6 +17,7 @@ To Do List
 -   Polyhedra package
     -   Mixed Volume computations (can do this via Polymake)
 -   gfanInterface2 (vs. gfanInterface)
+    -   Merge Andrew's changes with version of Josephine and Anders
 -   Use gfan interface to build polytope from its tropical hypersurface
 -   Toric Vector Bundles -- translate between different presentations
 
