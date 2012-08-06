@@ -12,6 +12,8 @@ conventions for writing packages in Macaulay 2.</b>
 -   Packages should never export a variable whose name is a single
     letter (e.g., 'x').
 -   Lazy evaluation
+-   White space: indentations with functions and loops; blank spaces as
+    in english
 
 Questions
 ---------
