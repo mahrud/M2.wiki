@@ -14,3 +14,7 @@ layout: wiki
     -   "glue" identical nodes in the checkerboard trees
     -   make sure the steps (corrensponding to the edges in the
         checkerboard DAG) are not duplicated
+-   *NAGtypes*
+    -   more documentation (especially for WitnessSet and
+        NumericalVariety)
+    -   more basic and service functions
