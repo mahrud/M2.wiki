@@ -19,6 +19,7 @@ Work to be done on posets package:
 
 Work to be done on Permutations package:
 
+*Fix simple transpositions code - see if it correctly eliminates duplicates.
 *Revisit code, check whether various constructors work properly.
 *Examine Bruhat/weak-Bruhat orders, verify correct outputs.
 
