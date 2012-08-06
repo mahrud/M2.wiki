@@ -40,6 +40,7 @@ say so below as well.
 -   Dan Grayson
 -   Qingchun Ren
 -   Thanh Vu
+-   Elizabeth Gross
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
