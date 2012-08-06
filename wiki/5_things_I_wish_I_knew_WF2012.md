@@ -10,8 +10,7 @@ layout: wiki
 -   packageImports and packageExports will replace needsPackage in
     version 1.5
 
-[Return to the main WF2012
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
+<!-- -->
 
 -   <b>Adam Boocher</b>
 
@@ -23,6 +22,15 @@ while running, you can do \<\< L \<\< endl;
 2\. for i from 1 to 5 list ( if i ==1 then continue else i)
 
 ` This code is just like apply, although it has the option to use "continue" to not add an element to the list.`
+
+### Documentation for method with MonomialIdeal
+
+` M = method()`  
+` M Ideal = ...`  
+` M MonomialIdeal = ...`
+
+Is it possible to write documentation for both (M,Ideal) and
+(M,MonomialIdeal)? - Zach
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
