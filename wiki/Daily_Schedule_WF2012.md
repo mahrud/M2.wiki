@@ -363,6 +363,7 @@ Dinner on your own
 
 -   Monday AM
     -   Dave Swinarski --- ConformalBlocks
+    -   Andrew Critch --- Tensor and Tensor, Tensor and Tensor...
 
 <!-- -->
 
