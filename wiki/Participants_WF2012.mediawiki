@@ -31,3 +31,6 @@
 <tr><td>[http://people.math.gatech.edu/~jyu Josephine	Yu]</td><td>	Georgia Tech	</td><td>	[mailto:jyu@math.gatech.edu jyu@math.gatech.edu]	</td></tr>
 <tr><td>Yang	Zheng</td><td>	Nebraska - Lincoln	</td><td>	s-zyang8-at-math.unl.edu	</td></tr>
 </table>
+
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
