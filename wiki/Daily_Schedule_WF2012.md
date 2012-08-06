@@ -397,3 +397,7 @@ map](http://www.wfu.edu/visitors/_assets/_pdf/campusmap.pdf)) in rooms
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
+
+### Dinner Monday Night Graylyn 7:30pm
+
+Dan Mike Amelia ???
