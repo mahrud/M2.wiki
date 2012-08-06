@@ -19,7 +19,11 @@ Nathan Ilten Car 3/4 additional people
 
 Adam Boocher Car 3 additional people
 
+-   Claudiu Raicu Car 3-4 additional people  
+
 <b> I need a ride </b>  
+
+-   Luke Oeding
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
