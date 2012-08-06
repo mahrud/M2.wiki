@@ -5,7 +5,7 @@ Please edit below your transportation status - if you need a ride to the party T
 <b> I have a car </b> <br>
 Frank Moore   Car    3 additional people
 
-<b> I need a ride </b>
+<b> I need a ride </b> <br>
 
 
 
