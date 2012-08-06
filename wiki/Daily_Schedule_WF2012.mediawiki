@@ -99,6 +99,7 @@
 **Andrew Critch --- Tensor and Tensor, Tensor and Tensor...
 
 * Monday PM
+** Zach Teitler --- Waring ranks
 
 * Tuesday AM
 **Maxim Arap --- Tautological rings of Jacobian and Prym varieties

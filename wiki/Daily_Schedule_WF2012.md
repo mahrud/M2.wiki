@@ -368,6 +368,7 @@ Dinner on your own
 <!-- -->
 
 -   Monday PM
+    -   Zach Teitler --- Waring ranks
 
 <!-- -->
 
