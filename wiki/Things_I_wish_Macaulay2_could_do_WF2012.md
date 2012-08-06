@@ -8,3 +8,6 @@ Methods with more than four arguments. - Zach
 
 nextPartition, for looping over partitions of an integer without storing
 all of them. Similarly, nextPermutation. - Zach
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
