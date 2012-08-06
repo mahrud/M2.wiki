@@ -30,5 +30,9 @@ Adam Boocher
 Is it possible to write documentation for both (M,Ideal) and
 (M,MonomialIdeal)? - Zach
 
+False alarm, sorry. This wasn't causing the problem. Rather, the problem
+arose when I installed a function returning MonomialIdeal for a method
+declared to have TypicalValue Ideal.
+
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
