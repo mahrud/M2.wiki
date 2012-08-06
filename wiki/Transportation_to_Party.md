@@ -1,0 +1,15 @@
+---
+title: Transportation to Party
+permalink: wiki/Transportation_to_Party/
+layout: wiki
+---
+
+My house is at [3335 Dobbs Parish Lane, Pfafftown, NC,
+27040](http://maps.google.com/maps?q=Graylyn+International+Conference+Center,+Reynolda+Road,+Winston-Salem,+NC+to+3335+Dobbs+Parish+Lane,+Pfafftown,+NC&saddr=Graylyn+International+Conference+Center,+Reynolda+Road,+Winston-Salem,+NC&daddr=3335+Dobbs+Parish+Lane,+Pfafftown,+NC&hl=en&sll=36.157472,-80.359848&sspn=0.011868,0.026157&geocode=FRklJwIdUwU3-yE-rdFwJZWklCnbqu5Z_LFTiDE-rdFwJZWklA%3BFSC4JwIdWM41-ylJTgybjLNTiDF7sgImREngUA&oq=Graylyn+International+Conference+center+to+3335+Dobbs+Parish+Lane,+Pfafftown,+NC&t=m&z=14).
+
+Please edit below your transportation status - if you need a ride to the
+party Tuesday night, please say so below, and if you have transportation
+already and can provide rides to some of your fellow attendees, please
+say so below as well.
+
+Frank Moore Car 3 additional people.
