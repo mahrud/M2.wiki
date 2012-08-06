@@ -19,3 +19,6 @@ Adam Boocher
 while running, you can do \<\< L \<\< endl;
 
 (The \<\< prints to the screen, and endl is a line break)
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
