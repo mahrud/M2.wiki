@@ -11,6 +11,7 @@ conventions for writing packages in Macaulay 2.</b>
 -   Functions are uncapitalized (lower case) (e.g., dim, length).
 -   Packages should never export a variable whose name is a single
     letter (e.g., 'x').
+-   Lazy evaluation
 
 Questions
 ---------
