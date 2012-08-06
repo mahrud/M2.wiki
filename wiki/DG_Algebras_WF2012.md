@@ -7,10 +7,10 @@ layout: wiki
 Things to do:
 
 -   document DGAlgebra type better (done)
--   make a DGModule type
+-   make a DGModule type (done)
 -   DGModuleMap
 -   DGIdeals
--   construct semi-free resolutions
+-   construct semi-free resolutions (work in progress)
 -   construct bar resolutions
 -   construct DGModule resolutions over complete intersections
 
