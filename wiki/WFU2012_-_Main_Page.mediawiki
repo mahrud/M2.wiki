@@ -5,6 +5,8 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Projects WF2012]]
 *[[Food and Things to do/see in Winston-Salem]]
 *[[Packages Style Guide]]
+*Evaluations
+[http://www.surveymonkey.com/s/ZGSBM7Y  Click here to fill out the evaluation]
 *[[Bugs WF2012]]
 *[[Things I wish Macaulay2 could do WF2012]]
 *[[5 things I wish I knew WF2012]]
