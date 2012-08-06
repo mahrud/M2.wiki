@@ -13,11 +13,15 @@ already and can provide rides to some of your fellow attendees, please
 say so below as well.
 
 <b> I have a car </b>  
-Frank Moore Car 3 additional people
+\*Frank Moore Car 3 additional people
 
-Nathan Ilten Car 3/4 additional people
+-   Nathan Ilten Car 3/4 additional people
 
-Adam Boocher Car 3 additional people
+<!-- -->
+
+-   Adam Boocher Car 3 additional people
+
+<!-- -->
 
 -   Claudiu Raicu Car 3-4 additional people  
 
