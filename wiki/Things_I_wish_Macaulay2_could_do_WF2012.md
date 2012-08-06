@@ -5,3 +5,6 @@ layout: wiki
 ---
 
 Methods with more than four arguments. - Zach
+
+nextPartition, for looping over partitions of an integer without storing
+all of them. Similarly, nextPermutation. - Zach
