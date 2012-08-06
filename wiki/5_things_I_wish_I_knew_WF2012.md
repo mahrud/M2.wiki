@@ -13,14 +13,16 @@ layout: wiki
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
 
--   Adam Boocher
+-   <b>Adam Boocher</b>
 
-<!-- -->
-
--   -   1\. To help with debugging, if you want to print something to the screen
-        while running, you can do \<\< L \<\< endl;
+1\. To help with debugging, if you want to print something to the screen
+while running, you can do \<\< L \<\< endl;
 
 (The \<\< prints to the screen, and endl is a line break)
+
+2\. for i from 1 to 5 list ( if i ==1 then continue else i)
+
+` This code is just like apply, although it has the option to use "continue" to not add an element to the list.`
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
