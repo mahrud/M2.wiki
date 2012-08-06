@@ -27,12 +27,12 @@ Work to be done on posets package:
 
 -   figure out the status of the graphs package and make sure that the
     two packages are interacting nicely
--   add functions which test things like order preserving-ness, join
+-   <s>add functions which test things like order preserving-ness, join
     preserving-ness, etc for maps on the groundsets of posets and maybe
-    some stuff relating to the fiber theorems
+    some stuff relating to the fiber theorems</s>
 -   optimize intersection lattice
 -   add tests
--   crosscut complex
+-   crosscut complex, <s>identify crosscuts</s>
 
 Work to be done on Permutations package:
 
