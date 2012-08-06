@@ -14,11 +14,6 @@ first).
 -   [Food and Things to do/see in
     Winston-Salem](/wiki/Food_and_Things_to_do/see_in_Winston-Salem "wikilink")
 -   [Packages Style Guide](/wiki/Packages_Style_Guide "wikilink")
--   Evaluations
-
-[Click here to fill out the
-evaluation](http://www.surveymonkey.com/s/ZGSBM7Y)
-
 -   [Bugs WF2012](/wiki/Bugs_WF2012 "wikilink")
 -   [Things I wish Macaulay2 could do
     WF2012](/wiki/Things_I_wish_Macaulay2_could_do_WF2012 "wikilink")
@@ -29,3 +24,5 @@ evaluation](http://www.surveymonkey.com/s/ZGSBM7Y)
 -   [SVN information](/wiki/SVN_information "wikilink")
 -   [Transportation to Party](/wiki/Transportation_to_Party "wikilink")
 -   [Participants WF2012](/wiki/Participants_WF2012 "wikilink")
+-   [Click here to fill out the
+    evaluation](http://www.surveymonkey.com/s/ZGSBM7Y)
