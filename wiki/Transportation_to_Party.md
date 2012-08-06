@@ -25,6 +25,11 @@ say so below as well.
 
 -   Claudiu Raicu Car 3-4 additional people  
 
+<!-- -->
+
+-   Anton and Josephine have a car that fits 2 (or 3 small) additional
+    people.
+
 <b> I need a ride </b>  
 
 -   Luke Oeding
