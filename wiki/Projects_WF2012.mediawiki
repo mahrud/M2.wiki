@@ -1,6 +1,5 @@
 ==[[Positive Characteristic]]==	
 *Sara Malec
-*Serena Murru
 *Karl Schwede
 *Emily Witt
 
@@ -38,7 +37,6 @@
 ==[[Numerical Algebraic Geometry WF2012]]==	
 *Elizabeth Gross
 *Anton Leykin
-*Robert Krone
 
 ==[[Segre-Veronese]]==
 *Andrew Critch

@@ -8,7 +8,6 @@ layout: wiki
 -------------------------------------------------------------
 
 -   Sara Malec
--   Serena Murru
 -   Karl Schwede
 -   Emily Witt
 
@@ -60,7 +59,6 @@ layout: wiki
 
 -   Elizabeth Gross
 -   Anton Leykin
--   Robert Krone
 
 [Segre-Veronese](/wiki/Segre-Veronese "wikilink")
 -------------------------------------------
