@@ -6,8 +6,11 @@ layout: wiki
 
 **To Do:**
 
-*Elizabeth*: Complete documentation for PHCpack.m2. Make sure all
-functions use NAGtypes.
-
-Goal for the week: Make sure all numerical irreducible decomposition
-routines are fully functional.
+-   Complete documentation for PHCpack.m2. Make sure all functions use
+    NAGtypes.
+-   Goal for the week: Make sure all numerical irreducible decomposition
+    routines are fully functional.
+-   *NumericalSchubertCalculus*: geometric Littlewood-Richardson rule
+    -   "glue" identical nodes in the checkerboard trees
+    -   make sure the steps (corrensponding to the edges in the
+        checkerboard DAG) are not duplicated
