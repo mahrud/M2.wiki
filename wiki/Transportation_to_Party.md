@@ -12,7 +12,8 @@ party Tuesday night, please say so below, and if you have transportation
 already and can provide rides to some of your fellow attendees, please
 say so below as well.
 
-<b> I have a car </b> Frank Moore Car 3 additional people
+<b> I have a car </b>  
+Frank Moore Car 3 additional people
 
 <b> I need a ride </b>
 
