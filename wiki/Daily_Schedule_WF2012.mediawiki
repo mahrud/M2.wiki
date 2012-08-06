@@ -98,7 +98,6 @@
 **Dave Swinarski --- ConformalBlocks 
 **Andrew Critch --- Tensor and Tensor, Tensor and Tensor...
 
-
 * Monday PM
 
 * Tuesday AM
