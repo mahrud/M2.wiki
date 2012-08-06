@@ -10,16 +10,15 @@ layout: wiki
 -   packageImports and packageExports will replace needsPackage in
     version 1.5
 
-<!-- -->
+Adam Boocher
+------------
 
--   <b>Adam Boocher</b>
-
-1\. To help with debugging, if you want to print something to the screen
-while running, you can do \<\< L \<\< endl;
+1.  To help with debugging, if you want to print something to the screen
+    while running, you can do \<\< L \<\< endl;
 
 (The \<\< prints to the screen, and endl is a line break)
 
-2\. for i from 1 to 5 list ( if i ==1 then continue else i)
+1.  for i from 1 to 5 list ( if i ==1 then continue else i)
 
 ` This code is just like apply, although it has the option to use "continue" to not add an element to the list.`
 
