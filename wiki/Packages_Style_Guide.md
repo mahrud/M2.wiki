@@ -18,7 +18,8 @@ conventions for writing packages in Macaulay 2.</b>
     -   Variable names must be in mixed case starting with lower case.
     -   Names representing methods must be verbs and written in mixed
         case starting with lower case.
-    -   The prefix is should be used for boolean variables and methods.
+    -   The prefix "is" should be used for Boolean variables and
+        methods.
     -   Abbreviations in names should be avoided.
 -   Miscellaneous :
     -   The use of magic numbers in code should be avoided.
@@ -42,7 +43,7 @@ conventions for writing packages in Macaulay 2.</b>
     -   Statements should be aligned whenever this enhances readability.
 -   Comments :
     -   Tricky code should not be commented but rewritten.
-    -   There should be a space after the comment identifier.
+    -   There should be a space after the comment start sequence.
     -   Comments should be indented relative to their position in the
         code.
 
