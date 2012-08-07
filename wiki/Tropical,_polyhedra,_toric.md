@@ -55,3 +55,21 @@ export
 PERL5LIB=$ResourcesDir/lib/perl5/site\_perl/$perlversion/darwin-thread-multi-2level/:$ResourcesDir/polymake/lib/polymake/lib/:$ResourcesDir/lib/perl5/:$ResourcesDir/polymake/lib/polymake/perlx/:$ResourcesDir/polymake/share/polymake/perllib/:$PERL5LIB
 
 I hope it helps.
+
+Notes on Polyhedra2
+-------------------
+
+Polyhedra2.m2 has been checked into svn. This should evenutally replace
+Polyhedra
+
+-   Currently has types Cone and Polyhedron, both implemented as mutable
+    hash tables
+-   Keys in has tables have names derived from Polymake. E.g.
+    INPUT\_RAYS -\> InputRays
+    -   Values are exactly in the formula used by Polymake (not formerly
+        used by Polyhedra)
+    -   Values are calculated on demand and then stored
+-   Caveats:
+    -   The type Polyhedron has keys InputLineality and LinealitySpace,
+        which are used in Polymake only for cones
+    -   Certain key pairs must occur together
