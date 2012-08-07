@@ -86,30 +86,48 @@ Polyhedra
 Polymake Interface (Proposal)
 -----------------------------
 
--   method runPolymakeScript(String)
-
-The most basic thing for an interface, and needed by everything else in
-the package.
-
-Input: a Polymake Script
-
-Output: whatever Polymake prints
+### Types
 
 -   type polymakeCache
 
-Describes a cache for a polytope, including a list of all known
-properties and a polymake object file.
+<!-- -->
+
+-   -   Describes a cache for a polytope, including a list of all known
+        properties and a polymake object file.
+
+### Basic Methods
+
+-   method runPolymake(String)
+
+<!-- -->
+
+-   -   Run a polymake script. This is the most basic thing for an
+        interface, and is needed by everything else in the package.
+
+<!-- -->
+
+-   -   Input: a Polymake Script
+
+<!-- -->
+
+-   -   Output: whatever Polymake prints
+
+### Interfacing methods
 
 -   method runPolymake(HashTable,String)
 
-Asks Polymake for a property of a polytope.
+<!-- -->
 
-Input: a hash table containing all known properties of a polytope, and
-the name of the property to ask for.
+-   -   Asks Polymake for a property of a polytope.
 
-Output: the value of the property.
+<!-- -->
 
--   method runPolymake(HashTable,String,parseAll=\>true)
+-   -   Input: a hash table containing known properties of a polytope,
+        and the name of the property to ask for.
+
+<!-- -->
+
+-   -   Output: the value of the property.
 
 <!-- -->
 
@@ -120,4 +138,102 @@ Asks Polymake for multiple properties of a polytope.
 Input: a hash table containing all known properties of a polytope, and a
 list containing the names of the properties to ask for.
 
-Output: a hash table containing values of all asked properties.
+Output: a list containing values of the asked properties.
+
+-   method runPolymake(HashTable,String,parseAll=\>true)
+
+<!-- -->
+
+-   -   Run polymake with a given property, and parse all properties
+        (including side products)
+
+<!-- -->
+
+-   -   Input: same as above
+
+<!-- -->
+
+-   -   Output: a hash table containing all known properties of a
+        polytope
+
+<!-- -->
+
+-   method runPolymake(HashTable,List,parseAll=\>true)
+
+<!-- -->
+
+-   -   same as above
+
+<!-- -->
+
+-   method runPolymake(HashTable,String,cache=\>true)
+
+<!-- -->
+
+-   -   Run polymake with a given property, and cache the results
+
+<!-- -->
+
+-   -   Input: same as above
+
+<!-- -->
+
+-   -   Output: a PolymakeCache object
+
+<!-- -->
+
+-   method runPolymake(HashTable,List,cache=\>true)
+
+<!-- -->
+
+-   -   same as above
+
+### Cache Methods
+
+-   method hasProperty(PolymakeCache,String)
+
+<!-- -->
+
+-   -   checks if a cache contains a property
+
+<!-- -->
+
+-   method getProperty(PolymakeCache,String)
+
+<!-- -->
+
+-   -   gets the value of a property
+
+<!-- -->
+
+-   method getPropertyNames(PolymakeCache)
+
+<!-- -->
+
+-   -   gets a list of all properties in the cache
+
+<!-- -->
+
+-   method getAllProperties(PolymakeCache)
+
+<!-- -->
+
+-   -   gets a hash table containing all known properties
+
+### Methods for Running Polymake with Cache
+
+-   method runPolymake(PolymakeCache,String)
+
+<!-- -->
+
+-   -   Runs polymake with cache for a property. The result is stored in
+        the same cache object.
+
+<!-- -->
+
+-   method runPolymake(PolymakeCache,List)
+
+<!-- -->
+
+-   -   Runs polymake with cache for a list of properties. The result is
+        stored in the same cache object.
