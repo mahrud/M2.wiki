@@ -148,6 +148,11 @@ Polymake Interface (Proposal)
     -   checks if a cache contains a property
 -   method getProperty(PolymakeCache,String)
     -   gets the value of a property
+    -   Example:
+        -   cache = runPolymake(new HashTable from
+            {"POINTS"=\>\[\[1,2,3\],\[4,5,6\],\[7,8,9\]\]}, "FACETS",
+            cache=\>true);
+        -   facets = getProperty(cache,"FACETS");
 -   method getPropertyNames(PolymakeCache)
     -   gets a list of all properties in the cache
 -   method getAllProperties(PolymakeCache)
