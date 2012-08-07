@@ -26,6 +26,7 @@ conventions for writing packages in Macaulay 2.</b>
         -   TODO : Explain how to handle variables in rings.
     -   Variables must never have dual meaning.
     -   Use of global variables should be minimized.
+        -   TODO : Discuss when to overload names.
 -   Layout :
     -   File content must be kept within 80 columns.
     -   The incompleteness of split lines must be made obvious: break
