@@ -9,20 +9,25 @@ Methods with more than four arguments. - Zach
 nextPartition, for looping over partitions of an integer without storing
 all of them. Similarly, nextPermutation. - Zach
 
-You could use something like:
+======================== You could use something like:
 
 permutationByIndex = (L,i) -\> (
 
-`   if #L <= 1 then return L;`  
-`   k := (#L - 1)!;`  
-`   j := i % k;`  
-`   l := round((i - j)/k); -- i = l * #L! + j`  
+`   if #L <= 1 then return L;`
+
+`   k := (#L - 1)!;`
+
+`   j := i % k;`
+
+`   l := round((i - j)/k); -- i = l * #L! + j`
+
 `   prepend(L#l, permutationByIndex(drop(L, {l,l}), j))`
 
 )
 
 This picks out the ith permutation of a list L (modulo \|L\|!). I'd bet
 you could do something similar for partitions. -Gwyn
+========================
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
