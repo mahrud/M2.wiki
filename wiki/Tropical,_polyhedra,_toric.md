@@ -99,6 +99,18 @@ Polymake Interface (Proposal)
         interface, and is needed by everything else in the package.
     -   Input: a Polymake Script
     -   Output: whatever Polymake prints
+    -   Example: runPolymake("print 1");
+
+<!-- -->
+
+-   method runPolymake(String,String)
+    -   Run a polymake script and cache the object with the given name.
+    -   Input: the first argument is a polymake script. the second
+        argument is the name (without dollar sign) of the object in the
+        script to cache.
+    -   Output: a PolymakeCache object
+    -   Example: runPolymake("use application polytope; my
+        $a=cube(2,2);", "a");
 
 ### Interfacing methods
 
