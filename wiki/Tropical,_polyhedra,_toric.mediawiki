@@ -53,3 +53,12 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 *Caveats:
 ** The type Polyhedron has keys InputLineality and LinealitySpace, which are used in Polymake only for cones
 ** Certain key pairs must occur together
+
+* Currently works:
+** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces
+*Partially functionality:
+** intersection, posHull
+* To Do:
+**types Fan and PolyhedralComplex
+**Outsourcing to Polymake: start with computeRays and computeHalfspaces
+**Add further old Polyhedra commands
