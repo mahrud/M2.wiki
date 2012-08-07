@@ -60,6 +60,7 @@ say so below as well.
 -   Federico Galetto
 -   Karl Schwede
 -   Alexandra Seceleanu
+-   Zach Teitler
 -   Yang Zheng
 
 [Return to the main WF2012
