@@ -46,9 +46,9 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 ** Certain key pairs must occur together
 
 * Currently works:
-** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces
+** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces, intersection, posHull
 *Partially functionality:
-** intersection, posHull
+** <s>intersection, posHull</s>
 * To Do:
 **types Fan and PolyhedralComplex
 **Outsourcing to Polymake: start with computeRays and computeHalfspaces

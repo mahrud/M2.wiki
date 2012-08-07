@@ -73,9 +73,10 @@ Polyhedra
 <!-- -->
 
 -   Currently works:
-    -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces
+    -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces,
+        intersection, posHull
 -   Partially functionality:
-    -   intersection, posHull
+    -   <s>intersection, posHull</s>
 -   To Do:
     -   types Fan and PolyhedralComplex
     -   Outsourcing to Polymake: start with computeRays and
