@@ -24,15 +24,17 @@ Implement the following methods:
 1.  FilteredComplex ^ ZZ := ChainComplex
 2.  filteredComplex List := FilteredComplex (given a list of chain
     complex maps)
-3.  spectralSequence FilteredComplex := SpectralSequence
-4.  SpectralSequence \_ ZZ := SpectralSequenceSheet
-5.  SpectralSequence \_ \* := SpectralSequenceSheet
-6.  SpectralSequenceSheet . dd := ChainComplexMap
-7.  chainComplex(SpectralSequenceSheet, List) := ChainComplex
-8.  support SpectralSequenceSheet := something like BettiTally ? (which
+3.  filteredHom ChainComplex ChainComplex := FilteredComplex
+4.  filteredTensor ChainComplex ChainComplex := FilteredComplex
+5.  spectralSequence FilteredComplex := SpectralSequence
+6.  SpectralSequence \_ ZZ := SpectralSequenceSheet
+7.  SpectralSequence \_ \* := SpectralSequenceSheet
+8.  SpectralSequenceSheet . dd := ChainComplexMap
+9.  chainComplex(SpectralSequenceSheet, List) := ChainComplex
+10. support SpectralSequenceSheet := something like BettiTally ? (which
     modules are nonzero)
-9.  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
-10. cohomology SpectralSequenceSheet := SpectralSequenceSheet
+11. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
+12. cohomology SpectralSequenceSheet := SpectralSequenceSheet
 
 Comments:
 
@@ -41,8 +43,7 @@ Comments:
 
 Examples:
 
-1.  tensor complexes
-2.  Hom complexes
+1.  change of ring spectral sequences for Tor and Ext
+2.  spectral sequence relating local and global Ext
 3.  simplicial complex filtered by its skeleton
 4.  Serre spectral sequence for the Hopf filtration
-5.  

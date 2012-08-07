@@ -12,6 +12,8 @@ Implement the following data types:
 Implement the following methods:
 #  FilteredComplex ^ ZZ := ChainComplex
 #  filteredComplex List := FilteredComplex  (given a list of chain complex maps)
+#  filteredHom ChainComplex ChainComplex := FilteredComplex
+#  filteredTensor ChainComplex ChainComplex := FilteredComplex
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequenceSheet
 #  SpectralSequence _ * := SpectralSequenceSheet
@@ -26,8 +28,7 @@ Comments:
 #  can we get the associated long exact sequences in special cases
 
 Examples:
-#  tensor complexes
-#  Hom complexes
+#  change of ring spectral sequences for Tor and Ext
+#  spectral sequence relating local and global Ext
 #  simplicial complex filtered by its skeleton
 #  Serre spectral sequence for the Hopf filtration
-#
