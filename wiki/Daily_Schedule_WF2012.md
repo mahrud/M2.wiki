@@ -375,9 +375,8 @@ Dinner on your own
 
 -   Wednesday PM
     -   Federico Galetto --- Invariants + Equivariant resolutions
-
-<!-- -->
-
+    -   Luke Oeding --- Highly symmetric polynomials in tensors via an
+        example: the trifocal ideal
 -   Thursday AM
 
 ### Location
