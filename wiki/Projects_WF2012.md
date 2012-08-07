@@ -37,7 +37,6 @@ layout: wiki
 
 -   David Berlekamp
 -   Adam Boocher
--   Jason Lutz
 -   Greg Smith
 -   Thanh Vu
 

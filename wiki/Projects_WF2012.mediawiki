@@ -21,9 +21,8 @@
 ==[[Spectral Sequences]]==	
 *David Berlekamp
 *Adam Boocher
-*Jason Lutz
 *Greg Smith
-*Thanh Vu  
+*Thanh Vu
 
 ==[[Tropical, polyhedra, toric]]==	
 *Nathan Ilten
