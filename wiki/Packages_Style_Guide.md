@@ -7,9 +7,11 @@ layout: wiki
 <b> Please use this page to post style (and find out and use)
 conventions for writing packages in Macaulay 2.</b>
 
--   General recommendation :
+-   General recommendations :
     -   Any violation of the guide is allowed if it enhances
         readability.
+    -   The rules can be violated if there are strong personal
+        objections against them.
 -   Naming conventions :
     -   Names representing types must be nouns and written in mixed case
         starting with upper case.
@@ -20,8 +22,13 @@ conventions for writing packages in Macaulay 2.</b>
     -   Abbreviations in names should be avoided.
 -   Miscellaneous :
     -   The use of magic numbers in code should be avoided.
-    -   Packages should never export or protect single characters
+    -   Packages should never export or protect single characters.
+    -   Variables must never have dual meaning.
+    -   Use of global variables should be minimized.
 -   Layout :
+    -   File content must be kept within 80 columns.
+    -   The incompleteness of split lines must be made obvious: break
+        after a comma, break after an operator.
 -   Lazy evaluation :
 -   White space :
     -   Operators should be surrounded by a space character.
