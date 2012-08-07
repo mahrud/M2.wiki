@@ -34,4 +34,5 @@ Please edit below your transportation status - if you need a ride to the party T
 *Emily Witt
 *Dave Swinarski
 *Sara Malec
+*Federico Galetto
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
