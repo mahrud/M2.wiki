@@ -31,15 +31,18 @@
 * Lazy evaluation :
 ** TODO : Discuss error checking.
 * White space :
+** Contents of regions delimited by parentheses, braces, or brackets that consist of multiple lines should be indented more than the surrounding lines, with the same indentation for every line.
 ** Operators should be surrounded by a space character.
+*** But "n = n+1;" doesn't look so bad, so maybe this should apply just to loose operators.
 ** Commas should be followed by a white space.
 ** Semicolons should be followed by a space character.
 ** Logical units within a block should be separated by one blank line.
 ** Statements should be aligned whenever this enhances readability.
 * Comments :
-** Tricky code should not be commented but rewritten.
-** There should be a space after the comment start sequence.
+** Rewrite confusing code instead of adding comments.
+** There should be a space after a comment start sequence.
 ** Comments should be indented relative to their position in the code.
+*** (I don't see the need for this.  Dan.)
 
 ==Questions==
 
