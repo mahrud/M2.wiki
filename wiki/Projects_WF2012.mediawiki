@@ -5,6 +5,7 @@
 
 ==[[DG Algebras WF2012]]==	
 *Frank Moore
+*Jason Lutz
 *Alexandra Seceleanu
 *Zheng Yang
 
