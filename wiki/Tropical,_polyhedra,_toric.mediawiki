@@ -53,3 +53,5 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 **types Fan and PolyhedralComplex
 **Outsourcing to Polymake: start with computeRays and computeHalfspaces
 **Add further old Polyhedra commands
+
+==Polymake Interface (Proposal)==

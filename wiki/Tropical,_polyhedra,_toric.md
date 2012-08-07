@@ -82,3 +82,6 @@ Polyhedra
     -   Outsourcing to Polymake: start with computeRays and
         computeHalfspaces
     -   Add further old Polyhedra commands
+
+Polymake Interface (Proposal)
+-----------------------------
