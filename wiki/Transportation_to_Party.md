@@ -59,6 +59,8 @@ say so below as well.
 -   Sara Malec
 -   Federico Galetto
 -   Karl Schwede
+-   Alexandra Seceleanu
+-   Yang Zhang
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
