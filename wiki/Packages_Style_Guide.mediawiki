@@ -9,10 +9,19 @@
 ** Names representing methods must be verbs and written in mixed case starting with lower case.
 ** The prefix "is" should be used for Boolean variables and methods.
 ** Abbreviations in names should be avoided.
+
+* Solutions to puzzles:
+** To get a user symbol, such as "x", use getSymbol "x" or vars 23.
+** To control the order of loading of imported packages ("PackageImports" option) and exported packages ("PackageExports" option) while the current package is being loaded, mention the exported packages in the list of imported packages, and juggle the sequence of imported packages.
+ 
+* Behavior of code:
+** A package should set no variables in the User dictionary without an explicit request from the user.
+*** To avoid setting user variables when creating a polynomial ring, use something like QQ(monoid[getSymbol "a"]) instead of QQ[getSymbol "a"]
+** Any names of variables in rings created by the package that get exposed to the user through returned values, directly or indirectly, should be accessible to the user.  So use QQ(monoid[getSymbol "a"]) or QQ(monoid[vars 0]) instead of QQ[a].
+
 * Miscellaneous :
 ** The use of magic numbers in code should be avoided.
 ** Packages should never export or protect single characters.
-*** TODO : Explain how to handle variables in rings.
 ** Variables must never have dual meaning.
 ** Use of global variables should be minimized.
 *** TODO : Discuss when to overload names.
