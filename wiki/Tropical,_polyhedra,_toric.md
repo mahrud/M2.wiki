@@ -119,6 +119,8 @@ Polymake Interface (Proposal)
     -   Input: a hash table containing known properties of a polytope,
         and the name of the property to ask for.
     -   Output: the value of the property.
+    -   Example: runPolymake(new HashTable from
+        {"POINTS"=\>\[\[1,2,3\],\[4,5,6\],\[7,8,9\]\]}, "FACETS");
 -   method runPolymake(HashTable,List)
     -   Asks Polymake for multiple properties of a polytope.
     -   Input: a hash table containing all known properties of a
