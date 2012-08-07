@@ -55,3 +55,33 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 **Add further old Polyhedra commands
 
 ==Polymake Interface (Proposal)==
+
+* method runPolymakeScript(String)
+
+The most basic thing for an interface, and needed by everything else in the package.
+
+Input: a Polymake Script
+
+Output: whatever Polymake prints
+
+* type polymakeCache
+
+Describes a cache for a polytope, including a list of all known properties and a polymake object file.
+
+* method runPolymake(HashTable,String)
+
+Asks Polymake for a property of a polytope.
+
+Input: a hash table containing all known properties of a polytope, and the name of the property to ask for.
+
+Output: the value of the property.
+
+* method runPolymake(HashTable,String,parseAll=>true)
+
+* method runPolymake(HashTable,List)
+
+Asks Polymake for multiple properties of a polytope.
+
+Input: a hash table containing all known properties of a polytope, and a list containing the names of the properties to ask for.
+
+Output: a hash table containing values of all asked properties.
