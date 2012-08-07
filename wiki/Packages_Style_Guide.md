@@ -32,6 +32,7 @@ conventions for writing packages in Macaulay 2.</b>
     -   The incompleteness of split lines must be made obvious: break
         after a comma, break after an operator.
 -   Lazy evaluation :
+    -   TODO : Discuss error checking.
 -   White space :
     -   Operators should be surrounded by a space character.
     -   Commas should be followed by a white space.
