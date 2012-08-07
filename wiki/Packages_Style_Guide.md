@@ -12,6 +12,9 @@ conventions for writing packages in Macaulay 2.</b>
         readability.
     -   The rules can be violated if there are strong personal
         objections against them.
+
+<!-- -->
+
 -   Naming conventions :
     -   Names representing types must be nouns and written in mixed case
         starting with upper case.
@@ -54,12 +57,18 @@ conventions for writing packages in Macaulay 2.</b>
     -   Variables must never have dual meaning.
     -   Use of global variables should be minimized.
         -   TODO : Discuss when to overload names.
+
+<!-- -->
+
 -   Layout :
     -   File content must be kept within 80 columns.
     -   The incompleteness of split lines must be made obvious: break
         after a comma, break after an operator.
 -   Lazy evaluation :
     -   TODO : Discuss error checking.
+
+<!-- -->
+
 -   White space :
     -   Contents of regions delimited by parentheses, braces, or
         brackets that consist of multiple lines should be indented more
@@ -69,10 +78,19 @@ conventions for writing packages in Macaulay 2.</b>
         -   But "n = n+1;" doesn't look so bad, so maybe this should
             apply just to loose operators.
     -   Commas should be followed by a white space.
+        -   But "QQ\[x,y,z\]" looks fine...
     -   Semicolons should be followed by a space character.
     -   Logical units within a block should be separated by one blank
         line.
     -   Statements should be aligned whenever this enhances readability.
+
+<!-- -->
+
+-   Documentation:
+    -   Document everything completely.
+
+<!-- -->
+
 -   Comments :
     -   Rewrite confusing code instead of adding comments.
     -   There should be a space after a comment start sequence.
