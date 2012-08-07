@@ -379,6 +379,7 @@ Dinner on your own
 
 -   Tuesday PM
     -   Nathan Ilten --- Hilbert schemes of some toric Fano threefolds
+    -   Federico Galetto --- Invariants + Equivariant resolutions
 
 <!-- -->
 
