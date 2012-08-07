@@ -217,9 +217,9 @@ Projects
 Presentations
 
 </td>
-<td>
+<td rowspan = 4>
 
-Presentations
+Free afternoon
 
 </td>
 <td>
@@ -242,11 +242,6 @@ Projects
 <td>
 
 Projects
-
-</td>
-<td rowspan = 3>
-
-Free afternoon
 
 </td>
 <td>
