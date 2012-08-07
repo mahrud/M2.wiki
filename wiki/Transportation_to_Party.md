@@ -58,6 +58,7 @@ say so below as well.
 -   Dave Swinarski
 -   Sara Malec
 -   Federico Galetto
+-   Karl Schwede
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
