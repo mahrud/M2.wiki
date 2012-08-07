@@ -23,6 +23,7 @@ conventions for writing packages in Macaulay 2.</b>
 -   Miscellaneous :
     -   The use of magic numbers in code should be avoided.
     -   Packages should never export or protect single characters.
+        -   TODO : Explain how to handle variables in rings.
     -   Variables must never have dual meaning.
     -   Use of global variables should be minimized.
 -   Layout :
