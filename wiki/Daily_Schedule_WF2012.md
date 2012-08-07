@@ -395,9 +395,6 @@ The workshop will take place in Greene Hall on the Wake Forest Campus
 map](http://www.wfu.edu/visitors/_assets/_pdf/campusmap.pdf)) in rooms
 145 and 162.
 
-[Return to the Main WF2012
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
-
 ### Dinner Monday Night Graylyn 7:30pm
 
 -   Table for 4 reserved by Grayson:
@@ -407,3 +404,6 @@ page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
     -   Greg
 
 Put other tables here:
+
+[Return to the Main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
