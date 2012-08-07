@@ -6,6 +6,9 @@ layout: wiki
 
 Methods with more than four arguments. - Zach
 
+nextPartition
+-------------
+
 nextPartition, for looping over partitions of an integer without storing
 all of them. Similarly, nextPermutation. - Zach
 
@@ -28,6 +31,9 @@ permutationByIndex = (L,i) -\> (
 This picks out the ith permutation of a list L (modulo \|L\|!). I'd bet
 you could do something similar for partitions. -Gwyn
 ========================
+
+Implemented and added to SVN, see also
+![](nextPartition.m2 "fig:nextPartition.m2") - zach
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
