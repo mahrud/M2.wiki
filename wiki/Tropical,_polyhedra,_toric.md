@@ -88,7 +88,7 @@ Polymake Interface (Proposal)
 
 ### Types
 
--   type polymakeCache
+-   type PolymakeCache
     -   Describes a cache for a polytope, including a list of all known
         properties and a polymake object file.
 
