@@ -1,10 +1,28 @@
 <b> Please use this page to post style (and find out and use) conventions for writing packages in Macaulay 2.</b>
 
-* Types are capitalized (e.g., Ring, Module).
-* Functions are uncapitalized (lower case) (e.g., dim, length).
-* Packages should never export a variable whose name is a single letter (e.g., 'x').
-* Lazy evaluation
-* White space: indentations with functions and loops; blank spaces as in english
+* General recommendation :
+** Any violation of the guide is allowed if it enhances readability.
+* Naming conventions :
+** Names representing types must be nouns and written in mixed case starting with upper case.
+** Variable names must be in mixed case starting with lower case.
+** Names representing methods must be verbs and written in mixed case starting with lower case.
+** The prefix is should be used for boolean variables and methods.
+** Abbreviations in names should be avoided.
+* Miscellaneous :
+** The use of magic numbers in code should be avoided.
+** Packages should never export or protect single characters
+* Layout :
+* Lazy evaluation :
+* White space :
+** Operators should be surrounded by a space character.
+** Commas should be followed by a white space.
+** Semicolons should be followed by a space character.
+** Logical units within a block should be separated by one blank line.
+** Statements should be aligned whenever this enhances readability.
+* Comments :
+** Tricky code should note be commented but rewritten.
+** There should be a space after the comment identifier.
+** Comments should be indented relative to their position in the code.
 
 ==Questions==
 
