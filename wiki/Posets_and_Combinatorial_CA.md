@@ -33,6 +33,7 @@ Work to be done on posets package:
 -   optimize intersection lattice
 -   add tests
 -   crosscut complex, <s>identify crosscuts</s>
+-   make finite atomic lattice a type of poset
 
 Work to be done on Permutations package:
 
