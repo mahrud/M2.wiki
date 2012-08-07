@@ -102,12 +102,10 @@
 
 * Tuesday AM
 **Maxim Arap --- Tautological rings of Jacobian and Prym varieties
-
-* Tuesday PM
-**Nathan Ilten --- Hilbert schemes of some toric Fano threefolds
-**Federico Galetto --- Invariants + Equivariant resolutions
+**Nathan Ilten --- Hilbert schemes of some toric Fano three folds
 
 * Wednesday PM
+**Federico Galetto --- Invariants + Equivariant resolutions
 
 * Thursday AM
 
