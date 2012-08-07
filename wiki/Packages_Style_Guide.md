@@ -28,7 +28,8 @@ conventions for writing packages in Macaulay 2.</b>
 <!-- -->
 
 -   Solutions to puzzles:
-    -   To get a user symbol, such as "x", use getSymbol "x" or vars 23.
+    -   To get a user symbol, such as "x", use getSymbol "x". To get n
+        user variables starting with "a", use vars(0 ..\< n).
     -   To control the order of loading of imported packages
         ("PackageImports" option) and exported packages
         ("PackageExports" option) while the current package is being
@@ -82,7 +83,7 @@ conventions for writing packages in Macaulay 2.</b>
     -   Semicolons should be followed by a space character.
     -   Logical units within a block should be separated by one blank
         line.
-    -   Statements should be aligned whenever this enhances readability.
+    -   Statements should be aligned.
 
 <!-- -->
 
