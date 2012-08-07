@@ -26,33 +26,29 @@ Running the Polymake interface on Mac
 
 The current Polymake interface assumes that you can run the command
 
-polymake \[file\] \[property\]
+polymake \[script\_file\]
 
-to run polymake. However, this does not work on my laptop (Mac OS 10.7).
-If you have the same problem, maybe you can try the following:
+in the terminal to run a polymake script. However, this does not work on
+some Mac machines. If you have this problem, maybe you can try the
+following:
 
-Copy the following into /Users/\[your Mac user name\]/.bashrc (create a
-new file if it does not exist):
+1\. Duplicate the file
+/Applications/polymake.app/Contents/MacOS/polymake.start into
+/Applications/polymake.app/Contents/MacOS/polymake.start2.
 
-PATH=$PATH:/Applications/polymake.app/Contents/MacOS/
+2\. Open the new file polymake.start2 with a text editor. Add "$@"
+(without quotation marks) to the end of the last line of the file. So
+the last line is now "$ResourcesDir/polymake/bin/polymake $@" (without
+quotation marks).
 
-export PATH
+3\. Create a new file named polymake in the directory /usr/local/bin/,
+type the following:
 
-export POLYMAKE\_USER\_DIR="${HOME}/.polymake-macbundle"
+/Applications/polymake.app/Contents/MacOS/polymake.start2 $@
 
-export POLYMAKE\_BASE\_PATH=$ResourcesDir/polymake
+4\. Open a terminal and type the following:
 
-export
-LD\_LIBRARY\_PATH=$ResourcesDir/lib:$ResourcesDir/include/boost\_1\_47\_0/:$LD\_LIBRARY\_PATH
-
-export CPLUS\_INCLUDE\_PATH=$ResourcesDir/include/
-
-export CFLAGS=-I$ResourcesDir/include/
-
-export CPPFLAGS=-I$ResourcesDir/include/
-
-export
-PERL5LIB=$ResourcesDir/lib/perl5/site\_perl/$perlversion/darwin-thread-multi-2level/:$ResourcesDir/polymake/lib/polymake/lib/:$ResourcesDir/lib/perl5/:$ResourcesDir/polymake/lib/polymake/perlx/:$ResourcesDir/polymake/share/polymake/perllib/:$PERL5LIB
+chmod +x /usr/local/bin/polymake
 
 I hope it helps.
 
