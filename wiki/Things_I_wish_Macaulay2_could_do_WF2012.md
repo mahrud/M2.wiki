@@ -32,7 +32,7 @@ This picks out the ith permutation of a list L (modulo \|L\|!). I'd bet
 you could do something similar for partitions. -Gwyn
 ========================
 
-Implemented and added to SVN, see also
+Implemented and added to Wake Forest SVN directory, see also
 ![](nextPartition.m2 "fig:nextPartition.m2") - zach
 
 [Return to the main WF2012
