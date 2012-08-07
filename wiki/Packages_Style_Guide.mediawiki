@@ -25,7 +25,7 @@
 ** Logical units within a block should be separated by one blank line.
 ** Statements should be aligned whenever this enhances readability.
 * Comments :
-** Tricky code should note be commented but rewritten.
+** Tricky code should not be commented but rewritten.
 ** There should be a space after the comment identifier.
 ** Comments should be indented relative to their position in the code.
 

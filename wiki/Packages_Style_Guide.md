@@ -38,7 +38,7 @@ conventions for writing packages in Macaulay 2.</b>
         line.
     -   Statements should be aligned whenever this enhances readability.
 -   Comments :
-    -   Tricky code should note be commented but rewritten.
+    -   Tricky code should not be commented but rewritten.
     -   There should be a space after the comment identifier.
     -   Comments should be indented relative to their position in the
         code.
