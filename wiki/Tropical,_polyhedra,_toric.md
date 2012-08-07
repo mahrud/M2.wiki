@@ -92,6 +92,11 @@ Polymake Interface (Proposal)
     -   Describes a cache for a polytope, including a list of all known
         properties and a polymake object file.
 
+*Comment by Nathan: I would suggest not creating a new type. Instead, we
+could use the type PolyhedralObject from Polyhedra2.m2. It is no problem
+to add extra keys, such as one giving the location of a polymake object
+file.*
+
 ### Basic Methods
 
 -   method runPolymake(String)
@@ -160,6 +165,10 @@ Polymake Interface (Proposal)
     -   gets a list of all properties in the cache
 -   method getAllProperties(PolymakeCache)
     -   gets a hash table containing all known properties
+
+*Comment by Nathan: if PolymakeCache is a hash table (as would be the
+case if we use PolyhedralObject instead) then we already have this
+functionality.*
 
 ### Methods for Running Polymake with Cache
 
