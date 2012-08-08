@@ -48,6 +48,30 @@ Primary decomposition over the algebraic closure of QQ? In Singular, we
 don't have it yet. Does anyone know the paper that has it? It would be
 good for someone to do this.  
   
+aa := getSymbol "bb" creates two symbols, aa is local and bb is
+global.  
+  
+I have a ring and I need some additional information. I'm told I can add
+a key to the HashTable, but can I do that do Module? No. The following
+are all immutable RingElement, Module, Ideals, so that these can be keys
+in a HashTable, where as rings are mutable. This is done because we want
+to be able to examine and compare the first list, but we decided that
+the rings use different data structures, etc. so it is o.k. to leave
+them as mutable. For Modules and Ideals, we can add something to the
+cache, but this won't be seen during something like unique. We also
+leave rings mutable to collect things like a GB for quotient rings.  
+  
+If I have Q\[x\] and I want Q\[x,y\], but want M2 recognize that x is
+from the first ring. Several ways, (1) R = Q\[x\] then R\[y\], but this
+has a default monomial ordering and you might want a different one, so
+you need to think this through. You can change the order. You can also
+use flattenRing to have it look like Q\[x,y\]. (2) Tensor product,
+Q\[x\]\*\*Q\[y\] also does it. What is the difference?  
+  
+Using degrees vs. weights with respect to minimal resolution. If you
+give degrees to make something homogeneous you will get the minimal res,
+but if you give them as weights in the monomial ordering instead, it may
+not. On the todo list is a "minimalizing" of resolutions.
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
