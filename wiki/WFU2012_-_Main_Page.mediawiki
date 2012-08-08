@@ -10,6 +10,6 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[5 things I wish I knew WF2012]]
 *[[Intro to Packages Documents]]
 *[[SVN information]]
-*[[Transportation to Party]]
+*[[Transportation to Airport]]
 *[[Participants WF2012]]
 *[http://www.surveymonkey.com/s/ZGSBM7Y  Click here to fill out the evaluation]
