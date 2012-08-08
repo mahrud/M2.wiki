@@ -79,27 +79,26 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 
 ===Interfacing methods===
 
-* method runPolymake(HashTable,String)
+Important note: For all the following methods, part or all of the result may also be stored in the hash table of the input.
+
+Important note: After running with Polymake, two new keys will appear in the input object: polymakeFile (of type String) is the name of the Polymake temporary file, and availableProperties (of type List) is the list of all properties in the Polymake temporary file.
+
+* method runPolymake(PolyhedralObject,String)
 ** Asks Polymake for a property of a polytope.
-** Input: a hash table containing known properties of a polytope, and the name of the property to ask for.
+** Input: a PolyhedralObject object containing known properties of a polytope, and the name of the property to ask for.
 ** Output: the value of the property.
 ** Example:
-*** runPolymake(new HashTable from {"POINTS"=>[[1,2,3],[4,5,6],[7,8,9]]}, "FACETS");
-* method runPolymake(HashTable,List)
+*** runPolymake(new PolytopeObject from new HashTable from {"POINTS"=>[[1,2,3],[4,5,6],[7,8,9]]}, "FACETS");
+
+* method runPolymake(PolyhedralObject,List)
 ** Asks Polymake for multiple properties of a polytope.
-** Input: a hash table containing all known properties of a polytope, and a list containing the names of the properties to ask for.
+** Input: a PolyhedralObject object containing all known properties of a polytope, and a list containing the names of the properties to ask for.
 ** Output: a list containing values of the asked properties.
-* method runPolymake(HashTable,String,parseAll=>true)
-** Run polymake with a given property, and parse all properties (including side products)
-** Input: same as above
-** Output: a hash table containing all known properties of a polytope
-* method runPolymake(HashTable,List,parseAll=>true)
-** same as above
-* method runPolymake(HashTable,String,cache=>true)
-** Run polymake with a given property, and cache the results
-** Input: same as above
-** Output: a PolymakeCache object
-* method runPolymake(HashTable,List,cache=>true)
+
+* method runPolymake(HashTable,String,parseAllProperties=>true)
+** same as above, but parses all properties into the input object.
+
+* method runPolymake(HashTable,List,parseAllProperties=>true)
 ** same as above
 
 ===Cache Methods===
