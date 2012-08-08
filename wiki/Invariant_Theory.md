@@ -21,7 +21,8 @@ To do for AbelianTautologicalRings package
     Aug 6)
 -   Implement iterations of Polishchuk differential operator for
     Jacobians (done, Aug 7)
--   Implement generation of the ideal of relations for Jacobians
+-   Implement generation of the ideal of relations for Jacobians (done,
+    Aug 8)
 -   Implement auxiliary differential operators for tautological cycles
     on Jacobians
 -   Implement Fourier transform for tautological cycles on Jacobians
@@ -29,5 +30,5 @@ To do for AbelianTautologicalRings package
     the indexed variable
 -   Document the option in modelRing method to make a choice of the name
     for the indexed variable
--   In abelianTautologicalRing method check if the model ring for given
-    g has already been created. If yes, use it, else create it
+-   In abelianTautologicalRing method check if the model ring for the
+    given g has already been created. If yes, use it, else create it
