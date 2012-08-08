@@ -138,6 +138,7 @@ list of all properties in the Polymake temporary file.
 -   method getProperty(PolyhedralObject,String)
     -   gets the value of a property
     -   Input: A PolyhedralObject object and a property name
+    -   Output: the value of the property
     -   Example:
         -   facets = getProperty(P,"FACETS");
 
@@ -146,3 +147,4 @@ list of all properties in the Polymake temporary file.
 -   method parseAllProperties(PolyhedralObject)
     -   parses all available properties (all that are in the Polymake
         temporary file)
+    -   Output: no output

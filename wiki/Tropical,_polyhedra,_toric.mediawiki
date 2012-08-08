@@ -93,8 +93,10 @@ Important note: After running with Polymake, two new keys will appear in the inp
 * method getProperty(PolyhedralObject,String)
 ** gets the value of a property
 ** Input: A PolyhedralObject object and a property name
+** Output: the value of the property
 ** Example:
 *** facets = getProperty(P,"FACETS");
 
 * method parseAllProperties(PolyhedralObject)
 ** parses all available properties (all that are in the Polymake temporary file)
+** Output: no output
