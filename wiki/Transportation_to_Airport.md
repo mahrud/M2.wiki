@@ -17,7 +17,7 @@ This page is for coordinating rides to the airport.
 -   Zheng: 12:46 pm flight
 -   Amelia: 2:15pm flight, leave Graylyn around 12:30
 -   Jason: 6:35 pm flight
--   Elizabeth 8:30 flight
+-   Elizabeth: 8:30 flight
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
