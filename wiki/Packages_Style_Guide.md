@@ -89,7 +89,9 @@ conventions for writing packages in Macaulay 2.</b>
 <!-- -->
 
 -   Documentation:
-    -   Document everything completely.
+    -   Each exported data type, method, and function must have a
+        documentation page.
+    -   Each documentation page must have an example.
 
 <!-- -->
 

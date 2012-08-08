@@ -45,7 +45,8 @@
 ** Statements should be aligned.
 
 * Documentation:
-** Document everything completely.
+** Each exported data type, method, and function must have a documentation page.  
+** Each documentation page must have an example.
 
 * Comments :
 ** Rewrite confusing code instead of adding comments.
