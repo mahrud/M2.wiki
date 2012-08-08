@@ -16,7 +16,7 @@ This page is for coordinating rides to the airport.
 -   Emily: 10:00 am flight
 -   Qingchun: 11:16 am flight (no car)
 -   Sara: 11:45 am flight (no car)
--   Zheng: 12:46 pm flight
+-   Zheng: 12:46 pm flight (no car)
 -   Amelia: 2:15pm flight, leave Graylyn around 12:30
 -   Jason: 6:35 pm flight, Friday (no car)
 -   Dan: 7:50pm flight, Friday, no car
