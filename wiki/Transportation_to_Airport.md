@@ -7,6 +7,7 @@ layout: wiki
 This page is for coordinating rides to the airport.
 
 -   Alexandra: 6:15 am flight
+-   Gwyn: 6:15 am flight
 -   Zach: 7:00am flight
 -   Zhang: 12:45 pm flight
 -   Amelia: 2:15pm flight, leave Graylyn around 12:30
