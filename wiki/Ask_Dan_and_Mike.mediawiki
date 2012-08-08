@@ -14,6 +14,14 @@ For variable names in a ring --- this is the tricky one. (a) Always try to give 
 <br>
 <br>
 But now you need the variables in your functions, so what do you do?  Some options (a) you know the index in the ring so R_0 gives you what you need.  (b) Use the HashTable for the ring to access the variables and do R_(symbol r_2).  
+<br>
+<br>
+hash symbol x, hash global x give the "serial" numbers for the symbols.  
+<br>
+
+Primary decomposition over the algebraic closure of QQ?  In Singular, we don't have it yet.  Does anyone know the paper that has it?  It would be good for someone to do this.  
+<br>
+<br>
 
 
 

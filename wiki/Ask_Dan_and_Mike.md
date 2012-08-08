@@ -40,7 +40,14 @@ variable, so avoid this.
 But now you need the variables in your functions, so what do you do?
 Some options (a) you know the index in the ring so R\_0 gives you what
 you need. (b) Use the HashTable for the ring to access the variables and
-do R\_(symbol r\_2).
+do R\_(symbol r\_2).  
+  
+hash symbol x, hash global x give the "serial" numbers for the
+symbols.  
+Primary decomposition over the algebraic closure of QQ? In Singular, we
+don't have it yet. Does anyone know the paper that has it? It would be
+good for someone to do this.  
+  
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
