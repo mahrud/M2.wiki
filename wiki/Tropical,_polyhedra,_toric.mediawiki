@@ -76,14 +76,14 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 
 Important note: For all the following methods, part or all of the result may also be stored in the hash table of the input.
 
-Important note: After running with Polymake, two new keys will appear in the input object: polymakeFile (of type String) is the name of the Polymake temporary file, and availableProperties (of type List) is the list of all properties in the Polymake temporary file.
+Important note: After running with Polymake, two new keys will appear in the input object: PolymakeFile (of type String) is the name of the Polymake temporary file, and AvailableProperties (of type List) is the list of all properties in the Polymake temporary file.
 
 * method runPolymake(PolyhedralObject,String)
 ** Asks Polymake for a property of a polytope.
 ** Input: a PolyhedralObject object containing known properties of a polytope, and the name of the property to ask for.
 ** Output: the value of the property.
 ** Example:
-*** runPolymake(new PolytopeObject from new HashTable from {"POINTS"=>[[1,2,3],[4,5,6],[7,8,9]]}, "FACETS");
+*** runPolymake(new PolytopeObject from new HashTable from {"Points"=>[[1,2,3],[4,5,6],[7,8,9]]}, "Facets");
 
 * method runPolymake(PolyhedralObject,String,parseAllProperties=>true)
 ** same as above, but parses all properties into the input object.

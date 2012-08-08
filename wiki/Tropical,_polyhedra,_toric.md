@@ -114,8 +114,8 @@ Important note: For all the following methods, part or all of the result
 may also be stored in the hash table of the input.
 
 Important note: After running with Polymake, two new keys will appear in
-the input object: polymakeFile (of type String) is the name of the
-Polymake temporary file, and availableProperties (of type List) is the
+the input object: PolymakeFile (of type String) is the name of the
+Polymake temporary file, and AvailableProperties (of type List) is the
 list of all properties in the Polymake temporary file.
 
 -   method runPolymake(PolyhedralObject,String)
@@ -125,7 +125,7 @@ list of all properties in the Polymake temporary file.
     -   Output: the value of the property.
     -   Example:
         -   runPolymake(new PolytopeObject from new HashTable from
-            {"POINTS"=\>\[\[1,2,3\],\[4,5,6\],\[7,8,9\]\]}, "FACETS");
+            {"Points"=\>\[\[1,2,3\],\[4,5,6\],\[7,8,9\]\]}, "Facets");
 
 <!-- -->
 
