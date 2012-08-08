@@ -21,19 +21,19 @@ Implement the following methods:
 #  ChainComplex ** FilteredComplex := FilteredComplex
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequenceSheet
-#  SpectralSequence _ * := SpectralSequenceSheet
-#  SpectralSequenceSheet . dd := ChainComplexMap
-#  chainComplex(SpectralSequenceSheet, List) := ChainComplex
-#  support SpectralSequenceSheet := something like BettiTally ? (which modules are nonzero)
-#  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
-#  cohomology SpectralSequenceSheet := SpectralSequenceSheet
+#  SpectralSequence _ * := SpectralSequenceSheet    +++++++
+#  SpectralSequenceSheet . dd := ChainComplexMap  +++++++
+#  chainComplex(SpectralSequenceSheet, List) := ChainComplex   +++++
+#  support SpectralSequenceSheet := something like BettiTally ? (which modules are nonzero)  +++++
+#  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet  ++++++
+#  cohomology SpectralSequenceSheet := SpectralSequenceSheet   ++++++
 
 Comments:
 #  want both cohomological and homological spectral sequences
 #  can we get the associated long exact sequences in special cases
 
 Examples:
-#  change of ring spectral sequences for Tor and Ext
+#  change of ring spectral sequences for Tor and (Ext - can we without injectives?)   ++++
 #  spectral sequence relating local and global Ext
 #  simplicial complex filtered by its skeleton
 #  Serre spectral sequence for the Hopf filtration
