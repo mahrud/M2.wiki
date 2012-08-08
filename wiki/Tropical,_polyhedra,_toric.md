@@ -129,22 +129,8 @@ list of all properties in the Polymake temporary file.
 
 <!-- -->
 
--   method runPolymake(PolyhedralObject,List)
-    -   Asks Polymake for multiple properties of a polytope.
-    -   Input: a PolyhedralObject object containing all known properties
-        of a polytope, and a list containing the names of the properties
-        to ask for.
-    -   Output: a list containing values of the asked properties.
-
-<!-- -->
-
 -   method runPolymake(HashTable,String,parseAllProperties=\>true)
     -   same as above, but parses all properties into the input object.
-
-<!-- -->
-
--   method runPolymake(HashTable,List,parseAllProperties=\>true)
-    -   same as above
 
 ### Cache Methods
 
