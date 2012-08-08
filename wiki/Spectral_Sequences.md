@@ -21,20 +21,26 @@ Implement the following data types:
 
 Implement the following methods:
 
-1.  FilteredComplex ^ ZZ := ChainComplex
-2.  filteredComplex List := FilteredComplex (given a list of chain
+1.  truncate(ZZ, ChainComplex) := ChainComplex
+2.  Hom(ChainComplex, ChainComplex) := ChainComplex
+3.  FilteredComplex ^ ZZ := ChainComplex
+4.  filteredComplex List := FilteredComplex (given a list of chain
     complex maps)
-3.  filteredHom ChainComplex ChainComplex := FilteredComplex
-4.  filteredTensor ChainComplex ChainComplex := FilteredComplex
-5.  spectralSequence FilteredComplex := SpectralSequence
-6.  SpectralSequence \_ ZZ := SpectralSequenceSheet
-7.  SpectralSequence \_ \* := SpectralSequenceSheet
-8.  SpectralSequenceSheet . dd := ChainComplexMap
-9.  chainComplex(SpectralSequenceSheet, List) := ChainComplex
-10. support SpectralSequenceSheet := something like BettiTally ? (which
+5.  filteredComplex ChainComplex := FilteredComplex (needs an option to
+    cover various cases?)
+6.  Hom(FilteredComplex, ChainComplex) := FilteredComplex
+7.  Hom(ChainComplex, FilteredComplex) := FilteredComplex
+8.  FilteredComplex \*\* ChainComplex := FilteredComplex
+9.  ChainComplex \*\* FilteredComplex := FilteredComplex
+10. spectralSequence FilteredComplex := SpectralSequence
+11. SpectralSequence \_ ZZ := SpectralSequenceSheet
+12. SpectralSequence \_ \* := SpectralSequenceSheet
+13. SpectralSequenceSheet . dd := ChainComplexMap
+14. chainComplex(SpectralSequenceSheet, List) := ChainComplex
+15. support SpectralSequenceSheet := something like BettiTally ? (which
     modules are nonzero)
-11. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
-12. cohomology SpectralSequenceSheet := SpectralSequenceSheet
+16. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
+17. cohomology SpectralSequenceSheet := SpectralSequenceSheet
 
 Comments:
 

@@ -10,10 +10,15 @@ Implement the following data types:
 #  SpectralSequenceSheet
 
 Implement the following methods:
+#  truncate(ZZ, ChainComplex) := ChainComplex
+#  Hom(ChainComplex, ChainComplex) := ChainComplex
 #  FilteredComplex ^ ZZ := ChainComplex
 #  filteredComplex List := FilteredComplex  (given a list of chain complex maps)
-#  filteredHom ChainComplex ChainComplex := FilteredComplex
-#  filteredTensor ChainComplex ChainComplex := FilteredComplex
+#  filteredComplex ChainComplex := FilteredComplex   (needs an option to cover various cases?)
+#  Hom(FilteredComplex, ChainComplex) := FilteredComplex
+#  Hom(ChainComplex, FilteredComplex) := FilteredComplex
+#  FilteredComplex ** ChainComplex := FilteredComplex
+#  ChainComplex ** FilteredComplex := FilteredComplex
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequenceSheet
 #  SpectralSequence _ * := SpectralSequenceSheet
