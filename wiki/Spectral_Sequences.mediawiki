@@ -32,6 +32,7 @@ Implement the following methods:
 Comments:
 #  want both cohomological and homological spectral sequences
 #  can we get the associated long exact sequences in special cases
+# We need an isWellDefined command that checks to make sure the ChainComplexMaps are well-defined.  (we care where the differential comes from)
 
 Examples:
 #  change of ring spectral sequences for Tor and (Ext - can we without injectives?)  

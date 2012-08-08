@@ -47,6 +47,9 @@ Comments:
 
 1.  want both cohomological and homological spectral sequences
 2.  can we get the associated long exact sequences in special cases
+3.  We need an isWellDefined command that checks to make sure the
+    ChainComplexMaps are well-defined. (we care where the differential
+    comes from)
 
 Examples:
 
