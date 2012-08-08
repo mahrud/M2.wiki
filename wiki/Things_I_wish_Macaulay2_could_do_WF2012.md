@@ -52,3 +52,19 @@ tests had errors (not only how many errors there were). - zach
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
+
+autoComplete information on method/function inputs
+--------------------------------------------------
+
+If I begin to type a command in Macaulay2, I can type tab to
+autocomplete it. If there is more than one option, it gives me a list.
+I'd like the following:
+
+Suppose I type a method followed by a parenthesis, and then hit tab (or
+another key/combo)
+
+myMethod(<tab>
+
+I would like Macaulay2 to tell me the list of valid inputs for myMethod(
+
+Karl
