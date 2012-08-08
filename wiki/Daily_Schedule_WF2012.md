@@ -312,7 +312,7 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 <tr>
 <td>
 
-6:00 - ?
+18:00 - ?
 
 </td>
 <td>
@@ -332,7 +332,7 @@ Dinner on your own
 </td>
 <td>
 
-Party and Dinner at Frank's (6:30 or so)
+Party and Dinner at Frank's (18:30 or so)
 
 </td>
 <td>
