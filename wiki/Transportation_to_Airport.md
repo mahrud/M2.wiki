@@ -19,6 +19,7 @@ This page is for coordinating rides to the airport.
 -   Jason: 6:35 pm flight
 -   Dan: 7:50pm flight, Friday, no car
 -   Elizabeth: 8:30am flight (no car)
+-   Karl: 7:50pm flight on Thursday, no car
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
