@@ -71,7 +71,25 @@ Q\[x\]\*\*Q\[y\] also does it. What is the difference?
 Using degrees vs. weights with respect to minimal resolution. If you
 give degrees to make something homogeneous you will get the minimal res,
 but if you give them as weights in the monomial ordering instead, it may
-not. On the todo list is a "minimalizing" of resolutions.
+not. On the todo list is a "minimalizing" of resolutions.  
+  
+The weights option in betti gives the strands.  
+  
+If you have ideas about presentation of multigraded info, let them
+know.  
+  
+C is the complex, C\_3 gives the third module and degrees C\_3 gives
+list of all the multidegrees. Peek of the betti table does it also. 3
+things in the keys, first is dimension then the multidegree and the
+third is the weights.  
+  
+Bug --- monomialIdeal to the 0th power gives an error.  
+  
+debugging M2: Hit return on the error line and it goes to the error in
+your file. debug packageName and that makes the private dictionary of
+the package on the path and makes the global unexported functions
+available to you. If you want to test an unexported function you need to
+include the function debug packageName in the test.
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
