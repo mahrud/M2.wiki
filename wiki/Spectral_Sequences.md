@@ -35,14 +35,13 @@ Implement the following methods:
 10. spectralSequence FilteredComplex := SpectralSequence
 11. SpectralSequence \_ ZZ := SpectralSequenceSheet
     -   STILL TODO
-12. SpectralSequence \_ \* := SpectralSequenceSheet +++++++
-13. SpectralSequenceSheet . dd := ChainComplexMap +++++++
-14. chainComplex(SpectralSequenceSheet, List) := ChainComplex +++++
+12. SpectralSequence \_ \* := SpectralSequenceSheet
+13. SpectralSequenceSheet . dd := ChainComplexMap
+14. chainComplex(SpectralSequenceSheet, List) := ChainComplex
 15. support SpectralSequenceSheet := something like BettiTally ? (which
-    modules are nonzero) +++++
+    modules are nonzero)
 16. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
-    ++++++
-17. cohomology SpectralSequenceSheet := SpectralSequenceSheet ++++++
+17. cohomology SpectralSequenceSheet := SpectralSequenceSheet
 
 Comments:
 
@@ -52,7 +51,7 @@ Comments:
 Examples:
 
 1.  change of ring spectral sequences for Tor and (Ext - can we without
-    injectives?) ++++
+    injectives?)
 2.  spectral sequence relating local and global Ext
 3.  simplicial complex filtered by its skeleton
 4.  Serre spectral sequence for the Hopf filtration
