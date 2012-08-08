@@ -7,6 +7,7 @@ layout: wiki
 This page is for coordinating rides to the airport.
 
 -   Karl: 7:50pm flight on Thursday, no car
+
 -   Critch: 6:00 am flight (no car), 510-717-1943
 -   Luke: 6:05 am flight (no car)
 -   Alexandra: 6:15 am flight (no car)
