@@ -43,10 +43,16 @@ If you have ideas about presentation of multigraded info, let them know.
 C is the complex, C_3 gives the third module and degrees C_3 gives list of all the multidegrees.  Peek of the betti table does it also.  3 things in the keys, first is dimension then the multidegree and the third is the weights.  
 <br>
 <br>
-Bug --- monomialIdeal to the 0th power gives an error. 
+Bug --- monomialIdeal to the 0th power gives an error. It seems to be fixed now.  
 <br>
 <br>
 debugging M2:  Hit return on the error line and it goes to the error in your file. debug packageName and that makes the private dictionary of the package on the path and makes the global unexported functions available to you.  If you want to test an unexported function you need to include the function debug packageName in the test.  
+<br>
+<br>
+You might want to play with your init.m2 file.  There are some examples of possible changes in the file.  To find it, look in the sample file from the session.  Right now indent-level is not customizable this way, but easy to change in e-macs with 
+(setq M2-indent-level 3) in your .emacs file.  Another good one for your .emacs file is using f9 to get at previous functions with that start with certain characters.  do (global-set-key [f9] 'comint-previous-matching-input-from-input)
+<br>
+<br>
 
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the Main WF2012 page]
