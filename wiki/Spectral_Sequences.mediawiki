@@ -21,6 +21,7 @@ Implement the following methods:
 #  ChainComplex ** FilteredComplex := FilteredComplex
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequenceSheet
+#* STILL TODO
 #  SpectralSequence _ * := SpectralSequenceSheet    +++++++
 #  SpectralSequenceSheet . dd := ChainComplexMap  +++++++
 #  chainComplex(SpectralSequenceSheet, List) := ChainComplex   +++++
