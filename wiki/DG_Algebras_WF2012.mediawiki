@@ -2,7 +2,9 @@ Things to do:
 
 * document DGAlgebra type better (done) 
 * make a DGModule type (done)
-* DGModuleMap
+* DGModuleMap (work in progress)
+* suspension (done)
+* mapping cones of DGModules (work in progress)
 * DGIdeals 
 * construct semi-free resolutions (work in progress)
 * construct bar resolutions 
