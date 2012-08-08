@@ -129,7 +129,8 @@ list of all properties in the Polymake temporary file.
 
 <!-- -->
 
--   method runPolymake(HashTable,String,parseAllProperties=\>true)
+-   method
+    runPolymake(PolyhedralObject,String,parseAllProperties=\>true)
     -   same as above, but parses all properties into the input object.
 
 ### Cache Methods
