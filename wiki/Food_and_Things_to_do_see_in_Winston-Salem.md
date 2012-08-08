@@ -163,9 +163,8 @@ House, which is an America art museum with a very nice garden across the
 street from Graylyn. Behind Graylyn there is the Southeastern Center for
 Contemporary Art (SECCA).
 
-<b> August 8:  
-Amelia made a reservation at the Diamond Back Grill for tonight for 6
-people.  
+<b> August 8: Amelia made a reservation at the Diamond Back Grill for
+tonight for 6 people.  
 Going:  
 </b> Amelia Taylor  
 Frank Moore  
