@@ -35,5 +35,14 @@ you could do something similar for partitions. -Gwyn
 Implemented and added to Wake Forest SVN directory, see also
 ![](nextPartition.m2 "fig:nextPartition.m2") - zach
 
+Sum of partitions
+-----------------
+
+Could we please add a method for sum of partitions, e.g.,
+
+` sum Partition := P -> sum toList P`
+
+zach
+
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
