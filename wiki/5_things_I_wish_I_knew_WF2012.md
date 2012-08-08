@@ -10,8 +10,10 @@ Alexandra Seceleanu
 -   [listLocalSymbols](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.4/share/doc/Macaulay2/Macaulay2Doc/html/_list__Local__Symbols.html) -
     display of local symbols and their values is very helpful for
     debugging
--   packageImports and packageExports will replace needsPackage in
+-   PackageImports and PackageExports will replace needsPackage in
     version 1.5
+-   never type use R inside a package (it will potentially rewrite the
+    user's variables)
 
 Adam Boocher
 ------------
