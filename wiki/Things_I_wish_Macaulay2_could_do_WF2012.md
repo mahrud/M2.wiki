@@ -44,5 +44,11 @@ Could we please add a method for sum of partitions, e.g.,
 
 zach
 
+check package
+-------------
+
+It would be nice if checking a package would, after all tests, say which
+tests had errors (not only how many errors there were). - zach
+
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
