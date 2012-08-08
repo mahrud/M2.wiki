@@ -105,7 +105,9 @@ F12, then change the line to match the path at your distance server,
 e.g. ssh computer (for a bit more see the file in the svn WFU-2012
 folder). You can also use F11 to send things to all kinds of buffers if
 you globally set it with (global-set-key \[ f11 \] 'M2-send-to-program),
-then with C-u F11 you can indicate which buffer you want to send to.
+then with C-u F11 you can indicate which buffer you want to send to. One
+issue is loading files --- you need to have them in the appropriate
+dropboxes, not just locally.
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
