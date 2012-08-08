@@ -378,6 +378,8 @@ Dinner on your own
     -   Luke Oeding --- Highly symmetric polynomials in tensors via an
         example: the trifocal ideal
 -   Thursday AM
+    -   Sonja Mapes and Gwyn Whieldon --- Combinatorics Packages
+        (Posets, Permutations, Discrete Morse)
 
 ### Location
 
