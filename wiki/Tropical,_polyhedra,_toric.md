@@ -77,9 +77,7 @@ Polyhedra
 -   Currently works:
     -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces,
         intersection, posHull, ambDim, ==, dim, dualCone,
-        emptyPolyhedron, isEmpty, minkowskiSum
--   Partially functionality:
-    -   <s>intersection, posHull</s>
+        emptyPolyhedron, isEmpty, minkowskiSum, directProduct
 -   To Do:
     -   types Fan and PolyhedralComplex
     -   Outsourcing to Polymake: start with computeRays and
