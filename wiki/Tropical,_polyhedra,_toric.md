@@ -148,20 +148,14 @@ list of all properties in the Polymake temporary file.
 
 ### Cache Methods
 
--   method hasProperty(PolymakeCache,String)
-    -   checks if a cache contains a property
--   method getProperty(PolymakeCache,String)
+-   method getProperty(PolyhedralObject,String)
     -   gets the value of a property
+    -   Input: A PolyhedralObject object and a property name
     -   Example:
-        -   cache = runPolymake(new HashTable from
-            {"POINTS"=\>\[\[1,2,3\],\[4,5,6\],\[7,8,9\]\]}, "FACETS",
-            cache=\>true);
-        -   facets = getProperty(cache,"FACETS");
--   method getPropertyNames(PolymakeCache)
-    -   gets a list of all properties in the cache
--   method getAllProperties(PolymakeCache)
-    -   gets a hash table containing all known properties
+        -   facets = getProperty(P,"FACETS");
 
-*Comment by Nathan: if PolymakeCache is a hash table (as would be the
-case if we use PolyhedralObject instead) then we already have this
-functionality.*
+<!-- -->
+
+-   method parseAllProperties(PolyhedralObject)
+    -   parses all available properties (all that are in the Polymake
+        temporary file)
