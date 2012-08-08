@@ -46,7 +46,7 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 ** Certain key pairs must occur together
 
 * Currently works:
-** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces, intersection, posHull, ambDim, ==, dim, dualCone
+** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces, intersection, posHull, ambDim, ==, dim, dualCone, emptyPolyhedron, isEmpty, minkowskiSum
 *Partially functionality:
 ** <s>intersection, posHull</s>
 * To Do:

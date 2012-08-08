@@ -74,7 +74,8 @@ Polyhedra
 
 -   Currently works:
     -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces,
-        intersection, posHull, ambDim, ==, dim, dualCone
+        intersection, posHull, ambDim, ==, dim, dualCone,
+        emptyPolyhedron, isEmpty, minkowskiSum
 -   Partially functionality:
     -   <s>intersection, posHull</s>
 -   To Do:
