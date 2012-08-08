@@ -100,9 +100,12 @@ but easy to change in e-macs with (setq M2-indent-level 3) in your
 previous functions with that start with certain characters. do
 (global-set-key \[f9\] 'comint-previous-matching-input-from-input)  
   
-Can I run emacs on my machine and M2 on a server somewhere else. C-u
+Can I run emacs on my machine and M2 on a server somewhere else? C-u
 F12, then change the line to match the path at your distance server,
-e.g. ssh blah.
+e.g. ssh computer (for a bit more see the file in the svn WFU-2012
+folder). You can also use F11 to send things to all kinds of buffers if
+you globally set it with (global-set-key \[ f11 \] 'M2-send-to-program),
+then with C-u F11 you can indicate which buffer you want to send to.
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
