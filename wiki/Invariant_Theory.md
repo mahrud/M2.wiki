@@ -26,9 +26,9 @@ To do for AbelianTautologicalRings package
 -   Implement auxiliary differential operators for tautological cycles
     on Jacobians
 -   Implement Fourier transform for tautological cycles on Jacobians
--   Add an option to modelRing method to make a choice of the name for
-    the indexed variable
--   Document the option in modelRing method to make a choice of the name
-    for the indexed variable
+-   Add an option to modelRing and abelianTautologicalRing methods to
+    make a choice of the name for the indexed variable
+-   Document the option in modelRing and abelianTautologicalRing methods
+    to make a choice of the name for the indexed variable
 -   In abelianTautologicalRing method check if the model ring for the
     given g has already been created. If yes, use it, else create it
