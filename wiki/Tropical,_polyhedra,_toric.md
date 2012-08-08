@@ -58,8 +58,10 @@ Notes on Polyhedra2
 Polyhedra2.m2 has been checked into svn. This should evenutally replace
 Polyhedra
 
--   Currently has types Cone and Polyhedron, both implemented as mutable
-    hash tables
+-   <s>Currently has types Cone and Polyhedron, both implemented as
+    mutable hash tables</s>
+    -   New types are now in separate package PolyhedralObjects: Fan,
+        Cone, Polyhedron, PolyhedralObject, and PolyhedralComplex
 -   Keys in has tables have names derived from Polymake. E.g.
     INPUT\_RAYS -\> InputRays
     -   Values are exactly in the formula used by Polymake (not formerly
