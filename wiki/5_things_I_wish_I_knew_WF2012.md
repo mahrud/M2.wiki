@@ -25,6 +25,8 @@ Adam Boocher
 2.  for i from 1 to 5 list ( if i ==1 then continue else i)
     -   This code is just like apply, although it has the option to use
         "continue" to not add an element to the list.
+3.  The function drop(L,n) which drops the first (or last) n elements
+    from a list depending on whether n is positive (or negative)
 
 ### Documentation for method with MonomialIdeal
 
