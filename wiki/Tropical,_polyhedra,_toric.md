@@ -165,12 +165,3 @@ list of all properties in the Polymake temporary file.
 *Comment by Nathan: if PolymakeCache is a hash table (as would be the
 case if we use PolyhedralObject instead) then we already have this
 functionality.*
-
-### Methods for Running Polymake with Cache
-
--   method runPolymake(PolymakeCache,String)
-    -   Runs polymake with cache for a property. The result is stored in
-        the same cache object.
--   method runPolymake(PolymakeCache,List)
-    -   Runs polymake with cache for a list of properties. The result is
-        stored in the same cache object.
