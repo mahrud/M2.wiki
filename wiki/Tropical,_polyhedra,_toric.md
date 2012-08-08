@@ -82,7 +82,7 @@ Polyhedra
     -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces,
         intersection, posHull, ambDim, ==, dim, dualCone,
         emptyPolyhedron, isEmpty, minkowskiSum, directProduct,
-        coneToPolyhedron
+        coneToPolyhedron, hilbertBasis
 -   To Do:
     -   types Fan and PolyhedralComplex
     -   Outsourcing to Polymake: start with computeRays and
