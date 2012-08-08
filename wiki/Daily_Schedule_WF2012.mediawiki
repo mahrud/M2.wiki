@@ -109,7 +109,7 @@
 **Luke Oeding --- Highly symmetric polynomials in tensors via an example: the trifocal ideal
 * Thursday AM
 **Sonja Mapes and Gwyn Whieldon --- Combinatorics Packages (Posets, Permutations, Discrete Morse)
-
+**Emily Witt --- Estimating F-pure thresholds
 === Location ===
 
 The workshop will take place in Greene Hall on the Wake Forest Campus (#47 on [http://www.wfu.edu/visitors/_assets/_pdf/campusmap.pdf this map]) in rooms 145 and 162.

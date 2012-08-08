@@ -380,6 +380,7 @@ Dinner on your own
 -   Thursday AM
     -   Sonja Mapes and Gwyn Whieldon --- Combinatorics Packages
         (Posets, Permutations, Discrete Morse)
+    -   Emily Witt --- Estimating F-pure thresholds
 
 ### Location
 
