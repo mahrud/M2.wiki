@@ -53,3 +53,6 @@ Examples:
 2.  spectral sequence relating local and global Ext
 3.  simplicial complex filtered by its skeleton
 4.  Serre spectral sequence for the Hopf filtration
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
