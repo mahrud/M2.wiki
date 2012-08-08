@@ -8,6 +8,7 @@ This page is for coordinating rides to the airport.
 
 -   Alexandra: 6:15 am flight
 -   Gwyn: 6:15 am flight (no car)
+-   Dave S: 6:15 am flight
 -   Zach: 7:00am flight
 -   Emily: 10:00 am flight
 -   Zhang: 12:45 pm flight
