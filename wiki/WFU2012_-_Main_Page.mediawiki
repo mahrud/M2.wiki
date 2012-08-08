@@ -11,5 +11,6 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Intro to Packages Documents]]
 *[[SVN information]]
 *[[Transportation to Airport]]
+*[[Ask Dan and Mike]]
 *[[Participants WF2012]]
 *[http://www.surveymonkey.com/s/ZGSBM7Y  Click here to fill out the evaluation]
