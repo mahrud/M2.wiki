@@ -58,6 +58,7 @@ conventions for writing packages in Macaulay 2.</b>
     -   Variables must never have dual meaning.
     -   Use of global variables should be minimized.
         -   TODO : Discuss when to overload names.
+    -   The function "use" should never be used in a package.
 
 <!-- -->
 
@@ -95,9 +96,6 @@ conventions for writing packages in Macaulay 2.</b>
 -   Comments :
     -   Rewrite confusing code instead of adding comments.
     -   There should be a space after a comment start sequence.
-    -   Comments should be indented relative to their position in the
-        code.
-        -   (I don't see the need for this. Dan.)
 
 Questions
 ---------
