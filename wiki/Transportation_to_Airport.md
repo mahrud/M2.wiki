@@ -6,7 +6,7 @@ layout: wiki
 
 This page is for coordinating rides to the airport.
 
--   Alexandra: 6:15 am flight
+-   Alexandra: 6:15 am flight (no car)
 -   Gwyn: 6:15 am flight (no car)
 -   Dave S: 6:15 am flight
 -   Zach: 7:00am flight (no car)
