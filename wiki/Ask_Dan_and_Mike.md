@@ -100,6 +100,9 @@ but easy to change in e-macs with (setq M2-indent-level 3) in your
 previous functions with that start with certain characters. do
 (global-set-key \[f9\] 'comint-previous-matching-input-from-input)  
   
+Can I run emacs on my machine and M2 on a server somewhere else. C-u
+F12, then change the line to match the path at your distance server,
+e.g. ssh blah.
 
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
