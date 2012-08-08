@@ -28,6 +28,6 @@ To do for AbelianTautologicalRings package
 -   Add an option to modelRing method to make a choice of the name for
     the indexed variable
 -   Document the option in modelRing method to make a choice of the name
-    for the indexed variable.
+    for the indexed variable
 -   In abelianTautologicalRing method check if the model ring for given
-    g has already been created. If yes, use it, else create it.
+    g has already been created. If yes, use it, else create it
