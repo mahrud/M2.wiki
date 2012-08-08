@@ -32,8 +32,10 @@ Work to be done on posets package:
     some stuff relating to the fiber theorems</s>
 -   optimize intersection lattice
 -   add tests
--   crosscut complex, <s>identify crosscuts</s>
--   make finite atomic lattice a type of poset
+-   <s>crosscut complex, identify crosscuts</s>
+-   change documentation on isAtomic to reflect that it is actually
+    returning an answer to isAtomicLattice, <s> write function that
+    finds support in atoms for elements in finite atomic lattice </s>
 
 Work to be done on Permutations package:
 
