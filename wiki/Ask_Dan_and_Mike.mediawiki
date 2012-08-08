@@ -1,5 +1,7 @@
 This is a summary page of the Ask Dan & Mike Session.
 
+The log is [[File:AskDanAndMike.txt]]
+
 
 Naming indexed variables and renaming and the namespace.  Symbols and strings print the same, but the class is different.  It is also an issue of which dictionary is available and/or being used.  Type dictionaryPath to see what dictionary path is used.  mutable\dctionaryPath shows which dictionaries are writable.  x = 3 is set in User#"private dictionary"and you can find this with dictionary symbol x.  local x does assign x to any dictionary.  res lives in core.dictionary but we can shadow this since the user dictionary comes first.  Now suppose you are creating a new package, at this point there is no user dictionary, the first dictionary is now packageName#"private dictionary".  So suppose you want to make a ring and export it to the user you have to go outside your environment to get the variable and this is what getSymbol and vars do this.  
 <br>

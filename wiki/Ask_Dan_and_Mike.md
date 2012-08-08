@@ -6,6 +6,8 @@ layout: wiki
 
 This is a summary page of the Ask Dan & Mike Session.
 
+The log is ![](AskDanAndMike.txt "fig:AskDanAndMike.txt")
+
 Naming indexed variables and renaming and the namespace. Symbols and
 strings print the same, but the class is different. It is also an issue
 of which dictionary is available and/or being used. Type dictionaryPath
