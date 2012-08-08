@@ -74,7 +74,7 @@ Polyhedra
 
 -   Currently works:
     -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces,
-        intersection, posHull
+        intersection, posHull, ambDim, ==
 -   Partially functionality:
     -   <s>intersection, posHull</s>
 -   To Do:
