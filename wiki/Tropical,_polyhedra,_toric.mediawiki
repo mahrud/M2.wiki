@@ -42,11 +42,11 @@ Polyhedra2.m2 has been checked into svn. This should evenutally replace Polyhedr
 ** Values are exactly in the formula used by Polymake (not formerly used by Polyhedra)
 ** Values are calculated on demand and then stored
 *Caveats:
-** The type Polyhedron has keys InputLineality and LinealitySpace, which are used in Polymake only for cones
+** The type Polyhedron has keys InputLineality and LinealitySpace, which are used in Polymake only for cones (is this true?)
 ** Certain key pairs must occur together
 
 * Currently works:
-** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces, intersection, posHull, ambDim, ==
+** convexHull, vertices, rays, linSpace, hyperplanes, halfspaces, intersection, posHull, ambDim, ==, dim, dualCone
 *Partially functionality:
 ** <s>intersection, posHull</s>
 * To Do:

@@ -67,14 +67,14 @@ Polyhedra
     -   Values are calculated on demand and then stored
 -   Caveats:
     -   The type Polyhedron has keys InputLineality and LinealitySpace,
-        which are used in Polymake only for cones
+        which are used in Polymake only for cones (is this true?)
     -   Certain key pairs must occur together
 
 <!-- -->
 
 -   Currently works:
     -   convexHull, vertices, rays, linSpace, hyperplanes, halfspaces,
-        intersection, posHull, ambDim, ==
+        intersection, posHull, ambDim, ==, dim, dualCone
 -   Partially functionality:
     -   <s>intersection, posHull</s>
 -   To Do:
