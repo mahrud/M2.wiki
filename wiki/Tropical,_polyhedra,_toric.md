@@ -140,7 +140,7 @@ list of all properties in the Polymake temporary file.
     -   Input: A PolyhedralObject object and a property name
     -   Output: the value of the property
     -   Example:
-        -   facets = getProperty(P,"FACETS");
+        -   facets = getProperty(P,"Facets");
 
 <!-- -->
 
