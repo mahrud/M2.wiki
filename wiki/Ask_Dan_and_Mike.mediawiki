@@ -10,7 +10,7 @@ What is good programing practice for assigning names in a function, package and 
 Use := within a function for naming to get local variables.  In a package, functions that are not exported are local regardless of how you label them and if you always use = then debug with return all the functions in the package and this does not 
 <br>
 <br>
-For variable names in a ring --- this is the tricky one. (a) Always try to give the user an option to choose the letter and (b) try to not export the ring variables (e.g. don't do a use in the package or other things that globally assign the ring variables) (c) use coefficientRing(monoid [ getSymbol "x"]) does not assign the variables (e.g. do a "use" of the variables) leave this up to the user --- coefficientRing[getSymbol "x"] will do a use on the variable.)  (d) if you 
+For variable names in a ring --- this is the tricky one. (a) Always try to give the user an option to choose the letter and (b) try to not export the ring variables (e.g. don't do a use in the package or other things that globally assign the ring variables) (c) use coefficientRing(monoid [ getSymbol "x"]) does not assign the variables (e.g. do a "use" of the variables) leave this up to the user --- coefficientRing[getSymbol "x"] will do a use on the variable.)  (d) if you assign the ring to a global variable you also globally set the ring variable, so avoid this. 
 <br>
 <br>
 But now you need the variables in your functions, so what do you do?  Some options (a) you know the index in the ring so R_0 gives you what you need.  (b) Use the HashTable for the ring to access the variables and do R_(symbol r_2).  

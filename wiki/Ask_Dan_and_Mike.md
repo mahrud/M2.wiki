@@ -34,7 +34,8 @@ things that globally assign the ring variables) (c) use
 coefficientRing(monoid \[ getSymbol "x"\]) does not assign the variables
 (e.g. do a "use" of the variables) leave this up to the user ---
 coefficientRing\[getSymbol "x"\] will do a use on the variable.) (d) if
-you  
+you assign the ring to a global variable you also globally set the ring
+variable, so avoid this.  
   
 But now you need the variables in your functions, so what do you do?
 Some options (a) you know the index in the ring so R\_0 gives you what
