@@ -14,10 +14,7 @@ General
 -------
 
 -   Things I wish I knew when I started using Macaulay2
-
-<!-- -->
-
--   [Getting started](/wiki/Getting_started "wikilink")
+-   Things I wish I knew when I started developing a package
 
 Workshops
 ---------

@@ -4,8 +4,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 ==General==
 
 * Things I wish I knew when I started using Macaulay2
-
-* [[Getting started]]
+* Things I wish I knew when I started developing a package
 
 == Workshops ==
 * [http://wiki.macaulay2.com/Snowbird/index.php?title=Main_Page Snowbird2008], Snowbird workshop, June 2008. 
