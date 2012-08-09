@@ -49,5 +49,10 @@ The map phi below is an isomorphism, but M2 won't construct its inverse. --Brett
   isIsomorphism phi;
   phi^-1; -- error: matrix not invertible
 
+==Wiki front page==
+
+The Wiki's [http://wiki.macaulay2.com/ front page] says "coming soon."
+Could there be a link or automatic forwarding to the "real" front page? - zach
+
 ==Bottom of page==
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
