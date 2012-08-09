@@ -108,3 +108,17 @@ o1 = 4\*t^3+3\*t^2+14 in QQ\[t\]/(t^35+blah blah blah)
 **o1: QQBar**
 
 -Qingchun
+
+##### Matrix % Ideal
+
+==
+
+This currently works for matrices having a single row. A workaround:
+
+`Matrix % Ideal := (M,I) -> (`  
+`    S := source M;`  
+`    T := target M;`  
+`    map(T,S,apply(entries M,i->(i / (j-> j%I))))`  
+`    )`
+
+-Claudiu
