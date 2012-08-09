@@ -4,8 +4,14 @@ permalink: wiki/Bugs_WF2012/
 layout: wiki
 ---
 
+install page
+------------
+
 Please update the install page and make it as streamlined as possible,
 removing all distractors like fink.
+
+bug in pdim
+-----------
 
 -   pdim may not give the right answer when the input is not pruned:
 
@@ -16,6 +22,12 @@ removing all distractors like fink.
 
 -Claudiu
 
+Thanks, I've fixed this on the trunk.  
+-Dan.
+
+documentation
+-------------
+
 -   Not a bug, but a request for better documentation:
 
 One of my undergrads wanted to compute something like 13 mod 6, and
@@ -25,6 +37,9 @@ that something the community of M2 developers can do without bugging
 Mike and Dan?
 
 --Dave Swinarski
+
+Partition
+---------
 
 -   Partition =!= class conjugate new Partition from {} -- zach
 
