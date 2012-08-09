@@ -13,7 +13,8 @@ be made a member of the wiki and given page writing permission).
 Getting Started
 ---------------
 
-Content needed here!
+The wiki should soon have a branch of pages which are not
+workshop-specific, of interest to Macaulay2 users in general.
 
 Workshops
 ---------
