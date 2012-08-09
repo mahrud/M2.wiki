@@ -8,7 +8,8 @@ To do for Kstability package
 ----------------------------
 
 -   <s> write methods for computing Futaki and Chow invariants </s>
--   write method for computing extremal vector field
+-   write method for computing extremal vector field. needs to find
+    holomorphic vector fields on projective variety.
 
 To do for AbelianTautologicalRings package
 ------------------------------------------
