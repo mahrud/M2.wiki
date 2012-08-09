@@ -10,6 +10,11 @@ account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&t
 first: if the administrators recognize you as a Macaulay2 user, you will
 be made a member of the wiki and given page writing permission).
 
+Getting Started
+---------------
+
+Content needed here!
+
 Workshops
 ---------
 
