@@ -75,9 +75,18 @@ Primary decomposition over QQBar
 For the obvious reason. Well, even +, \*, / in QQBar is not trivial...,
 say, I wish M2 could do this:
 
-R = QQBar\[x\]; xx = roots x^5+x^2+3\*x+1; yy = roots x^7+x^3+1; zz =
-xx\_0+yy\_0; zz
+R = QQBar\[x\];
 
-o1 = 4\*t^3+3\*t^2+14 in QQ\[t\]/(t^35+blah blah blah) o1: QQBar
+xx = roots x^5+x^2+3\*x+1;
+
+yy = roots x^7+x^3+1;
+
+zz = xx\_0+yy\_0;
+
+zz
+
+o1 = 4\*t^3+3\*t^2+14 in QQ\[t\]/(t^35+blah blah blah)
+
+**o1: QQBar**
 
 -Qingchun
