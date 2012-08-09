@@ -109,9 +109,8 @@ o1 = 4\*t^3+3\*t^2+14 in QQ\[t\]/(t^35+blah blah blah)
 
 -Qingchun
 
-##### Matrix % Ideal
-
-==
+Matrix % Ideal
+--------------
 
 This currently works for matrices having a single row. A workaround:
 
