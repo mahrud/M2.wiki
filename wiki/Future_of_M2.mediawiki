@@ -13,4 +13,4 @@ A list of things that participants would like to see in the Macaulay2 program or
 * (David S.) It would be nice to make Mathjax available in documentation.  How difficult would this be?
 * (David S.) Is there any interest in logo/t-shirts and branding for Macaulay2?
 * (Emily) Making a faster implementation of exponentiation in characteristic p
-* (Anton) Advertise and use the bug tracker. [http://trac.macaulay2.com:8080 link] (Subject to change)
+* (Anton) Advertise and use the bug tracker. [http://trac.macaulay2.com:8080 link] (The location of the bug tracker is subject to change)
