@@ -35,10 +35,9 @@ Implemented the following methods:
 10. spectralSequence FilteredComplex := SpectralSequence
 11. SpectralSequence \_ ZZ := SpectralSequenceSheet
 12. SpectralSequence \_ \* := SpectralSequenceSheet
-13. SpectralSequenceSheet . dd := ChainComplexMap
-14. support SpectralSequenceSheet := something like BettiTally ? (which
+13. support SpectralSequenceSheet := something like BettiTally ? (which
     modules are nonzero)
-15. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
+14. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
 
 Required changes:
 
@@ -46,12 +45,13 @@ Required changes:
 2.  need an isWellDefined command that checks to make sure the
     ChainComplexMaps are well-defined. (we care where the differential
     comes from)
-3.  need to make the output/net look better
-4.  want both cohomological and homological spectral sequences
-5.  convert SpectralSequenceSheets into a type of ChainComplex
-6.  can we get the associated long exact sequences in special cases
-7.  when Hom(Matrix, Module) is implemented for free modules --- debug
-8.  need to add tests
+3.  need SpectralSequenceSheet . dd := ChainComplexMap
+4.  need to make the output/net look better
+5.  want both cohomological and homological spectral sequences
+6.  convert SpectralSequenceSheets into a type of ChainComplex
+7.  can we get the associated long exact sequences in special cases
+8.  when Hom(Matrix, Module) is implemented for free modules --- debug
+9.  need to add tests
 
 Examples:
 

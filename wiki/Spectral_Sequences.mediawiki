@@ -21,13 +21,13 @@ Implemented the following methods:
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequenceSheet
 #  SpectralSequence _ * := SpectralSequenceSheet    
-#  SpectralSequenceSheet . dd := ChainComplexMap 
 #  support SpectralSequenceSheet := something like BettiTally ? (which modules are nonzero)  
 #  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet 
 
 Required changes:
 #  need  chainComplex(SpectralSequenceSheet, List) := ChainComplex   
 #  need an isWellDefined command that checks to make sure the ChainComplexMaps are well-defined.  (we care where the differential comes from)
+#  need  SpectralSequenceSheet . dd := ChainComplexMap 
 #  need to make the output/net look better
 #  want both cohomological and homological spectral sequences
 #  convert SpectralSequenceSheets into a type of ChainComplex
