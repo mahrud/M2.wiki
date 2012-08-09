@@ -13,8 +13,9 @@ be made a member of the wiki and given page writing permission).
 General
 -------
 
-The wiki should soon have a branch of pages which are not
-workshop-specific, of interest to Macaulay2 users in general.
+-   Things I wish I knew when I started using Macaulay2
+
+<!-- -->
 
 -   [Getting started](/wiki/Getting_started "wikilink")
 
