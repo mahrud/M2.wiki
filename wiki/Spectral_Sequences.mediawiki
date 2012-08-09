@@ -35,7 +35,7 @@ Required changes:
 #  when Hom(Matrix, Module) is implemented for free modules --- debug
 #  need to add tests
 
-Examples:
+Examples wanted:
 #  change of ring spectral sequences for Tor and (Ext - can we without injectives?)  
 #  spectral sequence relating local and global Ext
 #  simplicial complex filtered by its skeleton

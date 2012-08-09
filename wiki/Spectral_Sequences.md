@@ -53,7 +53,7 @@ Required changes:
 8.  when Hom(Matrix, Module) is implemented for free modules --- debug
 9.  need to add tests
 
-Examples:
+Examples wanted:
 
 1.  change of ring spectral sequences for Tor and (Ext - can we without
     injectives?)
