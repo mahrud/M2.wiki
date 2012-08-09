@@ -26,3 +26,5 @@ naturally looked up the mod function, which did not give him the 1 he
 expected. Can we get a link to % on the documentation page for mod? Is
 that something the community of M2 developers can do without bugging
 Mike and Dan?
+
+--Dave Swinarski
