@@ -43,5 +43,7 @@ Partition
 
 -   Partition =!= class conjugate new Partition from {} -- zach
 
+Thanks, I've fixed this on the trunk. -Dan.
+
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)

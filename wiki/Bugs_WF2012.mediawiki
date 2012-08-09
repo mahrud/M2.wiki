@@ -24,4 +24,7 @@ One of my undergrads wanted to compute something like 13 mod 6, and naturally lo
 ==Partition==
 * Partition =!= class conjugate new Partition from {} -- zach
 
+Thanks, I've fixed this on the trunk. 
+-Dan.
+
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
