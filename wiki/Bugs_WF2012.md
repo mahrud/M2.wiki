@@ -45,5 +45,8 @@ Partition
 
 Thanks, I've fixed this on the trunk. -Dan.
 
+Bottom of page
+--------------
+
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
