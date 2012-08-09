@@ -8,6 +8,7 @@ To do for Kstability package
 ----------------------------
 
 -   <s> write methods for computing Futaki and Chow invariants </s>
+-   <s> write documentation and tests </s>
 -   write method for computing extremal vector field. needs to find
     holomorphic vector fields on projective variety.
 
