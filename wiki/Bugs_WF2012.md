@@ -16,3 +16,5 @@ page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
 ` M = image map(R^1,R^2,matrix{ {1,t} });`  
 ` pdim M -- yields value 1`  
 ` pdim(prune M) -- yields value 0 (which is the correct one)`
+
+-Claudiu
