@@ -56,6 +56,20 @@ Partition
 
 Thanks, I've fixed this on the trunk. -Dan.
 
+Inverse of pruningMap
+---------------------
+
+The map phi below is an isomorphism, but M2 won't construct its inverse.
+--Brett
+
+` R = ZZ/101[x,y,z];`  
+` f = matrix{{x*y+x*z+y*z-1,x^2+y^2,y^2+z^2,z^2}};`  
+` K = ker f;`  
+` MP = minimalPresentation K;`  
+` phi = MP.cache.pruningMap;`  
+` isIsomorphism phi;`  
+` phi^-1; -- error: matrix not invertible`
+
 Bottom of page
 --------------
 
