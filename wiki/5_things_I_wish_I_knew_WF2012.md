@@ -91,3 +91,6 @@ Then, documentation is entered as follows:
 `     newMethod taking InputType2 to OutputType2.`  
 `   -- etc.`  
 ` ///`
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
