@@ -42,14 +42,14 @@ Implemented the following methods:
 
 Required changes:
 
-1.  implement chainComplex(SpectralSequenceSheet, List) := ChainComplex
-2.  need to make the output/net look better
-3.  want both cohomological and homological spectral sequences
-4.  convert SpectralSequenceSheets into a type of ChainComplex
-5.  can we get the associated long exact sequences in special cases
-6.  need an isWellDefined command that checks to make sure the
+1.  need chainComplex(SpectralSequenceSheet, List) := ChainComplex
+2.  need an isWellDefined command that checks to make sure the
     ChainComplexMaps are well-defined. (we care where the differential
     comes from)
+3.  need to make the output/net look better
+4.  want both cohomological and homological spectral sequences
+5.  convert SpectralSequenceSheets into a type of ChainComplex
+6.  can we get the associated long exact sequences in special cases
 7.  when Hom(Matrix, Module) is implemented for free modules --- debug
 8.  need to add tests
 
