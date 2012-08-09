@@ -1,15 +1,14 @@
 == General Goal ==
 Implement the data types and methods for creating and manipulating the spectral sequences arising from a filtered chain complex.
 
-
 == Specific Goals ==
 
-Implement the following data types:
+Implemented the following data types:
 #  FilteredComplex
 #  SpectralSequence
 #  SpectralSequenceSheet
 
-Implement the following methods:
+Implemented the following methods:
 #  truncate(ZZ, ChainComplex) := ChainComplex
 #  Hom(ChainComplex, ChainComplex) := ChainComplex
 #  FilteredComplex ^ ZZ := ChainComplex
@@ -21,18 +20,20 @@ Implement the following methods:
 #  ChainComplex ** FilteredComplex := FilteredComplex
 #  spectralSequence FilteredComplex := SpectralSequence
 #  SpectralSequence _ ZZ := SpectralSequenceSheet
-#* STILL TODO
 #  SpectralSequence _ * := SpectralSequenceSheet    
 #  SpectralSequenceSheet . dd := ChainComplexMap 
-#  chainComplex(SpectralSequenceSheet, List) := ChainComplex   
 #  support SpectralSequenceSheet := something like BettiTally ? (which modules are nonzero)  
 #  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet 
-#  cohomology SpectralSequenceSheet := SpectralSequenceSheet  
 
-Comments:
+Required changes:
+#  implement  chainComplex(SpectralSequenceSheet, List) := ChainComplex   
+#  need to make the output/net look better
 #  want both cohomological and homological spectral sequences
+#  convert SpectralSequenceSheets into a type of ChainComplex
 #  can we get the associated long exact sequences in special cases
-# We need an isWellDefined command that checks to make sure the ChainComplexMaps are well-defined.  (we care where the differential comes from)
+#  need an isWellDefined command that checks to make sure the ChainComplexMaps are well-defined.  (we care where the differential comes from)
+#  when Hom(Matrix, Module) is implemented for free modules --- debug
+#  need to add tests
 
 Examples:
 #  change of ring spectral sequences for Tor and (Ext - can we without injectives?)  

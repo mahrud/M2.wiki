@@ -13,13 +13,13 @@ spectral sequences arising from a filtered chain complex.
 Specific Goals
 --------------
 
-Implement the following data types:
+Implemented the following data types:
 
 1.  FilteredComplex
 2.  SpectralSequence
 3.  SpectralSequenceSheet
 
-Implement the following methods:
+Implemented the following methods:
 
 1.  truncate(ZZ, ChainComplex) := ChainComplex
 2.  Hom(ChainComplex, ChainComplex) := ChainComplex
@@ -34,22 +34,24 @@ Implement the following methods:
 9.  ChainComplex \*\* FilteredComplex := FilteredComplex
 10. spectralSequence FilteredComplex := SpectralSequence
 11. SpectralSequence \_ ZZ := SpectralSequenceSheet
-    -   STILL TODO
 12. SpectralSequence \_ \* := SpectralSequenceSheet
 13. SpectralSequenceSheet . dd := ChainComplexMap
-14. chainComplex(SpectralSequenceSheet, List) := ChainComplex
-15. support SpectralSequenceSheet := something like BettiTally ? (which
+14. support SpectralSequenceSheet := something like BettiTally ? (which
     modules are nonzero)
-16. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
-17. cohomology SpectralSequenceSheet := SpectralSequenceSheet
+15. minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet
 
-Comments:
+Required changes:
 
-1.  want both cohomological and homological spectral sequences
-2.  can we get the associated long exact sequences in special cases
-3.  We need an isWellDefined command that checks to make sure the
+1.  implement chainComplex(SpectralSequenceSheet, List) := ChainComplex
+2.  need to make the output/net look better
+3.  want both cohomological and homological spectral sequences
+4.  convert SpectralSequenceSheets into a type of ChainComplex
+5.  can we get the associated long exact sequences in special cases
+6.  need an isWellDefined command that checks to make sure the
     ChainComplexMaps are well-defined. (we care where the differential
     comes from)
+7.  when Hom(Matrix, Module) is implemented for free modules --- debug
+8.  need to add tests
 
 Examples:
 
