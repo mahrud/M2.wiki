@@ -18,3 +18,11 @@ page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
 ` pdim(prune M) -- yields value 0 (which is the correct one)`
 
 -Claudiu
+
+-   Not a bug, but a request for better documentation:
+
+One of my undergrads wanted to compute something like 13 mod 6, and
+naturally looked up the mod function, which did not give him the 1 he
+expected. Can we get a link to % on the documentation page for mod? Is
+that something the community of M2 developers can do without bugging
+Mike and Dan?
