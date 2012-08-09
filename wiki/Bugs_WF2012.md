@@ -10,6 +10,11 @@ install page
 Please update the install page and make it as streamlined as possible,
 removing all distractors like fink.
 
+I've done it, on the trunk, at
+<svn://svn.macaulay2.com/Macaulay2/trunk/M2/INSTALL>
+
+-Dan
+
 bug in pdim
 -----------
 
