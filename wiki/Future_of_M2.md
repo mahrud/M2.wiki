@@ -45,3 +45,6 @@ program or Macaulay2 community:
     [link](http://trac.macaulay2.com:8080) (The location of the bug
     tracker is subject to change)
 -   (Andrew C.) "How to use the Macaulay2 interpreter" workshop.
+
+[Return to the Main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
