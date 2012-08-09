@@ -16,7 +16,7 @@ General
 The wiki should soon have a branch of pages which are not
 workshop-specific, of interest to Macaulay2 users in general.
 
-[Getting started](/wiki/Getting_started "wikilink")
+-   [Getting started](/wiki/Getting_started "wikilink")
 
 Workshops
 ---------
