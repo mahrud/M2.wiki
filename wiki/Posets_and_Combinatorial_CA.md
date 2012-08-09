@@ -22,11 +22,13 @@ Functions we'd like to add to MonomialIdealResolutions package:
 -   <s>change the current isGenericMonIdeal to isStronglyGeneric, and
     add a new isGenericMonIdeal that checks the generic condition in the
     Miller, Sturmfels, Yanagawa paper</s>
+-   add functions dealing with deformation of exponents
 
 Work to be done on posets package:
 
--   figure out the status of the graphs package and make sure that the
-    two packages are interacting nicely
+-   note "bug" in union page of posets documentation
+-   <s>figure out the status of the graphs package and make sure that
+    the two packages are interacting nicely</s>
 -   <s>add functions which test things like order preserving-ness, join
     preserving-ness, etc for maps on the groundsets of posets and maybe
     some stuff relating to the fiber theorems</s>
@@ -36,6 +38,7 @@ Work to be done on posets package:
 -   change documentation on isAtomic to reflect that it is actually
     returning an answer to isAtomicLattice, <s> write function that
     finds support in atoms for elements in finite atomic lattice </s>
+-   <s> make posets know their own name and fix all net issues </s>
 
 Work to be done on Permutations package:
 
