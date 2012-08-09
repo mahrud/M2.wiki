@@ -4,9 +4,14 @@ To Do List
 ** Translate types: cones, fans, polyhedra, polyhedral complexes
 ** Important commands: convexHull, posHull, dualCone, fVector, vertices, rays, latticePoints, hilbertBasis, intersection, volume, normalFan, dim, etc
 * Polymake interface
-* gfanInterface2
-** Merge Andrew's changes with version of Josephine and Anders -- Done
-** Make use of the new PolyhedralObject type from PolyhedralObjects package.
+* gfanInterface2: Merge Andrew's changes with version of Josephine and Anders -- Done
+* gfanInterface2: Make use of the new PolyhedralObject type from PolyhedralObjects package -- Done, except the "toPolymakeFormat" method needs some work.  The main changes are:
+** needsPackage PolyhedralObjects package (instead of Polyhedra/Polymake/etc.)
+** The polyhedral ouput of Gfan are returned as PolyhedralObjects (in particular, Fan or Cone).
+** The keys in the PolyhedralObjects conform M2 conventions rather than Polymake conventions, e.g. AmbientDim instead of AMBIENT_DIM or AMBIENTDIM as before.
+** The key "GfanFileName" keeps the name of the output file containing polyhedral information, if the option "keepfile"=>true is set in configuration.
+** The keys "rawstring", "rawblocks", and "header" are renamed as "GfanFileRawString", "GfanFileRawBlocks", and "GfanFileHeader".  They are kept only if the new configuration option cachePolyhedralOutput is set to true.
+
 
 Wish List (we probably won't get to these)
 * Use gfan interface to build polytope from its tropical hypersurface
