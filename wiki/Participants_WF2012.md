@@ -314,7 +314,7 @@ qingchun-at-berkeley.edu
 <tr>
 <td>
 
-Karl Schwede
+[Karl Schwede](http://www.math.psu.edu/schwede/)
 
 </td>
 <td>

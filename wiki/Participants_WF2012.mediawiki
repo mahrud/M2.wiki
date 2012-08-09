@@ -17,7 +17,7 @@
 <tr><td>Luke	Oeding</td><td>	UC Berkeley	</td><td>	oeding-at-math.berkeley.edu	</td></tr>
 <tr><td>Claudiu Raicu</td><td>	Princeton	</td><td>	craicu-at-math.princeton.edu	</td></tr>
 <tr><td>Qingchun	Ren</td><td>	UC Berkeley	</td><td>	qingchun-at-berkeley.edu	</td></tr>
-<tr><td>Karl	Schwede</td><td>	Penn State	</td><td>	schwede-at-math.psu.edu	</td></tr>
+<tr><td>[http://www.math.psu.edu/schwede/ Karl Schwede]</td><td>	Penn State	</td><td>	schwede-at-math.psu.edu	</td></tr>
 <tr><td>Alexandra	Seceleanu	</td><td>	Nebraska - Lincoln	</td><td>	aseceleanu2-at-math.unl.edu	</td></tr>
 <tr><td>[http://www.mast.queensu.ca/~ggsmith/ Gregory Smith]</td><td>	Queen's</td><td>	ggsmith-at-mast.queensu.ca	</td></tr>
 <tr><td>[http://www.youtube.com/watch?v=oHg5SJYRHA0 Mike Stillman]</td><td>Cornell</td><td>	mike-at-math.cornell.edu	</td></tr>
