@@ -4,6 +4,24 @@ permalink: wiki/Things_I_wish_Macaulay2_could_do_WF2012/
 layout: wiki
 ---
 
+polynomial I/O
+--------------
+
+I would like the most efficient, quick way to input a large file of
+polynomials (either produced by M2 or by something else) into M2 for
+computation. So, either better parsing, or a suggestion what kind of
+file to write so that reading later becomes quick.
+
+Currently a 23MB file of polynomials listed as if they had come from
+toString might take 30 minutes to read into a fresh M2 session :-(
+
+--Luke
+
+=======================
+
+methods
+-------
+
 Methods with more than four arguments. - Zach
 
 nextPartition
