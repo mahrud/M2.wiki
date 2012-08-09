@@ -41,5 +41,5 @@ program or Macaulay2 community:
     Macaulay2?
 -   (Emily) Making a faster implementation of exponentiation in
     characteristic p
--   (Anton) Advertise and use the bug tracker. \[trac.macaulay2.com:8080
-    link\] (Subject to change)
+-   (Anton) Advertise and use the bug tracker.
+    [link](http://trac.macaulay2.com:8080) (Subject to change)
