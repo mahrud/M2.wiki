@@ -21,6 +21,12 @@ One of my undergrads wanted to compute something like 13 mod 6, and naturally lo
 
 --Dave Swinarski
 
+Thanks, I've added a link this on the trunk. 
+
+Why not get rid of "mod"?
+
+-Dan.
+
 ==Partition==
 * Partition =!= class conjugate new Partition from {} -- zach
 

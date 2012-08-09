@@ -38,6 +38,12 @@ Mike and Dan?
 
 --Dave Swinarski
 
+Thanks, I've added a link this on the trunk.
+
+Why not get rid of "mod"?
+
+-Dan.
+
 Partition
 ---------
 
