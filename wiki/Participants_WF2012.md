@@ -477,7 +477,7 @@ Hood College
 </td>
 <td>
 
-whieldon-at-math.cornell.edu
+whieldon-at-hood.cornell.edu
 
 </td>
 </tr>

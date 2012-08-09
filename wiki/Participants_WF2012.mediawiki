@@ -26,7 +26,7 @@
 <tr><td>[http://faculty1.coloradocollege.edu/~ataylor/ Amelia Taylor]</td><td>	Colorado College	</td><td>amelia.taylor-at-coloradocollege.edu 	</td></tr>
 <tr><td>[http://math.boisestate.edu/~zteitler/ Zach	Teitler]</td><td>	Boise State	</td><td>	zteitler-at-boisestate.edu	</td></tr>
 <tr><td>Thanh Vu</td><td>	UC Berkeley	</td><td>	vqthanh-at-math.berkeley.edu	</td></tr>
-<tr><td>Gwyn Whieldon</td><td>	Hood College	</td><td>	whieldon-at-math.cornell.edu	</td></tr>
+<tr><td>Gwyn Whieldon</td><td>	Hood College	</td><td>	whieldon-at-hood.cornell.edu	</td></tr>
 <tr><td>Emily  Witt	</td><td>	Minnesota	</td><td>	ewitt-at-umn.edu	</td></tr>
 <tr><td>[http://people.math.gatech.edu/~jyu Josephine	Yu]</td><td>	Georgia Tech	</td><td>	[mailto:jyu@math.gatech.edu jyu@math.gatech.edu]	</td></tr>
 <tr><td>Yang	Zheng</td><td>	Nebraska - Lincoln	</td><td>	s-zyang8-at-math.unl.edu	</td></tr>
