@@ -52,3 +52,42 @@ Maxim Arap
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
+
+Jason Lutz
+----------
+
+When creating and subsequently overloading a method, avoiding the use of
+TypicalValue will prevent provlems in documentation. Instead, note the
+value of the output of the method(s) as follows:
+
+` newMethod = method()`  
+` newMethod InputType1 := OutputType1 -> I -> (`  
+` --desired commands for this method`  
+` )`  
+` `  
+` --overloading newMethod`  
+` newMethod InputType2:= OutputType2 -> J -> (`  
+` --desired commands for this method`  
+` )`
+
+Then, documentation is entered as follows:
+
+` doc ///`  
+`   Key`  
+`     (newMethod, InputType1)`  
+`   Headline`  
+`     newMethod taking InputType1 to OutputType1.`  
+`   Usage`  
+`     O = newMethod I`  
+`   Inputs`  
+`     I: --will automatically add the type InputType1`  
+`   Outputs`  
+`     O: --will automatically add the type OnputType1`  
+` ///`  
+` doc ///`  
+`   Key`  
+`     (newMethod, InputType2)`  
+`   Headline`  
+`     newMethod taking InputType2 to OutputType2.`  
+`   -- etc.`  
+` ///`
