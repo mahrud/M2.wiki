@@ -78,3 +78,10 @@ Then, documentation is entered as follows:
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
+
+Thanh Vu
+--------
+
+I can use Hom as the name for my functions. I can implement the method
+\_ to my data type. MutableHashTable, and sorts of nice functions like
+netList, all. I can use svn and keystrokes with emacs.
