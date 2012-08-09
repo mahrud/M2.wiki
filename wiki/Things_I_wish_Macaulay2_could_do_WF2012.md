@@ -122,7 +122,7 @@ This currently works for matrices having a single row. A workaround:
 
 -Claudiu
 
-Direct%product%of%rings
+Direct product of rings
 -----------------------
 
 Given rings R,S output a new ring with addition and multiplication
