@@ -44,3 +44,4 @@ program or Macaulay2 community:
 -   (Anton) Advertise and use the bug tracker.
     [link](http://trac.macaulay2.com:8080) (The location of the bug
     tracker is subject to change)
+-   (Andrew C.) "How to use the Macaulay2 interpreter" workshop.
