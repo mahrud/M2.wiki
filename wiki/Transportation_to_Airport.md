@@ -33,5 +33,9 @@ This page is for coordinating rides to the airport.
 -   Jason: 6:35 pm flight, Friday (no car)
 -   Dan: 7:50pm flight, Friday, no car
 
+Fede: if anyone is driving to or through Charlotte on Friday and can
+give me a ride, please let me know. My flight leaves at 6 pm but I don't
+mind getting to Charlotte early.
+
 [Return to the Main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
