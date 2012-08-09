@@ -28,19 +28,6 @@ Adam Boocher
 3.  The function drop(L,n) which drops the first (or last) n elements
     from a list depending on whether n is positive (or negative)
 
-### Documentation for method with MonomialIdeal
-
-` M = method()`  
-` M Ideal = ...`  
-` M MonomialIdeal = ...`
-
-Is it possible to write documentation for both (M,Ideal) and
-(M,MonomialIdeal)? - Zach
-
-False alarm, sorry. This wasn't causing the problem. Rather, the problem
-arose when I installed a function returning MonomialIdeal for a method
-declared to have TypicalValue Ideal.
-
 Maxim Arap
 ==========
 
