@@ -11,6 +11,10 @@
 ** The prefix "is" should be used for Boolean variables and methods.
 ** Abbreviations in names should be avoided.
 
+* Order of arguments:
+** Functions should take arguments in increasing order of complexity.  For example, if the 
+    arguments are an integer and a module, put the integer first.
+
 * Solutions to puzzles:
 ** To get a user symbol, such as "x", use getSymbol "x".  To get n user variables starting with "a", use vars(0 ..< n).
 ** To control the order of loading of imported packages ("PackageImports" option) and exported packages ("PackageExports" option) while the current package is being loaded, mention the exported packages in the list of imported packages, and juggle the sequence of imported packages.

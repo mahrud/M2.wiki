@@ -27,6 +27,12 @@ conventions for writing packages in Macaulay 2.</b>
 
 <!-- -->
 
+-   Order of arguments:
+    -   Functions should take arguments in increasing order of
+        complexity. For example, if the
+
+`   arguments are an integer and a module, put the integer first.`
+
 -   Solutions to puzzles:
     -   To get a user symbol, such as "x", use getSymbol "x". To get n
         user variables starting with "a", use vars(0 ..\< n).
