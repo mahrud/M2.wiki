@@ -14,4 +14,5 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Ask Dan and Mike]]
 *[[Future of M2]]
 *[[Participants WF2012]]
+*[[On the M2 interpreter WF2012]]
 *[http://www.surveymonkey.com/s/ZGSBM7Y  Click here to fill out the evaluation]

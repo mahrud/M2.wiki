@@ -26,5 +26,7 @@ first).
 -   [Ask Dan and Mike](/wiki/Ask_Dan_and_Mike "wikilink")
 -   [Future of M2](/wiki/Future_of_M2 "wikilink")
 -   [Participants WF2012](/wiki/Participants_WF2012 "wikilink")
+-   [On the M2 interpreter
+    WF2012](/wiki/On_the_M2_interpreter_WF2012 "wikilink")
 -   [Click here to fill out the
     evaluation](http://www.surveymonkey.com/s/ZGSBM7Y)
