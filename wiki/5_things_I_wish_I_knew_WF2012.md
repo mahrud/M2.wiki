@@ -29,16 +29,13 @@ Adam Boocher
     from a list depending on whether n is positive (or negative)
 
 Maxim Arap
-==========
+----------
 
 -   One may store additional data in a ring. For example, if
     S=QQ\[x,y,z\], one may store additional information about this ring
     as follows: S\#info="useful info" and then access it later by
     S\#info.
 -   Running M2 with option -q may get rid of unexpected warnings.
-
-[Return to the main WF2012
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
 
 Jason Lutz
 ----------

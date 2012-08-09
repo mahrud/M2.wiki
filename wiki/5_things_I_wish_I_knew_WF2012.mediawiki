@@ -11,10 +11,9 @@
 #*  This code is just like apply, although it has the option to use "continue" to not add an element to the list.
 # The function drop(L,n) which drops the first (or last) n elements from a list depending on whether n is positive (or negative)
 
-=Maxim Arap=
+==Maxim Arap==
 * One may store additional data in a ring. For example, if S=QQ[x,y,z], one may store additional information about this ring as follows: S#info="useful info" and then access it later by S#info. 
 * Running M2 with option -q may get rid of unexpected warnings.  
-[http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
 
 ==Jason Lutz==
 When creating and subsequently overloading a method, avoiding the use of TypicalValue will prevent provlems in documentation. Instead, note the value of the output of the method(s) as follows:
@@ -48,9 +47,5 @@ Then, documentation is entered as follows:
       newMethod taking InputType2 to OutputType2.
     -- etc.
   ///
-
-
-
-
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page Return to the main WF2012 page]
