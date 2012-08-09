@@ -7,9 +7,6 @@ layout: wiki
 Please update the install page and make it as streamlined as possible,
 removing all distractors like fink.
 
-[Return to the main WF2012
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
-
 -   pdim may not give the right answer when the input is not pruned:
 
 ` R = QQ[t];`  
@@ -28,3 +25,8 @@ that something the community of M2 developers can do without bugging
 Mike and Dan?
 
 --Dave Swinarski
+
+-   Partition =!= class conjugate new Partition from {} -- zach
+
+[Return to the main WF2012
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
