@@ -82,7 +82,7 @@ Then, documentation is entered as follows:
 `   Inputs`  
 `     I: --will automatically add the type InputType1`  
 `   Outputs`  
-`     O: --will automatically add the type OnputType1`  
+`     O: --will automatically add the type OuputType1`  
 ` ///`  
 ` doc ///`  
 `   Key`  
