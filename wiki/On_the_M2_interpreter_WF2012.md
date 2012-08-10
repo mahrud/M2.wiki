@@ -10,10 +10,11 @@ Grayson, (not the same as the commonly known language called D), so
 named because it is translated to C and then compiled. Semantically, the
 D language is similar to C, but various things are automated to ensure
 type safety, such as initialization of variables and allocation of
-memory. (A program is called "type safe" if its behavior can be
-predicted from its source code.) Syntactically, the D language may seem
-reminiscent of C, and it can be understood well by knowing how it gets
-translated into C.
+memory. (A computer language is called "type safe" if the behavior of
+any program can be predicted from its source code. The C language is
+unsafe because of uninitialized variables, pointer arithmetic, and type
+casts.) Syntactically, the D language may seem reminiscent of C, and it
+can be understood well by knowing how it gets translated into C.
 
 The source code for the D compiler is in
 <svn://svn.macaulay2.com/Macaulay2/trunk/M2/Macaulay2/c>, and the README
