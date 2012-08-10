@@ -33,6 +33,8 @@ This page is for coordinating rides to the airport.
 -   Amelia: 2:15pm flight, leave Graylyn around 12:30
 -   Thanh: 3:00 pm flight (no car)
 
+Our car leaves Graylyn at 4:30.
+
 -   Jason: 6:35 pm flight, Friday (no car)
 -   Dan: 7:50pm flight, Friday, no car
 
