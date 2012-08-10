@@ -70,6 +70,11 @@ The map phi below is an isomorphism, but M2 won't construct its inverse.
 ` isIsomorphism phi;`  
 ` phi^-1; -- error: matrix not invertible`
 
+This is a bug, thanks. I think the problem lies in
+quotientRemainder(Matrix,Matrix) in the case when the target of the map
+is an image or a subquotient, but should work when the target is free or
+a cokernel.
+
 Wiki front page
 ---------------
 
