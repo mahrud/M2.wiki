@@ -45,7 +45,7 @@ Invariants package
 EquivariantResolutions package
 ------------------------------
 
--   Need to complete documentation
+-   <s> Need to complete documentation </s>
 -   Need to add examples
 -   Need to add functions to decompose to highest weight modules
--   For the future: add weights of graded components of (quotient) rings
+-   Add weights of graded components of (quotient) rings
