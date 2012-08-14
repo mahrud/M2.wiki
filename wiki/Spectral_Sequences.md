@@ -41,7 +41,8 @@ Implemented the following methods:
 
 Required changes:
 
-1.  need chainComplex(SpectralSequenceSheet, List) := ChainComplex
+1.  need chainComplex(SpectralSequenceSheet, List) := ChainComplex --
+    What do you mean here? What is the purpose of this function? - Thanh
 2.  need an isWellDefined command that checks to make sure the
     ChainComplexMaps are well-defined. (we care where the differential
     comes from)

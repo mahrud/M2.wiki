@@ -25,7 +25,7 @@ Implemented the following methods:
 #  minimalPresentation SpectralSequenceSheet := SpectralSequenceSheet 
 
 Required changes:
-#  need  chainComplex(SpectralSequenceSheet, List) := ChainComplex   
+#  need  chainComplex(SpectralSequenceSheet, List) := ChainComplex -- What do you mean here? What is the purpose of this function? - Thanh
 #  need an isWellDefined command that checks to make sure the ChainComplexMaps are well-defined.  (we care where the differential comes from)
 #  need  SpectralSequenceSheet . dd := ChainComplexMap 
 #  need to make the output/net look better
