@@ -44,8 +44,7 @@ Required changes:
 1.  need chainComplex(SpectralSequenceSheet, List) := ChainComplex --
     What do you mean here? What is the purpose of this function? - Thanh
 2.  need an isWellDefined command that checks to make sure the
-    ChainComplexMaps are well-defined. (we care where the differential
-    comes from)
+    ChainComplexMaps are well-defined -- Implemented - Thanh
 3.  need SpectralSequenceSheet . dd := ChainComplexMap
 4.  need to make the output/net look better
 5.  want both cohomological and homological spectral sequences
