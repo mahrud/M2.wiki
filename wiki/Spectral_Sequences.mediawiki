@@ -32,11 +32,12 @@ Required changes:
 #  want both cohomological and homological spectral sequences
 #  convert SpectralSequenceSheets into a type of ChainComplex
 #  can we get the associated long exact sequences in special cases
-#  when Hom(Matrix, Module) is implemented for free modules --- debug
+#  when Hom(Matrix, Module) is implemented for non - free modules --- I implemented already - Thanh
 #  need to add tests
 
 Examples wanted:
-#  change of ring spectral sequences for Tor and (Ext - can we without injectives?)  
+#  change of ring spectral sequences for Tor  -- Have it already
+#  change of ring spectral sequences for Ext  -- can we without injectives?  
 #  spectral sequence relating local and global Ext
 #  simplicial complex filtered by its skeleton
 #  Serre spectral sequence for the Hopf filtration

@@ -50,16 +50,18 @@ Required changes:
 5.  want both cohomological and homological spectral sequences
 6.  convert SpectralSequenceSheets into a type of ChainComplex
 7.  can we get the associated long exact sequences in special cases
-8.  when Hom(Matrix, Module) is implemented for free modules --- debug
+8.  when Hom(Matrix, Module) is implemented for non - free modules --- I
+    implemented already - Thanh
 9.  need to add tests
 
 Examples wanted:
 
-1.  change of ring spectral sequences for Tor and (Ext - can we without
-    injectives?)
-2.  spectral sequence relating local and global Ext
-3.  simplicial complex filtered by its skeleton
-4.  Serre spectral sequence for the Hopf filtration
+1.  change of ring spectral sequences for Tor -- Have it already
+2.  change of ring spectral sequences for Ext -- can we without
+    injectives?
+3.  spectral sequence relating local and global Ext
+4.  simplicial complex filtered by its skeleton
+5.  Serre spectral sequence for the Hopf filtration
 
 [Return to the main WF2012
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
