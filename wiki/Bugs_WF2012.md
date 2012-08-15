@@ -82,6 +82,31 @@ The Wiki's [front page](http://wiki.macaulay2.com/) says "coming soon."
 Could there be a link or automatic forwarding to the "real" front page?
 - zach
 
+Exponentiation in prime characteristic
+--------------------------------------
+
+It seems as if exponentiation does not use the fact that Frobenius is a
+homomorphism.
+
+basePExp = (N,p) -\> ( e:=1; while p^e\<=N do e = e+1; e = e-1; E:=new
+MutableList; a:=1; while e\>=0 do (
+
+`    while a*p^e<=N do a=a+1;`  
+`    E#e = a-1;`  
+`    N = N - (a-1)*p^e;`  
+`    a=1;`  
+`    e=e-1;`
+
+); new List from E )
+
+fastExp = (f,N) -\> (
+
+`    p:=char ring f;`  
+`    E:=basePExp(N,p);`  
+`    product(apply(#E, e -> (sum(apply(terms f, g->g^(p^e))))^(E#e)))`
+
+)
+
 Bottom of page
 --------------
 
