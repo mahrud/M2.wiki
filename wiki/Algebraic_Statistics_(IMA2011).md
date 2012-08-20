@@ -229,6 +229,10 @@ gaussianRing";*' to the following methods:
 -   7\. I do not understand the use of VarNames in
     conditionalIndependenceIdeal, after all :( just looking at the examples
     from the documentation, I'm not sure what VarNames does.
+
+<b>Answer: b/c you want to be able to give CI statements for arbitrary
+random variable names!!</b>
+
 -   8\. ~~*for every method where a graph/digraph and a ring are inputs,
     check that the variable names match so that the method can actually be
     executed.(think: the ring R may not always be obtained by R=gaussianRing
@@ -319,3 +323,23 @@ gaussianRing";*' to the following methods:
 
 [Return to the Main IMA2011
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
+
+### August 2012 - GraphicalModels.m2
+
+Seth, Luis, Sonja meeting:
+
+-   1\. Update documentation for trekIdeal (b/c it is now separate from
+    vanishing ideal computation)
+-   2\. gaussianVanishingIdeal does not yet work for MixedGraph
+-   3\. return error whenever there is a directed cycle (use isCyclic from
+    Graphs). The following methods need this:
+    -   method1
+    -   method2
+-   4\. Implement Seth's recursive computation...
+-   5.
+-   -   n\. Most general goal:
+    -   One day: Make all Gaussian graphical model computations work for
+        all graph classes (mixed graph, bigraph, digraph, and graph).
+    -   One day: Need to add material for doing computations when graphs
+        have cyclic part (in the directed part) or have undirected
+        edges.
