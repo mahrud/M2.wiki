@@ -228,11 +228,9 @@ gaussianRing";*' to the following methods:
 -   6\. ~~Make conditionalIndependenceIdeal for discrete case!!!~~
 -   7\. I do not understand the use of VarNames in
     conditionalIndependenceIdeal, after all :( just looking at the examples
-    from the documentation, I'm not sure what VarNames does.
-
-<b>Answer: b/c you want to be able to give CI statements for arbitrary
-random variable names!!</b>
-
+    from the documentation, I'm not sure what VarNames does. <b>Answer: b/c
+    you want to be able to give CI statements for arbitrary random variable
+    names!!</b>
 -   8\. ~~*for every method where a graph/digraph and a ring are inputs,
     check that the variable names match so that the method can actually be
     executed.(think: the ring R may not always be obtained by R=gaussianRing
@@ -336,8 +334,15 @@ Seth, Luis, Sonja meeting:
     -   method1
     -   method2
 -   4\. Implement Seth's recursive computation...
--   5.
--   -   n\. Most general goal:
+-   5\. Fix the old test failing problem: FOUR TESTS FAIL DUE TO ORDERING;
+    some because of unordered output of localMarkov for example. Need to
+    find a clever way to run tests (check containment of statements quickly
+    up to reordering). -- we will fix this by making semi-test; i.e. instead
+    of testing whether the entire list of statements is correct up to
+    reordering (!), we will just check whether each statement makes sense
+    (whether appropriate minors vanish).
+-   6\. Update entire documentation. (including main documentation node.)
+-   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
         all graph classes (mixed graph, bigraph, digraph, and graph).
     -   One day: Need to add material for doing computations when graphs
