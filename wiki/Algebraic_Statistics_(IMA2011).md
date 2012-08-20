@@ -326,7 +326,7 @@ page](http://wiki.macaulay2.com/Macaulay2/index.php?title=IMA2011_-_Main_Page)
 
 Seth, Luis, Sonja meeting:
 
--   1\. gaussianVanishingIdeal does not yet work for MixedGraph
+-   1\. DONE: gaussianVanishingIdeal does not yet work for MixedGraph
 -   2\. DONE: return error whenever there is a directed cycle (use isCyclic
     from Graphs). The following methods need this:
     -   ~~pairMarkov~~
