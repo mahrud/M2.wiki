@@ -329,8 +329,9 @@ Seth, Luis, Sonja meeting:
 -   1\. gaussianVanishingIdeal does not yet work for MixedGraph
 -   2\. return error whenever there is a directed cycle (use isCyclic from
     Graphs). The following methods need this:
-    -   method1
-    -   method2
+    -   pairMarkov
+    -   
+
 -   3\. Implement Seth's recursive computation...
 -   4\. Fix the old test failing problem: FOUR TESTS FAIL DUE TO ORDERING;
     some because of unordered output of localMarkov for example. Need to
