@@ -144,14 +144,15 @@ to the following methods:
 === August 2012 - GraphicalModels.m2 === 
 Seth, Luis, Sonja meeting:
 
-* 1. Update documentation for trekIdeal (b/c it is now separate from vanishing ideal computation)
-* 2. gaussianVanishingIdeal does not yet work for MixedGraph
-* 3. return error whenever there is a directed cycle (use isCyclic from Graphs). The following methods need this:
+* 1. gaussianVanishingIdeal does not yet work for MixedGraph
+* 2. return error whenever there is a directed cycle (use isCyclic from Graphs). The following methods need this:
 ** method1
 ** method2
-* 4. Implement Seth's recursive computation...
-* 5. Fix the old test failing problem: FOUR TESTS FAIL DUE TO ORDERING; some because of unordered output of localMarkov for example. Need to find a clever way to run tests (check containment of statements quickly up to reordering).  -- we will fix this by making semi-test; i.e. instead of testing whether the entire list of statements is correct up to reordering (!), we will just check whether each statement makes sense (whether appropriate minors vanish). 
-* 6. Update entire documentation. (including main documentation node.)
+* 3. Implement Seth's recursive computation...
+* 4. Fix the old test failing problem: FOUR TESTS FAIL DUE TO ORDERING; some because of unordered output of localMarkov for example. Need to find a clever way to run tests (check containment of statements quickly up to reordering).  -- we will fix this by making semi-test; i.e. instead of testing whether the entire list of statements is correct up to reordering (!), we will just check whether each statement makes sense (whether appropriate minors vanish). 
+* 5. Update entire documentation. (including main documentation node.) Nodes need updating:
+** trekIdeal:   it is now separate from vanishing ideal computation
+** ...
 * n. Most general goal:
 **  One day: Make all Gaussian graphical model computations work for all graph classes (mixed graph, bigraph, digraph, and graph).
 **  One day: Need to add material for doing computations when graphs have cyclic part (in the directed part) or have undirected edges.
