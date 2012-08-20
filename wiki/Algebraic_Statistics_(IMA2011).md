@@ -345,7 +345,7 @@ Seth, Luis, Sonja meeting:
     -   ...
 -   6\. identifyParameters only works with mixedGraph. OK?
 -   7\. DONE: local markov and gaussianRing changed to local markovRingData
-    and gaussianRingData !!
+    and gaussianRingData. (!) Updated all instances in the code.
 -   ...
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
