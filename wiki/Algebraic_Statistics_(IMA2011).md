@@ -332,12 +332,12 @@ Seth, Luis, Sonja meeting:
     -   ~~pairMarkov~~
     -   ~~localMarkov~~
 -   3\. Implement Seth's recursive computation...
--   4\. Fix the old test failing problem: FOUR TESTS FAIL DUE TO ORDERING;
-    some because of unordered output of localMarkov for example. Need to
-    find a clever way to run tests (check containment of statements quickly
-    up to reordering). -- we will fix this by making semi-test; i.e. instead
-    of testing whether the entire list of statements is correct up to
-    reordering (!), we will just check whether each statement makes sense
+-   4\. DONE: Fix the old test failing problem: four tests fail due to
+    ordering; some because of unordered output of localMarkov for example.
+    Need to find a clever way to run tests (check containment of statements
+    quickly up to reordering). -- we will fix this by making semi-test; i.e.
+    instead of testing whether the entire list of statements is correct up
+    to reordering (!), we will just check whether each statement makes sense
     (whether appropriate minors vanish).
 -   5\. Update entire documentation. (including main documentation node.)
     Nodes need updating:
@@ -347,6 +347,7 @@ Seth, Luis, Sonja meeting:
 -   7\. DONE: local markov and gaussianRing changed to local markovRingData
     and gaussianRingData. (!) Updated all instances in the code. Made
     gaussianRingData also be accessible with a "." instead of "\#".
+-   8\. Check if more tests are needed.
 -   ...
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
