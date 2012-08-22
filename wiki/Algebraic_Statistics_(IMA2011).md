@@ -348,9 +348,9 @@ Seth, Luis, Sonja meeting:
 -   8\. DONE: Check if more tests are needed.
 -   9\. DONE: local/global functions like "cartesian". see note in code.
 -   10\. DONE: removed the graph/digraph/mixedgraph as required input from
-    -   gaussianParametrization
-    -   trekIdeal
-    -   identifyParameters
+    the following methods (and updated doc, tests):
+    -   ~~gaussianParametrization~~
+    -   ~~identifyParameters~~
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
         all graph classes (mixed graph, bigraph, digraph, and graph).
