@@ -346,8 +346,11 @@ Seth, Luis, Sonja meeting:
     and gaussianRingData. (!) Updated all instances in the code. Made
     gaussianRingData also be accessible with a "." instead of "\#".
 -   8\. DONE: Check if more tests are needed.
--   9\. local/global functions like "cartesian". see note in code.
--   ...
+-   9\. DONE: local/global functions like "cartesian". see note in code.
+-   10\. DONE: removed the graph/digraph/mixedgraph as required input from
+    -   gaussianParametrization
+    -   trekIdeal
+    -   identifyParameters
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
         all graph classes (mixed graph, bigraph, digraph, and graph).
