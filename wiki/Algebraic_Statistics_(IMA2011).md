@@ -332,9 +332,9 @@ Seth, Luis, Sonja meeting:
     -   ~~pairMarkov~~
     -   ~~localMarkov~~
 -   3\. DONE; Implement Seth's recursive computation...
--   3a. TO DO: test this recursive function with changed variable names
+-   3a. DONE: test this recursive function with changed variable names
     does indeed work.
--   3b. TO DO: add documentation node for this thing.
+-   3b. DONE: add documentation node + test for this thing.
 -   4\. DONE: Fix the old test failing problem: four tests fail due to
     ordering; some because of unordered output of localMarkov for example.
     Need to find a clever way to run tests (check containment of statements
