@@ -341,7 +341,8 @@ Seth, Luis, Sonja meeting:
     quickly up to reordering).
 -   5\. Update entire documentation. (including main documentation node.) All
     of the nodes need updating!
--   6\. identifyParameters only works with mixedGraph. OK?
+-   6\. OK - we don't care: identifyParameters only works with mixedGraph.
+    OK?
 -   7\. DONE: local markov and gaussianRing changed to local markovRingData
     and gaussianRingData. (!) Updated all instances in the code. Made
     gaussianRingData also be accessible with a "." instead of "\#".
@@ -351,6 +352,8 @@ Seth, Luis, Sonja meeting:
     the following methods (and updated doc, tests):
     -   ~~gaussianParametrization~~
     -   ~~identifyParameters~~
+-   11\. Must finish: update the optional arguments documentation.
+-   ...
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
         all graph classes (mixed graph, bigraph, digraph, and graph).
