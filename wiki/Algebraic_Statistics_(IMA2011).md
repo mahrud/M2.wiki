@@ -339,15 +339,13 @@ Seth, Luis, Sonja meeting:
     ordering; some because of unordered output of localMarkov for example.
     Need to find a clever way to run tests (check containment of statements
     quickly up to reordering).
--   5\. Update entire documentation. (including main documentation node.)
-    Nodes need updating:
-    -   trekIdeal: it is now separate from vanishing ideal computation
-    -   ...
+-   5\. Update entire documentation. (including main documentation node.) All
+    of the nodes need updating!
 -   6\. identifyParameters only works with mixedGraph. OK?
 -   7\. DONE: local markov and gaussianRing changed to local markovRingData
     and gaussianRingData. (!) Updated all instances in the code. Made
     gaussianRingData also be accessible with a "." instead of "\#".
--   8\. Check if more tests are needed.
+-   8\. DONE: Check if more tests are needed.
 -   9\. local/global functions like "cartesian". see note in code.
 -   ...
 -   n\. Most general goal:
