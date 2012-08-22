@@ -351,6 +351,7 @@ Seth, Luis, Sonja meeting:
     and gaussianRingData. (!) Updated all instances in the code. Made
     gaussianRingData also be accessible with a "." instead of "\#".
 -   8\. Check if more tests are needed.
+-   9\. local/global functions like "cartesian". see note in code.
 -   ...
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
