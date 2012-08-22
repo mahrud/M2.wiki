@@ -338,10 +338,7 @@ Seth, Luis, Sonja meeting:
 -   4\. DONE: Fix the old test failing problem: four tests fail due to
     ordering; some because of unordered output of localMarkov for example.
     Need to find a clever way to run tests (check containment of statements
-    quickly up to reordering). -- we will fix this by making semi-test; i.e.
-    instead of testing whether the entire list of statements is correct up
-    to reordering (!), we will just check whether each statement makes sense
-    (whether appropriate minors vanish).
+    quickly up to reordering).
 -   5\. Update entire documentation. (including main documentation node.)
     Nodes need updating:
     -   trekIdeal: it is now separate from vanishing ideal computation
