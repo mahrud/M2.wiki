@@ -342,14 +342,14 @@ Seth, Luis, Sonja meeting:
 -   5\. Update entire documentation. (including main documentation node.) All
     of the nodes need updating! Left:
     -   ~~identifyParameters~~
-    -   trekIdeal
-    -   trekSeparation
+    -   ~~trekIdeal~~
+    -   ~~trekSeparation~~
     -   undirectedEdgesMatrix
     -   gaussianVanishingIdeal
     -   VariableName --\> move (if possible) to standalone after
-        markovRing
+        markovRing <b>can't be done at the moment. need help.</b>
     -   sVariableName etc. --\> moved (if possible) to standalone after
-        gaussianRing
+        gaussianRing <b>can't be done at the moment. need help.</b>
 -   6\. OK - we don't care: identifyParameters only works with mixedGraph.
     OK?
 -   7\. DONE: local markov and gaussianRing changed to local markovRingData
