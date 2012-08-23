@@ -361,7 +361,6 @@ Seth, Luis, Sonja meeting:
     the following methods (and updated doc, tests):
     -   ~~gaussianParametrization~~
     -   ~~identifyParameters~~
--   11\. Must finish: update the optional arguments documentation.
 -   ...
 -   n\. Most general goal:
     -   One day: Make all Gaussian graphical model computations work for
