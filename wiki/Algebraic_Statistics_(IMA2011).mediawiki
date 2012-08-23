@@ -157,7 +157,7 @@ Seth, Luis, Sonja meeting:
 ** <del> trekIdeal </del>
 ** <del>trekSeparation</del>
 ** <del>undirectedEdgesMatrix</del>
-** gaussianVanishingIdeal
+** <del>gaussianVanishingIdeal</del>
 ** VariableName --> move (if possible) to standalone after markovRing <b>can't be done at the moment. need help.</b>
 ** sVariableName etc. --> moved (if possible) to standalone after gaussianRing <b>can't be done at the moment. need help.</b>
 * 6. OK - we don't care: identifyParameters only works with mixedGraph. OK? 

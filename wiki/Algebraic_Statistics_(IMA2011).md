@@ -345,7 +345,7 @@ Seth, Luis, Sonja meeting:
     -   ~~trekIdeal~~
     -   ~~trekSeparation~~
     -   ~~undirectedEdgesMatrix~~
-    -   gaussianVanishingIdeal
+    -   ~~gaussianVanishingIdeal~~
     -   VariableName --\> move (if possible) to standalone after
         markovRing <b>can't be done at the moment. need help.</b>
     -   sVariableName etc. --\> moved (if possible) to standalone after
