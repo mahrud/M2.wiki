@@ -153,7 +153,7 @@ Seth, Luis, Sonja meeting:
 * 3b. DONE: add documentation node  + test for this thing.
 * 4. DONE: Fix the old test failing problem: four tests fail due to ordering; some because of unordered output of localMarkov for example. Need to find a clever way to run tests (check containment of statements quickly up to reordering). 
 * 5. Update entire documentation. (including main documentation node.) All of the nodes need updating! Left:
-** identifyParameters
+** <del>identifyParameters</del>
 ** trekIdeal
 ** trekSeparation
 ** undirectedEdgesMatrix

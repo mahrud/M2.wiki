@@ -341,7 +341,7 @@ Seth, Luis, Sonja meeting:
     quickly up to reordering).
 -   5\. Update entire documentation. (including main documentation node.) All
     of the nodes need updating! Left:
-    -   identifyParameters
+    -   ~~identifyParameters~~
     -   trekIdeal
     -   trekSeparation
     -   undirectedEdgesMatrix
