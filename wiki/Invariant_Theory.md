@@ -26,12 +26,13 @@ To do for AbelianTautologicalRings package
 -   Implement generation of the ideal of relations for Jacobians (done,
     Aug 8)
 -   Implement auxiliary differential operators for tautological cycles
-    on Jacobians
+    on Jacobians (done, Aug 9)
 -   Implement Fourier transform for tautological cycles on Jacobians
+    (done, Aug 9)
 -   Add an option to modelRing and abelianTautologicalRing methods to
-    make a choice of the name for the indexed variable
+    make a choice of the name for the indexed variable (done, Aug 23)
 -   Document the option in modelRing and abelianTautologicalRing methods
-    to make a choice of the name for the indexed variable
+    to make a choice of the name for the indexed variable (done, Aug 23)
 -   In abelianTautologicalRing method check if the model ring for the
     given g has already been created. If yes, use it, else create it
 
