@@ -152,15 +152,15 @@ Seth, Luis, Sonja meeting:
 * 3a. DONE: test this recursive function with changed variable names does indeed work. 
 * 3b. DONE: add documentation node  + test for this thing.
 * 4. DONE: Fix the old test failing problem: four tests fail due to ordering; some because of unordered output of localMarkov for example. Need to find a clever way to run tests (check containment of statements quickly up to reordering). 
-* 5. Update entire documentation. (including main documentation node.) All of the nodes need updating! Left:
+* 5. DONE: Update entire documentation. (including main documentation node.) All of the nodes need updating! Left:
 ** <del>identifyParameters</del>
 ** <del> trekIdeal </del>
 ** <del>trekSeparation</del>
 ** <del>undirectedEdgesMatrix</del>
 ** <del>gaussianVanishingIdeal</del>
-** VariableName --> move (if possible) to standalone after markovRing <b>can't be done at the moment. need help.</b>
-** sVariableName etc. --> moved (if possible) to standalone after gaussianRing <b>can't be done at the moment. need help.</b>
-* 6. OK - we don't care: identifyParameters only works with mixedGraph. OK? 
+** <b> problem - posted to google group</b>VariableName --> move (if possible) to standalone after markovRing <b>can't be done at the moment. need help.</b>
+** <b> problem - posted to google group</b>sVariableName etc. --> moved (if possible) to standalone after gaussianRing <b>can't be done at the moment. need help.</b>
+* 6. OK - we don't care: identifyParameters only works with mixedGraph. OK?  - ok.
 * 7. DONE: local markov and gaussianRing changed to local markovRingData and gaussianRingData. (!) Updated all instances in the code. Made gaussianRingData also be accessible with a "." instead of "#". 
 * 8. DONE: Check if more tests are needed.
 * 9. DONE: local/global functions like "cartesian". see note in code.

@@ -339,19 +339,21 @@ Seth, Luis, Sonja meeting:
     ordering; some because of unordered output of localMarkov for example.
     Need to find a clever way to run tests (check containment of statements
     quickly up to reordering).
--   5\. Update entire documentation. (including main documentation node.) All
-    of the nodes need updating! Left:
+-   5\. DONE: Update entire documentation. (including main documentation
+    node.) All of the nodes need updating! Left:
     -   ~~identifyParameters~~
     -   ~~trekIdeal~~
     -   ~~trekSeparation~~
     -   ~~undirectedEdgesMatrix~~
     -   ~~gaussianVanishingIdeal~~
-    -   VariableName --\> move (if possible) to standalone after
-        markovRing <b>can't be done at the moment. need help.</b>
-    -   sVariableName etc. --\> moved (if possible) to standalone after
-        gaussianRing <b>can't be done at the moment. need help.</b>
+    -   <b> problem - posted to google group</b>VariableName --\> move
+        (if possible) to standalone after markovRing <b>can't be done at
+        the moment. need help.</b>
+    -   <b> problem - posted to google group</b>sVariableName etc. --\>
+        moved (if possible) to standalone after gaussianRing <b>can't be
+        done at the moment. need help.</b>
 -   6\. OK - we don't care: identifyParameters only works with mixedGraph.
-    OK?
+    OK? - ok.
 -   7\. DONE: local markov and gaussianRing changed to local markovRingData
     and gaussianRingData. (!) Updated all instances in the code. Made
     gaussianRingData also be accessible with a "." instead of "\#".
