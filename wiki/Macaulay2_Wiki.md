@@ -36,6 +36,8 @@ Workshops
     July 24-29, 2011.
 -   [WFU2012 - Main Page](/wiki/WFU2012_-_Main_Page "wikilink"), Wake Forest
     Workshop, August 5-9, 2012.
+-   [M2Day2013 - Main Page](/wiki/M2Day2013_-_Main_Page "wikilink"), Macaulay2
+    Day, MSRI, February 7, 2013.
 
 [Projects](/wiki/Projects "wikilink")
 -------------------------------

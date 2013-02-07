@@ -15,6 +15,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [[SGW2011 - Main Page]], MSRI Summer Graduate Workshop, June 6-17, 2011.
 * [[IMA2011 - Main Page]], IMA workshop, July 24-29, 2011.
 * [[WFU2012 - Main Page]], Wake Forest Workshop, August 5-9, 2012.
+* [[M2Day2013 - Main Page]], Macaulay2 Day, MSRI, February 7, 2013.
 
 == [[Projects]] ==
 
