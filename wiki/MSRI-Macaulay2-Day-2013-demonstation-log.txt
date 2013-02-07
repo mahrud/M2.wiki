@@ -1,0 +1,1932 @@
++ M2 --no-readline --print-width 92
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : viewHelp
+
+i2 : R = ZZ/101 [ a .. z ]
+
+o2 = R
+
+o2 : PolynomialRing
+
+i3 : M = matrix {{a,b,c},{d,e,f},{g,h,i}}
+
+o3 = | a b c |
+     | d e f |
+     | g h i |
+
+             3       3
+o3 : Matrix R  <--- R
+
+i4 : ?genericMatrix 
+*** output flushed ***
+i5 : N = genericMatrix (R,j,3,3)
+
+o5 = | j m p |
+     | k n q |
+     | l o r |
+
+             3       3
+o5 : Matrix R  <--- R
+
+i6 : M*N-N*M
+
+o6 = | bk+cl-dm-gp       -bj+am-em+bn+co-hp -cj-fm+ap-ip+bq+cr |
+     | dj-ak+ek+fl-dn-gq -bk+dm+fo-hq       -ck-fn+dp+eq-iq+fr |
+     | gj+hk-al+il-do-gr -bl+gm+hn-eo+io-hr -cl-fo+gp+hq       |
+
+             3       3
+o6 : Matrix R  <--- R
+
+i7 : ideal oo
+
+o7 = ideal (b*k + c*l - d*m - g*p, d*j - a*k + e*k + f*l - d*n - g*q, g*j + h*k - a*l + i*l
+     ---------------------------------------------------------------------------------------
+     - d*o - g*r, - b*j + a*m - e*m + b*n + c*o - h*p, - b*k + d*m + f*o - h*q, - b*l + g*m
+     ---------------------------------------------------------------------------------------
+     + h*n - e*o + i*o - h*r, - c*j - f*m + a*p - i*p + b*q + c*r, - c*k - f*n + d*p + e*q -
+     ---------------------------------------------------------------------------------------
+     i*q + f*r, - c*l - f*o + g*p + h*q)
+
+o7 : Ideal of R
+
+i8 : I = oo;
+
+o8 : Ideal of R
+
+i9 : C = res I
+
+      1      8      33      60      61      32      5
+o9 = R  <-- R  <-- R   <-- R   <-- R   <-- R   <-- R  <-- 0
+                                                           
+     0      1      2       3       4       5       6      7
+
+o9 : ChainComplex
+
+i10 : betti C
+
+             0 1  2  3  4  5 6
+o10 = total: 1 8 33 60 61 32 5
+          0: 1 .  .  .  .  . .
+          1: . 8  2  .  .  . .
+          2: . . 31 32  3  . .
+          3: . .  . 28 58 32 4
+          4: . .  .  .  .  . 1
+
+o10 : BettiTally
+
+i11 : C_2
+
+       33
+o11 = R
+
+o11 : R-module, free, degrees {3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4}
+
+i12 : C.dd_2
+
+o12 = {2} | -d  -k  0                  -de-fg+di         -cj-fm+ap-ip+bq+cr -fk            
+      {2} | -g  -l  0                  -dh               bj-am+em-bn-co+hp  dj-ak+ek-dn-gq 
+      {2} | b   m   -gj-hk+al-il+do+gr be+ch-bi          0                  -cj+ap-ip+bq+cr
+      {2} | c   p   dj-ak+ek+fl-dn-gq  bf                0                  fp             
+      {2} | a-e j-n 0                  ae-e2+cg-fh-ai+ei 0                  fj-fn          
+      {2} | -h  -o  0                  -bg+ah-eh         0                  -fo            
+      {2} | -f  -q  0                  -cd+af-ef         0                  -fq            
+      {2} | a-i j-r 0                  bd-fh             0                  fj-fr          
+      --------------------------------------------------------------------------------------
+      gj+hk-al+il-gr  -dj+ak-ik+dr       -ck+dp             0                 
+      go              hk-do              bk-dm              0                 
+      -bo             bj-am+im-br        cm-bp              0                 
+      -bj+am-em+bn-hp -fm+bq             0                  0                 
+      -ao+eo          -ej+ij+an-in-ar+er -fm-cn+ep-ip+bq+cr -ck-fn+dp+eq-iq+fr
+      ho              -hj+ao-io+hr       -co+hp             bk-dm-fo+hq       
+      fo              -fj+aq-iq+fr       fp-cq              0                 
+      -ao+io          0                  -fm+bq             0                 
+      --------------------------------------------------------------------------------------
+      fn-eq+iq-fr        0                  0                  -gk+dl            
+      bk-dm              ck+fn-dp-eq+iq-fr  0                  0                 
+      cm-bp              0                  ck+fn-dp-eq+iq-fr  -bl+gm            
+      0                  0                  0                  bk-dm             
+      -fm-cn+ep-ip+bq+cr 0                  0                  -hk+el-il-gn+do+gr
+      -bj+am-em+bn       -cj-fm+ap-ip+bq+cr -dj+ak-ek-fl+dn+gq hl-go             
+      fp-cq              0                  0                  fl-gq             
+      -fm+bq             0                  0                  -hk+do            
+      --------------------------------------------------------------------------------------
+      0                 -dn-gq+dr         -gk+dl             dk             
+      0                 -do               0                  gk             
+      0                 bn+co-br          -hn+eo-io+hr       -bk            
+      0                 bq                bk-dm              fn-dp-eq+iq-fr 
+      bl-gm-hn+eo-io+hr an-en-fo+gp-ar+er -hk+el-il-gn+do+gr -ak+ek         
+      0                 -gm-hn+ao-io+hr   hl-go              -gj+al-il+do+gr
+      -bk+dm+fo-hq      -ck-fn+aq-iq+fr   -dj+ak-ek+dn       fk             
+      0                 bk-fo             -hk+do             -ak+ik         
+      --------------------------------------------------------------------------------------
+      0                 -bl+gm+hn-eo+io-hr -cl+gp            -ek+ik-fl+dn+gq-dr
+      -gk+dl            0                  hn-eo+io-hr       -hk+do            
+      -cl+gp            0                  0                 em-im-bn-co+hp+br 
+      -fn+eq-iq+fr      0                  cm-bp             fm-bq             
+      fl-gq             0                  -co+hp            ej-ij-an+in+ar-er 
+      gj-al+il-gr       0                  -hm+bo            hj-ao+io-hr       
+      -fk+dq            bj-am+em-bn-co+hp  cj-ap+ip-cr       fj-aq+iq-fr       
+      ek-ik+fl-dn-gq+dr 0                  em-im-bn-co+hp+br 0                 
+      --------------------------------------------------------------------------------------
+      0                  -cl+dm+gp          dn+gq-dr           -bk+dm+fo-hq      -ck+dp     
+      0                  bl                 do                 0                 fo-hq      
+      0                  -bm                -bn-co+br          0                 cm-bp      
+      -bl+gm+hn-eo+io-hr -bp                -bq                0                 0          
+      0                  -am+em-co+hp       -cl-an+en+hq+ar-er bj-am+em-bn-co+hp cj-cn-ap+ep
+      0                  bo                 bl-ao+eo           0                 -co+hp     
+      gj+hk-al+il-do-gr  bq                 dp-aq+eq           0                 fp-cq      
+      0                  -am+em-bn-co+hp+br -dm+hq             0                 -fm+bq     
+      --------------------------------------------------------------------------------------
+      -dk               0                 -gk+dl      dn+gq-dr           0                 
+      -dl               0                 0           do                 0                 
+      cl+dm+fo-gp-hq    0                 -bl+gm      -bn-co+br          0                 
+      dp                0                 fo-hq       -bq                0                 
+      dj-dn             0                 gj-al+el-gn -an+en+fo-gp+ar-er 0                 
+      -do               0                 hl-go       bl-ao+eo           cl+fo-gp-hq       
+      -dq               -cl-fo+gp+hq      fl-gq       dp-aq+eq           0                 
+      ak-ek-fl+dn+gq-dr bl-gm-hn+eo-io+hr -hk+do      -bk+fo             -ck-fn+dp+eq-iq+fr
+      --------------------------------------------------------------------------------------
+      kn+lq-kr           |
+      ko                 |
+      -mn-op+mr          |
+      -mq                |
+      -jn+n2-lp+oq+jr-nr |
+      lm-jo+no           |
+      kp-jq+nq           |
+      -km+oq             |
+
+              8       33
+o12 : Matrix R  <--- R
+
+i13 : M = R^1/I
+
+o13 = cokernel | bk+cl-dm-gp dj-ak+ek+fl-dn-gq gj+hk-al+il-do-gr -bj+am-em+bn+co-hp -bk+dm+fo-hq -bl+gm+hn-eo+io-hr -cj-fm+ap-ip+bq+cr -ck-fn+dp+eq-iq+fr -cl-fo+gp+hq |
+
+                             1
+o13 : R-module, quotient of R
+
+i14 : hilbertFunction M
+stdio:14:1:(3): error: no method found for applying hilbertFunction to:
+     argument   :  cokernel | bk+cl-dm-gp dj-ak+ek+fl-dn-gq . (of class Module)
+
+i15 : hilbertFunction(3,M)
+
+o15 = 3070
+
+i16 : for i to 10 do print hilbertFunction_i M
+1
+26
+343
+3070
+21026
+117774
+562849
+2363042
+8903070
+30592254
+97087485
+
+i17 : for i from 0 to 10 do print hilbertFunction(i,M)
+1
+26
+343
+3070
+21026
+117774
+562849
+2363042
+8903070
+30592254
+97087485
+
+i18 : hilbertSeries M
+
+            2     3      4      5      6      7      8     9    10
+      1 - 8T  + 2T  + 31T  - 32T  - 25T  + 58T  - 32T  + 4T  + T
+o18 = ------------------------------------------------------------
+                                       26
+                                (1 - T)
+
+o18 : Expression of class Divide
+
+i19 : numerator oo
+
+            2     3      4      5      6      7      8     9    10
+o19 = 1 - 8T  + 2T  + 31T  - 32T  - 25T  + 58T  - 32T  + 4T  + T
+
+o19 : ZZ[T]
+
+i20 : reduceHilbert o18
+
+                  2      3    4
+      1 + 6T + 13T  + 10T  + T
+o20 = -------------------------
+                     20
+              (1 - T)
+
+o20 : Expression of class Divide
+
+i21 : degree M
+
+o21 = 31
+
+i22 : dim M
+
+o22 = 20
+
+i23 : viewHelp Dmodules
+stdio:23:1:(3): error: html file not found: share/doc/Macaulay2/User/html/___Dmodules.html
+
+i24 : viewHelp "Dmodules"
+stdio:24:1:(3): error: html file not found: share/doc/Macaulay2/User/html/___Dmodules.html
+
+i25 : viewHelp "DModules"
+stdio:25:1:(3): error: html file not found: share/doc/Macaulay2/User/html/___D__Modules.html
+
+i26 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : R = QQ[a..d]
+
+o1 = R
+
+o1 : PolynomialRing
+
+i2 : I = monomialCurveIdeal ( R,{1,3,4})
+
+                        3      2     2    2    3    2
+o2 = ideal (b*c - a*d, c  - b*d , a*c  - b d, b  - a c)
+
+o2 : Ideal of R
+
+i3 : J = truncate(3,I)
+
+                     2    2              2                     2   3      2     2    2    3
+o3 = ideal (a*b*c - a d, b c - a*b*d, b*c  - a*c*d, b*c*d - a*d , c  - b*d , a*c  - b d, b 
+     ---------------------------------------------------------------------------------------
+        2
+     - a c)
+
+o3 : Ideal of R
+
+i4 : saturate J
+
+                        3      2     2    2    3    2
+o4 = ideal (b*c - a*d, c  - b*d , a*c  - b d, b  - a c)
+
+o4 : Ideal of R
+
+i5 : primaryDecomposition J
+
+                         3      2     2    2    3    2                  3     2   2    3
+o5 = {ideal (b*c - a*d, c  - b*d , a*c  - b d, b  - a c), ideal (d, a, c , b*c , b c, b )}
+
+o5 : List
+
+i6 : radical J
+
+                        3      2     2    2    3    2
+o6 = ideal (b*c - a*d, c  - b*d , a*c  - b d, b  - a c)
+
+o6 : Ideal of R
+
+i7 : minimalPrimes J
+
+                             3      2     2    2      3    2
+o7 = {ideal (- b*c + a*d, - c  + b*d , a*c  - b d, - b  + a c)}
+
+o7 : List
+
+i8 : A = R/I
+
+o8 = A
+
+o8 : QuotientRing
+
+i9 : X = Proj A
+
+o9 = X
+
+o9 : ProjectiveVariety
+
+i10 : OO_X
+
+o10 = OO
+        X
+
+o10 : SheafOfRings
+
+i11 : OO_X^1
+
+         1
+o11 = OO
+        X
+
+o11 : coherent sheaf on X, free
+
+i12 : HH^1 OO_X
+
+o12 = 0
+
+o12 : QQ-module
+
+i13 : HH^1 OO_X(1)
+
+o13 = 0
+
+o13 : QQ-module
+
+i14 : HH^1 (OO_X(1))
+
+o14 = 0
+
+o14 : QQ-module
+
+i15 : HH^2 (OO_X(1))
+
+o15 = 0
+
+o15 : QQ-module
+
+i16 : sheaf I
+stdio:16:1:(3): error: no method found for applying sheaf to:
+     argument   :                     3      2     2    2    . (of class Ideal)
+                   ideal (b*c - a*d, c  - b*d , a*c  - b d, b.
+
+i17 : sheaf module I
+
+o17 = image | bc-ad c3-bd2 ac2-b2d b3-a2c |
+
+                                                      1
+o17 : coherent sheaf on Proj(R), subsheaf of OO
+                                               Proj(R)
+
+i18 : HH^1 oo
+
+o18 = 0
+
+o18 : QQ-module
+
+i19 : F = sheaf module I
+
+o19 = image | bc-ad c3-bd2 ac2-b2d b3-a2c |
+
+                                                      1
+o19 : coherent sheaf on Proj(R), subsheaf of OO
+                                               Proj(R)
+
+i20 : HH^1 F(1)
+
+        1
+o20 = QQ
+
+o20 : QQ-module, free
+
+i22 : HH^1 (F(>=-10))
+
+o22 = cokernel {1} | d c b a |
+
+                             1
+o22 : R-module, quotient of R
+
+i24 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : ZZ[a,b_2, c_3..c_10, foo]
+
+o1 = ZZ[a, b , c , c , c , c , c , c , c , c  , foo]
+            2   3   4   5   6   7   8   9   10
+
+o1 : PolynomialRing
+
+i2 : foo^10
+
+        10
+o2 = foo
+
+o2 : ZZ[a, b , c , c , c , c , c , c , c , c  , foo]
+            2   3   4   5   6   7   8   9   10
+
+i3 : a*foo
+
+o3 = a*foo
+
+o3 : ZZ[a, b , c , c , c , c , c , c , c , c  , foo]
+            2   3   4   5   6   7   8   9   10
+
+i4 : matrix {{oo}}
+
+o4 = | afoo |
+
+                                                             1                                                       1
+o4 : Matrix (ZZ[a, b , c , c , c , c , c , c , c , c  , foo])  <--- (ZZ[a, b , c , c , c , c , c , c , c , c  , foo])
+                    2   3   4   5   6   7   8   9   10                      2   3   4   5   6   7   8   9   10
+
+i5 : compactMatrixForm =false
+
+o5 = false
+
+i6 : o4
+
+o6 = | a*foo |
+
+                                                             1                                                       1
+o6 : Matrix (ZZ[a, b , c , c , c , c , c , c , c , c  , foo])  <--- (ZZ[a, b , c , c , c , c , c , c , c , c  , foo])
+                    2   3   4   5   6   7   8   9   10                      2   3   4   5   6   7   8   9   10
+
+i7 : ZZ[foo_ZZ]
+stdio:7:7:(3): error: no method found for applying promote to:
+     argument 1 :  foo (of class ZZ[a, b , c , c , c , c , c ,.)
+                                        2   3   4   5   6   7 .
+     argument 2 :  ZZ
+
+i8 : ZZ[foo_(ZZ,ZZ)]
+stdio:8:7:(3): error: no method for binary operator _ applied to objects:
+--            foo (of class ZZ[a, b , c , c , c , c , c , c , c , .)
+--                                 2   3   4   5   6   7   8   9  .
+--      _     (ZZ, ZZ) (of class Sequence)
+
+i9 : ZZ[bar_(ZZ,ZZ)]
+
+o9 = ZZ[bar     ]
+           ZZ,ZZ
+
+o9 : PolynomialRing
+
+i10 : ZZ[barrrr_ZZ]
+stdio:10:10:(3): error: symbol not found in ring
+
+i11 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : newPackage "Foo"
+--loading configuration for package "Foo" from file /Users/dan/Library/Application Support/Macaulay2/init-Foo.m2
+
+o1 = Foo
+
+o1 : Package
+
+i2 : x = 1234
+
+o2 = 1234
+
+i3 : f = x -> x + 5
+
+o3 = f
+
+o3 : FunctionClosure
+
+i4 : export "f"
+
+o4 = {f}
+
+o4 : List
+
+i6 : endPackage "Foo"
+
+o6 = Foo
+
+o6 : Package
+
+i7 : x
+
+o7 = x
+
+o7 : Symbol
+
+i8 : f
+
+o8 = f
+
+o8 : FunctionClosure
+
+i9 : f 8
+
+o9 = 13
+
+i10 : x -> x+5
+
+o10 = {*Function[stdio:10:3-10:8]*}
+
+o10 : FunctionClosure
+
+i11 : o10
+
+o11 = {*Function[stdio:10:3-10:8]*}
+
+o11 : FunctionClosure
+
+i12 : o10 8
+
+o12 = 13
+
+i13 : g = x -> y -> x*y
+
+o13 = g
+
+o13 : FunctionClosure
+
+i14 : g 5
+
+o14 = {*Function[stdio:13:12-13:17]*}
+
+o14 : FunctionClosure
+
+i15 : oo 8
+
+o15 = 40
+
+i16 : ooo
+
+o16 = {*Function[stdio:13:12-13:17]*}
+
+o16 : FunctionClosure
+
+i17 : g 5
+
+o17 = {*Function[stdio:13:12-13:17]*}
+
+o17 : FunctionClosure
+
+i18 : g 5 8
+stdio:18:3:(3):[1]: error: no method for adjacent objects:
+--            5 (of class ZZ)
+--    SPACE   8 (of class ZZ)
+
+i19 : (g 5) 8
+
+o19 = 40
+
+i20 : h = (x,y) -> x*y
+
+o20 = h
+
+o20 : FunctionClosure
+
+i21 : ?res
+
+  * Optional inputs:
+      * DegreeLimit => ...,  -- compute only up to this degree
+      * HardDegreeLimit => ..., 
+      * LengthLimit => ...,  -- stop when the resolution reaches this length
+      * PairLimit => ...,  -- stop when this number of pairs has been handled
+      * SortStrategy => ..., 
+      * StopBeforeComputation => ...,  -- whether to stop the computation immediately
+      * Strategy => ..., 
+      * SyzygyLimit => ...,  -- stop when this number of syzygies are obtained
+
+Ways to use resolution
+======================
+
+  * "resolution(Ideal)" -- compute a projective resolution of (the quotient ring
+    corresponding to) an ideal
+  * resolution(MonomialIdeal), see "resolution(Ideal)" -- compute a projective resolution of
+    (the quotient ring corresponding to) an ideal
+  * "resolution(Matrix)" -- given a module map represented by a matrix, produce a comparison
+    map between resolutions of its source and target
+  * "resolution(Module)" -- compute a projective resolution of a module
+
+i22 : options res
+
+o22 = OptionTable{DegreeLimit => null           }
+                  HardDegreeLimit => {}
+                  LengthLimit => infinity
+                  PairLimit => infinity
+                  SortStrategy => 0
+                  StopBeforeComputation => false
+                  Strategy => null
+                  SyzygyLimit => infinity
+
+o22 : OptionTable
+
+i23 : for i from 0 to 10 list if even i then i
+
+o23 = {0, , 2, , 4, , 6, , 8, , 10}
+
+o23 : List
+
+i24 : for i from 0 to 10 list if even i then i else continue
+
+o24 = {0, 2, 4, 6, 8, 10}
+
+o24 : List
+
+i25 : o24
+
+o25 = {0, 2, 4, 6, 8, 10}
+
+o25 : List
+
+i26 : o24_3
+
+o26 = 6
+
+i27 : m = matrix {{3,4,5,6},{5,6,7,8}}
+
+o27 = | 3 4 5 6 |
+      | 5 6 7 8 |
+
+               2        4
+o27 : Matrix ZZ  <--- ZZ
+
+i28 : m_(1,1)
+
+o28 = 6
+
+i29 : m_(1,2)
+
+o29 = 7
+
+i30 : m_1
+
+o30 = | 4 |
+      | 6 |
+
+        2
+o30 : ZZ
+
+i31 : m^1
+
+o31 = | 3 4 5 6 |
+      | 5 6 7 8 |
+
+               2        4
+o31 : Matrix ZZ  <--- ZZ
+
+i32 : m^{1}
+
+o32 = | 5 6 7 8 |
+
+               1        4
+o32 : Matrix ZZ  <--- ZZ
+
+i33 : m_{1}
+
+o33 = | 4 |
+      | 6 |
+
+               2        1
+o33 : Matrix ZZ  <--- ZZ
+
+i34 : m_{1,1,3}
+
+o34 = | 4 4 6 |
+      | 6 6 8 |
+
+               2        3
+o34 : Matrix ZZ  <--- ZZ
+
+i35 : m_{4,3,2,1}
+stdio:35:2:(3): error: subfreemodule: index out of bounds
+
+i36 : m_{03,2,1}
+
+o36 = | 6 5 4 |
+      | 8 7 6 |
+
+               2        3
+o36 : Matrix ZZ  <--- ZZ
+
+i37 : m_{0,3,2,1}
+
+o37 = | 3 6 5 4 |
+      | 5 8 7 6 |
+
+               2        4
+o37 : Matrix ZZ  <--- ZZ
+
+i38 : ?mutableMatrix
+
+  * Usage:mutableMatrix m
+  * Inputs:
+      * m, a matrix, a mutable matrix, or a list
+  * Optional inputs:
+      * Dense => default value true, whether the encoding of the matrix should be dense or
+        not: see "MutableMatrix"
+  * Outputs:
+      * a mutable matrix, a new mutable matrix whose entries are obtained from m.  If m is a
+        list, it should be a doubly nested list (table) of ring elements, all from the same
+        ring.
+
+Ways to use mutableMatrix
+=========================
+
+  * mutableMatrix(List), see "mutableMatrix" -- make a mutable matrix
+  * mutableMatrix(Matrix), see "mutableMatrix" -- make a mutable matrix
+  * mutableMatrix(MutableMatrix), see "mutableMatrix" -- make a mutable matrix
+  * "mutableMatrix(Ring,ZZ,ZZ)" -- make a mutable matrix filled with zeroes
+  * mutableMatrix(RingFamily,ZZ,ZZ), see "mutableMatrix(Ring,ZZ,ZZ)" -- make a mutable
+    matrix filled with zeroes
+
+i39 : m = mutable(ZZ,4,5)
+
+o39 = false
+
+i40 : m = mutableMatrix(ZZ,4,5)
+
+o40 = 0
+
+o40 : MutableMatrix
+
+i41 : m_(2,2) = 5
+
+o41 = 5
+
+i42 : m
+
+o42 = | . . . . . |
+      | . . . . . |
+      | . . 5 . . |
+      | . . . . . |
+
+o42 : MutableMatrix
+
+i43 : m_(2,21) = 5
+stdio:43:10:(3): error: column index 21 out of range 0..4
+
+i44 : for i from 0 to 5 list mutableMatrix(ZZ,i,i)
+
+o44 = {0, 0, 0, 0, 0, 0}
+
+o44 : List
+
+i45 : o44_2_(1,1)=55
+
+o45 = 55
+
+i46 : o44
+
+o46 = {0, 0, | . .  |, 0, 0, 0}
+             | . 55 |
+
+o46 : List
+
+i47 : r = new MutableList
+
+o47 = MutableList{}
+
+o47 : MutableList
+
+i48 : r_4="hi there"
+stdio:48:4:(3): error: no method for assignment to binary operator _ applied to objects:
+--            MutableList{} (of class MutableList)
+--      _     4 (of class ZZ)
+
+i49 : r#4="hi there"
+
+o49 = hi there
+
+i50 : r
+
+o50 = MutableList{...5...}
+
+o50 : MutableList
+
+i51 : r#4
+
+o51 = hi there
+
+i53 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : loadPackage "Demo"
+stdio:1:1:(3): error: file not found on path: "Demo.m2"
+
+i2 : path
+
+o2 = {./, /Users/dan/Library/Application Support/Macaulay2/code/,
+     ---------------------------------------------------------------------------------------
+     /Users/dan/Library/Application Support/Macaulay2/local/share/Macaulay2/,
+     ---------------------------------------------------------------------------------------
+     /Users/dan/Library/Application Support/Macaulay2/local/common/share/Macaulay2/,
+     ---------------------------------------------------------------------------------------
+     /Applications/Macaulay2-1.5/share/Macaulay2/}
+
+o2 : List
+
+i3 : loadPackage "Demo"
+stdio:3:1:(3): error: file not found on path: "Demo.m2"
+
+i4 : apropos "ath"
+
+o4 = {dictionaryPath, mathML, path, prefixPath, realpath, rootPath, searchPath, texMath,
+     ---------------------------------------------------------------------------------------
+     toAbsolutePath}
+
+o4 : List
+
+i5 : load "Demo.m2"
+stdio:5:1:(3): error: file not found on path: "Demo.m2"
+
+i6 : load "./Demo.m2"
+stdio:6:1:(3): error: file not found in "./": "./Demo.m2"
+
+i7 : currentDirectory ()
+
+o7 = /Users/dan/src/M2/github/DanGrayson/M2/M2/Macaulay2/packages/
+
+i8 : 
+
+Process M2 finished
+
++ M2 --no-readline --print-width 92
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : currentDirectory()
+
+o1 = /Users/dan/
+
+i2 : loadPackage "Demo"
+
+o2 = Demo
+
+o2 : Package
+
+i3 : viewHelp newPackage 
+
+i4 : loadPackage "Demo"
+Demo.m2:3:1:(3):[7]: error: package Demo not reloaded; try Reload => true
+Demo.m2:3:1:(3):[7]: --entering debugger (type help to see debugger commands)
+Demo.m2:3:1-5:14: --source code:
+newPackage ( "Demo",
+     Version => "0.1"
+     )
+
+ii5 : help
+
+oo5 = --debugging control:
+          return              -- bypass current expression, return null, stop
+          return x            -- bypass current expression, return x, stop
+          step                -- step 1 line
+          step n              -- step n lines
+          step (-n)           -- trace n microsteps
+          end (or eof char)   -- enter debugger one level up
+          continue            -- leave the debugger, continuing execution
+                              -- with current expression
+          break               -- leave the debugger, returning to top level
+      --debugging information:
+          listLocalSymbols    -- display local symbols and their values
+          listUserSymbols     -- display user symbols and their values
+          current             -- the current expression; initially, the one
+                              -- that produced an error
+          code current        -- source code of current expression
+          value current       -- execute current expression, obtain value
+          disassemble current -- display microcode of current expression
+          currentString       -- the string being evaluated by 'value', if
+                              -- an error occurred within it
+      -- emacs commands in *M2* buffer:
+          RET                 -- on an file/position line, go to source
+
+ii6 : 
+
+i7 : loadPackage "Demo"
+
+o7 = Demo
+
+o7 : Package
+
+i8 : 3
+
+o8 = 3
+
+i9 : 3+
+     2
+
+o9 = 5
+
+i10 : (
+      3
+      3+
+stdio:11:1:(3): error: missing semicolon or comma on previous line?
+
+i10 : (
+      3,
+      3+
+      2)
+
+o10 = (3, 5)
+
+o10 : Sequence
+
+i11 : (
+      3;
+      3+
+      2)
+
+o11 = 5
+
+i12 : 444;
+
+i13 : ( x=3; 7+x)
+
+o13 = 10
+
+i14 : x=3
+
+o14 = 3
+
+i15 : 4;5;6;7;
+
+i19 : o16
+
+o19 = 5
+
+i20 : loadPackage "Demo"
+
+o20 = Demo
+
+o20 : Package
+
+i21 : f = x -> loadPackage "Demo"
+
+o21 = f
+
+o21 : FunctionClosure
+
+i22 : f f
+
+o22 = Demo
+
+o22 : Package
+
+i23 : Demo
+
+o23 = Demo
+
+o23 : Package
+
+i24 : peek Demo
+
+o24 = Package{configuration file name => /Users/dan/Library/Application Support/Macaulay2/init-Demo.m2}
+              Dictionary => Demo.Dictionary
+              example inputs => MutableHashTable{}
+              example results => MutableHashTable{}
+              exported mutable symbols => {}
+              exported symbols => {}
+              index.html => /Applications/Macaulay2-1.5/share/doc/Macaulay2/Demo/html/index.html
+              loadDepth => 3
+              Options => OptionTable{Authors => {}                                               }
+                                     AuxiliaryFiles => false
+                                     CacheExampleOutput => null
+                                     Certification => null
+                                     Configuration => OptionTable{}
+                                     Date => null
+                                     DebuggingMode => false
+                                     Headline => this package demonstrates how to write a package
+                                     HomePage => null
+                                     InfoDirSection => Macaulay2 and its packages
+                                     PackageExports => {}
+                                     PackageImports => {}
+                                     Reload => true
+                                     Version => 0.1
+              package prefix => /Applications/Macaulay2-1.5/
+              private dictionary => Demo#"private dictionary"
+              processed documentation => MutableHashTable{}
+              raw documentation => MutableHashTable{}
+              source directory => /Users/dan/
+              source file => /Users/dan/Demo.m2
+              test inputs => MutableHashTable{}
+              test number => 0
+              title => Demo
+              undocumented keys => MutableHashTable{}
+
+i25 : options Demo
+
+o25 = OptionTable{Authors => {}                                               }
+                  AuxiliaryFiles => false
+                  CacheExampleOutput => null
+                  Certification => null
+                  Configuration => OptionTable{}
+                  Date => null
+                  DebuggingMode => false
+                  Headline => this package demonstrates how to write a package
+                  HomePage => null
+                  InfoDirSection => Macaulay2 and its packages
+                  PackageExports => {}
+                  PackageImports => {}
+                  Reload => true
+                  Version => 0.1
+
+o25 : OptionTable
+
+i26 : loadPackage "Demo"
+
+o26 = Demo
+
+o26 : Package
+
+i27 : apropos "acka"
+
+o27 = {currentPackage, endPackage, getPackage, installPackage, loadedPackages, loadPackage,
+      --------------------------------------------------------------------------------------
+      makePackageIndex, needsPackage, newPackage, Package, package, PackageDictionary,
+      --------------------------------------------------------------------------------------
+      PackageExports, PackageImports, PackagePrefix, packageTemplate, uninstallPackage}
+
+o27 : List
+
+i28 : packageTemplate
+
+o28 = packageTemplate
+
+o28 : MethodFunction
+
+i29 : ?packageTemplate
+
+  * Usage:packageTemplate s
+  * Inputs:
+      * s, a string, the name of the package
+
+Ways to use packageTemplate
+===========================
+
+  * packageTemplate(String), see "packageTemplate" -- a template for a package
+
+i30 : packageTemplate "Demo"
+
+o30 = 
+      newPackage(
+              "Demo",
+              Version => "0.1", 
+              Date => "",
+              Authors => {{Name => "", 
+                        Email => "", 
+                        HomePage => ""}},
+              Headline => "",
+              DebuggingMode => true
+              )
+
+      export {}
+
+      -- Code here
+
+      beginDocumentation()
+
+      doc ///
+      Key
+        Demo
+      Headline
+      Description
+        Text
+        Example
+      Caveat
+      SeeAlso
+      ///
+
+      doc ///
+      Key
+      Headline
+      Usage
+      Inputs
+      Outputs
+      Consequences
+      Description
+        Text
+        Example
+        Code
+        Pre
+      Caveat
+      SeeAlso
+      ///
+
+      TEST ///
+      -- test code and assertions here
+      -- may have as many TEST sections as needed
+      ///
+
+
+i31 : print packageTemplate "Demo"
+
+newPackage(
+        "Demo",
+        Version => "0.1", 
+        Date => "",
+        Authors => {{Name => "", 
+                  Email => "", 
+                  HomePage => ""}},
+        Headline => "",
+        DebuggingMode => true
+        )
+
+export {}
+
+-- Code here
+
+beginDocumentation()
+
+doc ///
+Key
+  Demo
+Headline
+Description
+  Text
+  Example
+Caveat
+SeeAlso
+///
+
+doc ///
+Key
+Headline
+Usage
+Inputs
+Outputs
+Consequences
+Description
+  Text
+  Example
+  Code
+  Pre
+Caveat
+SeeAlso
+///
+
+TEST ///
+-- test code and assertions here
+-- may have as many TEST sections as needed
+///
+
+
+i32 : loadPackage "Demo"
+Demo.m2:21:1:(3):[7]: error: line 4 of string: expected single indented line after Headline
+Demo.m2:21:1:(3):[7]: --entering debugger (type help to see debugger commands)
+Demo.m2:21:1-21:1: --source code:
+doc ///
+
+ii33 : end
+
+i34 : loadPackage "Demo"
+Demo.m2:33:1:(3):[7]: error: Key (line 2 of string): expected at least one key
+Demo.m2:33:1:(3):[7]: --entering debugger (type help to see debugger commands)
+Demo.m2:33:1-33:1: --source code:
+doc ///
+
+ii35 : end
+
+i36 : loadPackage "Demo"
+
+o36 = Demo
+
+o36 : Package
+
+i37 : installPackage "Demo"
+--installing package Demo in Library/Application Support/Macaulay2/local/
+--using package sources found in /Users/dan/
+stdio:39:1:(3): error: package Demo has auxiliary files in "/Users/dan/Demo", but newPackage wasn't given AuxiliaryFiles=>true
+
+i38 : installPackage "Demo"
+--installing package Demo in Library/Application Support/Macaulay2/local/
+--using package sources found in /Users/dan/
+--storing raw documentation in Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/cache/rawdocumentation-dcba-8.db
+--running tests that are functions
+--making example result files in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/example-output/
+--processing documentation nodes...
+--assembling table of contents
+--making info file in Library/Application Support/Macaulay2/local/share/info/Demo.info.tmp
+--completed info file moved to Library/Application Support/Macaulay2/local/share/info/Demo.info
+--making empty html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making 'Demo : Index' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/master.html
+--making  Demo : Table of Contents' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/toc.html
+--file created: Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/.installed
+--installed package Demo in Library/Application Support/Macaulay2/local/
+
+i39 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : loadPackage "Demo"
+
+o1 = Demo
+
+o1 : Package
+
+i2 : viewHelp "Demo"
+
+i3 : loadPackage "Demo"
+
+o3 = Demo
+
+o3 : Package
+
+i4 : f 5
+
+o4 = 32
+
+i5 : g 5
+
+o5 = 2384185791015625
+
+i6 : h = x -> y -> x^y
+
+o6 = h
+
+o6 : FunctionClosure
+
+i7 : (h 2) 3
+
+o7 = 8
+
+i8 : loadPackage "Demo"
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  use the synonym Core$sin
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin
+
+o8 = Demo
+
+o8 : Package
+
+i9 : sin 2
+
+o9 = {*Function[Demo.m2:19:14-19:19]*}
+
+o9 : FunctionClosure
+
+i10 : (sin 2) 4
+
+o10 = 16
+
+i11 : Core$sin 2
+
+o11 = .909297426825682
+
+o11 : RR (of precision 53)
+
+i12 : loadPackage "Demo"
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+
+o12 = Demo
+
+o12 : Package
+
+i13 : installPackage "Demo"
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--installing package Demo in Library/Application Support/Macaulay2/local/
+--using package sources found in /Users/dan/
+--storing raw documentation in Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/cache/rawdocumentation-dcba-8.db
+--running tests that are functions
+--making example result files in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/example-output/
+--processing documentation nodes...
+--assembling table of contents
+--warning: symbol has no documentation: Demo :: f
+--warning: symbol has no documentation: Demo :: g
+--warning: symbol has no documentation: Demo :: sin
+--warning: symbol has no documentation: Demo :: Core$sin
+--warning: 4 warning(s) occurred in documentation for package Demo
+--making info file in Library/Application Support/Macaulay2/local/share/info/Demo.info.tmp
+--completed info file moved to Library/Application Support/Macaulay2/local/share/info/Demo.info
+--making empty html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making 'Demo : Index' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/master.html
+--making  Demo : Table of Contents' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/toc.html
+--file created: Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/.installed
+--installed package Demo in Library/Application Support/Macaulay2/local/
+
+i14 : installPackage "Demo"
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--installing package Demo in Library/Application Support/Macaulay2/local/
+--using package sources found in /Users/dan/
+--storing raw documentation in Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/cache/rawdocumentation-dcba-8.db
+--running tests that are functions
+--making example result files in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/example-output/
+--processing documentation nodes...
+--assembling table of contents
+--warning: symbol has no documentation: Demo :: f
+--warning: symbol has no documentation: Demo :: g
+--warning: symbol has no documentation: Demo :: sin
+--warning: symbol has no documentation: Demo :: Core$sin
+--warning: 4 warning(s) occurred in documentation for package Demo
+--making info file in Library/Application Support/Macaulay2/local/share/info/Demo.info.tmp
+--completed info file moved to Library/Application Support/Macaulay2/local/share/info/Demo.info
+--making empty html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making 'Demo : Index' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/master.html
+--making  Demo : Table of Contents' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/toc.html
+--file created: Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/.installed
+--installed package Demo in Library/Application Support/Macaulay2/local/
+
+i15 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : installPackage "Demo"
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--installing package Demo in Library/Application Support/Macaulay2/local/
+--using package sources found in /Users/dan/
+--storing raw documentation in Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/cache/rawdocumentation-dcba-8.db
+--running tests that are functions
+--making example result files in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/example-output/
+--processing documentation nodes...
+--assembling table of contents
+--warning: symbol has no documentation: Demo :: g
+--warning: symbol has no documentation: Demo :: sin
+--warning: symbol has no documentation: Demo :: Core$sin
+--warning: 3 warning(s) occurred in documentation for package Demo
+--making info file in Library/Application Support/Macaulay2/local/share/info/Demo.info.tmp
+--completed info file moved to Library/Application Support/Macaulay2/local/share/info/Demo.info
+--making empty html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making 'Demo : Index' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/master.html
+--making  Demo : Table of Contents' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/toc.html
+--file created: Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/.installed
+--installed package Demo in Library/Application Support/Macaulay2/local/
+
+i2 : help f
+
+o2 = f -- 2 to the power
+     *******************
+
+     Synopsis
+     ========
+
+       * Usage:f n
+       * Inputs:
+           * n, an integer, a number
+       * Outputs:
+           * an integer, 2 to the power n
+
+     Description
+     ===========
+
+
+
+     ++
+     ++
+
+
+
+     Caveat
+     ======
+
+
+
+o2 : DIV
+
+i3 : ?f
+
+  * Usage:f n
+  * Inputs:
+      * n, an integer, a number
+  * Outputs:
+      * an integer, 2 to the power n
+
+i4 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : installPackage "Demo"
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo#"private dictionary"
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  no synonym is available
+--warning: symbol "Core$sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--warning: symbol "sin" in Core.Dictionary is shadowed by a symbol in Demo.Dictionary
+--  use the synonym Core$sin$0
+--installing package Demo in Library/Application Support/Macaulay2/local/
+--using package sources found in /Users/dan/
+--storing raw documentation in Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/cache/rawdocumentation-dcba-8.db
+--running tests that are functions
+--making example result files in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/example-output/
+--processing documentation nodes...
+--assembling table of contents
+--warning: symbol has no documentation: Demo :: g
+--warning: symbol has no documentation: Demo :: sin
+--warning: symbol has no documentation: Demo :: Core$sin
+--warning: 3 warning(s) occurred in documentation for package Demo
+--making info file in Library/Application Support/Macaulay2/local/share/info/Demo.info.tmp
+--completed info file moved to Library/Application Support/Macaulay2/local/share/info/Demo.info
+--making empty html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making html pages in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/
+--making 'Demo : Index' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/master.html
+--making  Demo : Table of Contents' in Library/Application Support/Macaulay2/local/share/doc/Macaulay2/Demo/html/toc.html
+--file created: Library/Application Support/Macaulay2/local/lib/Macaulay2/x86_64-MacOS-10.7/Demo/.installed
+--installed package Demo in Library/Application Support/Macaulay2/local/
+
+i2 : ?f
+
+  * Usage:f n
+  * Inputs:
+      * n, an integer
+  * Outputs:
+      * an integer, 2 to the power n
+
+i3 : 
+
+
+
++ M2 --no-readline --print-width 92
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : R = QQ[a..d]
+
+o1 = R
+
+o1 : PolynomialRing
+
+i2 : f = (a+d)^5
+
+      5     4       3 2      2 3       4    5
+o2 = a  + 5a d + 10a d  + 10a d  + 5a*d  + d
+
+o2 : R
+
+i3 : toString f
+
+o3 = a^5+5*a^4*d+10*a^3*d^2+10*a^2*d^3+5*a*d^4+d^5
+
+i4 : value oo
+
+      5     4       3 2      2 3       4    5
+o4 = a  + 5a d + 10a d  + 10a d  + 5a*d  + d
+
+o4 : R
+
+i5 : a
+
+o5 = a
+
+o5 : R
+
+i6 : toExternalString f
+
+o6 = a^5+5*a^4*d+10*a^3*d^2+10*a^2*d^3+5*a*d^4+d^5
+
+i7 : "/tmp/foo" << toExternalString f << close
+
+o7 = /tmp/foo
+
+o7 : File
+
+i8 : get "/tmp/foo"
+
+o8 = a^5+5*a^4*d+10*a^3*d^2+10*a^2*d^3+5*a*d^4+d^5
+
+i9 : value get "/tmp/foo"
+
+      5     4       3 2      2 3       4    5
+o9 = a  + 5a d + 10a d  + 10a d  + 5a*d  + d
+
+o9 : R
+
+i10 : loadPackage "Serialize"
+stdio:10:1:(3): error: file not found on path: "Serialize.m2"
+
+i11 : loadPackage "Serialization"
+
+o11 = Serialization
+
+o11 : Package
+
+i12 : help Serialization
+
+o12 = Serialization -- reversible conversion of all Macaulay2 objects to strings
+      **************************************************************************
+
+      Description
+      ===========
+
+      This package provides the user with the capability of saving Macaulay2 objects in a
+      file and recovering them later, in another Macaulay2 session.
+
+      The implementation is still experimental and preliminary.  Not all types of objects
+      are handled.
+
+      Author
+      ======
+
+        * Daniel R. Grayson <dan@math.uiuc.edu>
+
+      Version
+      =======
+
+      This documentation describes version 0.1 of Serialization.
+
+      Source code
+      ===========
+
+      The source code from which this documentation is derived is in the file
+      Serialization.m2.
+
+      Exports
+      =======
+
+        * Functions and commands
+            * "mark" -- mark mutable objects and symbols as not needing serialization
+            * "serialize" -- reversible conversion of all Macaulay2 objects to strings
+
+o12 : DIV
+
+i13 :             * "serialize" -- reversible conversion of all Macaulay2 objects to strings
+
+o13 = serialize -- reversible conversion of all Macaulay2 objects to strings
+      **********************************************************************
+
+      Synopsis
+      ========
+
+        * Usage:serialize x
+        * Inputs:
+            * x, a thing
+        * Outputs:
+            * a string, which when evaluated, will recreate the object {\tt x}.  The string
+              can be written to a file, and "load" can be used to evaluate it later in
+              another Macaulay2 session.  Symbols encountered will have their values
+              restored.
+
+      Description
+      ===========
+
+      A convenient thing to serialize is the list of all user symbols provided by
+      "userSymbols", as in the following example.
+
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i1 : R = QQ[x,y]                                                                                                                                                                                                                                                                                                                      |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o1 = R                                                                                                                                                                                                                                                                                                                                |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o1 : PolynomialRing                                                                                                                                                                                                                                                                                                                   |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i2 : I = ideal (x^2+y^3-1)                                                                                                                                                                                                                                                                                                            |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |            3    2                                                                                                                                                                                                                                                                                                                    |
+      |o2 = ideal(y  + x  - 1)                                                                                                                                                                                                                                                                                                               |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o2 : Ideal of R                                                                                                                                                                                                                                                                                                                       |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i3 : S = R/I                                                                                                                                                                                                                                                                                                                          |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o3 = S                                                                                                                                                                                                                                                                                                                                |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o3 : QuotientRing                                                                                                                                                                                                                                                                                                                     |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i4 : X = new Type of List                                                                                                                                                                                                                                                                                                             |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o4 = X                                                                                                                                                                                                                                                                                                                                |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o4 : Type                                                                                                                                                                                                                                                                                                                             |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i5 : g = new MutableList                                                                                                                                                                                                                                                                                                              |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o5 = MutableList{}                                                                                                                                                                                                                                                                                                                    |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o5 : MutableList                                                                                                                                                                                                                                                                                                                      |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i6 : h = new MutableList                                                                                                                                                                                                                                                                                                              |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o6 = MutableList{}                                                                                                                                                                                                                                                                                                                    |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o6 : MutableList                                                                                                                                                                                                                                                                                                                      |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i7 : g#0 = h                                                                                                                                                                                                                                                                                                                          |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o7 = MutableList{}                                                                                                                                                                                                                                                                                                                    |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o7 : MutableList                                                                                                                                                                                                                                                                                                                      |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i8 : h#0 = g                                                                                                                                                                                                                                                                                                                          |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o8 = MutableList{...1...}                                                                                                                                                                                                                                                                                                             |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o8 : MutableList                                                                                                                                                                                                                                                                                                                      |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i9 : save := serialize userSymbols()                                                                                                                                                                                                                                                                                                  |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o9 = -- -*- mode: M2; coding: utf-8 -*-                                                                                                                                                                                                                                                                                               |
+      |     s0:=QQ -- Ring : QQ                                                                                                                                                                                                                                                                                                              |
+      |     s1:=monoid[x..y, Degrees => {2:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {2:1}, Position => Up}, DegreeRank => 1] -- GeneralOrderedMonoid : monoid[x..y, Degrees => {2:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {2:1}, Position => Up}, DegreeRank => 1]|
+      |     s2:=s0 s1 -- PolynomialRing : R                                                                                                                                                                                                                                                                                                  |
+      |     s3:=global R -- Symbol : R                                                                                                                                                                                                                                                                                                       |
+      |     s4:=s2_{0, 3} -- R : y^3                                                                                                                                                                                                                                                                                                         |
+      |     s5:=s2_{2, 0} -- R : x^2                                                                                                                                                                                                                                                                                                         |
+      |     s6:=-1/1 -- QQ : -1                                                                                                                                                                                                                                                                                                              |
+      |     s7:=1_s2 -- R : 1                                                                                                                                                                                                                                                                                                                |
+      |     s8:=s4+s5+s6*s7 -- R : y^3+x^2-1                                                                                                                                                                                                                                                                                                 |
+      |     s9:=ideal(s8) -- Ideal : ideal(y^3+x^2-1)                                                                                                                                                                                                                                                                                        |
+      |     s10:=s2/s9 -- QuotientRing : S                                                                                                                                                                                                                                                                                                   |
+      |     s11:=global S -- Symbol : S                                                                                                                                                                                                                                                                                                      |
+      |     s12:=s10_{1, 0} -- S : x                                                                                                                                                                                                                                                                                                         |
+      |     s13:=global x -- Symbol : x                                                                                                                                                                                                                                                                                                      |
+      |     s14:=s10_{0, 1} -- S : y                                                                                                                                                                                                                                                                                                         |
+      |     s15:=global y -- Symbol : y                                                                                                                                                                                                                                                                                                      |
+      |     s16:=global I -- Symbol : I                                                                                                                                                                                                                                                                                                      |
+      |     s17:=Type -- Type : Type                                                                                                                                                                                                                                                                                                         |
+      |     s18:=List -- Type : List                                                                                                                                                                                                                                                                                                         |
+      |     s19:=newClass(s17,s18,hashTable{}) -- Type : X                                                                                                                                                                                                                                                                                   |
+      |     s20:=global X -- Symbol : X                                                                                                                                                                                                                                                                                                      |
+      |     s21:=MutableList -- Type : MutableList                                                                                                                                                                                                                                                                                           |
+      |     s22:=newClass(s21,{}) -- MutableList : MutableList{...1...}                                                                                                                                                                                                                                                                      |
+      |     s23:=newClass(s21,{}) -- MutableList : MutableList{...1...}                                                                                                                                                                                                                                                                      |
+      |     s24:=global g -- Symbol : g                                                                                                                                                                                                                                                                                                      |
+      |     s25:=global h -- Symbol : h                                                                                                                                                                                                                                                                                                      |
+      |     s26:={s3,s13,s15,s16,s11,s20,s24,s25} -- List : {R, x, y, I, S, X, g, h}                                                                                                                                                                                                                                                         |
+      |     s3<-s2                                                                                                                                                                                                                                                                                                                           |
+      |     s11<-s10                                                                                                                                                                                                                                                                                                                         |
+      |     s13<-s12                                                                                                                                                                                                                                                                                                                         |
+      |     s15<-s14                                                                                                                                                                                                                                                                                                                         |
+      |     s16<-s9                                                                                                                                                                                                                                                                                                                          |
+      |     globalAssignFunction(s20,s19)                                                                                                                                                                                                                                                                                                    |
+      |     s20<-s19                                                                                                                                                                                                                                                                                                                         |
+      |     s22#0=s23                                                                                                                                                                                                                                                                                                                        |
+      |     s23#0=s22                                                                                                                                                                                                                                                                                                                        |
+      |     s24<-s23                                                                                                                                                                                                                                                                                                                         |
+      |     s25<-s22                                                                                                                                                                                                                                                                                                                         |
+      |     s26                                                                                                                                                                                                                                                                                                                              |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i10 : clearAll                                                                                                                                                                                                                                                                                                                        |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i11 : I                                                                                                                                                                                                                                                                                                                               |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o11 = I                                                                                                                                                                                                                                                                                                                               |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o11 : Symbol                                                                                                                                                                                                                                                                                                                          |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i12 : value save                                                                                                                                                                                                                                                                                                                      |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o12 = {R, x, y, I, S, X, g, h}                                                                                                                                                                                                                                                                                                        |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o12 : List                                                                                                                                                                                                                                                                                                                            |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i13 : I                                                                                                                                                                                                                                                                                                                               |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |             3    2                                                                                                                                                                                                                                                                                                                   |
+      |o13 = ideal(y  + x  - 1)                                                                                                                                                                                                                                                                                                              |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o13 : Ideal of QQ[x, y]                                                                                                                                                                                                                                                                                                               |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i14 : g                                                                                                                                                                                                                                                                                                                               |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o14 = MutableList{...1...}                                                                                                                                                                                                                                                                                                            |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o14 : MutableList                                                                                                                                                                                                                                                                                                                     |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+      |i15 : g#0 === h                                                                                                                                                                                                                                                                                                                       |
+      |                                                                                                                                                                                                                                                                                                                                      |
+      |o15 = true                                                                                                                                                                                                                                                                                                                            |
+      +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+o13 : DIV
+
+i14 : "/tmp/bar" << serialize userSymbols() << close
+
+o14 = /tmp/bar
+
+o14 : File
+
+i15 : restart
+Macaulay2, version 1.5
+with packages: ConwayPolynomials, Elimination, IntegralClosure, LLLBases,
+               PrimaryDecomposition, ReesAlgebra, TangentCone
+
+i1 : value get "/tmp/bar"
+
+o1 = {NJelec, R, a, d, b, c, f}
+
+o1 : List
+
+i2 : f
+
+      5     4       3 2      2 3       4    5
+o2 = a  + 5a d + 10a d  + 10a d  + 5a*d  + d
+
+o2 : QQ[a, b, c, d]
+
+i3 : R
+
+o3 = QQ[a, b, c, d]
+
+o3 : PolynomialRing
+
+i4 : G = gb vars R
+
+o4 = GroebnerBasis[status: done; S-pairs encountered up to degree 0]
+
+o4 : GroebnerBasis
+
+i5 : "/tmp/bar" << serialize userSymbols() << close
+stdio:5:15:(3): error: no method for adjacent objects:
+--            serialize (of class Symbol)
+--    SPACE   {NJelec, a, d, b, c, R, f, G} (of class List)
+
+i6 : loadPackage "Serialization"
+--warning: symbol "serialize" in User#"private dictionary" is shadowed by a symbol in Serialization.Dictionary
+--  use the synonym serialize$0
+
+o6 = Serialization
+
+o6 : Package
+
+i7 : "/tmp/bar" << serialize userSymbols() << close
+/Applications/Macaulay2-1.5/share/Macaulay2/Serialization.m2:55:21:(3):[25]: error: can't convert anonymous object of class RawComputation to external string
+/Applications/Macaulay2-1.5/share/Macaulay2/Serialization.m2:55:21:(3):[25]: --entering debugger (type help to see debugger commands)
+/Applications/Macaulay2-1.5/share/Macaulay2/Serialization.m2:55:21-55:23: --source code:
+               t := f x;
+
+ii8 : end
+/Applications/Macaulay2-1.5/share/Macaulay2/Serialization.m2:125:49:(3):[22]: --entering debugger (type help to see debugger commands)
+/Applications/Macaulay2-1.5/share/Macaulay2/Serialization.m2:125:49-125:64: --source code:
+               else concatenate("(",between_"," apply(toList x,p),")")));
+
+ii9 : break
+
+i10 : serialize f
+
+o10 = -- -*- mode: M2; coding: utf-8 -*-
+      s0:=QQ -- Ring : QQ
+      s1:=monoid[a..d, Degrees => {4:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {4:1}, Position => Up}, DegreeRank => 1] -- GeneralOrderedMonoid : monoid[a..d, Degrees => {4:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {4:1}, Position => Up}, DegreeRank => 1]
+      s2:=s0 s1 -- PolynomialRing : QQ[a, b, c, d]
+      s3:=s2_{5, 0, 0, 0} -- QQ[a, b, c, d] : a^5
+      s4:=5/1 -- QQ : 5
+      s5:=s2_{4, 0, 0, 1} -- QQ[a, b, c, d] : a^4*d
+      s6:=10/1 -- QQ : 10
+      s7:=s2_{3, 0, 0, 2} -- QQ[a, b, c, d] : a^3*d^2
+      s8:=s2_{2, 0, 0, 3} -- QQ[a, b, c, d] : a^2*d^3
+      s9:=s2_{1, 0, 0, 4} -- QQ[a, b, c, d] : a*d^4
+      s10:=s2_{0, 0, 0, 5} -- QQ[a, b, c, d] : d^5
+      s11:=s3+s4*s5+s6*s7+s6*s8+s4*s9+s10 -- QQ[a, b, c, d] : a^5+5*a^4*d+10*a^3*d^2+10*a^2*d^3+5*a*d^4+d^5
+      s11
+
+i11 : f
+
+       5     4       3 2      2 3       4    5
+o11 = a  + 5a d + 10a d  + 10a d  + 5a*d  + d
+
+o11 : QQ[a, b, c, d]
+
+i12 : ?openOutAppend 
+
+  * Usage:openOutAppend fn
+  * Inputs:
+      * fn, a string
+  * Outputs:
+      * a file, an open output file whose filename is fn
+
+Ways to use openOutAppend
+=========================
+
+  * "openOutAppend(String)" -- open an output file for appending
+
+i13 : get "/tmp/bar"
+
+o13 = -- -*- mode: M2; coding: utf-8 -*-
+      s0:=NJelec -- FunctionClosure : NJelec
+      s1:=global NJelec -- Symbol : NJelec
+      s2:=QQ -- Ring : QQ
+      s3:=monoid[a..d, Degrees => {4:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {4:1}, Position => Up}, DegreeRank => 1] -- GeneralOrderedMonoid : monoid[a..d, Degrees => {4:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {4:1}, Position => Up}, DegreeRank => 1]
+      s4:=s2 s3 -- PolynomialRing : R
+      s5:=global R -- Symbol : R
+      s6:=s4_{1, 0, 0, 0} -- R : a
+      s7:=global a -- Symbol : a
+      s8:=s4_{0, 0, 0, 1} -- R : d
+      s9:=global d -- Symbol : d
+      s10:=s4_{0, 1, 0, 0} -- R : b
+      s11:=global b -- Symbol : b
+      s12:=s4_{0, 0, 1, 0} -- R : c
+      s13:=global c -- Symbol : c
+      s14:=s4_{5, 0, 0, 0} -- R : a^5
+      s15:=5/1 -- QQ : 5
+      s16:=s4_{4, 0, 0, 1} -- R : a^4*d
+      s17:=10/1 -- QQ : 10
+      s18:=s4_{3, 0, 0, 2} -- R : a^3*d^2
+      s19:=s4_{2, 0, 0, 3} -- R : a^2*d^3
+      s20:=s4_{1, 0, 0, 4} -- R : a*d^4
+      s21:=s4_{0, 0, 0, 5} -- R : d^5
+      s22:=s14+s15*s16+s17*s18+s17*s19+s15*s20+s21 -- R : a^5+5*a^4*d+10*a^3*d^2+10*a^2*d^3+5*a*d^4+d^5
+      s23:=global f -- Symbol : f
+      s24:={s1,s5,s7,s9,s11,s13,s23} -- List : {NJelec, R, a, d, b, c, f}
+      s1<-s0
+      s5<-s4
+      s7<-s6
+      s9<-s8
+      s11<-s10
+      s13<-s12
+      s23<-s22
+      s24
+
+i14 : openOutAppend "/tmp/bar" << "hi there" << close
+
+o14 = /tmp/bar
+
+o14 : File
+
+i15 : get "/tmp/bar"
+
+o15 = -- -*- mode: M2; coding: utf-8 -*-
+      s0:=NJelec -- FunctionClosure : NJelec
+      s1:=global NJelec -- Symbol : NJelec
+      s2:=QQ -- Ring : QQ
+      s3:=monoid[a..d, Degrees => {4:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {4:1}, Position => Up}, DegreeRank => 1] -- GeneralOrderedMonoid : monoid[a..d, Degrees => {4:1}, Heft => {1}, MonomialOrder => VerticalList{MonomialSize => 32, GRevLex => {4:1}, Position => Up}, DegreeRank => 1]
+      s4:=s2 s3 -- PolynomialRing : R
+      s5:=global R -- Symbol : R
+      s6:=s4_{1, 0, 0, 0} -- R : a
+      s7:=global a -- Symbol : a
+      s8:=s4_{0, 0, 0, 1} -- R : d
+      s9:=global d -- Symbol : d
+      s10:=s4_{0, 1, 0, 0} -- R : b
+      s11:=global b -- Symbol : b
+      s12:=s4_{0, 0, 1, 0} -- R : c
+      s13:=global c -- Symbol : c
+      s14:=s4_{5, 0, 0, 0} -- R : a^5
+      s15:=5/1 -- QQ : 5
+      s16:=s4_{4, 0, 0, 1} -- R : a^4*d
+      s17:=10/1 -- QQ : 10
+      s18:=s4_{3, 0, 0, 2} -- R : a^3*d^2
+      s19:=s4_{2, 0, 0, 3} -- R : a^2*d^3
+      s20:=s4_{1, 0, 0, 4} -- R : a*d^4
+      s21:=s4_{0, 0, 0, 5} -- R : d^5
+      s22:=s14+s15*s16+s17*s18+s17*s19+s15*s20+s21 -- R : a^5+5*a^4*d+10*a^3*d^2+10*a^2*d^3+5*a*d^4+d^5
+      s23:=global f -- Symbol : f
+      s24:={s1,s5,s7,s9,s11,s13,s23} -- List : {NJelec, R, a, d, b, c, f}
+      s1<-s0
+      s5<-s4
+      s7<-s6
+      s9<-s8
+      s11<-s10
+      s13<-s12
+      s23<-s22
+      s24hi there
+
+i16 : openOutAppend "/tmp/bar" << "hi there\n" << endl << endl << 2^100 << close
+
+o16 = /tmp/bar
+
+o16 : File
+
+i17 : ?alarm
+
+  * Usage:alarm n
+  * Inputs:
+      * n, an integer
+  * Consequences:
+      * the alarm will be sounded after n seconds; it can be intercepted with "try"
+
+i19 : 
+
+Process M2<1> finished
