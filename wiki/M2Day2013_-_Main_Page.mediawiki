@@ -1,0 +1,3 @@
+Here is a transcript of the demonstrations of Macaulay2:
+
+[[Media:MSRI-Macaulay2-Day-2013-demonstation-log.txt]]
