@@ -124,5 +124,5 @@ just uses up namespace; other users might intend to use
 abbreviation.) Is this a reasonable thing to think? (Am I making a big
 deal out of a minor issue?) - Zach.
 
-[Return to the main WF2012
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=WF2012_-_Main_Page)
+[Return to the Main Berkeley2014
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
