@@ -9,3 +9,5 @@ We currently use git to manage our code.  Below are some git basics.
 [https://github.com/magit/magit Magit, an Emacs mode for git]
 
 [http://try.github.io/levels/1/challenges/1 Try git, learn git in 15 minutes!]
+
+[https://github.com/jeremyong/learningit Learningit, a git repo on good git practices]

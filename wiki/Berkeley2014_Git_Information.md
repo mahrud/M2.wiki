@@ -18,3 +18,6 @@ Some potentially helpful webpages:
 
 [Try git, learn git in 15
 minutes!](http://try.github.io/levels/1/challenges/1)
+
+[Learningit, a git repo on good git
+practices](https://github.com/jeremyong/learningit)
