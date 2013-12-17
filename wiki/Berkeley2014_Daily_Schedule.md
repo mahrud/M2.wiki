@@ -364,15 +364,15 @@ Dinner on your own
 
 <!-- -->
 
--   Wednesday AM
+-   Wednesday
 
 <!-- -->
 
--   Wednesday PM
+-   Thursday
 
 <!-- -->
 
--   Thursday AM
+-   Friday
 
 ### Location
 
