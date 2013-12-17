@@ -1,0 +1,14 @@
+This page is dedicated to the Macaulay2 workshop at the University of California -- Berkeley, January 6-10, 2014.
+Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
+
+*[[Daily Schedule Berkeley2014]]
+*[[Projects Berkeley2014]]
+*[[Packages Style Guide]]
+*[[Bugs Berkeley2014]]
+*[[5 things I wish I knew Berkeley2014]]
+*[[Intro to Packages Documents]]
+*[[SVN and git information]]
+*[[Ask Dan and Mike]]
+*[[Future of M2]]
+*[[Participants Berkeley2014]]
+*[http://www.surveymonkey.com/s/ZGSBM7Y  Click here to fill out the evaluation]
