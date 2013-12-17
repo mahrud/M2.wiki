@@ -38,6 +38,8 @@ Workshops
     Workshop, August 5-9, 2012.
 -   [M2Day2013 - Main Page](/wiki/M2Day2013_-_Main_Page "wikilink"), Macaulay2
     Day, MSRI, February 7, 2013.
+-   [Berkeley2014 - Main Page](/wiki/Berkeley2014_-_Main_Page "wikilink"), UC
+    Berkeley Workshop, January 6-10, 2014.
 
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
