@@ -18,7 +18,7 @@ cd somedir
 
 svn co svn://svn.macaulay2.com/Macaulay2/workshops/WFU-2012
 
-This command will download the contents of the WFE-2012 folder, including all the packages we are working on right now.
+This command will download the contents of the WFU-2012 folder, including all the packages we are working on right now.
 
 -- Of course you can use the usual commands to get the contents: 
 

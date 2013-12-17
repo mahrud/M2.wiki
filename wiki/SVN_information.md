@@ -25,7 +25,7 @@ repository. The command is "co" and you use it as follows:
 
 svn co <svn://svn.macaulay2.com/Macaulay2/workshops/WFU-2012>
 
-This command will download the contents of the WFE-2012 folder,
+This command will download the contents of the WFU-2012 folder,
 including all the packages we are working on right now.
 
 -- Of course you can use the usual commands to get the contents:
