@@ -26,4 +26,4 @@ first).
 -   [Berkeley2014 Future of M2](/wiki/Berkeley2014_Future_of_M2 "wikilink")
 -   [Berkeley2014 Participants](/wiki/Berkeley2014_Participants "wikilink")
 -   [Click here to fill out the
-    evaluation](http://www.surveymonkey.com/s/ZGSBM7Y)
+    evaluation](https://www.surveymonkey.com/s/DC8FMZL)
