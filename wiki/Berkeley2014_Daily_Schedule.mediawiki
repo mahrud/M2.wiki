@@ -90,26 +90,19 @@
 
 === Presentation Speakers ===
 
-* Sunday 
-** Frank Moore & Amelia Taylor & Dan Grayson --- Introduction to SVN and Packages. 
-
-* Monday AM
-**Dave Swinarski --- ConformalBlocks 
-**Andrew Critch --- Tensor and Tensor, Tensor and Tensor...
-
-* Monday PM
-** Zach Teitler --- Waring ranks
+* Monday 
+** Frank Moore, Sonja Mapes, Dave Swinarski, & Dan Grayson --- Introduction to SVN and Packages. 
 
 * Tuesday AM
-**Maxim Arap --- Tautological rings of Jacobian and Prym varieties
-**Nathan Ilten --- Hilbert schemes of some toric Fano three folds
+
+* Tuesday PM
+
+* Wednesday AM
 
 * Wednesday PM
-**Federico Galetto --- Invariants + Equivariant resolutions
-**Luke Oeding --- Highly symmetric polynomials in tensors via an example: the trifocal ideal
+
 * Thursday AM
-**Sonja Mapes and Gwyn Whieldon --- Combinatorics Packages (Posets, Permutations, Discrete Morse)
-**Emily Witt --- Estimating F-pure thresholds
+
 === Location ===
 
 The workshop will take place in Evans Hall on the UC Berkeley Campus.
