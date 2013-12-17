@@ -19,7 +19,7 @@ first).
     Berkeley2014](5_things_I_wish_I_knew_Berkeley2014 "wikilink")
 -   [Intro to Packages
     Documents](/wiki/Intro_to_Packages_Documents "wikilink")
--   [SVN and git information](/wiki/SVN_and_git_information "wikilink")
+-   [SVN information](/wiki/SVN_information "wikilink")
 -   [Ask Dan and Mike](/wiki/Ask_Dan_and_Mike "wikilink")
 -   [Future of M2](/wiki/Future_of_M2 "wikilink")
 -   [Participants Berkeley2014](/wiki/Participants_Berkeley2014 "wikilink")

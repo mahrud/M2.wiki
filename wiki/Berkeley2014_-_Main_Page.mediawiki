@@ -7,7 +7,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Bugs Berkeley2014]]
 *[[5 things I wish I knew Berkeley2014]]
 *[[Intro to Packages Documents]]
-*[[SVN and git information]]
+*[[SVN information]]
 *[[Ask Dan and Mike]]
 *[[Future of M2]]
 *[[Participants Berkeley2014]]
