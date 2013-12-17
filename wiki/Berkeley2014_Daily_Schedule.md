@@ -384,10 +384,7 @@ Dinner on your own
 
 ### Location
 
-The workshop will take place in Greene Hall on the Wake Forest Campus
-(\#47 on [this
-map](http://www.wfu.edu/visitors/_assets/_pdf/campusmap.pdf)) in rooms
-145 and 162.
+The workshop will take place in Evans Hall on the UC Berkeley Campus.
 
 [Return to the Main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
