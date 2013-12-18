@@ -10,7 +10,8 @@ support is being phased out.
 We currently use git to manage the source code of Macaulay2.
 
 [Github](https://github.com) is a central website/location for the
-hosting of git repositories (such as Macaulay2).
+hosting of git repositories (such as
+[Macaulay2](https://github.com/Macaulay2)).
 
 To get started with github, we suggest you follow the following steps by
 January 1st:
@@ -33,6 +34,11 @@ January 1st:
 
 The last step of course is a bit heavy handed, but you should at least
 have the other tasks complete before January 1st.
+
+As usual, we will be storing all of the work produced at the workshop
+under a common directory. With git, that means we will create a
+repository for this workshop, linked
+[here](https://github.com/Macaulay2/Workshop-2014-Berkeley).
 
 For those used to subversion, here are a few comments. With subversion,
 you've been accustomed to using the commands

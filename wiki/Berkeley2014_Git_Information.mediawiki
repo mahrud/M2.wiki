@@ -2,7 +2,7 @@ We formerly used subversion to edit our code and share with others.  This suppor
 
 We currently use git to manage the source code of Macaulay2.
 
-[https://github.com Github] is a central website/location for the hosting of git repositories (such as Macaulay2).
+[https://github.com Github] is a central website/location for the hosting of git repositories (such as [https://github.com/Macaulay2 Macaulay2]).
 
 To get started with github, we suggest you follow the following steps by January 1st:
 
@@ -15,6 +15,9 @@ To get started with github, we suggest you follow the following steps by January
 * Learn how to git! (see this free book [http://git-scm.com/book here], as well as the other links provided below).
 
 The last step of course is a bit heavy handed, but you should at least have the other tasks complete before January 1st.
+
+As usual, we will be storing all of the work produced at the workshop under a common directory.  With git, that means
+we will create a repository for this workshop, linked [https://github.com/Macaulay2/Workshop-2014-Berkeley here].
 
 For those used to subversion, here are a few comments.  With subversion, you've been accustomed to using the commands
 
