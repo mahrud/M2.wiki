@@ -4,11 +4,85 @@ permalink: wiki/Berkeley2014_Projects/
 layout: wiki
 ---
 
-[Group Name](/wiki/Group_Name "wikilink")
------------------------------------
+These are the initial groupings of the participants. Feel free to break
+into sub-groups if you like, or to mingle about to figure out what other
+groups are working on!
 
--   Participant 1
--   Participant 2
+[Computations in characteristic p](/wiki/Computations_in_characteristic_p "wikilink")
+-------------------------------------------------------------------------------
+
+-   Daniel Hernandez
+-   Moty Katzman
+-   Karl Schwede
+-   Pedro Teixeira
+-   Emily Witt
+
+[tryM2](tryM2 "wikilink")
+-------------------------
+
+-   Franzi Hinkelmann
+-   Lars Kastner
+-   Mike Stillman
+
+[Plethysms](/wiki/Plethysms "wikilink")
+---------------------------------
+
+-   Allen Knutson
+-   Thanh Vu
+
+[Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
+-------------------------------------------------------
+
+-   Luis-David Garcia-Puente
+-   Chris Fox
+
+[Mumford Curves](/wiki/Mumford_Curves "wikilink")
+-------------------------------------------
+
+-   Nathan Ilten
+-   Qingchun Ren
+-   Ralph Morrison
+
+[Noncommutative Algebra](/wiki/Noncommutative_Algebra "wikilink")
+-----------------------------------------------------------
+
+-   Andy Conner
+-   Courtney Gibbons
+-   Frank Moore
+
+[Homological Algebra](/wiki/Homological_Algebra "wikilink")
+-----------------------------------------------------
+
+-   Nathan Grieve
+-   Jason Lutz
+-   Kat Schultis
+
+[Macaulay Inverse Systems](/wiki/Macaulay_Inverse_Systems "wikilink")
+---------------------------------------------------------------
+
+-   Arindam Banerjee
+-   Mats Boij
+-   Pedro Marques
+
+[Visualization](/wiki/Visualization "wikilink")
+-----------------------------------------
+
+-   Brett Barwick
+-   Elliot Korte
+-   Will Smith
+-   Branden Stone
+-   Julio Urenda
+
+[Combinatorics](/wiki/Combinatorics "wikilink")
+-----------------------------------------
+
+-   Nicholas Armenoff
+-   Roberto Barrerra
+-   Jack Burkart
+-   Caroline Jansen
+-   Sonja Mapes
+-   Tina O'Keefe
+-   Lindsay Piechnik
 
 [Return to the main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)

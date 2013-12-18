@@ -1,5 +1,59 @@
-==[[Group Name]]==	
-*Participant 1
-*Participant 2
+These are the initial groupings of the participants.  Feel free to break into sub-groups if you like, or to mingle about to figure out what other groups are working on!
+
+==[[Computations in characteristic p]]==	
+*Daniel Hernandez
+*Moty Katzman
+*Karl Schwede
+*Pedro Teixeira
+*Emily Witt
+
+==[[tryM2]]==
+*Franzi Hinkelmann
+*Lars Kastner
+*Mike Stillman
+
+==[[Plethysms]]==
+*Allen Knutson
+*Thanh Vu
+
+==[[Algebraic Statistics]]==
+*Luis-David Garcia-Puente
+*Chris Fox
+
+==[[Mumford Curves]]==
+*Nathan Ilten
+*Qingchun Ren
+*Ralph Morrison
+
+==[[Noncommutative Algebra]]==
+*Andy Conner
+*Courtney Gibbons
+*Frank Moore
+
+==[[Homological Algebra]]==
+*Nathan Grieve
+*Jason Lutz
+*Kat Schultis
+
+==[[Macaulay Inverse Systems]]==
+*Arindam Banerjee
+*Mats Boij
+*Pedro Marques
+
+==[[Visualization]]==
+*Brett Barwick
+*Elliot Korte
+*Will Smith
+*Branden Stone
+*Julio Urenda
+
+==[[Combinatorics ]]==
+*Nicholas Armenoff
+*Roberto Barrerra
+*Jack Burkart
+*Caroline Jansen
+*Sonja Mapes
+*Tina O'Keefe
+*Lindsay Piechnik
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Return to the main Berkeley2014 page]
