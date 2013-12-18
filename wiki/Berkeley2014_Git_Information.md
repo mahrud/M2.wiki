@@ -16,9 +16,16 @@ To get started with github, we suggest you follow the following steps
 soon:
 
 ` - sign up for github at `[`https://github.com/`](https://github.com/)  
-` - Email Dan Grayson your github account id and which repository you would like write access to`  
-` - install git, learn how to use git, clone the repository, and continue your development efforts`  
-`    with it instead of with subversion.`
+` - Email Dan Grayson your github account id (he has the participant list for this workshop)`  
+` - Install git`  
+` - Tell git on your machine your username and email (see `[`here`](https://help.github.com/articles/set-up-git)`).  `  
+` - Set up your SSH key (see `[`here`](https://help.github.com/articles/generating-ssh-keys)`).`  
+` - Learn how to git! (see this free book `[`here`](http://git-scm.com/book)`, as well as the other links provided below).`  
+` - Create an avatar at `[`Gravatar`](https://www.gravatar.com)` so github has an avatar to place next to your commits.`  
+`   This way we also can put a (user)name with a face!`
+
+The last step of course is a bit heavy handed, but you should at least
+have git installed on your machine when you arrive at
 
 With subversion, you've been accustomed to using the commands
 
