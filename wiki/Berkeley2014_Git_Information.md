@@ -24,18 +24,18 @@ soon:
     [here](https://help.github.com/articles/set-up-git)).
 -   Set up your SSH key (see
     [here](https://help.github.com/articles/generating-ssh-keys)).
+-   Create an avatar at [Gravatar](https://www.gravatar.com) so github
+    has an avatar to place next to your commits. This way we also can
+    put a (user)name with a face!
 -   Learn how to git! (see this free book
     [here](http://git-scm.com/book), as well as the other links provided
     below).
--   Create an avatar at [Gravatar](https://www.gravatar.com) so github
-    has an avatar to place next to your commits.
-
-` This way we also can put a (user)name with a face!`
 
 The last step of course is a bit heavy handed, but you should at least
-have git installed on your machine when you arrive at
+have the other tasks complete before January 1st.
 
-With subversion, you've been accustomed to using the commands
+For those used to subversion, here are a few comments. With subversion,
+you've been accustomed to using the commands
 
 `   svn update`  
 `   svn commit`
@@ -60,8 +60,9 @@ There are various command line options that have to be learned to smooth
 operation, but those are the basic steps.
 
 Let us know if you have any trouble. Better yet, post questions about
-the process on the google group, so everyone can benefit from the
-answers.
+the process on the Google group
+([here](https://groups.google.com/forum/#!forum/macaulay2)), so everyone
+can benefit from the answers.
 
 Some potentially helpful webpages:
 ----------------------------------
@@ -70,8 +71,8 @@ Some potentially helpful webpages:
 
 [Magit, an Emacs mode for git](https://github.com/magit/magit)
 
-[Try git, learn git in 15
-minutes!](http://try.github.io/levels/1/challenges/1)
+[Try git, learn git by
+doing!](http://try.github.io/levels/1/challenges/1)
 
 [Learningit, a git repo on good git
 practices](https://github.com/jeremyong/learningit)
