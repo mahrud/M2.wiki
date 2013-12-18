@@ -8,8 +8,8 @@ These are the initial groupings of the participants. Feel free to break
 into sub-groups if you like, or to mingle about to figure out what other
 groups are working on!
 
-[Computations in characteristic p](/wiki/Computations_in_characteristic_p "wikilink")
--------------------------------------------------------------------------------
+[Positive Characteristic Berkeley2014](/wiki/Positive_Characteristic_Berkeley2014 "wikilink")
+---------------------------------------------------------------------------------------
 
 -   Daniel Hernandez
 -   Moty Katzman

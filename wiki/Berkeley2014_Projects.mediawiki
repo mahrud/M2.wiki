@@ -1,6 +1,6 @@
 These are the initial groupings of the participants.  Feel free to break into sub-groups if you like, or to mingle about to figure out what other groups are working on!
 
-==[[Computations in characteristic p]]==	
+==[[Positive Characteristic Berkeley2014]]==	
 *Daniel Hernandez
 *Moty Katzman
 *Karl Schwede
