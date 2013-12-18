@@ -73,16 +73,26 @@ groups are working on!
 -   Branden Stone
 -   Julio Urenda
 
-[Combinatorics](/wiki/Combinatorics "wikilink")
------------------------------------------
+[FGLM](/wiki/FGLM "wikilink")
+-----------------------
+
+-   Samuel Lundqvist
+-   Lindsay Piechnik
+
+[Integral Closure](/wiki/Integral_Closure "wikilink")
+-----------------------------------------------
 
 -   Nicholas Armenoff
+-   Doug Leonard
+
+[Combinatorial Algebra](/wiki/Combinatorial_Algebra "wikilink")
+---------------------------------------------------------
+
 -   Roberto Barrerra
 -   Jack Burkart
 -   Caroline Jansen
 -   Sonja Mapes
 -   Tina O'Keefe
--   Lindsay Piechnik
 
 [Return to the main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
