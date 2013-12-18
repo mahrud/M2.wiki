@@ -51,7 +51,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Samuel Lundqvist
 *Lindsay Piechnik
 
-==[[Integral Closure]]==
+==[[Integral Closure Berkeley2014]]==
 *Nicholas Armenoff
 *Doug Leonard
 

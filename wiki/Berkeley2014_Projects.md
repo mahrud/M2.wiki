@@ -79,8 +79,8 @@ groups are working on!
 -   Samuel Lundqvist
 -   Lindsay Piechnik
 
-[Integral Closure](/wiki/Integral_Closure "wikilink")
------------------------------------------------
+[Integral Closure Berkeley2014](/wiki/Integral_Closure_Berkeley2014 "wikilink")
+-------------------------------------------------------------------------
 
 -   Nicholas Armenoff
 -   Doug Leonard
