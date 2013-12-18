@@ -69,7 +69,7 @@ ab4cb@virginia.edu
 </td>
 <td>
 
-uva
+University of Virginia
 
 </td>
 </tr>
@@ -86,7 +86,7 @@ bstone@bard.edu
 </td>
 <td>
 
-bard hudson ny
+Bard College
 
 </td>
 </tr>
@@ -103,7 +103,7 @@ bbarwick@uscupstate.edu
 </td>
 <td>
 
-usc upstate boiling springs sc
+University of South Carolina -- Upstate
 
 </td>
 </tr>
@@ -120,7 +120,7 @@ cjansen@nd.edu
 </td>
 <td>
 
-notre dame/flushing michigan
+University of Notre Dame
 
 </td>
 </tr>
@@ -137,7 +137,7 @@ chrisfox@uchicago.edu
 </td>
 <td>
 
-chicago
+University of Chicago
 
 </td>
 </tr>
@@ -171,7 +171,7 @@ dan@math.uiuc.edu
 </td>
 <td>
 
-uiuc
+UIUC
 
 </td>
 </tr>
@@ -188,7 +188,7 @@ dhernan@math.utah.edu
 </td>
 <td>
 
-utah
+University of Utah
 
 </td>
 </tr>
@@ -205,7 +205,7 @@ dswinarski@fordham.edu
 </td>
 <td>
 
-nyc
+Fordham
 
 </td>
 </tr>
@@ -239,7 +239,7 @@ leonada@auburn.edu
 </td>
 <td>
 
-auburn
+Auburn
 
 </td>
 </tr>
@@ -256,7 +256,7 @@ ek2872@bard.edu
 </td>
 <td>
 
-bard/st tivoli ny
+Bard College
 
 </td>
 </tr>
@@ -273,7 +273,7 @@ ewitt@umn.edu
 </td>
 <td>
 
-minnesota
+University of Minnesota
 
 </td>
 </tr>
@@ -290,7 +290,7 @@ moorewf@wfu.edu
 </td>
 <td>
 
-wake forest, nc
+Wake Forest University
 
 </td>
 </tr>
@@ -321,7 +321,7 @@ jburkar1@nd.edu
 </td>
 <td>
 
-notre dame
+Notre Dame
 
 </td>
 </tr>
@@ -338,7 +338,7 @@ jlutz3@math.unl.edu
 </td>
 <td>
 
-nebraska
+University of Nebraska
 
 </td>
 </tr>
@@ -355,7 +355,7 @@ jcurenda@nmsu.edu
 </td>
 <td>
 
-new mexico st
+New Mexico St
 
 </td>
 </tr>
@@ -372,7 +372,7 @@ schwede@math.psu.edu
 </td>
 <td>
 
-penn state
+Penn State
 
 </td>
 </tr>
@@ -389,7 +389,7 @@ s-kshulti1@math.unl.edu
 </td>
 <td>
 
-nebraska
+University of Nebraska
 
 </td>
 </tr>
@@ -420,7 +420,7 @@ lpiechni@highpoint.edu
 </td>
 <td>
 
-high point nc
+High Point University
 
 </td>
 </tr>
@@ -437,7 +437,7 @@ lgarcia@shsu.edu
 </td>
 <td>
 
-sam houston state university
+Sam Houston State University
 
 </td>
 </tr>
@@ -471,7 +471,7 @@ mike@math.cornell.edu
 </td>
 <td>
 
-cornell
+Cornell University
 
 </td>
 </tr>
@@ -488,7 +488,7 @@ m.katzman@sheffield.ac.uk
 </td>
 <td>
 
-u\. sheffield
+University of Sheffield
 
 </td>
 </tr>
@@ -505,7 +505,7 @@ ngrieve@math.mcgill.ca
 </td>
 <td>
 
-mcgill montreal
+McGill
 
 </td>
 </tr>
@@ -522,7 +522,7 @@ nilten@math.berkeley.edu
 </td>
 <td>
 
-berkeley
+Berkeley
 
 </td>
 </tr>
@@ -539,7 +539,7 @@ nicholas.armenoff@uky.edu
 </td>
 <td>
 
-kentucky
+University of Kentucky
 
 </td>
 </tr>
@@ -556,7 +556,7 @@ pmm@uevora.pt
 </td>
 <td>
 
-evora portugal
+Evora
 
 </td>
 </tr>
@@ -573,7 +573,7 @@ pteixeir@knox.edu
 </td>
 <td>
 
-knox college
+Knox College
 
 </td>
 </tr>
@@ -590,7 +590,7 @@ qingchun@berkeley.edu
 </td>
 <td>
 
-berkeley
+Berkeley
 
 </td>
 </tr>
@@ -607,7 +607,7 @@ morrison@math.berkeley.edu
 </td>
 <td>
 
-berkeley
+Berkeley
 
 </td>
 </tr>
@@ -624,7 +624,7 @@ krone@math.gatech.edu
 </td>
 <td>
 
-ga tech
+Georgia Tech
 
 </td>
 </tr>
@@ -641,7 +641,7 @@ rbarrera@math.tamu.edu
 </td>
 <td>
 
-texas a&m
+Texas A&M
 
 </td>
 </tr>
@@ -658,7 +658,7 @@ samuel@math.su.se
 </td>
 <td>
 
-stockholm
+Stockholm
 
 </td>
 </tr>
@@ -675,7 +675,7 @@ smapes1@nd.edu
 </td>
 <td>
 
-notre dame
+Notre Dame
 
 </td>
 </tr>
@@ -692,7 +692,7 @@ vqthanh@math.berkeley.edu
 </td>
 <td>
 
-berkeley
+Berkeley
 
 </td>
 </tr>
