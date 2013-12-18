@@ -36,6 +36,12 @@ groups are working on!
 -   Luis-David Garcia-Puente
 -   Chris Fox
 
+[Equivariant GB](/wiki/Equivariant_GB "wikilink")
+-------------------------------------------
+
+-   Robert Krone
+-   Roberto Barrerra
+
 [Mumford Curves](/wiki/Mumford_Curves "wikilink")
 -------------------------------------------
 
@@ -88,7 +94,6 @@ groups are working on!
 [Combinatorial Algebra](/wiki/Combinatorial_Algebra "wikilink")
 ---------------------------------------------------------
 
--   Roberto Barrerra
 -   Jack Burkart
 -   Caroline Jansen
 -   Sonja Mapes

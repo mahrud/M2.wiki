@@ -20,6 +20,10 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Luis-David Garcia-Puente
 *Chris Fox
 
+==[[Equivariant GB]]==
+*Robert Krone
+*Roberto Barrerra
+
 ==[[Mumford Curves]]==
 *Nathan Ilten
 *Qingchun Ren
@@ -56,7 +60,6 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Doug Leonard
 
 ==[[Combinatorial Algebra]]==
-*Roberto Barrerra
 *Jack Burkart
 *Caroline Jansen
 *Sonja Mapes
