@@ -12,8 +12,8 @@ We currently use git to manage the source code of Macaulay2.
 [Github](https://github.com) is a central website/location for the
 hosting of git repositories (such as Macaulay2).
 
-To get started with github, we suggest you follow the following steps
-soon:
+To get started with github, we suggest you follow the following steps by
+January 1st:
 
 -   Sign up for github at <https://github.com/>
 -   Email Dan Grayson your github account id (he has the participant
