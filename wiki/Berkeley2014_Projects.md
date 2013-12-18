@@ -17,8 +17,8 @@ groups are working on!
 -   Pedro Teixeira
 -   Emily Witt
 
-[tryM2](tryM2 "wikilink")
--------------------------
+[tryM2 Berkeley2014](tryM2_Berkeley2014 "wikilink")
+---------------------------------------------------
 
 -   Franzi Hinkelmann
 -   Lars Kastner
@@ -30,8 +30,8 @@ groups are working on!
 -   Allen Knutson
 -   Thanh Vu
 
-[Algebraic Statistics](/wiki/Algebraic_Statistics "wikilink")
--------------------------------------------------------
+[Algebraic Statistics Berkeley2014](/wiki/Algebraic_Statistics_Berkeley2014 "wikilink")
+---------------------------------------------------------------------------------
 
 -   Luis-David Garcia-Puente
 -   Chris Fox

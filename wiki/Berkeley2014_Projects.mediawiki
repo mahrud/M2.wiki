@@ -7,7 +7,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Pedro Teixeira
 *Emily Witt
 
-==[[tryM2]]==
+==[[tryM2 Berkeley2014]]==
 *Franzi Hinkelmann
 *Lars Kastner
 *Mike Stillman
@@ -16,7 +16,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Allen Knutson
 *Thanh Vu
 
-==[[Algebraic Statistics]]==
+==[[Algebraic Statistics Berkeley2014]]==
 *Luis-David Garcia-Puente
 *Chris Fox
 
