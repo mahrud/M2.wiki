@@ -7,20 +7,8 @@ layout: wiki
 [Berkeley2014 - Main
 Page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
 
-**Authors**
-
-------------------------------------------------------------------------
-
--   Brett Barwick
--   Elliot Korte
--   Branden Stone
--   Will Smith
--   Julio Urenda
--   Jim Vallandingham -- Not at Berkeley
-
-**Synopsis**
-
-------------------------------------------------------------------------
+Synopsis
+--------
 
 We would like to use various JavaScript libraries to visualize algebraic
 objects. For example, monomial ideals in two or three variables can be
@@ -34,9 +22,8 @@ Examples:
 -   Ideal: <http://math.bard.edu/bstone/visideal/>
 -   Graph: <http://math.bard.edu/bstone/visgraph/>
 
-**ToDo List**
-
-------------------------------------------------------------------------
+Goals
+-----
 
 1.  Add items to this list.
 2.  Make the following into a list.
@@ -73,6 +60,29 @@ would like the following abilities:
 
 Overall, we would like to create a visual interface for M2 in the
 browser.
+
+Accomplishments
+---------------
+
+### Mon, Jan 10
+
+### Tues, Jan 11
+
+### Wed, Jan 12
+
+### Thurs, Jan 13
+
+### Fri, Jan 14
+
+Authors
+-------
+
+-   Brett Barwick
+-   Elliot Korte
+-   Branden Stone
+-   Will Smith
+-   Julio Urenda
+-   Jim Vallandingham -- Not at Berkeley
 
 ------------------------------------------------------------------------
 
