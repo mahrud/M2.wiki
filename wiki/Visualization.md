@@ -27,8 +27,12 @@ objects. For example, monomial ideals in two or three variables can be
 visualized on an integer lattice. With the Visualize.m2 package, a user
 can give M2 a monomial ideal and an interactive image of the lower
 boundary of the exponent set will be displayed in the default browser.
-We have also implemented this for graphs. Examples of both are given
-below in the \*Existing Methods\* section.
+We have also implemented this for graphs.
+
+Examples:
+
+-   Ideal: <http://math.bard.edu/bstone/visideal/>
+-   Graph: <http://math.bard.edu/bstone/visgraph/>
 
 **ToDo List**
 
@@ -69,25 +73,6 @@ would like the following abilities:
 
 Overall, we would like to create a visual interface for M2 in the
 browser.
-
-**Existing Methods**
-
-------------------------------------------------------------------------
-
-There are currently two stable methods:
-
-visIdeal(Ideal)
-
--   input: A monomial ideal of a polynomial ring in 3 variables.
--   output: An interactive image (in the browser) of the lower boundary
-    of the exponent set of the ideal.
--   example: <http://math.bard.edu/bstone/visideal/>
-
-visGraph(Graph)
-
--   input: A graph G.
--   output: An interactive image (in the browser) of the graph G.
--   example: <http://math.bard.edu/bstone/visgraph/>
 
 ------------------------------------------------------------------------
 
