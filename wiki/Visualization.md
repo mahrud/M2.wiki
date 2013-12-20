@@ -82,7 +82,7 @@ Authors
 -   Branden Stone
 -   Will Smith
 -   Julio Urenda
--   Jim Vallandingham -- Not at Berkeley
+-   Jim Vallandingham -- Not at Workshop
 
 ------------------------------------------------------------------------
 

@@ -52,7 +52,7 @@ Overall, we would like to create a visual interface for M2 in the browser.
 * Branden Stone
 * Will Smith 
 * Julio Urenda
-* Jim Vallandingham -- Not at Berkeley
+* Jim Vallandingham -- Not at Workshop
 
 -------
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Berkeley2014 - Main Page]
