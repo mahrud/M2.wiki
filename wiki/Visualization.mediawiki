@@ -2,15 +2,11 @@ Goal: To visualize algebraic objects from Macaulay2 in a modern browser using Ja
 
 Authors
 -------
-Elliot Korte
-
-Branden Stone
-
-Will Smith 
-
-Jim Vallandingham -- Not at Berkeley
-
-Brett Barwick 
+* Elliot Korte
+* Branden Stone
+* Will Smith 
+* Jim Vallandingham -- Not at Berkeley
+* Brett Barwick 
 
 Synopsis
 --------

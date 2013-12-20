@@ -11,15 +11,11 @@ Authors
 
 ------------------------------------------------------------------------
 
-Elliot Korte
-
-Branden Stone
-
-Will Smith
-
-Jim Vallandingham -- Not at Berkeley
-
-Brett Barwick
+-   Elliot Korte
+-   Branden Stone
+-   Will Smith
+-   Jim Vallandingham -- Not at Berkeley
+-   Brett Barwick
 
 Synopsis
 
