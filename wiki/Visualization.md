@@ -4,20 +4,21 @@ permalink: wiki/Visualization/
 layout: wiki
 ---
 
-Goal: To visualize algebraic objects from Macaulay2 in a modern browser
-using JavaScript.
+[Berkeley2014 - Main
+Page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
 
-Authors
+**Authors**
 
 ------------------------------------------------------------------------
 
+-   Brett Barwick
 -   Elliot Korte
 -   Branden Stone
 -   Will Smith
+-   Julio Urenda
 -   Jim Vallandingham -- Not at Berkeley
--   Brett Barwick
 
-Synopsis
+**Synopsis**
 
 ------------------------------------------------------------------------
 
@@ -28,6 +29,13 @@ can give M2 a monomial ideal and an interactive image of the lower
 boundary of the exponent set will be displayed in the default browser.
 We have also implemented this for graphs. Examples of both are given
 below in the \*Existing Methods\* section.
+
+**ToDo List**
+
+------------------------------------------------------------------------
+
+1.  Add items to this list.
+2.  Make the following into a list.
 
 We would like to continue developing this package with visualizations of
 other objects such as (but not limited to): simplicial complexes,
@@ -42,15 +50,12 @@ M2 is demonstrated in the tutorial section of
 file to a M2 session for computation. As a particular example, we would
 like the following actions:
 
-1\. User inputs a graph G into M2;
-
-2\. an interactive image is produced in the browser;
-
-3\. the user adds vertices to edges to create a subdivision H of the
-graph G;
-
-4\. this new graph H is then sent to M2 where the user can run further
-computations.
+1.  User inputs a graph G into M2;
+2.  an interactive image is produced in the browser;
+3.  the user adds vertices to edges to create a subdivision H of the
+    graph G;
+4.  this new graph H is then sent to M2 where the user can run further
+    computations.
 
 With all visualized objects, we would like to create as many useful
 interactions as possible. For instance with the interactive graph we
@@ -65,7 +70,7 @@ would like the following abilities:
 Overall, we would like to create a visual interface for M2 in the
 browser.
 
-Existing Methods
+**Existing Methods**
 
 ------------------------------------------------------------------------
 
@@ -83,3 +88,8 @@ visGraph(Graph)
 -   input: A graph G.
 -   output: An interactive image (in the browser) of the graph G.
 -   example: <http://math.bard.edu/bstone/visgraph/>
+
+------------------------------------------------------------------------
+
+[Berkeley2014 - Main
+Page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
