@@ -64,15 +64,15 @@ browser.
 Accomplishments
 ---------------
 
-### Mon, Jan 10
+### Mon, Jan 6
 
-### Tues, Jan 11
+### Tues, Jan 7
 
-### Wed, Jan 12
+### Wed, Jan 8
 
-### Thurs, Jan 13
+### Thurs, Jan 9
 
-### Fri, Jan 14
+### Fri, Jan 10
 
 Authors
 -------
