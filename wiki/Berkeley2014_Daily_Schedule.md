@@ -376,7 +376,8 @@ Dinner on your own
 
 ### Location
 
-The workshop will take place in Evans Hall on the UC Berkeley Campus.
+The workshop will take place in Evans Hall rooms 736 and 740 on the UC
+Berkeley Campus.
 
 [Return to the Main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
