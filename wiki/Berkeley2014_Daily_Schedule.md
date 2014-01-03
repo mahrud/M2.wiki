@@ -382,5 +382,10 @@ Dinner on your own
 <b> Important update (Jan. 3): There has been a change in location. The
 workshop will take place at MSRI, not Evans Hall at UC Berkeley. </b>
 
+The “Hill” Bus leaves the “Mining Circle” in front of Evans Hall at :10
+and :40; and leaves MSRI at :55 and :25. More details are at
+
+[`http://pt.berkeley.edu/around/transit/routes`](http://pt.berkeley.edu/around/transit/routes)`.`
+
 [Return to the Main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
