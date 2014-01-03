@@ -312,12 +312,14 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 <tr>
 <td>
 
-18:00 - ?
+≥ 18:00
 
 </td>
 <td>
 
-Reception 19:00- 21:00 Rose Garden breakfast area
+Reception 19:00- 21:00  
+Rose Garden Inn  
+breakfast area
 
 </td>
 <td>
@@ -327,7 +329,7 @@ Dinner on your own
 </td>
 <td>
 
-Party at the Eisenbud's house
+Party at Eisenbud's house
 
 </td>
 <td>
