@@ -8,9 +8,9 @@ The following is my outline for getting to Hom(M,N) as quickly as possible. Ther
 
 A module will be given either by an NCMatrix of generators or an NCMatrix of relations with assigned degrees. At least initially, Andy votes to have an option that defaults to "right" but also can be "left" or "bimodule". (If a module is given by generators, we'll need to compute the relations in order to get Hom)
 
-* create the NCModuleMap type 
+* Create the NCModuleMap type 
 
-* define ncMap (NCRightModule, NCRightModule, List)
+* Define ncMap (NCRightModule, NCRightModule, List)
 
 * Hom(M,N) is computed (as a vector space, to a certain degree) using repeated kernel calculations viz. Boehm's Algorithms 6.3.1 and 6.5.1 (http://www.mathematik.uni-kl.de/~boehm/lehre/1213_CA/ca.pdf)
 

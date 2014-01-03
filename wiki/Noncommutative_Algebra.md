@@ -21,11 +21,11 @@ votes to have an option that defaults to "right" but also can be "left"
 or "bimodule". (If a module is given by generators, we'll need to
 compute the relations in order to get Hom)
 
--   create the NCModuleMap type
+-   Create the NCModuleMap type
 
 <!-- -->
 
--   define ncMap (NCRightModule, NCRightModule, List)
+-   Define ncMap (NCRightModule, NCRightModule, List)
 
 <!-- -->
 
