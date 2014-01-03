@@ -317,7 +317,8 @@ Future of M2 & Closing (Finish between 17 and 17:30)
 </td>
 <td>
 
-Reception 19:00- 21:00  
+Reception  
+19:00- 21:00  
 Rose Garden Inn  
 breakfast area
 
