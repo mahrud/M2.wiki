@@ -80,7 +80,7 @@ Authors
 -   Brett Barwick
 -   Elliot Korte
 -   Branden Stone
--   Will Smith
+-   Will Smith -- Not at Workshop
 -   Julio Urenda
 -   Jim Vallandingham -- Not at Workshop
 

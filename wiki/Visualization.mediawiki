@@ -50,7 +50,7 @@ Overall, we would like to create a visual interface for M2 in the browser.
 * Brett Barwick 
 * Elliot Korte
 * Branden Stone
-* Will Smith 
+* Will Smith -- Not at Workshop
 * Julio Urenda
 * Jim Vallandingham -- Not at Workshop
 
