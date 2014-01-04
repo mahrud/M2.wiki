@@ -3,7 +3,9 @@
 
 <tr><td>Allen Knutson </td><td> allenk@math.cornell.edu </td><td> Cornell University </td></tr>
 <tr><td>Andy Conner </td><td> connerab@wfu.edu </td><td> Wake Forest University </td></tr>
+<tr><td>Andrew Chan </td><td> andrew.john.chan@gmail.com </td> <td> <td> </tr>
 <tr><td>Arindam Banerjee </td><td> ab4cb@virginia.edu </td><td> University of Virginia </td></tr>
+<tr><td>Bernd Sturmfels </td><td> bernd@berkeley.edu </td><td> UC Berkeley </td> </tr>
 <tr><td>Branden Stone </td><td> bstone@bard.edu </td><td> Bard College </td></tr>
 <tr><td>Brett Barwick </td><td> bbarwick@uscupstate.edu </td><td> University of South Carolina -- Upstate</td></tr>
 <tr><td>Caroline Jansen </td><td> cjansen@nd.edu </td><td> University of Notre Dame </td></tr>

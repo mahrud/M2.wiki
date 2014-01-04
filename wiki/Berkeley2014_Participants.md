@@ -59,6 +59,20 @@ Wake Forest University
 <tr>
 <td>
 
+Andrew Chan
+
+</td>
+<td>
+
+andrew.john.chan@gmail.com
+
+</td>
+<td>
+<td>
+</tr>
+<tr>
+<td>
+
 Arindam Banerjee
 
 </td>
@@ -70,6 +84,23 @@ ab4cb@virginia.edu
 <td>
 
 University of Virginia
+
+</td>
+</tr>
+<tr>
+<td>
+
+Bernd Sturmfels
+
+</td>
+<td>
+
+bernd@berkeley.edu
+
+</td>
+<td>
+
+UC Berkeley
 
 </td>
 </tr>
