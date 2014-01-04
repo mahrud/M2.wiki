@@ -83,7 +83,6 @@ groups are working on!
 -----------------------
 
 -   Samuel Lundqvist
--   Lindsay Piechnik
 
 [Integral Closure Berkeley2014](/wiki/Integral_Closure_Berkeley2014 "wikilink")
 -------------------------------------------------------------------------
@@ -98,6 +97,7 @@ groups are working on!
 -   Caroline Jansen
 -   Sonja Mapes
 -   Tina O'Keefe
+-   Lindsay Piechnik
 
 [Return to the main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
