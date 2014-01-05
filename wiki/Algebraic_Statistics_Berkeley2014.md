@@ -12,14 +12,8 @@ two projected outcomes:
 
 -   Write methods to perform computations with mixed graphs whose
     directed part is cyclic.
-
-<!-- -->
-
 -   Make all Gaussian graphical model computations work for all graph
     classes (mixed graph, bigraph, digraph, and graph).
-
-<!-- -->
-
 -   If time allows, we could also start writing the necessary code to
     work with mixed graphs that also have undirected edges.
 
@@ -30,14 +24,8 @@ On the first day of the project we have planned a few activities:
 
 1.  Luis will give a mini-tutorial on the current capabilities of the
     GraphicalModels package.
-
-<!-- -->
-
-1.  Chris (hopefully) will introduce the computational aspects of
+2.  Chris (hopefully) will introduce the computational aspects of
     Gaussian graphical models with directed cycles.
-
-<!-- -->
-
-1.  We will have an evening meeting with Bernd Sturmfels, Caroline
+3.  We will have an evening meeting with Bernd Sturmfels, Caroline
     Uhler, and Poitr Zwiernik to discuss other goals for the rest of the
     week.
