@@ -67,6 +67,8 @@ Douglas Leonard
 
 Jason Lutz
 
+Sonja Mapes
+
 Frank Moore
 
 Ralph Morrison
@@ -78,6 +80,8 @@ Lindsay Piechnik
 Kat Shultis
 
 Branden Stone
+
+David Swinarski
 
 Julio Urenda
 
