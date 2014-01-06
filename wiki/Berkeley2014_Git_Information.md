@@ -82,3 +82,6 @@ doing!](http://try.github.io/levels/1/challenges/1)
 
 [Learningit, a git repo on good git
 practices](https://github.com/jeremyong/learningit)
+
+[The file demo.log from the first day of the
+workshop](https://github.com/Macaulay2/Workshop-2014-Berkeley/blob/master/Sample%20Project/demo.log)

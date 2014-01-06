@@ -52,3 +52,5 @@ on the Google group ([https://groups.google.com/forum/#!forum/macaulay2 here]), 
 [http://try.github.io/levels/1/challenges/1 Try git, learn git by doing!]
 
 [https://github.com/jeremyong/learningit Learningit, a git repo on good git practices]
+
+[https://github.com/Macaulay2/Workshop-2014-Berkeley/blob/master/Sample%20Project/demo.log The file demo.log from the first day of the workshop]
