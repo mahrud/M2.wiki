@@ -4,3 +4,4 @@ Basic Goals:
 * Basic arithmetic of p-adics
 * Hensel lifting
 * Convert between standard p-adic expansion and Teichmüller representation
+* Implement Q_p and Z_p as rings
