@@ -1,1 +1,1 @@
-[[https://github.com/fhinkel/tryM2 TryM2 Wiki on github]]
+[[https://github.com/fhinkel/tryM2/wiki TryM2 Wiki on github]]
