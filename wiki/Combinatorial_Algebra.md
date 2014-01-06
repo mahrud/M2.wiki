@@ -4,22 +4,48 @@ permalink: wiki/Combinatorial_Algebra/
 layout: wiki
 ---
 
-Interpolation Work: Written(Gitted): Written(unGitted): -method for
-polynomial interpolation Being Written: -method for rational
-interpolation
+Interpolation Work:
 
-Lattice Coordinatization Work: Written(Gitted): Written(unGitted):
+Written(Gitted):
+
+Written(unGitted):
+
+-method for polynomial interpolation
+
+Being Written:
+
+-method for rational interpolation
+
+Lattice Coordinatization Work:
+
+Written(Gitted):
+
+Written(unGitted):
+
 -minimalSQFIdeal - produces the minimal square free monomial ideal
-associated to an input finite attomic lattice. -labeling - assigns
-monomial labels to input lattice -possCoord - produces the monomial
-ideal associated to a labeling of an input finite atomic lattice
-BeingWritten: -isCoord - checks whether a labeling of a finite atomic
-lattice is a coordinatization -squareFullIdeal - produces the most non
-square free monomial ideal for an input finite atomic lattice
+associated to an input finite attomic lattice.
 
-Graphs and Ideals Work: BeingWritten: -random functions/methods for
-creating toic edge rings and random graphs (user specifies probability
-of presence of an edge) both will call functions/methods from graphs
-package. (note: it seems there is SIGNIFICANT overlap between Graphs
-package and Edge Ideals package. should an interface or subcategory
-relationship be established between these?)
+-labeling - assigns monomial labels to input lattice
+
+-possCoord - produces the monomial ideal associated to a labeling of an
+input finite atomic lattice
+
+BeingWritten:
+
+-isCoord - checks whether a labeling of a finite atomic lattice is a
+coordinatization
+
+-squareFullIdeal - produces the most non square free monomial ideal for
+an input finite atomic lattice
+
+Graphs and Ideals Work:
+
+BeingWritten:
+
+-random functions/methods for creating toic edge rings and random graphs
+(user specifies probability of presence of an edge) both will call
+functions/methods from graphs package.
+
+(note: it seems there is SIGNIFICANT overlap between Graphs package and
+Edge Ideals package. should an interface or subcategory relationship be
+established between these?)
