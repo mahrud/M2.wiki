@@ -19,6 +19,8 @@ I have a car
 
 `Elina - 3`
 
+`Karl Schwede - 4`
+
 <h3>
 
 I need a ride
