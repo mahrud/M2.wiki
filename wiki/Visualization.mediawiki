@@ -20,10 +20,10 @@ Examples:
 ## Export Tikz code
 # modify visGraph
 # Convert graphs from 2D to 3D (Elliot)
-# create build graph method
+# create build graph method (Brett and Julio)
 # create digraph method
 # write documentation (Brett)
-# Export from browser to M2 (Brett and Julio)
+# Export from browser to M2 
 ## maybe just have a text to copy and paste
 ## Make the following into a list.
 

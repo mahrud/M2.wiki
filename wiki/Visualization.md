@@ -34,10 +34,10 @@ Goals
     6.  Export Tikz code
 2.  modify visGraph
 3.  Convert graphs from 2D to 3D (Elliot)
-4.  create build graph method
+4.  create build graph method (Brett and Julio)
 5.  create digraph method
 6.  write documentation (Brett)
-7.  Export from browser to M2 (Brett and Julio)
+7.  Export from browser to M2
     1.  maybe just have a text to copy and paste
     2.  Make the following into a list.
 
