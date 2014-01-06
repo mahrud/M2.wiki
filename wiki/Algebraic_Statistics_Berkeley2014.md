@@ -7,9 +7,11 @@ layout: wiki
 The main goal of this project is to extend the GraphicalModels package.
 GraphicalModels is a package for algebraic statistics. It constructs
 ideals of discrete and Gaussian graphical models. We plan to focus
-mainly on Gaussian graphical models. At the start of the project we have
-two projected outcomes:
+mainly on Gaussian graphical models (Structural Equation Models). There
+are several methods that need to be developed
 
+-   Write a procedure to compute the maximum likelihood equations of a
+    Gaussian graphical model.
 -   Write methods to perform computations with mixed graphs whose
     directed part is cyclic.
 -   Make all Gaussian graphical model computations work for all graph
@@ -20,12 +22,16 @@ two projected outcomes:
 Monday, January 6
 -----------------
 
-On the first day of the project we have planned a few activities:
+On the first day of the project we did the following activities:
 
-1.  Luis will give a mini-tutorial on the current capabilities of the
-    GraphicalModels package.
-2.  Chris (hopefully) will introduce the computational aspects of
-    Gaussian graphical models with directed cycles.
-3.  We will have an evening meeting with Bernd Sturmfels, Caroline
-    Uhler, and Poitr Zwiernik to discuss other goals for the rest of the
-    week.
+1.  Luis gave a mini-tutorial on Structural Equation Models (SEMs) and
+    discussed the current capabilities of the GraphicalModels package.
+2.  We decided to focus our efforts in writing a procedure to compute
+    the maximum likelihood equations for SEMs.
+    1.  We will begin by working on the example in page 5 of
+        <http://j-sag.org/Volume5/jsag-1-2013.pdf>
+3.  We would also like to link the GraphicalModels package with the sem
+    R package.
+4.  We will have an evening meeting with Bernd Sturmfels, Jose
+    Rodriguez, Caroline Uhler, and Poitr Zwiernik to discuss other goals
+    for the rest of the week.
