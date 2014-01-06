@@ -16,3 +16,7 @@ I need a ride:
 `Daniel Hernandez`
 
 `Emily Witt`
+
+`Lars Kastner`
+
+`Franziska Hinkelmann`
