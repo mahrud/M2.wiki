@@ -34,7 +34,10 @@ groups are working on!
 ---------------------------------------------------------------------------------
 
 -   Luis-David Garcia-Puente
--   Chris Fox
+-   Elina Robeva
+-   Bernd Sturmfels
+-   Dave Swinarski
+-   Chris Fox (tentative)
 
 [Equivariant GB](/wiki/Equivariant_GB "wikilink")
 -------------------------------------------

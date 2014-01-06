@@ -18,7 +18,10 @@ These are the initial groupings of the participants.  Feel free to break into su
 
 ==[[Algebraic Statistics Berkeley2014]]==
 *Luis-David Garcia-Puente
-*Chris Fox
+*Elina Robeva
+*Bernd Sturmfels
+*Dave Swinarski
+*Chris Fox (tentative)
 
 ==[[Equivariant GB]]==
 *Robert Krone
