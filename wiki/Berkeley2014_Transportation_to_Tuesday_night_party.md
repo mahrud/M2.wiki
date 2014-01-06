@@ -17,6 +17,8 @@ I have a car
 
 `Mike Stillman - 4`
 
+`Elina - 3`
+
 <h3>
 
 I need a ride
@@ -35,6 +37,12 @@ Jack Burkart
 
 Andrew Chan
 
+Andrew Conner
+
+Luis Garcia-Puente +1
+
+Courtney Gibbons
+
 Daniel Hernandez
 
 Franziska Hinkelmann
@@ -49,6 +57,8 @@ Douglas Leonard
 
 Jason Lutz
 
+Frank Moore
+
 Ralph Morrison
 
 Tina O'Keefe
@@ -58,3 +68,13 @@ Lindsay Piechnik
 Kat Shultis
 
 Emily Witt
+
+<h3>
+
+I'll be there
+
+</h3>
+
+Bernd Sturmfels
+
+Madhu Manjunath
