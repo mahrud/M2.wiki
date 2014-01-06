@@ -27,6 +27,8 @@ I need a ride
 
 </h3>
 
+Nick Armenoff
+
 Arindam Banerjee
 
 Roberto Barrera
@@ -45,13 +47,19 @@ Luis Garcia-Puente +1
 
 Courtney Gibbons
 
+Nathan Grieve
+
 Daniel Hernandez
 
 Franziska Hinkelmann
 
 Nathan Ilten
 
+Caroline Jansen
+
 Lars Kastner
+
+Eliot Krone
 
 Robert Krone
 
@@ -68,6 +76,10 @@ Tina O'Keefe
 Lindsay Piechnik
 
 Kat Shultis
+
+Branden Stone
+
+Julio Urenda
 
 Emily Witt
 
