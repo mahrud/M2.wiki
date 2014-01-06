@@ -5,6 +5,6 @@ layout: wiki
 ---
 
 The goal of the project is to implement Macaulay inverse systems
-extending the existing command fromDual to more general setting, like
-non-graded (local) algebras, modules over polynomial rings and other
-rings, as quotients of polynomial rings.
+extending the existing commands fromDual and toDual to more general
+setting, like non-graded (local) algebras, modules over polynomial rings
+and other rings, as quotients of polynomial rings.
