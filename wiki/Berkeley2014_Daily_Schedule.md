@@ -355,7 +355,7 @@ Dinner on your own
 
 -   Monday
     -   Frank Moore, Sonja Mapes, Dave Swinarski, & Dan Grayson ---
-        Introduction to SVN and Packages.
+        Introduction to git and packages.
 
 <!-- -->
 

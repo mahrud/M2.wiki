@@ -91,7 +91,7 @@
 === Presentation Speakers ===
 
 * Monday 
-** Frank Moore, Sonja Mapes, Dave Swinarski, & Dan Grayson --- Introduction to SVN and Packages. 
+** Frank Moore, Sonja Mapes, Dave Swinarski, & Dan Grayson --- Introduction to git and packages. 
 
 * Tuesday AM
 
