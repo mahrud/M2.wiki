@@ -37,7 +37,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 ==[[Homological Algebra]]==
 *Nathan Grieve
 *Jason Lutz
-*Kat Schultis
+*Kat Shultis
 
 ==[[Macaulay Inverse Systems]]==
 *Arindam Banerjee

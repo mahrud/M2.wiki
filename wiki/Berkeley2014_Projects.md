@@ -61,7 +61,7 @@ groups are working on!
 
 -   Nathan Grieve
 -   Jason Lutz
--   Kat Schultis
+-   Kat Shultis
 
 [Macaulay Inverse Systems](/wiki/Macaulay_Inverse_Systems "wikilink")
 ---------------------------------------------------------------
