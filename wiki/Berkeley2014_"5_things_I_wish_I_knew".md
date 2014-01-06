@@ -10,3 +10,11 @@ quite a few gems at the end of the week!
 
 [Return to the Main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
+
+Courtney Gibbons
+----------------
+
+The command **apply** has already changed my life; now I know
+**applyTable** (see the [applyTable
+Documentation](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_apply__Table.html)).
+This is useful for applying a function to nested lists.

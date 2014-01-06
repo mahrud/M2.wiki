@@ -1,3 +1,6 @@
 As the workshop progresses, please make a short list of things that you learned about Macaulay2 while at the workshop.  These pages often contain quite a few gems at the end of the week!
 
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Return to the Main Berkeley2014 page]
+
+== Courtney Gibbons ==
+The command '''apply''' has already changed my life; now I know '''applyTable''' (see the [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_apply__Table.html applyTable Documentation]).  This is useful for applying a function to nested lists.
