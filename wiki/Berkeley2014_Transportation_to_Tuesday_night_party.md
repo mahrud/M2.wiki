@@ -4,47 +4,57 @@ permalink: wiki/Berkeley2014_Transportation_to_Tuesday_night_party/
 layout: wiki
 ---
 
-I have a car: (Please include your name, and the number of spots in your
-car)
+<h3>
+
+I have a car
+
+</h3>
+
+  
+(Please include your name, and the number of spots in your car)
 
 `Dan Grayson - 4`
 
 `Mike Stillman - 4`
 
-I need a ride:
+<h3>
 
-`Nathan Ilten`
+I need a ride
 
-`Daniel Hernandez`
-
-`Emily Witt`
-
-`Lars Kastner`
-
-`Franziska Hinkelmann`  
-  
-`Douglas Leonard`
-
-`Roberto Barrera`
-
-Mats Boij
-
-Jason Lutz
-
-Tina O'Keefe
-
-Kat Shultis
+</h3>
 
 Arindam Banerjee
 
-Jack Burkart
-
-Lindsay Piechnik
-
-Andrew Chan
+Roberto Barrera
 
 Brett Barwick
 
-Ralph Morrison
+Mats Boij
+
+Jack Burkart
+
+Andrew Chan
+
+Daniel Hernandez
+
+Franziska Hinkelmann
+
+Nathan Ilten
+
+Lars Kastner
 
 Robert Krone
+
+Douglas Leonard
+
+Jason Lutz
+
+Ralph Morrison
+
+Tina O'Keefe
+
+Lindsay Piechnik
+
+Kat Shultis
+
+Emily Witt
