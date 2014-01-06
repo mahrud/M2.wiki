@@ -24,7 +24,7 @@
 <tr><td>Jason Lutz </td><td> jlutz3@math.unl.edu </td><td> University of Nebraska </td></tr>
 <tr><td>Julio Urenda </td><td> jcurenda@nmsu.edu </td><td> New Mexico St  </td></tr>
 <tr><td>Karl Schwede </td><td> schwede@math.psu.edu </td><td> Penn State </td></tr>
-<tr><td>Kat Schultis </td><td> s-kshulti1@math.unl.edu </td><td> University of Nebraska </td></tr>
+<tr><td>Kat Shultis </td><td> s-kshulti1@math.unl.edu </td><td> University of Nebraska </td></tr>
 <tr><td>Lars Kastner </td><td> k.l@fu-berlin.de	berlin </td><td> </td></tr>
 <tr><td>Lindsay Piechnik </td><td> lpiechni@highpoint.edu </td><td> High Point University</td></tr>
 <tr><td>Luis-David Garcia-Puente </td><td> lgarcia@shsu.edu </td><td> Sam Houston State University </td></tr>

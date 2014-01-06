@@ -410,7 +410,7 @@ Penn State
 <tr>
 <td>
 
-Kat Schultis
+Kat Shultis
 
 </td>
 <td>
