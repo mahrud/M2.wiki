@@ -19,4 +19,6 @@ I need a ride:
 
 `Lars Kastner`
 
-`Franziska Hinkelmann`
+`Franziska Hinkelmann`  
+  
+`Douglas Leonard`
