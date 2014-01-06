@@ -11,8 +11,21 @@ Examples:
 
 ==Goals==
 
-# Add items to this list.
-# Make the following into a list.
+# Modify visIdeal (Branden)
+## get 2D ideal working
+## have detect 2D vs 3D pass error if not
+## edit scaling of output
+## pass variable labels in both 2D and 3D
+## Change prospective for seeing dual
+## Export Tikz code
+# modify visGraph
+# Convert graphs from 2D to 3D (Elliot)
+# create build graph method
+# create digraph method
+# write documentation (Brett)
+# Export from browser to M2 (Brett and Julio)
+## maybe just have a text to copy and paste
+## Make the following into a list.
 
 We would like to continue developing this package with visualizations of other objects such as (but not limited to): simplicial complexes, integral closure, posets, convex polyhedra, cones, and fans. 
 
@@ -32,7 +45,6 @@ With all visualized objects, we would like to create as many useful interactions
 * search and find patterns given by user.
 
 Overall, we would like to create a visual interface for M2 in the browser.
-
 
 ==Accomplishments==
 ===Mon, Jan 6===
