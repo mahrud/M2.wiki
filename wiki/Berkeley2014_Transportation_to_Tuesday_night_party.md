@@ -9,4 +9,8 @@ car)
 
 I need a ride:
 
-Nathan Ilten Daniel Hernandez Emily Witt
+Nathan Ilten
+
+Daniel Hernandez
+
+Emily Witt
