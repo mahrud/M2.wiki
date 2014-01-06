@@ -42,8 +42,8 @@ groups are working on!
 -   Robert Krone
 -   Roberto Barrerra
 
-[Mumford Curves](/wiki/Mumford_Curves "wikilink")
--------------------------------------------
+[p-adics](p-adics "wikilink")
+-----------------------------
 
 -   Nathan Ilten
 -   Qingchun Ren

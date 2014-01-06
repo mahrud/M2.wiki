@@ -24,7 +24,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Robert Krone
 *Roberto Barrerra
 
-==[[Mumford Curves]]==
+==[[p-adics]]==
 *Nathan Ilten
 *Qingchun Ren
 *Ralph Morrison
