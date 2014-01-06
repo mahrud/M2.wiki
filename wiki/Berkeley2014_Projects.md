@@ -75,7 +75,6 @@ groups are working on!
 
 -   Brett Barwick
 -   Elliot Korte
--   Will Smith
 -   Branden Stone
 -   Julio Urenda
 
