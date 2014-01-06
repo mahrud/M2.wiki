@@ -43,11 +43,11 @@
 </tr>
 <tr>
 <td>12:15-14:30</td>
-<td> Lunch  </td>
-<td> Lunch  </td>
-<td> Lunch </td>
-<td> Lunch </td>
-<td> Lunch  </td>
+<td> Lunch (provided) </td>
+<td> Lunch (provided) </td>
+<td> Lunch (on your own)</td>
+<td> Lunch (provided) </td>
+<td> Lunch (provided) </td>
 </tr>
 <tr>
 <td>14:30-15:30</td>

@@ -177,27 +177,27 @@ Projects
 </td>
 <td>
 
-Lunch
+Lunch (provided)
 
 </td>
 <td>
 
-Lunch
+Lunch (provided)
 
 </td>
 <td>
 
-Lunch
+Lunch (on your own)
 
 </td>
 <td>
 
-Lunch
+Lunch (provided)
 
 </td>
 <td>
 
-Lunch
+Lunch (provided)
 
 </td>
 </tr>
