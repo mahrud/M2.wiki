@@ -33,11 +33,11 @@ groups are working on!
 [Algebraic Statistics Berkeley2014](/wiki/Algebraic_Statistics_Berkeley2014 "wikilink")
 ---------------------------------------------------------------------------------
 
+-   Chris Fox (tentative)
 -   Luis-David Garcia-Puente
 -   Elina Robeva
 -   Bernd Sturmfels
 -   Dave Swinarski
--   Chris Fox (tentative)
 
 [Equivariant GB](/wiki/Equivariant_GB "wikilink")
 -------------------------------------------
