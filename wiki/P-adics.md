@@ -6,8 +6,8 @@ layout: wiki
 
 Basic Goals:
 
--   -   Type "pAdicNumber" storing p-adics up to arbitrary precision
-    -   Basic arithmetic of p-adics
-    -   Hensel lifting
-    -   Convert between standard p-adic expansion and Teichmüller
-        representation
+-   Type "pAdicNumber" storing p-adics up to arbitrary precision
+-   Basic arithmetic of p-adics
+-   Hensel lifting
+-   Convert between standard p-adic expansion and Teichmüller
+    representation
