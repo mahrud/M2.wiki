@@ -7,4 +7,6 @@ layout: wiki
 I have a car: (Please include your name, and the number of spots in your
 car)
 
-I need a ride: Nathan Ilten
+I need a ride:
+
+Nathan Ilten
