@@ -81,3 +81,8 @@ Short list of other things:
 <!-- -->
 
 -   Yoneda products
+
+------------------------------------------------------------------------
+
+[Berkeley2014 - Main
+Page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
