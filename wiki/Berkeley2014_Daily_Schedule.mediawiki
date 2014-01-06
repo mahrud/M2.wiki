@@ -94,6 +94,7 @@
 ** Frank Moore, Sonja Mapes, Dave Swinarski, & Dan Grayson --- Introduction to git and packages. 
 
 * Tuesday AM
+**Ralph Morrison -- Mumford curves (motivation for the p-adics project)
 
 * Tuesday PM
 ** Nathan Grieve
