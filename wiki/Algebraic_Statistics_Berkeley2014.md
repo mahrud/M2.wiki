@@ -24,14 +24,14 @@ Monday, January 6
 
 On the first day of the project we did the following activities:
 
-1.  Luis gave a mini-tutorial on Structural Equation Models (SEMs) and
+-   Luis gave a mini-tutorial on Structural Equation Models (SEMs) and
     discussed the current capabilities of the GraphicalModels package.
-2.  We decided to focus our efforts in writing a procedure to compute
+-   We decided to focus our efforts in writing a procedure to compute
     the maximum likelihood equations for SEMs.
-    1.  We will begin by working on the example in page 5 of
+    -   We will begin by working on the example in page 5 of
         <http://j-sag.org/Volume5/jsag-1-2013.pdf>
-3.  We would also like to link the GraphicalModels package with the sem
+-   We would also like to link the GraphicalModels package with the sem
     R package.
-4.  We will have an evening meeting with Bernd Sturmfels, Jose
+-   We will have an evening meeting with Bernd Sturmfels, Jose
     Rodriguez, Caroline Uhler, and Poitr Zwiernik to discuss other goals
     for the rest of the week.

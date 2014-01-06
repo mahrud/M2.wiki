@@ -9,8 +9,8 @@ The main goal of this project is to extend the GraphicalModels package. Graphica
 
 On the first day of the project we did the following activities:
 
-# Luis gave a mini-tutorial on Structural Equation Models (SEMs) and discussed the current capabilities of the GraphicalModels package.
-# We decided to focus our efforts in writing a procedure to compute the maximum likelihood equations for SEMs. 
-##We will begin by working on the example in page 5 of http://j-sag.org/Volume5/jsag-1-2013.pdf  
-# We would also like to link the GraphicalModels package with the sem R package.
-# We will have an evening meeting with Bernd Sturmfels, Jose Rodriguez, Caroline Uhler, and Poitr Zwiernik to discuss other goals for the rest of the week.
+* Luis gave a mini-tutorial on Structural Equation Models (SEMs) and discussed the current capabilities of the GraphicalModels package.
+* We decided to focus our efforts in writing a procedure to compute the maximum likelihood equations for SEMs. 
+**We will begin by working on the example in page 5 of http://j-sag.org/Volume5/jsag-1-2013.pdf  
+* We would also like to link the GraphicalModels package with the sem R package.
+* We will have an evening meeting with Bernd Sturmfels, Jose Rodriguez, Caroline Uhler, and Poitr Zwiernik to discuss other goals for the rest of the week.
