@@ -79,6 +79,12 @@ Accomplishments
 
 ### Mon, Jan 6
 
+-   modified Visualize.m2 to work with Linux and Mac OS. Windows is
+    unknown;
+-   visIdeal was modified to incorporate rings with 2 vars;
+-   headway was made on converting back and forth between 2D and 3D
+    graphs;
+
 ### Tues, Jan 7
 
 ### Wed, Jan 8
