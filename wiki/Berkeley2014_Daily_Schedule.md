@@ -368,7 +368,6 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
-    -   Nathan Grieve
 
 <!-- -->
 

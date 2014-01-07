@@ -97,7 +97,6 @@
 **Ralph Morrison -- Mumford curves (motivation for the p-adics project)
 
 * Tuesday PM
-** Nathan Grieve
 
 * Wednesday
 
