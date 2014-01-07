@@ -26,8 +26,8 @@ Goals
 -----
 
 1.  Modify visIdeal (Branden)
-    1.  get 2D ideal working
-    2.  have detect 2D vs 3D pass error if not
+    1.  get 2D ideal working (done)
+    2.  have detect 2D vs 3D pass error if not (done)
     3.  edit scaling of output
     4.  pass variable labels in both 2D and 3D
     5.  Change prospective for seeing dual

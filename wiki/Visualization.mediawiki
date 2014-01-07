@@ -12,8 +12,8 @@ Examples:
 ==Goals==
 
 # Modify visIdeal (Branden)
-## get 2D ideal working
-## have detect 2D vs 3D pass error if not
+## get 2D ideal working (done)
+## have detect 2D vs 3D pass error if not (done)
 ## edit scaling of output
 ## pass variable labels in both 2D and 3D
 ## Change prospective for seeing dual
