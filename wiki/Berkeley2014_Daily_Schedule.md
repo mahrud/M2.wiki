@@ -365,7 +365,7 @@ Dinner on your own
     -   Ralph Morrison -- Mumford curves (motivation for the p-adics
         project)
     -   Doug Leonard -- Signature based Gröber basis algorithms
-    -   Frank Moore -- Interface to Bergman
+    -   Frank Moore -- NCAlgebra
 
 <!-- -->
 
