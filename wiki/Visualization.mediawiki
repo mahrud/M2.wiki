@@ -18,6 +18,7 @@ Examples:
 ## pass variable labels in both 2D and 3D
 ## Change prospective for seeing dual
 ## Export Tikz code
+# create moveLibrary method
 # modify visGraph
 # Convert graphs from 2D to 3D (Elliot)
 # create build graph method (Brett and Julio)

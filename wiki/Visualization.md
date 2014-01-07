@@ -32,12 +32,13 @@ Goals
     4.  pass variable labels in both 2D and 3D
     5.  Change prospective for seeing dual
     6.  Export Tikz code
-2.  modify visGraph
-3.  Convert graphs from 2D to 3D (Elliot)
-4.  create build graph method (Brett and Julio)
-5.  create digraph method
-6.  write documentation (Brett)
-7.  Export from browser to M2
+2.  create moveLibrary method
+3.  modify visGraph
+4.  Convert graphs from 2D to 3D (Elliot)
+5.  create build graph method (Brett and Julio)
+6.  create digraph method
+7.  write documentation (Brett)
+8.  Export from browser to M2
     1.  maybe just have a text to copy and paste
     2.  Make the following into a list.
 
