@@ -104,7 +104,7 @@
 ** Nathan Grieve -- Spectral Sequence demo
 * Wednesday
 ** Jack Burkart and Caroline Jansen -- Graphs Package
-**Andrew Chan -- G&ouml;bner bases over fields with valuations
+**Andrew Chan -- Gr&ouml;bner bases over fields with valuations
 * Thursday
 
 * Friday
