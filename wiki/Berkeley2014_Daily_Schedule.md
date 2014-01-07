@@ -374,9 +374,7 @@ Dinner on your own
     -   Visualize
     -   Nathan Grieve -- Spectral Sequence demo
 -   Wednesday
-
-<!-- -->
-
+    -   Jack Burkart and Caroline Jansen -- Graphs Package
 -   Thursday
 
 <!-- -->
