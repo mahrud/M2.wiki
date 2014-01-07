@@ -96,6 +96,7 @@
 * Tuesday AM
 **Ralph Morrison -- Mumford curves (motivation for the p-adics project)
 **Doug Leonard -- Signature based Gr&ouml;ber basis algorithms
+**Frank Moore -- Interface to Bergman
 
 * Tuesday PM
 
