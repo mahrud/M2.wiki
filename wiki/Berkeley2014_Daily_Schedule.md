@@ -372,9 +372,7 @@ Dinner on your own
 -   Tuesday PM
     -   TryM2
     -   Visualize
-
-<!-- -->
-
+    -   Nathan Grieve -- Spectral Sequence demo
 -   Wednesday
 
 <!-- -->

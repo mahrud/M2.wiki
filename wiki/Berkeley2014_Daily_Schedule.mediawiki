@@ -101,7 +101,7 @@
 * Tuesday PM
 ** TryM2
 ** Visualize
-
+** Nathan Grieve -- Spectral Sequence demo
 * Wednesday
 
 * Thursday
