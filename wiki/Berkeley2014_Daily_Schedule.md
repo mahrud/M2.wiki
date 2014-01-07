@@ -295,7 +295,9 @@ Projects
 </td>
 <td>
 
-Projects
+Finish around 5pm;  
+walk to Eisenbud's house  
+for party at 5:30
 
 </td>
 <td>
@@ -330,7 +332,7 @@ Dinner on your own
 </td>
 <td>
 
-Party at Eisenbud's house
+Party at Eisenbud's house, continued
 
 </td>
 <td>
