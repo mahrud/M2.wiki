@@ -382,6 +382,8 @@ Dinner on your own
 
 -   Friday
     -   p-adics package
+    -   Elina Robeva -- Maximum likelihood estimation for graphical
+        models
 
 ### Location
 
