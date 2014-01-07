@@ -375,6 +375,7 @@ Dinner on your own
     -   Nathan Grieve -- Spectral Sequence demo
 -   Wednesday
     -   Jack Burkart and Caroline Jansen -- Graphs Package
+    -   Andrew Chan -- öbner bases over fields with valuations
 -   Thursday
 
 <!-- -->
