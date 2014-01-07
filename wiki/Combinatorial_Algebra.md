@@ -31,7 +31,9 @@ associated to an input finite attomic lattice.
 input finite atomic lattice
 
 -squareFullIdeal - produces the most non square free monomial ideal for
-an input finite atomic lattice BeingWritten:
+an input finite atomic lattice
+
+BeingWritten:
 
 -isCoord - checks whether a labeling of a finite atomic lattice is a
 coordinatization
