@@ -34,6 +34,8 @@ Graphs and Ideals Work:
 
 BeingWritten:
 
--random functions/methods for creating toic edge rings and random graphs (user specifies probability of presence of an edge) both will call functions/methods from graphs package.
+-random functions/methods for creating toric edge rings and random graphs (user specifies probability of presence of an edge) both will call functions/methods from graphs package.
 
 (note: it seems there is SIGNIFICANT overlap between Graphs package and Edge Ideals package. should an interface or subcategory relationship be established between these?)
+
+-Now thinking about writing a GraphsPlus package to incorporate functions/methods included in EdgeIdeals not in new Graphs (written by J. Burkart, D. Cook II, and C. Jansen). Also want to include functions for facet ideals of simplicial complexes.
