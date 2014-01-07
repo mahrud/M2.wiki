@@ -20,6 +20,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 *Chris Fox (tentative)
 *Luis-David Garcia-Puente
 *Elina Robeva
+*Jose Rodriguez
 *Bernd Sturmfels
 *Dave Swinarski
 

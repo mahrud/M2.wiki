@@ -36,6 +36,7 @@ groups are working on!
 -   Chris Fox (tentative)
 -   Luis-David Garcia-Puente
 -   Elina Robeva
+-   Jose Rodriguez
 -   Bernd Sturmfels
 -   Dave Swinarski
 
