@@ -380,6 +380,7 @@ Dinner on your own
 <!-- -->
 
 -   Friday
+    -   p-adics package
 
 ### Location
 

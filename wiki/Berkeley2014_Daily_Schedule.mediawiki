@@ -107,6 +107,7 @@
 * Thursday
 
 * Friday
+** p-adics package
 
 === Location ===
 
