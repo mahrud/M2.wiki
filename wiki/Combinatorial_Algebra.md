@@ -30,13 +30,11 @@ associated to an input finite attomic lattice.
 -possCoord - produces the monomial ideal associated to a labeling of an
 input finite atomic lattice
 
-BeingWritten:
+-squareFullIdeal - produces the most non square free monomial ideal for
+an input finite atomic lattice BeingWritten:
 
 -isCoord - checks whether a labeling of a finite atomic lattice is a
 coordinatization
-
--squareFullIdeal - produces the most non square free monomial ideal for
-an input finite atomic lattice
 
 Graphs and Ideals Work:
 
