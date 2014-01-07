@@ -370,6 +370,7 @@ Dinner on your own
 <!-- -->
 
 -   Tuesday PM
+    -   TryM2
 
 <!-- -->
 

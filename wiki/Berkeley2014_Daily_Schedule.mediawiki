@@ -99,6 +99,7 @@
 **Frank Moore -- NCAlgebra
 
 * Tuesday PM
+** TryM2
 
 * Wednesday
 
