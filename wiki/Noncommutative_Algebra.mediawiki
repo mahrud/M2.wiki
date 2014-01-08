@@ -38,5 +38,15 @@ Short list of other things:
 
 * Yoneda products
 
+
+== Progress ==
+Monday: 
+* implemented subquotient algorithm (Boehm's Algorithm 6.3.1)
+
+Tuesday:
+* created NCChainComplex type
+* implemented res(NCMatrix), betti(NCChainComplex)
+
+
 ----
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Berkeley2014 - Main Page]

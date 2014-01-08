@@ -82,6 +82,18 @@ Short list of other things:
 
 -   Yoneda products
 
+Progress
+--------
+
+Monday:
+
+-   implemented subquotient algorithm (Boehm's Algorithm 6.3.1)
+
+Tuesday:
+
+-   created NCChainComplex type
+-   implemented res(NCMatrix), betti(NCChainComplex)
+
 ------------------------------------------------------------------------
 
 [Berkeley2014 - Main
