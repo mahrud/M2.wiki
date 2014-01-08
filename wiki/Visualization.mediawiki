@@ -14,7 +14,7 @@ Examples:
 # Modify visIdeal (Branden)
 ## get 2D ideal working (done)
 ## have detect 2D vs 3D pass error if not (done)
-## edit scaling of output
+## edit scaling of output (done)
 ## pass variable labels in both 2D and 3D
 ## Change prospective for seeing dual
 ## Export Tikz code
