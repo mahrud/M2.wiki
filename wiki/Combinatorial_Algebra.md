@@ -4,17 +4,20 @@ permalink: wiki/Combinatorial_Algebra/
 layout: wiki
 ---
 
+**Graphs Extras**--add any desired extra features:
+
 Interpolation Work:
 
 Written(Gitted):
 
-Written(unGitted):
+-method for polynomial interpolation -method for rational interpolation
 
--method for polynomial interpolation
+Written(unGitted):
 
 Being Written:
 
--method for rational interpolation
+-improving sequence guessing for rational functions -cubic hermite
+splines
 
 Lattice Coordinatization Work:
 
