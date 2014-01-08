@@ -380,6 +380,7 @@ Dinner on your own
 -   Thursday
     -   Dan Grayson -- Building M2 from source
     -   Robert Krone -- Equivariant Grobner Bases
+    -   Daniel Hernandez -- Algorithms in characteristic p\>0
 -   Friday
     -   p-adics package
     -   Elina Robeva -- Maximum likelihood estimation for graphical
