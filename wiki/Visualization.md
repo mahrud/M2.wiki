@@ -36,6 +36,7 @@ Goals
 3.  modify visGraph
 4.  Convert graphs from 2D to 3D (Elliot)
 5.  create build graph method (Brett and Julio)
+    1.  add feature for loops and double edges
 6.  create digraph method
 7.  write documentation (Brett)
 8.  Export from browser to M2

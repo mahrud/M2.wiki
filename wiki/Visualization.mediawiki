@@ -22,6 +22,7 @@ Examples:
 # modify visGraph
 # Convert graphs from 2D to 3D (Elliot)
 # create build graph method (Brett and Julio)
+## add feature for loops and double edges
 # create digraph method
 # write documentation (Brett)
 # Export from browser to M2 
