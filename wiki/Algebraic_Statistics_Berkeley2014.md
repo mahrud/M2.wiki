@@ -89,3 +89,6 @@ data or just the latter. We need to decide this at some point. We plan
 to clean up this procedure and then test it some more (perhaps against
 R). Once this is done, the plan is to compute the MLE of undirected
 graphical models.
+
+At the end of the night, Dave packaged the score equations into the
+skeleton of a new package, GraphicalModelsMLE in github.
