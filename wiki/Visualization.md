@@ -88,6 +88,12 @@ Accomplishments
 
 ### Tues, Jan 7
 
+-   Created a JS template for an editable graph;
+-   when building graphs, a feature was added to cut an paste M2 code
+    for the graph;
+-   Cleaned up and organized the file structure;
+-   added scaling for both 2D and 3D for visIdeal;
+
 ### Wed, Jan 8
 
 ### Thurs, Jan 9
