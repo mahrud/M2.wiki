@@ -379,6 +379,7 @@ Dinner on your own
     -   Andrew Chan -- Gröbner bases over fields with valuations
 -   Thursday
     -   Dan Grayson -- Building M2 from source
+    -   Robert Krone -- Equivariant Grobner Bases
 -   Friday
     -   p-adics package
     -   Elina Robeva -- Maximum likelihood estimation for graphical
