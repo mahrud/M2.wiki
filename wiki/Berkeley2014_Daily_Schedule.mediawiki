@@ -113,7 +113,7 @@
 * Friday
 ** p-adics package
 ** Elina Robeva -- Maximum likelihood estimation for graphical models
-
+** Inverse systems
 === Location ===
 
 <b> Important update (Jan. 3): There has been a change in location.  The workshop will take place at MSRI, not Evans Hall at UC Berkeley. </b>

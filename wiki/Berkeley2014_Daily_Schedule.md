@@ -385,6 +385,7 @@ Dinner on your own
     -   p-adics package
     -   Elina Robeva -- Maximum likelihood estimation for graphical
         models
+    -   Inverse systems
 
 ### Location
 
