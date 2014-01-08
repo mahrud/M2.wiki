@@ -101,3 +101,4 @@ best name? Should we rename it?) Here are a few bugs to address:
     "needsPackage GraphicalModels" it appears that the user still has to
     load these packages before running examples. Is there a way to
     eliminate this step?
+-   Bertini does not like variables with subscripts
