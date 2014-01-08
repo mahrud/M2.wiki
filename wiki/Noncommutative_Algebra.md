@@ -94,6 +94,10 @@ Tuesday:
 -   created NCChainComplex type
 -   implemented res(NCMatrix), betti(NCChainComplex)
 
+Wednesday:
+
+-   twist implemented for NCMatrix
+
 ------------------------------------------------------------------------
 
 [Berkeley2014 - Main

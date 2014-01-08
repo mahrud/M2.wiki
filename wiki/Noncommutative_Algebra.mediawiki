@@ -47,6 +47,9 @@ Tuesday:
 * created NCChainComplex type
 * implemented res(NCMatrix), betti(NCChainComplex)
 
+Wednesday:
+* twist implemented for NCMatrix
+
 
 ----
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Berkeley2014 - Main Page]
