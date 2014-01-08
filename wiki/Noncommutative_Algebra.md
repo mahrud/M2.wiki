@@ -97,6 +97,7 @@ Tuesday:
 Wednesday:
 
 -   twist implemented for NCMatrix
+-   implemented homologyAsCokernel(NCMatrix,NCMatrix)
 
 ------------------------------------------------------------------------
 
