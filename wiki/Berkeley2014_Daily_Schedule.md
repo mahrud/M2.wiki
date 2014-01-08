@@ -378,9 +378,7 @@ Dinner on your own
     -   Jack Burkart and Caroline Jansen -- Graphs Package
     -   Andrew Chan -- Gröbner bases over fields with valuations
 -   Thursday
-
-<!-- -->
-
+    -   Dan Grayson -- Building M2 from source
 -   Friday
     -   p-adics package
     -   Elina Robeva -- Maximum likelihood estimation for graphical

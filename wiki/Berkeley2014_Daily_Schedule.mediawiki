@@ -107,7 +107,7 @@
 ** Jack Burkart and Caroline Jansen -- Graphs Package
 **Andrew Chan -- Gr&ouml;bner bases over fields with valuations
 * Thursday
-
+** Dan Grayson -- Building M2 from source
 * Friday
 ** p-adics package
 ** Elina Robeva -- Maximum likelihood estimation for graphical models
