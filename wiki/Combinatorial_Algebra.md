@@ -54,3 +54,7 @@ established between these?)
 functions/methods included in EdgeIdeals not in new Graphs (written by
 J. Burkart, D. Cook II, and C. Jansen). Also want to include functions
 for facet ideals of simplicial complexes.
+
+Misc. monomial ideal functions:
+
+BeingWritten: b-pol

@@ -39,3 +39,9 @@ BeingWritten:
 (note: it seems there is SIGNIFICANT overlap between Graphs package and Edge Ideals package. should an interface or subcategory relationship be established between these?)
 
 -Now thinking about writing a GraphsPlus package to incorporate functions/methods included in EdgeIdeals not in new Graphs (written by J. Burkart, D. Cook II, and C. Jansen). Also want to include functions for facet ideals of simplicial complexes.
+
+
+Misc. monomial ideal functions:
+
+BeingWritten:
+b-pol
