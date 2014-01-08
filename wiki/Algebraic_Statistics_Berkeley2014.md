@@ -91,4 +91,13 @@ R). Once this is done, the plan is to compute the MLE of undirected
 graphical models.
 
 At the end of the night, Dave packaged the score equations into the
-skeleton of a new package, GraphicalModelsMLE in github.
+skeleton of a new package, GraphicalModelsMLE in github. (Is this the
+best name? Should we rename it?) Here are a few bugs to address:
+
+-   When GraphicalModels creates gaussianRings, it seems to require an
+    extra "use R" command that is not normally needed. Is this a bug? If
+    not, hould we document it more prominently?
+-   Although GraphicalModelsMLE has "needsPackage Graphs" and
+    "needsPackage GraphicalModels" it appears that the user still has to
+    load these packages before running examples. Is there a way to
+    eliminate this step?
