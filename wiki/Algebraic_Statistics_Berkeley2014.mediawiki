@@ -23,5 +23,24 @@ We were able to compute the likelihood equations in terms of the model parameter
 
 We also started to work on it as a constrained problem using the concentration matrix, but the computation of the 2x2 minors of the Lagrange multipliers matrix did not finish.
 
-So we tried a smaller example, a graphical model on 3 random variables with edges 1>2 and 2->3 and bidirected edge 1<->2. This model has ML degree 5 and we are
-in the process of using Bertini to solve our equations numerically.
+So we tried a smaller example, a graphical model on 3 random variables with edges 1>2 and 2->3 and bidirected edge 1<->2.
+
+== Tuesday, January 7 ==
+
+We have finally established a concrete goal of this project. We are going to develop a package to compute maximum likelihood estimates for graphical models.
+This package should be able to compute MLEs for Gaussian and discrete graphical models on undirected, directed and mixed graphs. It should contain procedures to maximize
+the likelihood function as a constraint problem  of implicit models and also as an unconstraint problems of models defined parametrically.
+
+* We decided to focus first on structural equation models. These are Gaussian graphical models on mixed graphs with directed and bidirected edges. 
+
+Today we started writing code to compute the MLE for these models both implicitly and parametrically. 
+
+The implicit version is still not fully working or
+perhaps is the last steps in the method are too computationally intense to finish even for small graphs. We tried graphs on 4 variables, but we will soon start testing
+graphs on 3 variables.
+
+The parametric version seems to be working.  It was implemented using the covariance matrix but perhaps we should change the implementation to use the concentration matrix instead.
+Luis asked whether this functions should have as input the model and data or just the latter. We need to decide this at some point. 
+We plan to clean up this procedure and then test it some more (perhaps against R).
+
+Once this is done, the plan is to compute the MLE of undirected graphical models.
