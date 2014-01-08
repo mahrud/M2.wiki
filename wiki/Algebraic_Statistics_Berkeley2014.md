@@ -67,20 +67,27 @@ problems of models defined parametrically.
     Gaussian graphical models on mixed graphs with directed and
     bidirected edges.
 
-Today we started writing code to compute the MLE for these models both
-implicitly and parametrically.
+<!-- -->
 
-The implicit version is still not fully working or perhaps is the last
-steps in the method are too computationally intense to finish even for
-small graphs. We tried graphs on 4 variables, but we will soon start
-testing graphs on 3 variables.
+-   -   Today we started writing code to compute the MLE for these
+        models both implicitly and parametrically.
 
-The parametric version seems to be working. It was implemented using the
-covariance matrix but perhaps we should change the implementation to use
-the concentration matrix instead. Luis asked whether this functions
-should have as input the model and data or just the latter. We need to
-decide this at some point. We plan to clean up this procedure and then
-test it some more (perhaps against R).
+<!-- -->
 
-Once this is done, the plan is to compute the MLE of undirected
-graphical models.
+-   -   The implicit version is still not fully working or
+
+perhaps is the last steps in the method are too computationally intense
+to finish even for small graphs. We tried graphs on 4 variables, but we
+will soon start testing graphs on 3 variables.
+
+-   -   The parametric version seems to be working. It was implemented
+        using the covariance matrix but perhaps we should change the
+        implementation to use the concentration matrix instead.
+
+Luis asked whether this functions should have as input the model and
+data or just the latter. We need to decide this at some point. We plan
+to clean up this procedure and then test it some more (perhaps against
+R).
+
+-   Once this is done, the plan is to compute the MLE of undirected
+    graphical models.
