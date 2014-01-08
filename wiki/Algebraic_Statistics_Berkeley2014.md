@@ -31,7 +31,7 @@ On the first day of the project we did the following activities:
 -   We would also like to link the GraphicalModels package with the sem
     R package.
 -   We will have an evening meeting with Bernd Sturmfels, Jose
-    Rodriguez, Caroline Uhler, and Poitr Zwiernik to discuss other goals
+    Rodriguez, Caroline Uhler, and Piotr Zwiernik to discuss other goals
     for the rest of the week.
 
 ### Outcomes
