@@ -374,6 +374,7 @@ Dinner on your own
     -   Visualize
     -   Nathan Grieve -- Spectral Sequence demo
 -   Wednesday
+    -   Dan Grayson -- More git information
     -   Jack Burkart and Caroline Jansen -- Graphs Package
     -   Andrew Chan -- Gröbner bases over fields with valuations
 -   Thursday
