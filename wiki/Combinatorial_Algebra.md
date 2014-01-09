@@ -15,9 +15,6 @@ interpolation using Chebyshev algorithm -method for linear regression
 
 Written(unGitted):
 
--method for forcing a lower degree estimation in a polynomial
-interpolation
-
 Being Written:
 
 -floater-horman algorithm for rational interpolation -cubic hermite
