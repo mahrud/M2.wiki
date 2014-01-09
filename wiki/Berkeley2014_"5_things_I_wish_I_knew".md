@@ -37,12 +37,10 @@ Branden Stone
     documentation](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_file_spmanipulation.html)
     for more info.
 
-Use matrices when possible
---------------------------
+Robert Krone
+------------
 
-Manipulating data stored as matrices runs much faster than as nested
-lists. For example instead of sorting a list of lists of integers, you
-can sort the columns of matrix. For large matrices even just calling
-"entries" can be expensive.
-
--Robert Krone
+-   Manipulating data stored as matrices runs much faster than as nested
+    lists. For example instead of sorting a list of lists of integers,
+    you can sort the columns of matrix. For large matrices even just
+    calling "entries" can be expensive.

@@ -13,7 +13,5 @@ The command '''apply''' has already changed my life; now I know '''applyTable'''
 * There exists commands that allow you to manipulate files as well as test for existence. See the [http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_file_spmanipulation.html file manipulation documentation] for more info.
 
 
-== Use matrices when possible ==
-Manipulating data stored as matrices runs much faster than as nested lists.  For example instead of sorting a list of lists of integers, you can sort the columns of matrix.  For large matrices even just calling "entries" can be expensive.
-
--Robert Krone
+== Robert Krone ==
+* Manipulating data stored as matrices runs much faster than as nested lists.  For example instead of sorting a list of lists of integers, you can sort the columns of matrix.  For large matrices even just calling "entries" can be expensive.
