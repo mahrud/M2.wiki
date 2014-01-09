@@ -18,3 +18,13 @@ The command **apply** has already changed my life; now I know
 **applyTable** (see the [applyTable
 Documentation](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_apply__Table.html)).
 This is useful for applying a function to nested lists.
+
+Use matrices when possible
+--------------------------
+
+Manipulating data stored as matrices runs much faster than as nest
+lists. For example instead of sorting a list of lists of integers, you
+can sort the columns of matrix. For very large matrices calling
+"entries" can bog things down.
+
+-Robert Krone
