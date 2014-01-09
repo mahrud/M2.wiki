@@ -386,6 +386,7 @@ Dinner on your own
     -   Elina Robeva -- Maximum likelihood estimation for graphical
         models
     -   Inverse systems
+    -   TryM2 improved (5 minutes)
 
 ### Location
 
