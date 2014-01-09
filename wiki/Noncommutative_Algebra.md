@@ -115,7 +115,10 @@ How to Install `bergman`
 
 **Windows**
 
-1.  Partition your harddisk and install Ubuntu.
+1.  Partition your hard disk and install a linux distribution.
+
+Both M2 and bergman will run on Windows, but we don't know how to make
+them communicate (please contact us if you figure out how to do this!)
 
 Progress
 --------
