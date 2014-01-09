@@ -56,5 +56,8 @@ Dan : May use 'try', but 'try' is a blunt instrument. Don't rely on this
 to catch a particular type of error, since errors in M2 are not robust
 enough to catch only a certain type of error, etc.
 
+Doug : Is there a way to search existing packages to see/use code that
+already has done.
+
 [Return to the Main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
