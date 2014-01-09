@@ -98,6 +98,11 @@ Accomplishments
 
 ### Wed, Jan 8
 
+-   copyJS was created. This allows the user to copy the js libraries to
+    any directory the choose;
+-   some set backs on visGraph occurred, but progress was made;
+-   fixed more path issues in the code;
+
 ### Thurs, Jan 9
 
 ### Fri, Jan 10
