@@ -96,7 +96,7 @@ Tuesday:
 
 Wednesday:
 
--   twist implemented for NCMatrix
+-   integer shift implemented for NCMatrix
 -   implemented homologyAsCokernel(NCMatrix,NCMatrix)
 -   implemented free products, q-tensor products, and enveloping algebra
 
