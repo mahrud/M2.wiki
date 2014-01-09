@@ -100,6 +100,8 @@ Wednesday:
 -   implemented homologyAsCokernel(NCMatrix,NCMatrix)
 -   implemented free products, q-tensor products, and enveloping algebra
 
+Thursday:
+
 ------------------------------------------------------------------------
 
 [Berkeley2014 - Main
