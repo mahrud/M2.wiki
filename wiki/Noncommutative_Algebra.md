@@ -85,18 +85,22 @@ Short list of other things:
 How to Install `bergman`
 ------------------------
 
-1.  1.  Mac OS X (Mountain Lion) \#\#\#\#
+**Mac OS X (Mountain Lion)**
 
-1\. Install Xcode [1](https://developer.apple.com/xcode/) 1. In Xcode
-Preferences -\> Downloads -\> Command Line Tools, check the box for
-command line tools 2. Install MacPorts [2](http://www.macports.org/) 3.
-In a terminal, type \`sudo port install clisp\` to install clisp 4.
-Download and install \`bergman\` [3](http://servus.math.su.se/bergman/):
-Untar \`bergman\` to your desired directory, then navigate to the
-directory \`<bergman-root-dir>/scripts/clisp/unix\` and \`./mkbergman
--auto\` 5. Edit NCAlgebra.m2 to include your bergman path 6. Put bergman
-on your path (for example \`ln path-to-bergman
-desired-path-to-bergman\`)
+1.  Install and configure `Xcode`
+    [1](https://developer.apple.com/xcode/)
+    -   In Xcode Preferences -\> Downloads -\> Command Line Tools, check
+        the box for command line tools
+2.  Install `MacPorts` [2](http://www.macports.org/)
+3.  In a terminal, type `sudo port install clisp` to install clisp
+4.  Download and install `bergman`
+    [3](http://servus.math.su.se/bergman/):
+    -   Untar bergman to your desired directory
+    -   navigate to the directory
+        <bergman-root-dir>`/scripts/clisp/unix` and `./mkbergman -auto`
+5.  Edit NCAlgebra.m2 to include your bergman path
+6.  Put bergman on your path (for example,
+    `ln path-to-bergman desired-path-to-bergman`)
 
 Progress
 --------
