@@ -98,6 +98,7 @@ Wednesday:
 
 -   twist implemented for NCMatrix
 -   implemented homologyAsCokernel(NCMatrix,NCMatrix)
+-   implemented free products, q-tensor products, and enveloping algebra
 
 ------------------------------------------------------------------------
 
