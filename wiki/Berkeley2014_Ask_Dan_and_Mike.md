@@ -49,5 +49,12 @@ Dan : To submit issues in the M2 system, visit
 [here](https://github.com/Macaulay2/M2/) and click 'issues' and fill out
 the issue report.
 
+Nathan Greive : Is there a way to make sure your package returns an
+error in a certain case?
+
+Dan : May use 'try', but 'try' is a blunt instrument. Don't rely on this
+to catch a particular type of error, since errors in M2 are not robust
+enough to catch only a certain type of error, etc.
+
 [Return to the Main Berkeley2014
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page)
