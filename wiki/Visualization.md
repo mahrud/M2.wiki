@@ -105,6 +105,10 @@ Accomplishments
 
 ### Thurs, Jan 9
 
+-   More work on visGraphs template;
+-   Created AuxiliaryFiles;
+-   Created Configuration;
+
 ### Fri, Jan 10
 
 Authors
