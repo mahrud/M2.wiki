@@ -22,7 +22,7 @@ This is useful for applying a function to nested lists.
 Use matrices when possible
 --------------------------
 
-Manipulating data stored as matrices runs much faster than as nest
+Manipulating data stored as matrices runs much faster than as nested
 lists. For example instead of sorting a list of lists of integers, you
 can sort the columns of matrix. For very large matrices calling
 "entries" can bog things down.
