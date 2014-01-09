@@ -10,13 +10,17 @@ Interpolation Work:
 
 Written(Gitted):
 
--method for polynomial interpolation -method for rational interpolation
+-method for polynomial interpolation (Lagrange) -method for rational
+interpolation using Chebyshev algorithm -method for linear regression
 
 Written(unGitted):
 
+-method for forcing a lower degree estimation in a polynomial
+interpolation
+
 Being Written:
 
--improving sequence guessing for rational functions -cubic hermite
+-floater-horman algorithm for rational interpolation -cubic hermite
 splines
 
 Lattice Coordinatization Work:
