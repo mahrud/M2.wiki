@@ -23,10 +23,10 @@ This is useful for applying a function to nested lists.
 homepage
 
 This might be silly, but if you are using a mac, you can still use f11
-and f12 in emacs by requiring \`\`fn'' to use the f key functions (e.g.,
-f11 lowers the volume). Go to System Preferences -\> Keyboard -\>
-Keyboard and check the box for "Use all F1, F2, etc. keys as standard
-function keys."
+and f12 in emacs by requiring "fn" to use the f key functions (e.g., f11
+lowers the volume). Go to System Preferences -\> Keyboard -\> Keyboard
+and check the box for "Use all F1, F2, etc. keys as standard function
+keys."
 
 Branden Stone
 -------------
