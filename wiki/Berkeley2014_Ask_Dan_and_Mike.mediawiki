@@ -28,4 +28,6 @@ Branden : Where should one put temporary files?
 
 Dan : Use temporaryFileName() to create a temp directory, etc.
 
+Dan : To submit issues in the M2 system, visit [https://github.com/Macaulay2/M2/ here] and click 'issues' and fill out the issue report.
+
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Return to the Main Berkeley2014 page]
