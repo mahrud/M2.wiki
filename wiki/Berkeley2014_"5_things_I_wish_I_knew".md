@@ -19,6 +19,24 @@ The command **apply** has already changed my life; now I know
 Documentation](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_apply__Table.html)).
 This is useful for applying a function to nested lists.
 
+Branden Stone
+-------------
+
+-   Packages have an AuxiliaryFiles option that allows the user to
+    include a directory with the package. See the [newPackage
+    documentation](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_new__Package_lp__String_rp.html)
+    for more info.
+-   In order to get input from the user use the 'read' command. For
+    example
+
+`      ans = read "Would you like to continue? (y or n)"`  
+`      if ans == "y" then print "keep doing your thing" else print "stop"`
+
+-   There exists commands that allow you to manipulate files as well as
+    test for existence. See the [file manipulation
+    documentation](http://www.math.uiuc.edu/Macaulay2/doc/Macaulay2-1.6/share/doc/Macaulay2/Macaulay2Doc/html/_file_spmanipulation.html)
+    for more info.
+
 Use matrices when possible
 --------------------------
 
