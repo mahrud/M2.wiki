@@ -92,7 +92,7 @@ How to Install `bergman`
     -   In Xcode Preferences -\> Downloads -\> Command Line Tools, check
         the box for command line tools
 2.  Install `MacPorts` [2](http://www.macports.org/)
-3.  In a terminal, type `sudo port install clisp` to install clisp
+3.  In a terminal, type `sudo port install clisp` to install `clisp`
 4.  Download and install `bergman`
     [3](http://servus.math.su.se/bergman/):
     -   Untar bergman to your desired directory
@@ -101,6 +101,21 @@ How to Install `bergman`
 5.  Edit NCAlgebra.m2 to include your bergman path
 6.  Put bergman on your path (for example,
     `ln path-to-bergman desired-path-to-bergman`)
+
+**Linux/Unix**
+
+1.  Install `clisp`
+2.  Download and install `bergman`
+    -   Untar bergman to your desired directory
+    -   navigate to the directory
+        <bergman-root-dir>`/scripts/clisp/unix` and `./mkbergman -auto`
+3.  Edit NCAlgebra.m2 to include your bergman path
+4.  Put bergman on your path (for example,
+    `ln path-to-bergman desired-path-to-bergman`)
+
+**Windows**
+
+1.  Partition your harddisk and install Ubuntu.
 
 Progress
 --------

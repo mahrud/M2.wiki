@@ -42,16 +42,28 @@ Short list of other things:
 
 '''Mac OS X (Mountain Lion)'''
 
-
 # Install and configure <code>Xcode</code> [https://developer.apple.com/xcode/]
 #* In Xcode Preferences -> Downloads -> Command Line Tools, check the box for command line tools
 # Install <code>MacPorts</code> [http://www.macports.org/]
-# In a terminal, type <code>sudo port install clisp</code> to install clisp
+# In a terminal, type <code>sudo port install clisp</code> to install <code>clisp</code>
 # Download and install <code>bergman</code> [http://servus.math.su.se/bergman/]: 
 #* Untar bergman to your desired directory
 #* navigate to the directory <code><bergman-root-dir>/scripts/clisp/unix</code> and <code>./mkbergman -auto</code>
 # Edit NCAlgebra.m2 to include your bergman path
 # Put bergman on your path (for example, <code>ln path-to-bergman desired-path-to-bergman</code>)
+
+'''Linux/Unix'''
+
+# Install <code>clisp</code>
+# Download and install <code>bergman</code>
+#* Untar bergman to your desired directory
+#* navigate to the directory <code><bergman-root-dir>/scripts/clisp/unix</code> and <code>./mkbergman -auto</code>
+# Edit NCAlgebra.m2 to include your bergman path
+# Put bergman on your path (for example, <code>ln path-to-bergman desired-path-to-bergman</code>)
+
+'''Windows'''
+
+# Partition your harddisk and install Ubuntu.
 
 == Progress ==
 Monday: 
