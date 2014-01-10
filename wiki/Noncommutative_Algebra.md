@@ -140,6 +140,14 @@ Wednesday:
 
 Thursday:
 
+-   discussed Anick resolution & implementation strategy
+
+Friday:
+
+-   implemented digraph(NCGroebnerBasis) (useful for the Anick
+    resolution)
+-   created NCModule type
+
 ------------------------------------------------------------------------
 
 [Berkeley2014 - Main

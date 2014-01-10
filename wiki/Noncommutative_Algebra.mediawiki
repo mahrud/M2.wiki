@@ -81,6 +81,11 @@ Wednesday:
 * implemented free products, q-tensor products, and enveloping algebra
 
 Thursday:
+* discussed Anick resolution & implementation strategy
+
+Friday:
+* implemented digraph(NCGroebnerBasis) (useful for the Anick resolution)
+* created NCModule type
 
 ----
 [http://wiki.macaulay2.com/Macaulay2/index.php?title=Berkeley2014_-_Main_Page Berkeley2014 - Main Page]
