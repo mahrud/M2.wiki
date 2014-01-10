@@ -21,6 +21,22 @@ Courtney Gibbons
 
 <!-- -->
 
+-   Dealing with lists and functions, part 2: Let's say you have a list
+    L of lists or sequences and you want to apply a function (like
+    `first`, which grabs the first element in a list or sequence) to
+    each list in L. You can do this using a single backslash:
+
+`   i1: {(1,2,3),(4,5,6),(7,8,9)} / first`  
+`   o1: {1,4,7}`  
+`   o1: List`
+
+If instead you want the first element of L itself, you can use two
+backslashes:
+
+`   i2: {(1,2,3),(4,5,6),(7,8,9)} // first`  
+`   o2: (1,2,3)`  
+`   o2: Sequence`
+
 -   [macaulay2.com](http://macaulay2.com) brings you to the Macaulay2
     homepage
 
