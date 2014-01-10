@@ -163,10 +163,16 @@ Friday, January 10
 Future work
 -----------
 
+-   Luis will work on fixing the bug in GraphicalModels
 -   Dave will package Elina's functions and/or work with Elina to
     package them
 -   Add functions for undirected graphs. Challenges: undirected graphs
     aren't in GraphicalModels.m2 yet. Can we do everything with one
     parametrization? See the Draisma-Sullivant-Talaska paper
-
-`* Add a function to consider Markov equivalence to get an "easier" graph (the so-called "essential" graph)`
+-   Add a function to consider Markov equivalence to get an "easier"
+    graph (the so-called "essential" graph)
+-   Piotr is going to look for interesting examples
+-   Luis will work on directed graphs with or without cycles
+-   Elina will work on undirected graphs
+-   Add Hessians to detect if critical points are local maxima
+-   Add something to check positive definiteness of covariance matrix
