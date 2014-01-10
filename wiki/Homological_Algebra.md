@@ -11,7 +11,6 @@ complete resolutions, more specifically constructions related to parts
 of the paper "Absolute, relative, and Tate cohomology of modules of
 finite Gorenstein Dimension" by Avramov and Martsinkovsky.
 
-2\. Try to implement constructors related to exact and derived exact
-couples.
+2\. Try to clean-up and test spectral sequence code.
 
-3\. Clean up and amalgamate existing code related to chain complexes.
+3\. Think about problems related to extensions.
