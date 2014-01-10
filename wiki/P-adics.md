@@ -12,3 +12,5 @@ Basic Goals:
 -   Convert between standard p-adic expansion and Teichmüller
     representation
 -   Implement Q\_p and Z\_p as rings
+
+**All goals are now implemented, except for Teichmüller representation**

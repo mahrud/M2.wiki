@@ -5,3 +5,6 @@ Basic Goals:
 * Hensel lifting
 * Convert between standard p-adic expansion and Teichmüller representation
 * Implement Q_p and Z_p as rings
+
+
+'''All goals are now implemented, except for Teichmüller representation'''
