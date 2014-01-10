@@ -22,7 +22,8 @@ i.e. the vector space basis is the separators.
 
 --Normal form via points: Working.
 
-Todo: Clean up code. Document. Write tests.
+Todo: Clean up code. Document. Write tests. Especially, check FGLM for
+different type of orderings.
 
 Package is then good to go.
 
