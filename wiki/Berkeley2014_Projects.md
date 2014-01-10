@@ -28,7 +28,6 @@ groups are working on!
 ---------------------------------
 
 -   Allen Knutson
--   Thanh Vu
 
 [Algebraic Statistics Berkeley2014](/wiki/Algebraic_Statistics_Berkeley2014 "wikilink")
 ---------------------------------------------------------------------------------
@@ -64,6 +63,7 @@ groups are working on!
 -----------------------------------------------------
 
 -   Nathan Grieve
+-   Thanh Vu
 -   Jason Lutz
 -   Kat Shultis
 

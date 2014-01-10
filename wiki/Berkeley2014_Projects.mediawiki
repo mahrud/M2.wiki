@@ -14,7 +14,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 
 ==[[Plethysms]]==
 *Allen Knutson
-*Thanh Vu
+
 
 ==[[Algebraic Statistics Berkeley2014]]==
 *Chris Fox (tentative)
@@ -40,6 +40,7 @@ These are the initial groupings of the participants.  Feel free to break into su
 
 ==[[Homological Algebra]]==
 *Nathan Grieve
+*Thanh Vu
 *Jason Lutz
 *Kat Shultis
 
