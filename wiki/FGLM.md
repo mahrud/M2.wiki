@@ -29,8 +29,3 @@ Package is then good to go.
 
 In the next version: FGLM: Use recursive arguments to gain speed.
 Implement the CM-correspondence for Lex.
-
-Question: What happens if 1 is omitted and instead replaced by the list
-of variables in the start of the BM algorithm? Will the algorithm always
-terminate? If it terminates, it gives a Gröbner basis and the ideal is
-zero dimensional with kdim m+1. What is the extra/double point?
