@@ -18,3 +18,15 @@ However, we have also another version of fromDual, called
 **modFromDual**, that works also for modules over a quotient ring R =
 S/I where S is a polynomial ring. The downside of this version is that
 the running time is much longer than the other.
+
+In addition we have a version of **newToDual** that takes the
+intersection of the inverse system with the inverse system of a power of
+the maximal ideal rather than the box used in **toDual**.
+
+The last method is **intersectInverseSystems** which computes the
+intersection of a list or sequence of finitely generated inverse
+systems.
+
+The package is posted in the gitHub repository for the Berkeley
+workshop. Work remains on the documentation of the package, including
+the tests.
