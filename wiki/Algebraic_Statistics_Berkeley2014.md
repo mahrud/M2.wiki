@@ -150,3 +150,23 @@ Thursday, January 9
 <!-- -->
 
 -   Elina started working on the presentation for tomorrow
+
+Friday, January 10
+------------------
+
+-   It looks like scoreEquationsFromCovarianceMatrix is working. We
+    studied the example G = mixedGraph(digraph ,{2,{3,4}}},bigraph ) in
+    great detail and began to understand the second (unexpected)
+    critical point. It seems to come from the smaller model with the
+    directed edge 1-\>2 deleted.
+
+Future work
+-----------
+
+-   Dave will package Elina's functions and/or work with Elina to
+    package them
+-   Add functions for undirected graphs. Challenges: undirected graphs
+    aren't in GraphicalModels.m2 yet. Can we do everything with one
+    parametrization? See the Draisma-Sullivant-Talaska paper
+
+`* Add a function to consider Markov equivalence to get an "easier" graph (the so-called "essential" graph)`
