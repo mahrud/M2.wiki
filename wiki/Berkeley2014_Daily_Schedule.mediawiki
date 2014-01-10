@@ -115,6 +115,8 @@
 ** Elina Robeva -- Maximum likelihood estimation for graphical models
 ** Inverse systems
 ** TryM2 improved (5 minutes)
+** Visualize enhanced (4.65 minutes)
+
 === Location ===
 
 <b> Important update (Jan. 3): There has been a change in location.  The workshop will take place at MSRI, not Evans Hall at UC Berkeley. </b>

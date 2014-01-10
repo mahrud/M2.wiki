@@ -387,6 +387,7 @@ Dinner on your own
         models
     -   Inverse systems
     -   TryM2 improved (5 minutes)
+    -   Visualize enhanced (4.65 minutes)
 
 ### Location
 
