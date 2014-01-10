@@ -32,7 +32,6 @@ groups are working on!
 [Algebraic Statistics Berkeley2014](/wiki/Algebraic_Statistics_Berkeley2014 "wikilink")
 ---------------------------------------------------------------------------------
 
--   Chris Fox (tentative)
 -   Luis-David Garcia-Puente
 -   Elina Robeva
 -   Jose Rodriguez

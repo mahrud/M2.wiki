@@ -17,7 +17,6 @@ These are the initial groupings of the participants.  Feel free to break into su
 
 
 ==[[Algebraic Statistics Berkeley2014]]==
-*Chris Fox (tentative)
 *Luis-David Garcia-Puente
 *Elina Robeva
 *Jose Rodriguez
