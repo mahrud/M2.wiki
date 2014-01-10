@@ -176,3 +176,6 @@ Future work
 -   Elina will work on undirected graphs
 -   Add Hessians to detect if critical points are local maxima
 -   Add something to check positive definiteness of covariance matrix
+-   Do we want any of the intermediate steps to
+    scoreEquationsFromCovarianceMatrix? Perhaps we could break this up
+    into a few separate functions.
