@@ -30,3 +30,9 @@ systems.
 The package is posted in the gitHub repository for the Berkeley
 workshop. Work remains on the documentation of the package, including
 the tests.
+
+We noticed that there is a bug in the fromDual since it uses the degrees
+of the generators of the inverse system in producing the monomial g =
+(x\_1x\_2...x\_n)^d. The degree could very well be negative causing an
+error. Our modified version of fromDual uses the least common multiple
+of all the monomials in the inverse system.
