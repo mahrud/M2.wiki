@@ -9,10 +9,10 @@ extending the existing commands fromDual and toDual to more general
 setting, like non-graded (local) algebras, modules over polynomial rings
 and other rings, as quotients of polynomial rings.
 
-We have created new versions of from**Bold text**Dual and **toDual**
-that work also for inverse systems of submodules of a free module. These
-commands are called newFromDual and newToDual. As for the old versions,
-they don't work over quotient rings.
+We have created new versions of **fromDual** and **toDual** that work
+also for inverse systems of submodules of a free module. These commands
+are called newFromDual and newToDual. As for the old versions, they
+don't work over quotient rings.
 
 However, we have also another version of fromDual, called
 **modFromDual**, that works also for modules over a quotient ring R =
