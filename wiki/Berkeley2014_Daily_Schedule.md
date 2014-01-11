@@ -385,7 +385,7 @@ Dinner on your own
     -   p-adics package
     -   Elina Robeva -- Maximum likelihood estimation for graphical
         models
-    -   Inverse systems
+    -   Mats Boij -- Inverse systems
     -   TryM2 improved (5 minutes)
     -   Visualize enhanced (4.65 minutes)
 
