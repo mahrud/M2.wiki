@@ -6,7 +6,7 @@ layout: wiki
 
 [TryM2 Wiki on github](https://github.com/fhinkel/tryM2/wiki)
 
-[TryM2](http://web.macaulay2.com) has now the feature that users can
+[TryM2](http://web.macaulay2.com) now has the feature that users can
 load their own tutorials. A tutorial can be written directly in HTML or,
 probably simpler, in SimpleDoc and then be converted using the
 DocConverter.m2 package. This features makes TryM2 very useful for
