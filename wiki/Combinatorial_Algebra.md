@@ -13,12 +13,11 @@ Written(Gitted):
 -method for polynomial interpolation (Lagrange) -method for rational
 interpolation using Chebyshev algorithm -implemented floater-horman
 algorithm for rational interpolation -method for linear regression
+-cubic hermite splines and their evaluation
 
 Written(unGitted):
 
 Being Written:
-
--cubic hermite splines
 
 Lattice Coordinatization Work:
 
