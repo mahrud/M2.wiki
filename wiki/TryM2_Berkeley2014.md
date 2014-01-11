@@ -16,3 +16,6 @@ their students.
 Small bugs were fixed, the code was refactored for easy maintenance. The
 MIT license was added, which is in compliance with other the sources
 included in the TryM2 repository.
+
+[TryM2](http://web.macaulay2.com) is running M2 built from trunk rather
+than the latest stable version.
