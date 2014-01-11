@@ -33,6 +33,17 @@ the tests.
 
 We noticed that there is a bug in the fromDual since it uses the degrees
 of the generators of the inverse system in producing the monomial g =
-(x\_1x\_2...x\_n)^d. The degree could very well be negative causing an
+(x\_1x\_2...x\_n)^d. The degree could very well be negative, causing an
 error. Our modified version of fromDual uses the least common multiple
 of all the monomials in the inverse system.
+
+There is a list of things we would like to add to the package:
+
+1\. a **modToDual** command, analogous to **modFromDual**, that would
+work for modules over quotient rings;
+
+2\. adding tests to all the commands in the package that verified if the
+input the user introduces is of the right type;
+
+3\. find an algorithm to make a change of basis in the inverse system of
+a ring that corresponds to a given change of basis on the ring.
