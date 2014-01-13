@@ -17,3 +17,24 @@ What is needed is: 1) code for the basic integral closure computation
 (done in 2012 using qth-power methods), 2) code for the non-homogeneous
 algebra, 3) documentation and retesting to put it into package form, 4)
 lifting positive characteristic results to char 0.
+
+------------------------------------------------------------------------
+
+At the workshop, we 1) put the existing code into Package form with
+documentation and the existing test examples; 2) started code for
+lifting results to char 0; and 3) started code for the non-homogeneous
+rees algebra.
+
+In addition, errors in the standard algorithm in the IntegralClosure
+Package were cleared up, with the help of Mike Stillman, who is
+responsible for said package. It will now return correct generators for
+the Rees Algebra that generates the closures of all powers of the input
+ideal.
+
+I would have to say this was more than I had expected to get done
+(perhaps less than could have been done in a perfect world), and gives a
+much better projected completion date than would otherwise have been
+been possible.
+
+Thanks to Nicholas Armenoff and Mike Stillman for their help at the
+workshop (and future help in completing this). Doug Leonard
