@@ -1,9 +1,16 @@
 Here are some present goals.
 
-1.  Try to implement methods related to Gorenstein dimensions and complete resolutions, more specifically constructions related to parts of the paper "Absolute, relative, and Tate cohomology of modules of finite Gorenstein Dimension" by Avramov and Martsinkovsky.
+# Try to implement methods related to Gorenstein dimensions and complete resolutions, more specifically constructions related to parts of the paper "Absolute, relative, and Tate cohomology of modules of finite Gorenstein Dimension" by Avramov and Martsinkovsky.
+# Try to clean-up and test spectral sequence code.
+# Think about problems related to extensions.
 
-
-2.  Try to clean-up and test spectral sequence code.
-
-
-3.  Think about problems related to extensions.
+==Post-workshop Goals==
+=== Constructions from Avramov and Martsinkovsky:===
+# Clean code to remove generic variable names that would affect user's variables.
+# Finish Construction 3.6.
+## Debug commands related to lifting kappa, specifically sources and targets of the liftings.
+## Write more examples for further testing.
+# Implement Construction 5.10.
+# Use the structure of Theorem 8.5 to build minimal proper resolutions and G-approximations.
+# Draft documentation.
+# Draft tests for package distribution.
