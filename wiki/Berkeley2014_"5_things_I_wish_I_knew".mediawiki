@@ -32,3 +32,20 @@ If instead you want the first element of L itself, you can use two backslashes:
 
 == Robert Krone ==
 * Manipulating data stored as matrices runs much faster than as nested lists (especially if it's sparse).  For example instead of sorting a list of lists of integers, you can sort the columns of matrix.
+
+==Jason Lutz ==
+* I've found the command '''code''' to be very helpful for debugging. For example, the command '''?map''' indicates that one way to use map is '''map(Module, Module, Matrix)'''; in this case the command '''code(map, Module, Module, Matrix)''' displays the Macaulay2 code for this method. Similarly, the command '''code(symbol **, Ring, Ring)''' shows the code associated with the command '''Ring ** Ring'''.
+* When building/testing methods, f11 is can be inefficient. Instead, utilize the command '''load''', placing all examples after '''end''' and using f11 starting with the line containing '''restart''':
+  --file with new methods to test is newMethods.m2
+  method1 = method()
+  method1 InputType1 := OutputType1 -> I -> (
+  --desired commands for this method
+  )
+  
+  method2 = method ()
+  --etc
+  
+  end
+  restart
+  load "newMethods.m2"
+  -- begin examples for testing/debugging the new methods
