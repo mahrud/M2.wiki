@@ -111,6 +111,13 @@ Accomplishments
 
 ### Fri, Jan 10
 
+-   Progress was made with the 3D graph template. Unfortunately this
+    broke some functionality in the 2D graph template
+-   Digraphs template was created;
+-   Much of the functionality was restored from the 3D template
+    integration.
+-   discussions were had on what to do when we leave the Workshop.
+
 Authors
 -------
 
