@@ -160,10 +160,19 @@ Friday, January 10
     critical point. It seems to come from the smaller model with the
     directed edge 1-\>2 deleted.
 
+Friday, January 14
+------------------
+
+Luis fixed the bug in GraphicalModels. GraphicalModels version 1.1 is
+available in github. Dave modified GraphicalModelsMLE to use the new
+version of GraphicalModels. GraphicalModelsMLE version 0.2 is available
+in github. Also, the Jacobian matrix of a rational function has been
+transposed to match the conventions of the Jacobian matrix of a
+polynomial. (Now it is a column vector, previously it was a row vector.)
+
 Future work
 -----------
 
--   Luis will work on fixing the bug in GraphicalModels
 -   Dave will package Elina's functions and/or work with Elina to
     package them
 -   Add functions for undirected graphs. Challenges: undirected graphs
