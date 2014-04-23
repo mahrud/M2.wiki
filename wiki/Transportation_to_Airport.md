@@ -11,7 +11,7 @@ This page is for coordinating rides to the airport.
 **The shuttle will be at Graylin at 4:00 am (Manor house) and 4:05 am
 (the Mews).**
 
--   Critch: 6:00 am flight (no car), 510-717-1943
+-   Critch: 6:00 am flight (no car)
 -   Luke: 6:05 am flight (no car)
 -   Alexandra: 6:15 am flight (no car)
 -   Gwyn: 6:15 am flight (no car)
