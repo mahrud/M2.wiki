@@ -1,6 +1,7 @@
 This page is dedicated to the Macaulay2 workshop at Boise State University -- Boise, Idaho, May 27-30, 2015.
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
 
+*[[Boise2015 Announcement and Application]]
 *[[Boise2015 Daily Schedule]]
 *[[Boise2015 Projects]]
 *[[Packages Style Guide]]
