@@ -12,4 +12,4 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Boise2015 Ask Dan and Mike]]
 *[[Boise2015 Future of M2]]
 *[[Boise2015 Participants]]
-*[[Boise2015 About Boise]]
+*[[Boise2015 About Boise]] & travel information
