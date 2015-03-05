@@ -51,9 +51,13 @@ until 6pm. Get on the bus at the airport arrival area. Get off at
 Capital & University (by the big "Boise State University" sign). It is a
 10 minute ride. The fare is $1.
 
-Depending on the weather and time of day it may be possible to walk from
-the airport to campus or downtown. It's about 3 miles, straight north on
-Vista Ave.
+Depending on the weather and time of day it may be possible to *walk*
+from the airport to campus or downtown! It's about 3 miles, straight
+north on Vista Ave.
+
+Depending on demand and circumstances I *might* be able to arrange a
+shuttle or car. More information on this closer to the workshop dates.
+For now please consider the bus or taxi options.
 
 [Return to the Main Boise2015
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Boise2015_-_Main_Page)
