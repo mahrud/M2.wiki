@@ -25,7 +25,7 @@ Praise Adeyemo
 </td>
 <td>
 
-Department of Mathematics, Texas A & M University
+Department of Mathematics, Texas A&M University
 
 </td>
 </tr>
@@ -121,7 +121,7 @@ Michael DiPasquale
 </td>
 <td>
 
-University of Illinois at Urbana-Champaign
+UIUC
 
 </td>
 </tr>
@@ -133,7 +133,7 @@ Eliana Duarte
 </td>
 <td>
 
-University of Illinois - Urbana Champaign
+UIUC
 
 </td>
 </tr>
@@ -278,6 +278,18 @@ Benjamin Reames
 <td>
 
 Auburn University
+
+</td>
+</tr>
+<tr>
+<td>
+
+Jeff Sommars
+
+</td>
+<td>
+
+University of Illinois at Chicago
 
 </td>
 </tr>
