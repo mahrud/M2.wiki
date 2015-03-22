@@ -1,4 +1,5 @@
-<table>
+<table border="1">
+<tr><th>Name</th><th>Affiliation</th></tr>
 <tr><td>Hiro Abo</td><td>University of Idaho</td></tr>
 <tr><td>Praise Adeyemo</td><td>Department of Mathematics, Texas A&M University</td></tr>
 <tr><td>Brett Barwick</td><td>University of South Carolina Upstate</td></tr>

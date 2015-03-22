@@ -4,7 +4,19 @@ permalink: wiki/Boise2015_Participants/
 layout: wiki
 ---
 
-<table>
+<table border="1">
+<tr>
+<th>
+
+Name
+
+</th>
+<th>
+
+Affiliation
+
+</th>
+</tr>
 <tr>
 <td>
 
