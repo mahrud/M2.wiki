@@ -188,6 +188,18 @@ McGill University
 <tr>
 <td>
 
+Brent Holmes
+
+</td>
+<td>
+
+University of Kansas
+
+</td>
+</tr>
+<tr>
+<td>
+
 Svenja Huntemann
 
 </td>
@@ -410,6 +422,18 @@ Robert Williams
 <td>
 
 Texas A&M University
+
+</td>
+</tr>
+<tr>
+<td>
+
+Emily Witt
+
+</td>
+<td>
+
+University of Utah
 
 </td>
 </tr>
