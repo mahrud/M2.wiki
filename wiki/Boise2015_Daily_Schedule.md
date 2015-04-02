@@ -296,7 +296,9 @@ TBA
 
 ### Location
 
-TBA
+Wednesday, Thursday, and Friday activities will be in the Imagination
+Lab in Skaggs Hall (2nd floor). Saturday activities will be in the
+Multipurpose building (MP) 211 (also reserved: 207, 210).
 
 [Return to the Main Boise2015
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Boise2015_-_Main_Page)
