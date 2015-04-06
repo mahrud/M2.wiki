@@ -451,5 +451,7 @@ University of Utah
 </tr>
 </table>
 
+Map of <a href="http://mapfling.com/qzxsfds">participant locations</a>.
+
 [Return to the Main Boise2015
 page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Boise2015_-_Main_Page)
