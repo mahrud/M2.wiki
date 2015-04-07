@@ -200,6 +200,18 @@ Florida State University
 <tr>
 <td>
 
+Daniel Hernandez
+
+</td>
+<td>
+
+University of Utah
+
+</td>
+</tr>
+<tr>
+<td>
+
 Brent Holmes
 
 </td>
