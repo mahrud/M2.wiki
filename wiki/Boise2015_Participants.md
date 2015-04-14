@@ -37,7 +37,7 @@ Praise Adeyemo
 </td>
 <td>
 
-Department of Mathematics, Texas A&M University
+Texas A&M University
 
 </td>
 </tr>
@@ -229,7 +229,7 @@ Svenja Huntemann
 </td>
 <td>
 
-Dalhousie University, Canada
+Dalhousie University
 
 </td>
 </tr>
@@ -313,7 +313,7 @@ Jeff Poskin
 </td>
 <td>
 
-University of Wisconsin - Madison
+University of Wisconsin
 
 </td>
 </tr>
