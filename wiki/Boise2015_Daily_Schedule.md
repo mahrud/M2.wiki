@@ -33,6 +33,11 @@ Friday
 Saturday
 
 </td>
+<td>
+
+Sunday
+
+</td>
 </tr>
 <tr>
 <td>
@@ -40,38 +45,46 @@ Saturday
 7:30-8:30
 
 </td>
-<td rowspan=7>
-</td>
-<td>
+<td rowspan=6>
 
-Breakfast at Hotel
+Arriving
 
 </td>
 <td>
 
-Breakfast at Hotel
+Breakfast at Workshop
 
 </td>
 <td>
 
-Breakfast at Hotel
+Breakfast (on your own)
 
 </td>
 <td>
 
-Breakfast at Hotel
+Breakfast (on your own)
+
+</td>
+<td>
+
+Breakfast (on your own)
+
+</td>
+<td rowspan=10>
+
+Departing
 
 </td>
 </tr>
 <tr>
 <td>
 
-9:00-10:00
+8:30-9:30
 
 </td>
 <td>
 
-Coffee and registration
+Intro to the workshop
 
 </td>
 <td>
@@ -93,12 +106,12 @@ Presentations
 <tr>
 <td>
 
-10:00-10:15
+9:30-10:00
 
 </td>
 <td>
 
-Intro to the workshop
+Coffee and registration
 
 </td>
 <td>
@@ -120,7 +133,7 @@ Break
 <tr>
 <td>
 
-10:15-12:15
+10:30-12:00
 
 </td>
 <td>
@@ -147,7 +160,7 @@ Projects
 <tr>
 <td>
 
-12:15-14:30
+12:00-14:00
 
 </td>
 <td>
@@ -174,7 +187,7 @@ Lunch (on your own)
 <tr>
 <td>
 
-14:30-15:30
+14:00-15:00
 
 </td>
 <td rowspan = 2>
@@ -184,12 +197,12 @@ Projects
 </td>
 <td>
 
-Presentations
+Colloquium
 
 </td>
-<td rowspan = 2>
+<td>
 
-Projects
+Presentations
 
 </td>
 <td>
@@ -201,7 +214,14 @@ Presentations
 <tr>
 <td>
 
-15:30-16:15
+15:00-16:15
+
+</td>
+<td rowspan=3>
+</td>
+<td>
+
+Projects
 
 </td>
 <td>
@@ -219,11 +239,6 @@ Projects
 <td>
 
 16:15-16:45
-
-</td>
-<td rowspan=2>
-
-Arriving
 
 </td>
 <td>
@@ -259,6 +274,9 @@ Projects
 
 </td>
 <td>
+
+Projects
+
 </td>
 <td>
 
@@ -267,7 +285,7 @@ Projects
 </td>
 <td>
 
-Future of M2 & Closing (Finish between 17 and 17:30)
+Future of M2 & Closing
 
 </td>
 </tr>
