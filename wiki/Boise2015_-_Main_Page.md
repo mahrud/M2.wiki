@@ -10,6 +10,10 @@ University -- Boise, Idaho, May 27-30, 2015. Add useful information here
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first).
 
+***This wiki has moved to
+<https://github.com/Macaulay2/Workshop-2015-Boise/wiki>. This page will
+not be updated any more. Please go there for updates.***
+
 -   [Boise2015 Announcement and
     Application](/wiki/Boise2015_Announcement_and_Application "wikilink")
 -   [Boise2015 Daily Schedule](/wiki/Boise2015_Daily_Schedule "wikilink")
