@@ -18,6 +18,7 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 * [[M2Day2013 - Main Page]], Macaulay2 Day, MSRI, February 7, 2013.
 * [[Berkeley2014 - Main Page]], UC Berkeley Workshop, January 6-10, 2014.
 * [[Boise2015 - Main Page]], Boise State Workshop, May 27-30, 2015.
+* [[Utah2016 - Main Page]], University of Utah Workshop, May 7-10, 2015.
 
 == [[Projects]] ==
 
