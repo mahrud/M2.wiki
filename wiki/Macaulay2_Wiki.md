@@ -43,7 +43,7 @@ Workshops
 -   [Boise2015 - Main Page](/wiki/Boise2015_-_Main_Page "wikilink"), Boise
     State Workshop, May 27-30, 2015.
 -   [Utah2016 - Main Page](/wiki/Utah2016_-_Main_Page "wikilink"), University
-    of Utah Workshop, May 7-10, 2015.
+    of Utah Workshop, May 7-10, 2016.
 
 [Projects](/wiki/Projects "wikilink")
 -------------------------------
