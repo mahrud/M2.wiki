@@ -1,5 +1,4 @@
-This page is dedicated to the Macaulay2 workshop at Boise State University -- Boise, Idaho, May 27-30, 2015.
-Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).
+This page will host information for the upcoming Macaulay2 Conference at the University of Utah in Salt Lake City May 7-10, 2016.  The conference is currently pending final confirmations but in the coming weeks we hope to be able to post official announcements and application information.
 
 *[[Utah2016 Announcement and Application]]
 *[[Utah2016 Daily Schedule]]
@@ -13,3 +12,5 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Utah2016 Future of M2]]
 *[[Utah2016 Participants]]
 *[[Utah2016 About Salt Lake City]] & travel information
+
+This is a wiki, so feel free to add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first).

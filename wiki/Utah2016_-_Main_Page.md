@@ -4,11 +4,10 @@ permalink: wiki/Utah2016_-_Main_Page/
 layout: wiki
 ---
 
-This page is dedicated to the Macaulay2 workshop at Boise State
-University -- Boise, Idaho, May 27-30, 2015. Add useful information here
-([create your
-account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
-first).
+This page will host information for the upcoming Macaulay2 Conference at
+the University of Utah in Salt Lake City May 7-10, 2016. The conference
+is currently pending final confirmations but in the coming weeks we hope
+to be able to post official announcements and application information.
 
 -   [Utah2016 Announcement and
     Application](/wiki/Utah2016_Announcement_and_Application "wikilink")
@@ -26,3 +25,8 @@ first).
 -   [Utah2016 Participants](/wiki/Utah2016_Participants "wikilink")
 -   [Utah2016 About Salt Lake
     City](/wiki/Utah2016_About_Salt_Lake_City "wikilink") & travel information
+
+This is a wiki, so feel free to add useful information here ([create
+your
+account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
+first).
