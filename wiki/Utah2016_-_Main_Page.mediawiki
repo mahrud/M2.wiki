@@ -12,4 +12,4 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 *[[Utah2016 Ask Dan and Mike]]
 *[[Utah2016 Future of M2]]
 *[[Utah2016 Participants]]
-*[[Utah2016 About Boise]] & travel information
+*[[Utah2016 About Salt Lake City]] & travel information
