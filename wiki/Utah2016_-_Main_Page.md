@@ -5,9 +5,7 @@ layout: wiki
 ---
 
 This page will host information for the upcoming Macaulay2 Conference at
-the University of Utah in Salt Lake City May 7-10, 2016. The conference
-is currently pending final confirmation. In the coming weeks we hope to
-be able to post official announcements and application information.
+the University of Utah in Salt Lake City May 7-10, 2016.
 
 -   [Utah2016 Announcement and
     Application](/wiki/Utah2016_Announcement_and_Application "wikilink")
