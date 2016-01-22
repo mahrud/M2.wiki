@@ -1,4 +1,4 @@
-We are organizing a Macaulay2 workshop, from Saturday May 7 - Tuesday May 10 with Friday May 6 and Wednesday May 11 serving as travel days. The workshop will be at the University of Utah in Salt Lake City, Utah.  Activities will start first thing Saturday morning (possibly Friday night).  The purpose of the workshop is to bring Macaulay2 developers together
+We are organizing a Macaulay2 workshop, from Saturday May 7 - Tuesday May 10 2016 with Friday May 6 and Wednesday May 11 serving as travel days. The workshop will be at the University of Utah in Salt Lake City, Utah.  Activities will start first thing Saturday morning (possibly Friday night).  The purpose of the workshop is to bring Macaulay2 developers together
 with those who would like to share or develop their skills at writing
 packages for Macaulay2 and those interested in developing the
 corresponding mathematical algorithms. We are interested in
