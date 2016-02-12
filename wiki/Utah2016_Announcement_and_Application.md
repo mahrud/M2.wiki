@@ -28,7 +28,7 @@ gain experience in Macaulay2 --- there is no minimum amount of
 experience that is required in order to apply!
 
 **Update**: We are now listing project ideas based on the applications
-submitted so far - \[Utah2016\_Projects\]
+submitted so far - \*[Utah2016 Projects](/wiki/Utah2016_Projects "wikilink")
 
 If you would like to attend, please apply as soon as possible at the
 following webpage
