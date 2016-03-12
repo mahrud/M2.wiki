@@ -18,6 +18,7 @@ Tentative Participant List
 <tr><td>James Gossell</td><td>University of Utah</td></tr>
 <tr><td>Dan Grayson</td><td>UIUC</td></tr>
 <tr><td>Elo&iacute;sa Grifo</td><td>University of Virginia</td></tr>
+<tr><td>Sema	 Gunturkun</td><td>University of Michigan</td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td></tr>
 <tr><td>Hamid Hassanzadeh</td><td>University of Utah</td></tr>
 <tr><td>Daniel Hern&aacute;ndez</td><td>University of Kansas</td></tr>
