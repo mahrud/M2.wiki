@@ -20,6 +20,30 @@ Affiliation
 <tr>
 <td>
 
+Andrew Bydlon
+
+</td>
+<td>
+
+University of Utah
+
+</td>
+</tr>
+<tr>
+<td>
+
+Katie Ansaldi
+
+</td>
+<td>
+
+University of Notre Dame
+
+</td>
+</tr>
+<tr>
+<td>
+
 Brett Barwick
 
 </td>
@@ -68,6 +92,30 @@ University of Utah
 <tr>
 <td>
 
+C.J. Bott
+
+</td>
+<td>
+
+Brigham Young University
+
+</td>
+</tr>
+<tr>
+<td>
+
+Madeline Brandt
+
+</td>
+<td>
+
+University of California Berkeley
+
+</td>
+</tr>
+<tr>
+<td>
+
 David Bruce
 
 </td>
@@ -80,12 +128,72 @@ University of Wisconsin
 <tr>
 <td>
 
-Elo&iacutesa Grifo
+Justin Chen
 
 </td>
 <td>
 
-University of Virginia
+University of California Berkeley
+
+</td>
+</tr>
+<tr>
+<td>
+
+Roger Dellaca
+
+</td>
+<td>
+
+University of California Irvine
+
+</td>
+</tr>
+<tr>
+<td>
+
+David Eisenbud
+
+</td>
+<td>
+
+University of California Berkeley
+
+</td>
+</tr>
+<tr>
+<td>
+
+Thomas Enkosky
+
+</td>
+<td>
+
+Boston University
+
+</td>
+</tr>
+<tr>
+<td>
+
+Courtney Gibbons
+
+</td>
+<td>
+
+Hamilton College
+
+</td>
+</tr>
+<tr>
+<td>
+
+James Gossell
+
+</td>
+<td>
+
+University of Utah
 
 </td>
 </tr>
@@ -104,6 +212,18 @@ UIUC
 <tr>
 <td>
 
+Eloísa Grifo
+
+</td>
+<td>
+
+University of Virginia
+
+</td>
+</tr>
+<tr>
+<td>
+
 Corey Harris
 
 </td>
@@ -116,7 +236,19 @@ Florida State University
 <tr>
 <td>
 
-Daniel Hern&aacutendez
+Hamid Hassanzadeh
+
+</td>
+<td>
+
+University of Utah
+
+</td>
+</tr>
+<tr>
+<td>
+
+Daniel Hernández
 
 </td>
 <td>
@@ -152,6 +284,30 @@ Georgia Tech
 <tr>
 <td>
 
+Matthew Mastroeni
+
+</td>
+<td>
+
+UIUC
+
+</td>
+</tr>
+<tr>
+<td>
+
+Maral Mostafazadehfard
+
+</td>
+<td>
+
+University of Utah
+
+</td>
+</tr>
+<tr>
+<td>
+
 Michael Perlman
 
 </td>
@@ -176,7 +332,7 @@ University of Notre Dame
 <tr>
 <td>
 
-Jo\\&atilde Santos
+Jo\\ão Santos
 
 </td>
 <td>
@@ -189,6 +345,30 @@ University of Notre Dame
 <td>
 
 Karl Schwede
+
+</td>
+<td>
+
+University of Utah
+
+</td>
+</tr>
+<tr>
+<td>
+
+Greg Smith
+
+</td>
+<td>
+
+Queen's University
+
+</td>
+</tr>
+<tr>
+<td>
+
+Daniel Smolkin
 
 </td>
 <td>
@@ -248,6 +428,18 @@ Fordham University
 <tr>
 <td>
 
+Ehsan Tavanfar
+
+</td>
+<td>
+
+University of Utah
+
+</td>
+</tr>
+<tr>
+<td>
+
 Amelia Taylor
 
 </td>
@@ -266,6 +458,18 @@ Zach Teitler
 <td>
 
 Boise State University
+
+</td>
+</tr>
+<tr>
+<td>
+
+Pedro Teixeira
+
+</td>
+<td>
+
+Knox College
 
 </td>
 </tr>
@@ -302,6 +506,18 @@ Emily Witt
 <td>
 
 University of Kansas
+
+</td>
+</tr>
+<tr>
+<td>
+
+Jay Yang
+
+</td>
+<td>
+
+University of Wisconsin
 
 </td>
 </tr>
