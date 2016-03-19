@@ -23,8 +23,8 @@ if you are interested in attending!
 -   [Utah2016 Ask Dan and Mike](/wiki/Utah2016_Ask_Dan_and_Mike "wikilink")
 -   [Utah2016 Future of M2](/wiki/Utah2016_Future_of_M2 "wikilink")
 -   [Utah2016 Participants](/wiki/Utah2016_Participants "wikilink")
--   [Utah2016 About Salt Lake
-    City](/wiki/Utah2016_About_Salt_Lake_City "wikilink") & travel information
+-   [Utah2016 About Salt Lake City & Travel
+    Information](/wiki/Utah2016_About_Salt_Lake_City_&_Travel_Information "wikilink")
 
 This is a wiki, so feel free to add useful information here ([create
 your
