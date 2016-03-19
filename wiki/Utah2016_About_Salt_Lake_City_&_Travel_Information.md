@@ -4,7 +4,7 @@ permalink: wiki/Utah2016_About_Salt_Lake_City_&_Travel_Information/
 layout: wiki
 ---
 
--   -   Travel Dates and Flight Information\*\*
+### Travel Dates and Flight Information
 
 Please note that travel days are Friday, May 6, and Wednesday, May 11.
 You should book your travel for those days. We will begin first thing in
