@@ -36,6 +36,9 @@ University of Utah
 
 </td>
 <td>
+
+Local
+
 </td>
 </tr>
 <tr>

@@ -1,7 +1,7 @@
 Tentative Participant List 
 <table border="1">
 <tr><th>Name</th><th>Affiliation</th><th>Arrival Date/Time </th></tr>
-<tr><td>Andrew Bydlon</td><td>University of Utah</td><td> </td></tr>
+<tr><td>Andrew Bydlon</td><td>University of Utah</td><td>Local </td></tr>
 <tr><td>Katie Ansaldi</td><td>University of Notre Dame</td><td> </td></tr>
 <tr><td>Brett Barwick</td><td>University of South Carolina Upstate</td><td> </td></tr>
 <tr><td>Erin Bela</td><td>University of Notre Dame</td><td> </td></tr>
