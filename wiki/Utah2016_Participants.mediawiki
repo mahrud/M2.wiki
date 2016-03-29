@@ -15,7 +15,7 @@ Tentative Participant List
 <tr><td>Roger Dellaca</td><td>University of California Irvine</td><td> </td></tr>
 <tr><td>David Eisenbud</td><td>University of California Berkeley</td><td> </td></tr>
 <tr><td>Thomas Enkosky </td><td>Boston University </td><td> </td></tr>
-<tr><td>Courtney Gibbons</td><td>Hamilton College</td><td> </td></tr>
+<tr><td>Courtney Gibbons</td><td>Hamilton College</td><td> 11pm Friday</td></tr>
 <tr><td>Dan Grayson</td><td>UIUC</td><td> </td></tr>
 <tr><td>Elo&iacute;sa Grifo</td><td>University of Virginia</td><td> </td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td><td> </td></tr>

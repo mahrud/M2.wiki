@@ -235,6 +235,9 @@ Hamilton College
 
 </td>
 <td>
+
+11pm Friday
+
 </td>
 </tr>
 <tr>
