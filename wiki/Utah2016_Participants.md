@@ -18,6 +18,11 @@ Name
 Affiliation
 
 </th>
+<th>
+
+Arrival Date/Time
+
+</th>
 </tr>
 <tr>
 <td>
@@ -29,6 +34,8 @@ Andrew Bydlon
 
 University of Utah
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -42,6 +49,8 @@ Katie Ansaldi
 University of Notre Dame
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -53,6 +62,8 @@ Brett Barwick
 
 University of South Carolina Upstate
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -66,6 +77,8 @@ Erin Bela
 University of Notre Dame
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -78,6 +91,8 @@ Nathan Bliss
 University of Illinois at Chicago
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -88,6 +103,11 @@ Adam Boocher
 <td>
 
 University of Utah
+
+</td>
+<td>
+
+Local
 
 </td>
 </tr>
@@ -102,6 +122,8 @@ C.J. Bott
 Brigham Young University
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -113,6 +135,8 @@ Madeline Brandt
 
 University of California Berkeley
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -126,6 +150,22 @@ David Bruce
 University of Wisconsin
 
 </td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+
+Taylor Brysiewicz
+
+</td>
+<td>
+
+Texas A and M
+
+</td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -137,6 +177,8 @@ Justin Chen
 
 University of California Berkeley
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -150,6 +192,8 @@ Roger Dellaca
 University of California Irvine
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -161,6 +205,8 @@ David Eisenbud
 
 University of California Berkeley
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -174,6 +220,8 @@ Thomas Enkosky
 Boston University
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -186,17 +234,7 @@ Courtney Gibbons
 Hamilton College
 
 </td>
-</tr>
-<tr>
 <td>
-
-James Gossell
-
-</td>
-<td>
-
-University of Utah
-
 </td>
 </tr>
 <tr>
@@ -210,6 +248,8 @@ Dan Grayson
 UIUC
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -222,17 +262,7 @@ Eloísa Grifo
 University of Virginia
 
 </td>
-</tr>
-<tr>
 <td>
-
-Sema Gunturkun
-
-</td>
-<td>
-
-University of Michigan
-
 </td>
 </tr>
 <tr>
@@ -246,6 +276,8 @@ Corey Harris
 Florida State University
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -256,6 +288,11 @@ Hamid Hassanzadeh
 <td>
 
 University of Utah
+
+</td>
+<td>
+
+Local
 
 </td>
 </tr>
@@ -270,6 +307,8 @@ Daniel Hernández
 University of Kansas
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -281,6 +320,8 @@ Moty Katzman
 
 University of Sheffield
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -294,6 +335,8 @@ Robert Krone
 Georgia Tech
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -306,6 +349,8 @@ Matthew Mastroeni
 UIUC
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -316,6 +361,11 @@ Maral Mostafazadehfard
 <td>
 
 University of Utah
+
+</td>
+<td>
+
+Local
 
 </td>
 </tr>
@@ -330,6 +380,8 @@ Michael Perlman
 University of Notre Dame
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -341,6 +393,8 @@ Claudiu Raicu
 
 University of Notre Dame
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -354,6 +408,8 @@ Jo\\ão Santos
 University of Notre Dame
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -364,6 +420,11 @@ Karl Schwede
 <td>
 
 University of Utah
+
+</td>
+<td>
+
+Local
 
 </td>
 </tr>
@@ -378,6 +439,8 @@ Greg Smith
 Queen's University
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -390,16 +453,9 @@ Daniel Smolkin
 University of Utah
 
 </td>
-</tr>
-<tr>
 <td>
 
-Jeff Sommars
-
-</td>
-<td>
-
-University of Illinois at Chicago
+Local
 
 </td>
 </tr>
@@ -414,6 +470,8 @@ Mike Stillman
 Cornell
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -425,6 +483,22 @@ Branden Stone
 
 Adelphi University
 
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+
+Benjamin Sung
+
+</td>
+<td>
+
+Cornell University
+
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -438,6 +512,8 @@ David Swinarski
 Fordham University
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -448,6 +524,11 @@ Ehsan Tavanfar
 <td>
 
 University of Utah
+
+</td>
+<td>
+
+Local
 
 </td>
 </tr>
@@ -462,17 +543,7 @@ Amelia Taylor
 University of Utah
 
 </td>
-</tr>
-<tr>
 <td>
-
-Zach Teitler
-
-</td>
-<td>
-
-Boise State University
-
 </td>
 </tr>
 <tr>
@@ -486,6 +557,8 @@ Pedro Teixeira
 Knox College
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -497,6 +570,8 @@ Jan Verschelde
 
 University of Illinois at Chicago
 
+</td>
+<td>
 </td>
 </tr>
 <tr>
@@ -510,6 +585,8 @@ Robert Walker
 University of Michigan at Ann Arbor
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -522,6 +599,8 @@ Emily Witt
 University of Kansas
 
 </td>
+<td>
+</td>
 </tr>
 <tr>
 <td>
@@ -533,6 +612,8 @@ Jay Yang
 
 University of Wisconsin
 
+</td>
+<td>
 </td>
 </tr>
 </table>
