@@ -479,7 +479,7 @@ Cornell
 <tr>
 <td>
 
-Branden Stone
+\[mailto: bstone@adelphi.edu Branden Stone\]
 
 </td>
 <td>
@@ -488,6 +488,9 @@ Adelphi University
 
 </td>
 <td>
+
+10:28pm Friday
+
 </td>
 </tr>
 <tr>

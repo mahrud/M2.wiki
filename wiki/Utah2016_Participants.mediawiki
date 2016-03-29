@@ -32,7 +32,7 @@ Tentative Participant List
 <tr><td>Greg Smith</td><td>Queen's University </td><td> </td></tr>
 <tr><td>Daniel Smolkin</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Mike Stillman</td><td>Cornell</td><td> </td></tr>
-<tr><td>Branden Stone</td><td>Adelphi University</td><td> </td></tr>
+<tr><td>[mailto: bstone@adelphi.edu Branden Stone]</td><td>Adelphi University</td><td>10:28pm Friday</td></tr>
 <tr><td>Benjamin Sung</td><td>Cornell University</td><td> </td></tr>
 <tr><td>David Swinarski</td><td>Fordham University</td><td> </td></tr>
 <tr><td>Ehsan Tavanfar</td><td>University of Utah</td><td>Local</td></tr>
