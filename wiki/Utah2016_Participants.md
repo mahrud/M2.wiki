@@ -547,6 +547,9 @@ University of Utah
 
 </td>
 <td>
+
+4:00pm
+
 </td>
 </tr>
 <tr>
