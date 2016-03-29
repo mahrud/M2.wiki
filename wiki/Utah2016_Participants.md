@@ -479,7 +479,7 @@ Cornell
 <tr>
 <td>
 
-\[mailto: bstone@adelphi.edu Branden Stone\]
+[Branden Stone](mailto:bstone@adelphi.edu)
 
 </td>
 <td>
