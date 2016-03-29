@@ -412,6 +412,9 @@ University of Notre Dame
 
 </td>
 <td>
+
+8:30pm
+
 </td>
 </tr>
 <tr>

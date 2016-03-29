@@ -27,7 +27,7 @@ Tentative Participant List
 <tr><td>Maral Mostafazadehfard</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Michael Perlman</td><td>University of Notre Dame</td><td> </td></tr>
 <tr><td>Claudiu Raicu</td><td>University of Notre Dame</td><td> </td></tr>
-<tr><td>Jo\&atilde;o Santos</td><td>University of Notre Dame</td><td> </td></tr>
+<tr><td>Jo\&atilde;o Santos</td><td>University of Notre Dame</td><td>8:30pm </td></tr>
 <tr><td>Karl Schwede</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Greg Smith</td><td>Queen's University </td><td> </td></tr>
 <tr><td>Daniel Smolkin</td><td>University of Utah</td><td>Local</td></tr>
