@@ -564,6 +564,9 @@ Knox College
 
 </td>
 <td>
+
+9:15 pm Friday
+
 </td>
 </tr>
 <tr>
