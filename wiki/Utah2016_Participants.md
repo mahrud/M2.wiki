@@ -226,7 +226,7 @@ Boston University
 <tr>
 <td>
 
-Courtney Gibbons
+[Courtney Gibbons](mailto:crgibbon@hamilton.edu)
 
 </td>
 <td>
