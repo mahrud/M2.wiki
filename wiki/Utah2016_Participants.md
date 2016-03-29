@@ -632,5 +632,5 @@ University of Wisconsin
 
 Map of [participant locations](http://mapfling.com/qzxsfds).
 
-[Return to the Main Boise2015
-page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Boise2015_-_Main_Page)
+[Return to the Main Utah2016
+page](http://wiki.macaulay2.com/Macaulay2/index.php?title=Utah2016_-_Main_Page)
