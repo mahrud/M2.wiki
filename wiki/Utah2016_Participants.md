@@ -86,20 +86,6 @@ University of Notre Dame
 <tr>
 <td>
 
-Nathan Bliss
-
-</td>
-<td>
-
-University of Illinois at Chicago
-
-</td>
-<td>
-</td>
-</tr>
-<tr>
-<td>
-
 Adam Boocher
 
 </td>

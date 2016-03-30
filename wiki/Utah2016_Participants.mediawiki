@@ -5,7 +5,6 @@ Tentative Participant List
 <tr><td>Katie Ansaldi</td><td>University of Notre Dame</td><td> </td></tr>
 <tr><td>Brett Barwick</td><td>University of South Carolina Upstate</td><td> </td></tr>
 <tr><td>Erin Bela</td><td>University of Notre Dame</td><td> </td></tr>
-<tr><td>Nathan Bliss</td><td>University of Illinois at Chicago</td><td> </td></tr>
 <tr><td>Adam Boocher</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>C.J. Bott</td><td>Brigham Young University</td><td> 7pm</td></tr>
 <tr><td>Madeline Brandt</td><td>University of California Berkeley</td><td> 3pm</td></tr>
