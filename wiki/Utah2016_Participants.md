@@ -446,7 +446,7 @@ Local
 <tr>
 <td>
 
-Greg Smith
+Gregory G. Smith
 
 </td>
 <td>
@@ -455,6 +455,9 @@ Queen's University
 
 </td>
 <td>
+
+14:58 Friday
+
 </td>
 </tr>
 <tr>
