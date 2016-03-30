@@ -126,6 +126,9 @@ Brigham Young University
 
 </td>
 <td>
+
+7pm
+
 </td>
 </tr>
 <tr>
@@ -140,6 +143,9 @@ University of California Berkeley
 
 </td>
 <td>
+
+3pm
+
 </td>
 </tr>
 <tr>
@@ -393,6 +399,9 @@ University of Notre Dame
 
 </td>
 <td>
+
+10pm
+
 </td>
 </tr>
 <tr>
@@ -489,6 +498,9 @@ Cornell
 
 </td>
 <td>
+
+8:00pm
+
 </td>
 </tr>
 <tr>
