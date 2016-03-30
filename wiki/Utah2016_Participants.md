@@ -331,6 +331,9 @@ University of Sheffield
 
 </td>
 <td>
+
+May 6th, 4.18pm
+
 </td>
 </tr>
 <tr>
