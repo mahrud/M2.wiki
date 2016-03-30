@@ -269,6 +269,9 @@ University of Virginia
 
 </td>
 <td>
+
+7:36 pm Friday
+
 </td>
 </tr>
 <tr>
@@ -406,7 +409,7 @@ University of Notre Dame
 <tr>
 <td>
 
-Jo\\ão Santos
+João Santos
 
 </td>
 <td>

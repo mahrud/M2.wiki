@@ -17,7 +17,7 @@ Tentative Participant List
 <tr><td>Thomas Enkosky </td><td>Boston University </td><td> </td></tr>
 <tr><td>[mailto:crgibbon@hamilton.edu Courtney Gibbons]</td><td>Hamilton College</td><td> 11pm Friday</td></tr>
 <tr><td>Dan Grayson</td><td>UIUC</td><td> </td></tr>
-<tr><td>Elo&iacute;sa Grifo</td><td>University of Virginia</td><td> </td></tr>
+<tr><td>Elo&iacute;sa Grifo</td><td>University of Virginia</td><td> 7:36 pm Friday </td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td><td> </td></tr>
 <tr><td>Hamid Hassanzadeh</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Daniel Hern&aacute;ndez</td><td>University of Kansas</td><td> </td></tr>
@@ -27,7 +27,7 @@ Tentative Participant List
 <tr><td>Maral Mostafazadehfard</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Michael Perlman</td><td>University of Notre Dame</td><td> </td></tr>
 <tr><td>Claudiu Raicu</td><td>University of Notre Dame</td><td> </td></tr>
-<tr><td>Jo\&atilde;o Santos</td><td>University of Notre Dame</td><td>8:30pm </td></tr>
+<tr><td>Jo&atilde;o Santos</td><td>University of Notre Dame</td><td>8:30pm </td></tr>
 <tr><td>Karl Schwede</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Greg Smith</td><td>Queen's University </td><td> </td></tr>
 <tr><td>Daniel Smolkin</td><td>University of Utah</td><td>Local</td></tr>
