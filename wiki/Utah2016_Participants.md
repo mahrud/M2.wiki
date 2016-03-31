@@ -160,6 +160,9 @@ Texas A and M
 
 </td>
 <td>
+
+6pm
+
 </td>
 </tr>
 <tr>
