@@ -177,6 +177,9 @@ University of California Berkeley
 
 </td>
 <td>
+
+10pm
+
 </td>
 </tr>
 <tr>

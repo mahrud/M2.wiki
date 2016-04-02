@@ -10,7 +10,7 @@ Tentative Participant List
 <tr><td>Madeline Brandt</td><td>University of California Berkeley</td><td> 3pm</td></tr>
 <tr><td>David Bruce</td><td>University of Wisconsin</td><td> </td></tr>
 <tr><td>Taylor	Brysiewicz </td> <td> Texas A and M </td> <td> 6pm </td> </tr>
-<tr><td>Justin Chen</td><td>University of California Berkeley</td><td> </td></tr>
+<tr><td>Justin Chen</td><td>University of California Berkeley</td><td> 10pm</td></tr>
 <tr><td>Roger Dellaca</td><td>University of California Irvine</td><td> </td></tr>
 <tr><td>David Eisenbud</td><td>University of California Berkeley</td><td> </td></tr>
 <tr><td>Thomas Enkosky </td><td>Boston University </td><td> </td></tr>
