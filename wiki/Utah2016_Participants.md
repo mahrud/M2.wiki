@@ -67,6 +67,9 @@ University of South Carolina Upstate
 
 </td>
 <td>
+
+12:40pm Friday
+
 </td>
 </tr>
 <tr>
