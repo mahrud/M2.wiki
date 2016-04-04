@@ -626,6 +626,9 @@ University of Michigan at Ann Arbor
 
 </td>
 <td>
+
+8:30pm
+
 </td>
 </tr>
 <tr>
