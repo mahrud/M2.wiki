@@ -22,7 +22,7 @@ Tentative Participant List
 <tr><td>Daniel Hern&aacute;ndez</td><td>University of Kansas</td><td> </td></tr>
 <tr><td>Moty Katzman</td><td>University of Sheffield</td><td> May 6th, 4.18pm</td></tr>
 <tr><td>Robert Krone</td><td>Georgia Tech</td><td> </td></tr>
-<tr><td>Matthew Mastroeni</td><td>UIUC</td><td> </td></tr>
+<tr><td>Matthew Mastroeni</td><td>UIUC</td><td>8pm </td></tr>
 <tr><td>Maral Mostafazadehfard</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Michael Perlman</td><td>University of Notre Dame</td><td> 10pm </td></tr>
 <tr><td>Claudiu Raicu</td><td>University of Notre Dame</td><td> </td></tr>
@@ -32,7 +32,7 @@ Tentative Participant List
 <tr><td>Daniel Smolkin</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Mike Stillman</td><td>Cornell</td><td> 8:00pm</td></tr>
 <tr><td>[mailto:bstone@adelphi.edu Branden Stone]</td><td>Adelphi University</td><td>10:28pm Friday</td></tr>
-<tr><td>Benjamin Sung</td><td>Cornell University</td><td> </td></tr>
+<tr><td>Benjamin Sung</td><td>Cornell University</td><td> 11pm</td></tr>
 <tr><td>David Swinarski</td><td>Fordham University</td><td> </td></tr>
 <tr><td>Ehsan Tavanfar</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Amelia Taylor</td><td>University of Utah</td><td> 4:00pm </td></tr>

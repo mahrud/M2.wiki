@@ -363,6 +363,9 @@ UIUC
 
 </td>
 <td>
+
+8pm
+
 </td>
 </tr>
 <tr>
@@ -527,6 +530,9 @@ Cornell University
 
 </td>
 <td>
+
+11pm
+
 </td>
 </tr>
 <tr>
