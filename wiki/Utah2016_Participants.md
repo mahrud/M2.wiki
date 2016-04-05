@@ -612,6 +612,9 @@ University of Illinois at Chicago
 
 </td>
 <td>
+
+7pm Friday
+
 </td>
 </tr>
 <tr>

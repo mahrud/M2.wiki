@@ -37,7 +37,7 @@ Tentative Participant List
 <tr><td>Ehsan Tavanfar</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Amelia Taylor</td><td>University of Utah</td><td> 4:00pm </td></tr>
 <tr><td>Pedro Teixeira</td><td>Knox College</td><td>9:15 pm Friday </td></tr>
-<tr><td>Jan Verschelde</td><td>University of Illinois at Chicago</td><td> </td></tr>
+<tr><td>Jan Verschelde</td><td>University of Illinois at Chicago</td><td>7pm Friday</td></tr>
 <tr><td>Robert Walker</td><td>University of Michigan at Ann Arbor</td><td> 8:30pm</td></tr>
 <tr><td>Emily Witt</td><td>University of Kansas</td><td> </td></tr>
 <tr><td>Jay Yang</td><td>University of Wisconsin</td><td> 10pm</td></tr>
