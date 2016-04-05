@@ -197,6 +197,9 @@ University of California Irvine
 
 </td>
 <td>
+
+10pm
+
 </td>
 </tr>
 <tr>
