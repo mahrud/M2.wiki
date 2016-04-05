@@ -28,6 +28,7 @@ Tentative Participant List
 <tr><td>Claudiu Raicu</td><td>University of Notre Dame</td><td> </td></tr>
 <tr><td>Jo&atilde;o Santos</td><td>University of Notre Dame</td><td>8:30pm </td></tr>
 <tr><td>Karl Schwede</td><td>University of Utah</td><td>Local</td></tr>
+<tr><td>Jeff Sommers</td><td>UIC </td><td>2 pm </td></tr>
 <tr><td>Gregory G. Smith</td><td>Queen's University </td><td>14:58 Friday</td></tr>
 <tr><td>Daniel Smolkin</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Mike Stillman</td><td>Cornell</td><td> 8:00pm</td></tr>

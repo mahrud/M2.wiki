@@ -456,6 +456,23 @@ Local
 <tr>
 <td>
 
+Jeff Sommers
+
+</td>
+<td>
+
+UIC
+
+</td>
+<td>
+
+2 pm
+
+</td>
+</tr>
+<tr>
+<td>
+
 Gregory G. Smith
 
 </td>
