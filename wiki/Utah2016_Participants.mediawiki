@@ -21,7 +21,7 @@ Tentative Participant List
 <tr><td>Hamid Hassanzadeh</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Daniel Hern&aacute;ndez</td><td>University of Kansas</td><td> </td></tr>
 <tr><td>Moty Katzman</td><td>University of Sheffield</td><td> May 6th, 4.18pm</td></tr>
-<tr><td>Robert Krone</td><td>Georgia Tech</td><td> </td></tr>
+<tr><td>Robert Krone</td><td>Queen's University</td><td>8:30pm </td></tr>
 <tr><td>Matthew Mastroeni</td><td>UIUC</td><td>8pm </td></tr>
 <tr><td>Maral Mostafazadehfard</td><td>University of Utah</td><td>Local</td></tr>
 <tr><td>Michael Perlman</td><td>University of Notre Dame</td><td> 10pm </td></tr>

@@ -348,10 +348,13 @@ Robert Krone
 </td>
 <td>
 
-Georgia Tech
+Queen's University
 
 </td>
 <td>
+
+8:30pm
+
 </td>
 </tr>
 <tr>
