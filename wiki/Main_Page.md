@@ -14,7 +14,7 @@ Schedule
 -   [Sunday](/wiki/Sunday "wikilink")
 -   [Monday](/wiki/Monday "wikilink")
 -   [Tuesday](/wiki/Tuesday "wikilink"): [CANADA
-    DAY!](http://www.boingboing.net/2008/07/01/happy-canada-day-1.html)
+    DAY!!](http://www.boingboing.net/2008/07/01/happy-canada-day-1.html)
 -   [Wednesday](/wiki/Wednesday "wikilink")
 -   [Canyon Travel Pick Up
     Times](/wiki/Canyon_Travel_Pick_Up_Times "wikilink")
