@@ -1,10 +1,5 @@
-This wiki is dedicated to [http://Macaulay2.com/ Macaulay 2].  
+This wiki is dedicated to the support of [http://Macaulay2.com/ Macaulay 2] workshops.  
 Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup create your account] first: if the administrators recognize you as a Macaulay2 user, you will be made a member of the wiki and given page writing permission).
-
-==General==
-
-* Things I wish I knew when I started using Macaulay2
-* Things I wish I knew when I started developing a package
 
 == Workshops ==
 * [http://wiki.macaulay2.com/Snowbird/index.php?title=Main_Page Snowbird2008], Snowbird workshop, June 2008. 

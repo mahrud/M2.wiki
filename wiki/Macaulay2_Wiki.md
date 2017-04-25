@@ -4,17 +4,12 @@ permalink: wiki/Macaulay2_Wiki/
 layout: wiki
 ---
 
-This wiki is dedicated to [Macaulay 2](http://Macaulay2.com/). Add
-useful information here ([create your
+This wiki is dedicated to the support of [Macaulay
+2](http://Macaulay2.com/) workshops. Add useful information here
+([create your
 account](http://wiki.macaulay2.com/Macaulay2/index.php?title=Special:UserLogin&type=signup)
 first: if the administrators recognize you as a Macaulay2 user, you will
 be made a member of the wiki and given page writing permission).
-
-General
--------
-
--   Things I wish I knew when I started using Macaulay2
--   Things I wish I knew when I started developing a package
 
 Workshops
 ---------
