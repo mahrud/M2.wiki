@@ -17,4 +17,4 @@ Add useful information here ([http://wiki.macaulay2.com/Macaulay2/index.php?titl
 
 == [[Projects]] ==
 
-* [[Algebraic Statistics - Main Page]], Coordinating efforts between Algebraic Statistics and Macaulay2
+* [[Algebraic Statistics - Main Page]], Coordinating  efforts between Algebraic Statistics and Macaulay2
