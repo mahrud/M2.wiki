@@ -1,0 +1,257 @@
+[mahrud@noether wiki]$ python2 ../mediawiki_to_git_md/convert.py ../Snowbird_mediawiki_dump.xml 
+Will be using pandoc 2.7.3
+============================================================
+Parsing XML and saving revisions by page.
+============================================================
+Sorting changes by revision date...
+Converting wiki/Main_Page.md as of revision 2008-06-28T23:29:02Z by MediaWiki default
+Converting wiki/Main_Page.md as of revision 2008-06-28T23:30:38Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-28T23:36:56Z by Dangrayson
+Converting wiki/Main_Page.md as of revision 2008-06-28T23:44:47Z by 
+Converting wiki/LocalSettings.php.md as of revision 2008-06-28T23:58:54Z by Dangrayson
+Converting wiki/Main_Page.md as of revision 2008-06-29T03:27:24Z by Ggs
+Converting wiki/Main_Page.md as of revision 2008-06-29T03:32:48Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T15:05:19Z by Ahhoefel
+Converting wiki/Main_Page.md as of revision 2008-06-29T16:09:15Z by Schmelia
+Converting wiki/Sunday.md as of revision 2008-06-29T16:13:24Z by Schmelia
+Converting wiki/Sunday.md as of revision 2008-06-29T16:16:26Z by Schmelia
+Converting wiki/Brunsification.md as of revision 2008-06-29T18:12:43Z by Avt
+Converting wiki/Brunsification.md as of revision 2008-06-29T18:13:10Z by Avt
+Converting wiki/Points.md as of revision 2008-06-29T18:18:51Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T18:19:13Z by Avt
+Converting wiki/Main_Page.md as of revision 2008-06-29T18:21:13Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T18:22:19Z by Mikestillman
+Converting wiki/Main_Page.md as of revision 2008-06-29T18:22:39Z by Mikestillman
+Converting wiki/Main_Page.md as of revision 2008-06-29T18:22:58Z by SP
+Converting wiki/Main_Page.md as of revision 2008-06-29T19:01:09Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T19:03:29Z by 
+Converting wiki/Boij-Soederberg.md as of revision 2008-06-29T19:04:58Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T20:14:21Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T20:34:55Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T20:48:59Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T21:27:30Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T21:35:15Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-06-29T21:39:40Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-06-29T21:39:52Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T21:41:08Z by 
+Converting wiki/Local_Rings.md as of revision 2008-06-29T22:43:07Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T22:45:52Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T22:47:03Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T23:03:21Z by 
+Converting wiki/Brunsification.md as of revision 2008-06-29T23:05:22Z by 
+Converting wiki/Sunday.md as of revision 2008-06-29T23:14:33Z by 
+
+
+Error at "source" (line 1, column 4):
+unexpected "8"
+expecting lf new-line, "!", "<" or "|"
+{| 8-9 | Breakfast in Alpine B |-
+   ^
+Error 65 from pandoc
+No output from pandoc for u'wiki/Sunday.mediawiki'
+HEAD is now at 70131f8 Change to wiki page
+Skipping this revision!
+Converting wiki/Sunday.md as of revision 2008-06-29T23:16:32Z by 
+Converting wiki/Sunday.md as of revision 2008-06-29T23:16:52Z by 
+Converting wiki/Sunday.md as of revision 2008-06-29T23:17:06Z by 
+Converting wiki/Sunday.md as of revision 2008-06-29T23:22:43Z by 
+Converting wiki/Sunday.md as of revision 2008-06-29T23:27:43Z by 
+Converting wiki/Sunday.md as of revision 2008-06-29T23:35:11Z by 
+
+
+Error at "source" (line 1, column 21):
+unexpected ";"
+expecting letter, "|", lf new-line, "!" or "<"
+{| style="width:75%"; cellpadding="2"
+                    ^
+Error 65 from pandoc
+No output from pandoc for u'wiki/Sunday.mediawiki'
+HEAD is now at 9a34ee7 Change to wiki page
+Skipping this revision!
+Converting wiki/Sunday.md as of revision 2008-06-29T23:39:11Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-29T23:47:20Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T01:55:41Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-06-30T03:02:37Z by 
+Converting wiki/Points.md as of revision 2008-06-30T04:38:20Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T04:42:16Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T14:39:02Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T14:44:27Z by 
+Converting wiki/Monday.md as of revision 2008-06-30T14:45:05Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T14:47:38Z by 
+Converting wiki/Tuesday.md as of revision 2008-06-30T14:48:52Z by 
+Converting wiki/Wednesday.md as of revision 2008-06-30T14:50:31Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T14:51:20Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-06-30T15:00:16Z by Dangrayson
+Converting wiki/Main_Page.md as of revision 2008-06-30T15:02:45Z by 
+Converting wiki/Points.md as of revision 2008-06-30T15:57:36Z by 
+Converting wiki/Points.md as of revision 2008-06-30T15:57:47Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T15:58:29Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-06-30T17:24:09Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-06-30T17:30:14Z by Dangrayson
+Converting wiki/Brunsification.md as of revision 2008-06-30T17:56:41Z by 
+Converting wiki/Brunsification.md as of revision 2008-06-30T18:00:05Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:03:21Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:05:40Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:07:56Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:09:54Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:12:41Z by 
+Converting wiki/BBG.md as of revision 2008-06-30T18:15:19Z by 
+Converting wiki/Primary_Decomposition.md as of revision 2008-06-30T18:18:47Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:19:34Z by 
+Converting wiki/Graded_Modules.md as of revision 2008-06-30T18:20:15Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T18:21:06Z by 
+Converting wiki/Primary_Decomposition.md as of revision 2008-06-30T18:47:03Z by 
+Converting wiki/Primary_Decomposition.md as of revision 2008-06-30T18:48:11Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T22:15:11Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T22:17:41Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T22:41:18Z by 
+Converting wiki/Main_Page.md as of revision 2008-06-30T23:48:10Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T01:22:12Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T06:46:07Z by Eisenbud
+Converting wiki/Tuesday.md as of revision 2008-07-01T14:52:45Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-01T14:54:07Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-01T14:55:02Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T16:03:01Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:04:55Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:06:59Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:10:40Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:11:44Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T16:17:15Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:18:08Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:25:03Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T16:27:23Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T16:31:36Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T16:33:25Z by 
+Converting wiki/Poor_Documentation.md as of revision 2008-07-01T16:36:07Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T17:04:55Z by 
+Converting wiki/Poset.md as of revision 2008-07-01T17:06:49Z by GwynW
+Converting wiki/Tuesday.md as of revision 2008-07-01T17:27:17Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T17:37:00Z by 
+Converting wiki/Tuesday.md as of revision 2008-07-01T17:38:05Z by 
+Converting wiki/Tuesday.md as of revision 2008-07-01T17:38:27Z by 
+Converting wiki/Tuesday.md as of revision 2008-07-01T17:39:13Z by 
+Converting wiki/Poset.md as of revision 2008-07-01T17:43:02Z by 
+Converting wiki/Poset.md as of revision 2008-07-01T17:43:19Z by 
+Converting wiki/Brunsification.md as of revision 2008-07-01T17:49:36Z by 
+Converting wiki/Brunsification.md as of revision 2008-07-01T17:50:10Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T17:52:11Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T17:56:08Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T17:57:21Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T18:06:55Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T18:14:52Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T18:15:09Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T18:19:28Z by 
+Converting wiki/Poor_Documentation.md as of revision 2008-07-01T18:22:20Z by 
+Converting wiki/Local_Rings.md as of revision 2008-07-01T18:24:02Z by 
+Converting wiki/Local_Rings.md as of revision 2008-07-01T18:24:19Z by 
+Converting wiki/Tuesday.md as of revision 2008-07-01T18:35:15Z by 
+Converting wiki/Sunday.md as of revision 2008-07-01T18:39:21Z by 
+Converting wiki/Monday.md as of revision 2008-07-01T20:55:46Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-01T20:56:26Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T21:19:22Z by 
+Converting wiki/Poset.md as of revision 2008-07-01T21:21:44Z by GwynW
+Converting wiki/Poset.md as of revision 2008-07-01T21:22:22Z by 
+Converting wiki/Functions_we_might_want.md as of revision 2008-07-01T21:41:16Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-01T21:42:12Z by 
+Converting wiki/EdgeIdeals.md as of revision 2008-07-01T21:42:57Z by 
+Converting wiki/Poset.md as of revision 2008-07-01T22:15:20Z by GwynW
+Converting wiki/Functions_finished_so_far.md as of revision 2008-07-01T22:19:54Z by GwynW
+Converting wiki/Functions_finished_so_far.md as of revision 2008-07-01T22:20:35Z by GwynW
+Converting wiki/Functions_finished_so_far.md as of revision 2008-07-01T22:37:13Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-07-01T22:49:17Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-07-01T22:49:58Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-07-01T22:51:03Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-07-01T22:51:55Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-07-01T22:53:07Z by 
+Converting wiki/Report_Bugs_on_This_Page.md as of revision 2008-07-01T22:54:07Z by 
+Converting wiki/Tuesday.md as of revision 2008-07-01T23:02:20Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T23:26:37Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T23:34:26Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-01T23:36:00Z by 
+Converting wiki/Functions_finished_so_far.md as of revision 2008-07-01T23:40:05Z by 
+Converting wiki/BBG.md as of revision 2008-07-02T00:21:51Z by 
+Converting wiki/Functions_we_might_want.md as of revision 2008-07-02T01:15:22Z by GwynW
+Converting wiki/Functions_we_might_want.md as of revision 2008-07-02T01:15:58Z by GwynW
+Converting wiki/Main_Page.md as of revision 2008-07-02T01:54:25Z by Schmelia
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T01:58:38Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T01:58:57Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T02:00:03Z by 
+Converting wiki/Canyon_Travel_Pick_Up_Times.md as of revision 2008-07-02T02:06:11Z by Schmelia
+Converting wiki/Wednesday.md as of revision 2008-07-02T05:08:41Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-02T05:09:18Z by 
+Converting wiki/Poset.md as of revision 2008-07-02T06:09:20Z by 
+Converting wiki/Poset.md as of revision 2008-07-02T06:13:12Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-02T13:56:03Z by 
+Converting wiki/Rees_Algebras.md as of revision 2008-07-02T13:57:25Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-02T13:58:09Z by 
+Converting wiki/IntegralClosure_and_minimalPresentation.md as of revision 2008-07-02T14:01:18Z by 
+Converting wiki/IntegralClosure_and_minimalPresentation.md as of revision 2008-07-02T14:01:36Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T16:13:23Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-02T16:19:50Z by Ggs
+Converting wiki/Wednesday.md as of revision 2008-07-02T16:20:51Z by Ggs
+Converting wiki/Wednesday.md as of revision 2008-07-02T16:21:08Z by Ggs
+Converting wiki/Wednesday.md as of revision 2008-07-02T16:21:21Z by Ggs
+Converting wiki/Local_Rings.md as of revision 2008-07-02T17:16:33Z by 
+Converting wiki/Poor_Documentation.md as of revision 2008-07-02T17:25:17Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-02T18:06:27Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-02T19:58:23Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-07-02T20:02:36Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T20:20:23Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T20:31:16Z by 
+Converting wiki/Wednesday.md as of revision 2008-07-02T20:44:05Z by Ggs
+Converting wiki/Wednesday.md as of revision 2008-07-02T20:44:31Z by Ggs
+Converting wiki/Main_Page.md as of revision 2008-07-02T20:45:06Z by 
+Converting wiki/Surfaces.md as of revision 2008-07-02T20:47:25Z by 
+Converting wiki/Surfaces.md as of revision 2008-07-02T20:48:50Z by 
+Converting wiki/IntegralClosure_and_minimalPresentation.md as of revision 2008-07-02T20:49:10Z by 
+Converting wiki/Surfaces.md as of revision 2008-07-02T20:50:13Z by 
+Converting wiki/Surfaces.md as of revision 2008-07-02T20:51:23Z by 
+Converting wiki/Points.md as of revision 2008-07-02T20:52:58Z by Ggs
+Converting wiki/Points.md as of revision 2008-07-02T20:53:27Z by Ggs
+Converting wiki/Main_Page.md as of revision 2008-07-02T20:59:10Z by Ggs
+Converting wiki/IntegralClosure_and_minimalPresentation.md as of revision 2008-07-02T22:15:27Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-02T22:17:46Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-03T03:29:12Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-03T03:45:50Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-03T03:47:08Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-03T16:27:45Z by 
+Converting wiki/Boij-Soederberg.md as of revision 2008-07-03T23:23:13Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-04T03:12:00Z by 
+Converting wiki/BGG.md as of revision 2008-07-04T03:13:44Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-05T16:20:19Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-07T04:20:48Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-07-07T04:46:50Z by 
+Converting wiki/Main_Page.md as of revision 2008-07-07T18:42:49Z by 
+Converting wiki/EdgeIdeals.md as of revision 2008-07-09T20:34:14Z by 
+Converting wiki/EdgeIdeals.md as of revision 2008-07-10T17:20:56Z by 
+Converting wiki/Index.php.md as of revision 2008-08-11T13:36:48Z by 
+Converting wiki/Main_Page.md as of revision 2008-09-19T02:06:11Z by 
+Converting wiki/Groebner_Walk.md as of revision 2008-10-06T17:29:43Z by 
+Converting wiki/Developer_FAQ.md as of revision 2008-10-06T18:07:30Z by 
+Converting wiki/Brunsification.md as of revision 2008-10-09T00:58:08Z by 
+Converting wiki/Index.php.md as of revision 2008-10-10T02:43:12Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-25T11:11:09Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-25T17:06:25Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-26T10:14:29Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-26T12:25:29Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-26T18:11:40Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-26T18:25:27Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-26T21:58:33Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-27T09:10:39Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-27T16:20:06Z by Dangrayson
+Converting wiki/Main_Page.md as of revision 2008-10-27T17:28:42Z by 
+Converting wiki/Main_Page.md as of revision 2008-10-27T19:59:59Z by Paul
+Converting wiki/Main_Page.md as of revision 2017-04-19T02:24:00Z by Dangrayson
+============================================================
+Removing any empty commits...
+WARNING: git-filter-branch has a glut of gotchas generating mangled history
+	 rewrites.  Hit Ctrl-C before proceeding to abort, then use an
+	 alternative filtering tool such as 'git filter-repo'
+	 (https://github.com/newren/git-filter-repo/) instead.  See the
+	 filter-branch manual page for more details; to squelch this warning,
+	 set FILTER_BRANCH_SQUELCH_WARNING=1.
+Proceeding with filter-branch...
+
+Rewrite f65a6e09d746851f71d30a85cb95f12661fc24fc (429/468) (8 seconds passed, remaining 0 predicted)    
+Ref 'refs/heads/master' was rewritten
+Done
